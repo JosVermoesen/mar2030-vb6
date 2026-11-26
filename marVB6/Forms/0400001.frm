@@ -690,22 +690,22 @@ Begin VB.Form DirekteVerkoop
          Width           =   915
       End
       Begin VB.CommandButton CmdOmschrijving 
-         Caption         =   "Via &Omschrijving"
+         Caption         =   "&Omschrijving"
          Height          =   330
          Left            =   960
          TabIndex        =   9
          TabStop         =   0   'False
          Top             =   1740
-         Width           =   1605
+         Width           =   1425
       End
       Begin VB.CommandButton CmdTekst 
          Caption         =   "Vrije &Tekst"
          Height          =   330
-         Left            =   2640
+         Left            =   2460
          TabIndex        =   8
          TabStop         =   0   'False
          Top             =   1740
-         Width           =   1065
+         Width           =   1245
       End
       Begin VB.CommandButton CmbExtraAfdruk 
          Appearance      =   0  'Flat
@@ -3596,18 +3596,13 @@ End If
 End Sub
 
 Private Sub CmdStock_Click()
-
-'If VerkoopDetail.ListCount = 1 And adminNoVat = True Then
-'    MsgBox "Facturatie via omschrijving, bedrag geen BTW van toepassing", vbExclamation, "BTW Vrijstelling"
-'    Exit Sub
-'End If
     
-CmdStock.Default = True
-If VerkoopDetail.Enabled Then
-    VerkoopDetail_KeyPress Asc("S")
-Else
-    MsgBox "Eerst klant kiezen a.u.b !!!"
-End If
+    CmdStock.Default = True
+    If VerkoopDetail.Enabled Then
+        VerkoopDetail_KeyPress Asc("S")
+    Else
+        MsgBox "Eerst klant kiezen a.u.b !!!"
+    End If
 
 End Sub
 
@@ -5795,6 +5790,9 @@ Select Case KeyAscii
         End If
         
     Case 79, 83, 84, 111, 115, 116
+        ' 79 = Alt + O or Omschrijving
+        ' 83 = Alt + S or Stock clicked
+        ' 84 = Alt + T or Tekst clicked
         If dokumentType <> "15" And Annuleren.Enabled = False Then
             Annuleren.Enabled = True
         End If

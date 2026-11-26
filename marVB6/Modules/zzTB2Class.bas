@@ -1,6 +1,58 @@
 Attribute VB_Name = "thisTB2Class"
 Option Explicit
 
+Public Function GetICDArrays(ByVal Telebib As String) As Collection
+
+    Dim Parts() As String
+    Dim Seg As Variant
+
+    Dim ICDCode As String
+    Dim MOA013 As String
+    Dim MOA016 As String
+
+    Dim InICD As Boolean
+
+    Set GetICDArrays = New Collection
+
+    Parts = Split(Telebib, "'")
+
+    For Each Seg In Parts
+
+        If Left$(Seg, 4) = "ICD+" Then
+
+            If InICD Then
+                GetICDArrays.Add Array(ICDCode, MOA013, MOA016)
+            End If
+
+            ICDCode = Split(Mid$(Seg, 5), ":")(0)
+            MOA013 = ""
+            MOA016 = ""
+
+            InICD = True
+
+        ElseIf InICD Then
+
+            If Left$(Seg, 8) = "MOA+013:" Then
+                MOA013 = Split(Mid$(Seg, 9), ":")(0)
+
+            ElseIf Left$(Seg, 8) = "MOA+016:" Then
+                MOA016 = Split(Mid$(Seg, 9), ":")(0)
+
+            ElseIf Left$(Seg, 4) = "XRT+" Then
+                GetICDArrays.Add Array(ICDCode, MOA013, MOA016)
+                InICD = False
+            End If
+
+        End If
+
+    Next
+
+    If InICD Then
+        GetICDArrays.Add Array(ICDCode, MOA013, MOA016)
+    End If
+
+End Function
+
 
 Function tb2Indent(MAPIString As String) As String
 

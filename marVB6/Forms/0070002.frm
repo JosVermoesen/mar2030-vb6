@@ -4,7 +4,7 @@ Object = "{5E9E78A0-531B-11CF-91F6-C2863C385E30}#1.0#0"; "MSFLXGRD.OCX"
 Begin VB.Form KwijtingDrukken 
    BorderStyle     =   3  'Fixed Dialog
    Caption         =   "BetalingsVerzoeken"
-   ClientHeight    =   7875
+   ClientHeight    =   7860
    ClientLeft      =   285
    ClientTop       =   405
    ClientWidth     =   10905
@@ -21,7 +21,7 @@ Begin VB.Form KwijtingDrukken
    LinkMode        =   1  'Source
    MaxButton       =   0   'False
    PaletteMode     =   1  'UseZOrder
-   ScaleHeight     =   7875
+   ScaleHeight     =   7860
    ScaleWidth      =   10905
    StartUpPosition =   1  'CenterOwner
    Begin VB.CheckBox cbDisclaimer 
@@ -42,7 +42,7 @@ Begin VB.Form KwijtingDrukken
       _ExtentX        =   18706
       _ExtentY        =   7646
       _Version        =   393216
-      Tab             =   1
+      Tab             =   2
       TabHeight       =   520
       TabCaption(0)   =   "Papier"
       TabPicture(0)   =   "0070002.frx":0000
@@ -52,25 +52,48 @@ Begin VB.Form KwijtingDrukken
       Tab(0).ControlCount=   2
       TabCaption(1)   =   "Mail"
       TabPicture(1)   =   "0070002.frx":001C
-      Tab(1).ControlEnabled=   -1  'True
-      Tab(1).Control(0)=   "MailDetail"
-      Tab(1).Control(0).Enabled=   0   'False
-      Tab(1).Control(1)=   "cbMail"
-      Tab(1).Control(1).Enabled=   0   'False
+      Tab(1).ControlEnabled=   0   'False
+      Tab(1).Control(0)=   "cbMail"
+      Tab(1).Control(1)=   "MailDetail"
       Tab(1).ControlCount=   2
       TabCaption(2)   =   "Peppol"
       TabPicture(2)   =   "0070002.frx":0038
-      Tab(2).ControlEnabled=   0   'False
+      Tab(2).ControlEnabled=   -1  'True
       Tab(2).Control(0)=   "PeppolDetail"
+      Tab(2).Control(0).Enabled=   0   'False
       Tab(2).Control(1)=   "cbPeppolGenereren"
-      Tab(2).ControlCount=   2
+      Tab(2).Control(1).Enabled=   0   'False
+      Tab(2).Control(2)=   "PremiumDetail"
+      Tab(2).Control(2).Enabled=   0   'False
+      Tab(2).ControlCount=   3
+      Begin VB.ListBox PremiumDetail 
+         Appearance      =   0  'Flat
+         BackColor       =   &H00FFFFFF&
+         BeginProperty Font 
+            Name            =   "Courier New"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   400
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         ForeColor       =   &H00000000&
+         Height          =   2550
+         ItemData        =   "0070002.frx":0054
+         Left            =   60
+         List            =   "0070002.frx":0056
+         TabIndex        =   36
+         Top             =   1620
+         Width           =   10455
+      End
       Begin VB.CommandButton cbPeppolGenereren 
          Appearance      =   0  'Flat
          BackColor       =   &H00C0C0C0&
          Caption         =   "&Genereren"
          Enabled         =   0   'False
          Height          =   375
-         Left            =   -65820
+         Left            =   9180
          TabIndex        =   34
          Top             =   540
          Width           =   1230
@@ -81,7 +104,7 @@ Begin VB.Form KwijtingDrukken
          Caption         =   "&Mailen"
          Enabled         =   0   'False
          Height          =   375
-         Left            =   9180
+         Left            =   -65820
          TabIndex        =   32
          Top             =   660
          Width           =   1230
@@ -123,7 +146,7 @@ Begin VB.Form KwijtingDrukken
       End
       Begin MSFlexGridLib.MSFlexGrid MailDetail 
          Height          =   3465
-         Left            =   120
+         Left            =   -74880
          TabIndex        =   30
          Top             =   600
          Width           =   8985
@@ -147,7 +170,7 @@ Begin VB.Form KwijtingDrukken
       End
       Begin MSFlexGridLib.MSFlexGrid PeppolDetail 
          Height          =   3465
-         Left            =   -74940
+         Left            =   60
          TabIndex        =   35
          Top             =   480
          Width           =   8985
@@ -486,6 +509,10 @@ Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
 DefInt A-Z
 
+' Peppol added Variables
+
+
+' Normal Public Variables
 Dim SDLijn(3) As String
 Dim SDTitel As String
 Dim KlantNummer As String * 12
@@ -1935,6 +1962,359 @@ Private Sub cbPdfDetail_Click()
 End Sub
 
 
+Private Sub cbPeppolGenereren_Click()
+
+Dim tb2Data As String
+
+Dim T As Integer
+Dim MaxGrens As Integer
+Dim TempoFL As Integer
+
+Dim CrText As String
+Dim dPip As Double
+Dim XX As Integer
+Dim BedragBEF As Currency
+Dim result As Boolean
+Dim ktrlBOOL As Boolean
+
+
+Dim mailAddressV224 As String
+Dim nameAddressV224 As String
+
+Dim mailAddressv002 As String
+Dim nameAddressv002 As String
+
+Dim voorkeurg101 As String
+Dim idClient As String
+Dim idDocument As String
+Dim datumVerval As String
+Dim idMailAddress As String
+Dim idPdf As String
+
+Dim VMAIL_TO As Long
+
+VMAIL_TO = 1
+
+KlantNummer = ""
+
+For T = 1 To PeppolDetail.Rows - 2
+    PeppolDetail.Row = T
+    PeppolDetail.Col = 1
+    datumVerval = PeppolDetail.text
+    PeppolDetail.Col = 0
+    PolisNummer = PeppolDetail.text
+    bGet TABLE_CONTRACTS, 0, PolisNummer
+    If Ktrl Then
+        MsgBox "Stop"
+    Else
+        RecordToVeld TABLE_CONTRACTS
+    End If
+    
+    If Left(KeuzeInfo(0).text, 1) = "1" Then
+        'If Detail.Value <> 0 Then
+        '    teldetail = 0
+        '    TotaalBEF = 0
+        '    TotaalEUR = 0
+        'End If
+    End If
+    
+    If KlantNummer = vSet(vBibTekst(TABLE_CONTRACTS, "#A110 #"), 12) Then
+        teldetail = teldetail + 1
+        
+        '2009: een per blad forceren!
+        'If TelDetail > 3 Then
+            XX = DrukAf
+            teldetail = 0
+            TotaalBEF = 0
+            TotaalEUR = 0
+            If Me.cbPdfDetail.Value = vbChecked Then
+                ktrlBOOL = Mim.Report.PageBreak
+                'Stop
+            End If
+        'End If
+    ElseIf KlantNummer = Space$(12) Then
+        teldetail = 0
+        TotaalBEF = 0
+        TotaalEUR = 0
+    Else
+       DrukAf
+       teldetail = 0
+       TotaalBEF = 0
+       TotaalEUR = 0
+       If Me.cbPdfDetail.Value = vbChecked Then
+           ktrlBOOL = Mim.Report.PageBreak
+       End If
+    End If
+
+    bGet TABLE_CUSTOMERS, 0, vBibTekst(TABLE_CONTRACTS, "#A110 #")
+    If Ktrl Then
+        MsgBox "stop"
+    Else
+        RecordToVeld TABLE_CUSTOMERS
+        ' TAALCODE TODO
+        If Val(vBibTekst(TABLE_CUSTOMERS, "#A10C #")) <> KeuzeInfo(1).ListIndex + 1 Then
+            KeuzeInfo(1).ListIndex = Val(vBibTekst(TABLE_CUSTOMERS, "#A10C #")) - 1
+        End If
+    End If
+    
+    KlantNummer = vBibTekst(TABLE_CUSTOMERS, "#A110 #")
+    bGet TABLE_SUPPLIERS, 0, "CO" + vBibTekst(TABLE_CONTRACTS, "#A010 #")
+    If Ktrl Then
+    Else
+        RecordToVeld TABLE_SUPPLIERS
+    End If
+    
+    Select Case KeuzeInfo(0).ListIndex
+        Case 1 To 4
+            Select Case Left(KeuzeInfo(1).text, 1)
+                Case "1"
+                              SDTitel = "Compagnie   " + Space$(14)
+                    SDTitel = SDTitel + "Déscription " + Space$(19)
+                    SDTitel = SDTitel + "BM / INDEX  " + vbCrLf
+                    SDTitel = SDTitel + "Contrat n°   " + Space$(13)
+                    SDTitel = SDTitel + "Détail" + Space$(25)
+                    SDTitel = SDTitel + "Echéan.    "
+                    SDTitel = UCase$(SDTitel)
+                Case "2", "3", "4"
+                              SDTitel = "Maatschappij" + Space$(14)
+                    SDTitel = SDTitel + "Omschrijving" + Space$(19)
+                    SDTitel = SDTitel + "BM / INDEX " + vbCrLf
+                    SDTitel = SDTitel + "Contract nr. " + Space$(13)
+                    SDTitel = SDTitel + "Detail" + Space$(25)
+                    SDTitel = SDTitel + "Val.dag "
+                    SDTitel = UCase$(SDTitel)
+            End Select
+
+            bGet TABLE_VARIOUS, 1, "25" + vSet(vBibTekst(TABLE_CONTRACTS, "#A010 #"), 4) + vBibTekst(TABLE_CONTRACTS, "#A000 #")
+            IndexBM = "  --  "
+            TaksEnKost = 0
+            PaperLess = 0
+            If Ktrl Then
+                Stop
+            Else
+                RecordToVeld TABLE_VARIOUS
+                If Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) = Val(vBibTekst(TABLE_VARIOUS, "#B010 #")) Then
+                    TaksEnKost = Val(vBibTekst(TABLE_VARIOUS, "#B011 #"))
+                    BrutoPremie = Val(vBibTekst(TABLE_VARIOUS, "#B013 #"))
+                    PaperLess = Val(vBibTekst(TABLE_CONTRACTS, "#v403 #"))
+                End If
+                If Left(vBibTekst(TABLE_CONTRACTS, "#v223 #"), 1) = "5" Then
+                    CrText = vBibTekst(TABLE_VARIOUS, "#5315 #")
+                    'BM voor huidige premie BA
+                    If Trim$(CrText) = "" Then
+                    Else
+                        IndexBM = Format(Val(CrText), "00")
+                    End If
+                Else
+                    'controle aanwezigheid index
+                    CrText = vBibTekst(TABLE_VARIOUS, "#AW.R #")
+                    On Error Resume Next
+                    If CDbl(CrText) > 99 Then
+                        IndexBM = CrText
+                    Else
+                        IndexBM = Format(Val(CrText) / 100, "000.00")
+                    End If
+                End If
+            End If
+                 
+                                SDLijn(teldetail) = vSet(vBibTekst(TABLE_SUPPLIERS, "#A100 #"), 25) + " "
+            SDLijn(teldetail) = SDLijn(teldetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#vs99 #"), 30) + " "
+            SDLijn(teldetail) = SDLijn(teldetail) + IndexBM + vbCrLf
+            'SDLijn(teldetail) = SDLijn(teldetail) + vSet(Mid(fmarBoxText("914", Val(KeuzeInfo(1)), vBibTekst(TABLE_CONTRACTS, "#A325 #")), 4), 14)
+            If Val(vBibTekst(TABLE_CONTRACTS, "#A325 #")) > 7 Then
+                isDOM = True
+            Else
+                isDOM = False
+            End If
+       
+            If IsNull(rsMAR(TABLE_CONTRACTS)("e069")) Then
+                BedragEUR = Val(rsMAR(TABLE_CONTRACTS)("B010"))
+            Else
+                BedragEUR = Val(rsMAR(TABLE_CONTRACTS)("B010")) + Val(rsMAR(TABLE_CONTRACTS)("e069")) + Val(vBibTekst(TABLE_CONTRACTS, "#v403 #"))
+            End If
+            BedragBEF = Round(BedragEUR * EURO)
+            datKwijting = vSet(Mid(vBibTekst(TABLE_CONTRACTS, "#AW_2 #"), 7, 2), 2) + "/" + vSet(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 2) + "/" + Right(MIM_GLOBAL_DATE, 4)
+            
+            SDLijn(teldetail) = SDLijn(teldetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#A000 #"), 12) + Space$(14)
+            SDLijn(teldetail) = SDLijn(teldetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#vs98 #"), 30) + " "
+            SDLijn(teldetail) = SDLijn(teldetail) + datKwijting
+                        
+            TotaalBEF = TotaalBEF + BedragBEF
+            TotaalEUR = TotaalEUR + BedragEUR
+
+            If DetailVeld.Visible = True And DetailVeld.Value = 1 Then
+                ReferteTxt = vBibTekst(TABLE_CONTRACTS, "#vs98 #")
+            Else
+                ReferteTxt = "+++" + Format(teldetail + 1) + Format(Val(vBibTekst(TABLE_CONTRACTS, "#v164 #")), "00") + "/" + Mid(KlantNummer, 1, 4) + "/0" + Mid(KlantNummer, 5, 2) + "xx+++"
+                dPip = Val(Mid(ReferteTxt, 4, 3) + Mid(ReferteTxt, 8, 4) + Mid(ReferteTxt, 13, 3))
+                Mid(ReferteTxt, 16, 2) = Format(dPip - Int(dPip / 97) * 97, "00")
+                If Mid(ReferteTxt, 16, 2) = "00" Then
+                    Mid(ReferteTxt, 16, 2) = "97"
+                End If
+            End If
+        Case 5
+            If bhEuro Then
+                TotaalEUR = Val(TekstInfo(4))
+                TotaalBEF = Round(TotaalEUR * EURO)
+            Else
+                TotaalBEF = Val(TekstInfo(4))
+                TotaalEUR = Round(TotaalBEF / EURO, 2)
+            End If
+            ReferteTxt = TekstInfo(5)
+        Case Else
+            MsgBox "STOP"
+    End Select
+
+    If Mim.Report.IsOpen = True Then
+        Mim.Report.CloseDoc
+    End If
+        
+    With Mim.Report
+        .OpenDoc
+        .Author = Trim(String99(READING, 46))
+        .GUILanguage = 3 'Nederlands
+        .Title = "VerkoopDocument"
+    End With
+    With Mim.Report
+        .FontName = "Courier New"
+        .FontSize = 10
+        .TextBold = True
+        .TextColor = 0 'zwart
+        .nTopMargin = 1
+        .nLeftMargin = 0.5
+        .nRightMargin = 0.5
+        .PenSize = 0.01
+    End With
+    
+    DrukAf
+    
+    idClient = Trim(rsMAR(TABLE_CUSTOMERS)("A110"))
+    If Not IsNull(rsMAR(TABLE_CUSTOMERS)("g101")) Then voorkeurg101 = Trim(rsMAR(TABLE_CUSTOMERS)("g101"))
+    'idDocument = dokumentSleutel
+    
+    'TODO datum vervaldag toevoegen
+    idDocument = Trim(PolisNummer)
+    
+    'always start with a copy in io map
+    PeppolDetail.Col = 5
+    idPdf = PeppolDetail.text + ".pdf"
+    Mim.Report.WriteDoc (locPOSTVAKIN & "\" & idPdf)
+    If Mim.Report.IsOpen = True Then
+        Mim.Report.CloseDoc
+    End If
+    
+    PeppolDetail.Col = 6
+        
+    Dim dummyTelebib As String
+    Dim c As Collection
+    Set c = GetICDArrays(PeppolDetail.text)
+    
+    Dim outOfDateSince As String
+    outOfDateSince = ""
+            
+    Dim squareCheckCents As Long
+    Dim valueV1Cents As Long
+    Dim valueV2Cents As Long
+    
+    squareCheckCents = 0
+    
+    Dim i As Long
+    Dim v As Variant
+    Dim dummyLine As String
+    Dim invoiceID As String
+    Dim totalForInvoice As Double
+    Dim totalForPremium As Double
+    Dim amountFee As Double
+    Dim totalPremiumForGaranty As Double
+                        
+    PremiumDetail.Clear
+    PeppolDetail.Col = 5
+    invoiceID = PeppolDetail.text
+    bGet TABLE_INVOICES, 0, invoiceID
+    If Ktrl Then
+        MsgBox "Stop " & invoiceID & " niet gevonden", vbCritical
+    Else
+        RecordToVeld TABLE_INVOICES
+        'start checking totalpremium and fee, should be the same on invoice record and contract record
+        totalForInvoice = Val(rsMAR(TABLE_INVOICES)("v249"))
+        totalForPremium = Val(rsMAR(TABLE_INVOICES)("B010"))
+        amountFee = Val(rsMAR(TABLE_INVOICES)("e069"))
+        If totalForInvoice = TotaalEUR Then
+            Debug.Print PolisNummer; " Fee: "; amountFee; " Totaal Premie: "; totalForPremium; " Factuur: "; totalForInvoice
+        Else
+            MsgBox "Stop onlogische situatie"
+        End If
+    End If
+    
+    'DEMO DUMMY LINE
+    ' .be domein registratie                  |     20.661|   1.00|       6.198|   1.0|7| 70|3|7042100|.be          |0
+    ' Dit is een testomschrijving (geen btw)  |     88.000|   1.00|      88.000|   1.0|9|  0|6|704000 |OMSCHRIJVING |1
+
+    If c.Count = 0 Then
+        ' Insurer does not provide enough detail amounts for every garanty in the contract
+        ' Build manually the invoiceline for garantie and eventually also line for brokers fee
+        dummyLine = vSet(Trim(rsMAR(TABLE_CONTRACTS)("vs99")) + " - " + Trim(rsMAR(TABLE_CONTRACTS)("vs98")), 40) + "|"
+        dummyLine = dummyLine + Dec((totalPremium), "######0.000") + "|" + "   1.00|"
+        dummyLine = dummyLine + Dec((totalPremium), "#######0.000") + "|" + "   1.0| |   | |704000 |"
+        dummyLine = dummyLine + vSet(rsMAR(TABLE_CONTRACTS)("v223"), 13) + "|" + "1"
+        PremiumDetail.AddItem dummyLine
+                                       
+        'check and include eventually line for fee
+        If amountFee = 0 Then
+        Else
+            'TODO extra line for fee
+            Stop
+        End If
+        
+        If totalForInvoice = (totalForPremium + amountFee) Then
+        Else
+            Stop
+            Debug.Print "Verschil in cijfer? Totaal vierkantscontrole"
+        End If
+    Else
+        'Insurer provides detail amounts for every garanty in the contract
+        For i = 1 To c.Count
+            v = c(i)
+            valueV1Cents = CLng(v(1))
+            valueV2Cents = CLng(v(2))
+            squareCheckCents = squareCheckCents + valueV1Cents + valueV2Cents
+            
+            totalPremiumForGaranty = (valueV1Cents + valueV2Cents) / 100
+            Debug.Print v(0) & ": " & headComLists("X058", (v(0)), outOfDateSince) & vbTab & valueV1Cents, valueV2Cents
+            
+            dummyLine = vSet(headComLists("X058", (v(0)), outOfDateSince), 40) + "|"
+            dummyLine = dummyLine + Dec((totalPremiumForGaranty), "######0.000") + "|" + "   1.00|"
+            dummyLine = dummyLine + Dec((totalPremiumForGaranty), "#######0.000") + "|" + "   1.0| |   | |704000 |"
+            dummyLine = dummyLine + vSet((v(0)), 13) + "|" + "1"
+            PremiumDetail.AddItem dummyLine
+        Next
+               
+        'check and include eventually line for fee
+        If amountFee = 0 Then
+        Else
+            MsgBox "TODO extra line for fee"
+        End If
+        
+        If amountFee + (squareCheckCents / 100) = totalForInvoice Then
+        Else
+            Debug.Print "Verschil in cijfer? Totaal vierkantscontrole: " & totalPremium - (squareCheckCents / 100)
+            Stop
+        End If
+    End If
+    MsgBox "TODO Peppol document opbouwen"
+    
+Next
+Screen.MousePointer = vbNormal
+
+Schoon
+Exit Sub
+
+WhateverError:
+'MsgBox Error
+Screen.MousePointer = vbNormal
+Mim.Report.Preview
+
+End Sub
 
 Private Sub cbPrint_Click()
 Dim T As Integer
@@ -2235,7 +2615,7 @@ With PaperDetail
     
     .Col = 6
     .text = "TB2"
-    .ColWidth(5) = 645
+    .ColWidth(6) = 645
 End With
 
 MailDetail.Cols = 7
@@ -2295,15 +2675,15 @@ With PeppolDetail
     
     .Col = 4
     .text = "Klant (Naam 1)"
-    .ColWidth(4) = 3945
+    .ColWidth(4) = 2820
     
     .Col = 5
-    .text = "Com.%"
-    .ColWidth(5) = 645
+    .text = "Factuur"
+    .ColWidth(5) = 1200
     
     .Col = 6
     .text = "TB2"
-    .ColWidth(5) = 645
+    .ColWidth(6) = 960
 End With
 
 KontaktPersoon = Val(String99(READING, 201))
@@ -2389,7 +2769,8 @@ Else
                             MailDetail.AddItem vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbTab & Mid(vBibTekst(TABLE_CONTRACTS, "#v165 #"), 1, 2) & "/" & Mid(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 1, 2) & "/" & Mid(PERIOD_FROMTO, 1, 4) & vbTab & Format(Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")), "#,##0.00") & vbTab & Format(TaksEnKost, "#,##0.00") & vbTab & Dummy & vbTab & Format(comPercentage, "0.00"), MailDetail.Rows - 1
                         End If
                         If PeppolFlag = True Then
-                            PeppolDetail.AddItem vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbTab & Mid(vBibTekst(TABLE_CONTRACTS, "#v165 #"), 1, 2) & "/" & Mid(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 1, 2) & "/" & Mid(PERIOD_FROMTO, 1, 4) & vbTab & Format(Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")), "#,##0.00") & vbTab & Format(TaksEnKost, "#,##0.00") & vbTab & Dummy & vbTab & Format(comPercentage, "0.00"), PeppolDetail.Rows - 1
+                            Debug.Print vBibTekst(TABLE_INVOICES, "#v033 #")
+                            PeppolDetail.AddItem vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbTab & Mid(vBibTekst(TABLE_CONTRACTS, "#v165 #"), 1, 2) & "/" & Mid(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 1, 2) & "/" & Mid(PERIOD_FROMTO, 1, 4) & vbTab & Format(Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")), "#,##0.00") & vbTab & Format(TaksEnKost, "#,##0.00") & vbTab & Dummy & vbTab & vBibTekst(TABLE_INVOICES, "#v033 #"), PeppolDetail.Rows - 1
                         End If
                         SnelHelpPrint Dummy, BL_LOGGING
                     End If
@@ -2399,7 +2780,8 @@ Else
                         MailDetail.AddItem vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbTab & Mid(vBibTekst(TABLE_CONTRACTS, "#v165 #"), 1, 2) & "/" & Mid(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 1, 2) & "/" & Mid(PERIOD_FROMTO, 1, 4) & vbTab & Format(Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) + Val(vBibTekst(TABLE_CONTRACTS, "#v403 #")), "#,##0.00") & vbTab & Format(TaksEnKost, "#,##0.00") & vbTab & Dummy & vbTab & Format(comPercentage, "0.00") & vbTab & tb2Dummy, MailDetail.Rows - 1
                     End If
                     If PeppolFlag = True Then
-                        PeppolDetail.AddItem vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbTab & Mid(vBibTekst(TABLE_CONTRACTS, "#v165 #"), 1, 2) & "/" & Mid(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 1, 2) & "/" & Mid(PERIOD_FROMTO, 1, 4) & vbTab & Format(Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) + Val(vBibTekst(TABLE_CONTRACTS, "#v403 #")), "#,##0.00") & vbTab & Format(TaksEnKost, "#,##0.00") & vbTab & Dummy & vbTab & Format(comPercentage, "0.00") & vbTab & tb2Dummy, PeppolDetail.Rows - 1
+                        Debug.Print vBibTekst(TABLE_INVOICES, "#v033 #")
+                        PeppolDetail.AddItem vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbTab & Mid(vBibTekst(TABLE_CONTRACTS, "#v165 #"), 1, 2) & "/" & Mid(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 1, 2) & "/" & Mid(PERIOD_FROMTO, 1, 4) & vbTab & Format(Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) + Val(vBibTekst(TABLE_CONTRACTS, "#v403 #")), "#,##0.00") & vbTab & Format(TaksEnKost, "#,##0.00") & vbTab & Dummy & vbTab & vBibTekst(TABLE_INVOICES, "#v033 #") & vbTab & tb2Dummy, PeppolDetail.Rows - 1
                     End If
                     SnelHelpPrint Dummy, BL_LOGGING
                 End If
@@ -2417,6 +2799,11 @@ Else
                 cbMail.Enabled = False
             Else
                 cbMail.Enabled = True
+            End If
+            If PeppolDetail.Rows = 2 Then
+                cbPeppolGenereren.Enabled = False
+            Else
+                cbPeppolGenereren.Enabled = True
             End If
             KwijtingDrukken.Enabled = True
             Exit Do
@@ -2771,6 +3158,9 @@ With PaperDetail
     
     .Col = 5
     .text = ""
+    
+    .Col = 6
+    .text = ""
 End With
 
 With MailDetail
@@ -2792,6 +3182,34 @@ With MailDetail
     .text = ""
     
     .Col = 5
+    .text = ""
+    
+    .Col = 6
+    .text = ""
+End With
+
+With PeppolDetail
+    .Rows = 2
+    .Row = 1
+    .Col = 0
+    .text = ""
+    
+    .Col = 1
+    .text = ""
+    
+    .Col = 2
+    .text = ""
+    
+    .Col = 3
+    .text = ""
+    
+    .Col = 4
+    .text = ""
+    
+    .Col = 5
+    .text = ""
+    
+    .Col = 6
     .text = ""
 End With
 
@@ -2829,6 +3247,9 @@ RasterSchoon
 Schoon
 
 End Sub
+
+
+
 
 Private Sub TekstBewaren_Click()
 

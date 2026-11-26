@@ -1,0 +1,19 @@
+﻿<cac:InvoiceLine>
+       <cbc:ID>{lineCounter+1}</cbc:ID>
+       <cbc:InvoicedQuantity unitCode="{unitCode}">{lineQuantity}</cbc:InvoicedQuantity>
+       <cbc:LineExtensionAmount currencyID="{currency}">{lineExtensionAmount}</cbc:LineExtensionAmount>
+       <cac:Item>
+              <cbc:Description>{lineDescription}</cbc:Description>
+              <cbc:Name>{lineDescription}</cbc:Name>
+              <cac:ClassifiedTaxCategory>
+                     <cbc:ID>E</cbc:ID>
+                     <cbc:Percent>0</cbc:Percent>
+                     <cac:TaxScheme>
+                            <cbc:ID>VAT</cbc:ID>
+                     </cac:TaxScheme>
+              </cac:ClassifiedTaxCategory>
+       </cac:Item>
+       <cac:Price>
+              <cbc:PriceAmount currencyID="{currency}">{linePriceAmount}</cbc:PriceAmount>
+       </cac:Price>
+</cac:InvoiceLine>
