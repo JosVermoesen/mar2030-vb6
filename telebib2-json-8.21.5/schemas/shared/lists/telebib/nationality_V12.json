@@ -1,0 +1,1014 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json",
+  "title": "Nationality",
+  "description": "Telebib2 code list 'Nationality' — version 12.",
+  "type": "string",
+  "enum": [ "austrian", "emriatian", "afghan", "antiguan", "anguillan", "albanian", "armenian", "andorran", "antillian", "angolan", "antartican", "samoan", "australian", "arubian", "alander", "azerbauan", "belgian", "bengalese", "bermudian", "burkinasian", "bulgarian", "bahrainian", "burundisian", "bosnian", "beninese", "saintBarthian", "bolivian", "barbadosian", "ofBonaireSintEustatiusAndSaba", "brazilian", "bruneian", "bahamian", "bhutanese", "ofBouvetIsland", "botswanian", "belarussian", "belizian", "cuban", "cameroon", "ofTheCocosIslands", "canadian", "centralAfrican", "congolese", "swiss", "ivoryCoastan", "ofTheCookIslands", "chinese", "colombian", "costaRican", "capeVerdean", "ofCuraçao", "ofTheChristmasIsland", "cyprian", "czech", "german", "djiboutian", "danish", "dominican", "dominicanese", "algerian", "spanish", "tanzanian", "ugandese", "egyptian", "westernSaharian", "salvadorese", "eritrean", "ethiopian", "estonian", "equatorian", "french", "fuan", "malvinian", "lichtensteiner", "micronesian", "faroean", "gabonese", "british", "ofGibraltar", "guatemala", "georgian", "frenchGuianan", "guernseyan", "ghanese", "greenlandish", "guadeloupian", "equatorialGuinese", "greec", "grenadian", "guamese", "guyanese", "guineaBissauan", "hungarian", "ofHongKong", "hondurese", "croatian", "italian", "israelian", "ofTheIsleOfMan", "indian", "iranian", "irish", "iraqian", "icelandic", "japanese", "jamaican", "jerseyan", "jordanian", "kenyan", "kyrgyzstanian", "cambodian", "kiribatian", "comoroan", "ofSaintKittsAndNevis", "korean", "cayman", "ofTheCaymanIslands", "kazakhstanese", "luxembourger", "laotian", "libian", "saintLucian", "sriLankese", "libian_LR", "lesothoan", "lithuanian", "latvian", "maltese", "moroccan", "malayan", "monacoan", "moldovian", "montenegroan", "mexican", "saintMartinese", "marshallian", "macedonian", "myanmarese", "mongolian", "macaoan", "mozambiquan", "northernMarianan", "martiniquian", "montserratian", "mauritian", "maldivian", "malawian", "norwegian", "newCaledonian", "norfolkish", "nicaraguan", "dutch", "nepalese", "nauruan", "niuean", "newZealandian", "omanese", "portuguese", "panamese", "pakistanese", "peruvian", "polynesian", "papuaNewGuinean", "polish", "ofSaintPierreAndMiquelon", "pitcairnese", "portorican", "palestinian", "palauan", "paraguayan", "qatarese", "argentinian", "belarussian_RB", "taiwanese", "ofTheDemocraticRepublikOfTheCongo", "chilian", "reunion", "guinean", "haitian", "indonesian", "mauritian_RIM", "lebanese", "malgachian", "malinese", "nigerian", "romanian", "southKorean", "russian", "philippine", "serbian", "sanMarinoan", "russian_RU", "rwandese", "swedish", "saudiArabian", "salomonesian", "seychellian", "sudanese", "finnish", "singaporese", "ofSaintHelena", "ofSvalbardAndJanMayen", "slovakian", "slovenian", "surinamian", "senegalese", "somalian", "southSudanese", "ofSaoTomeAndPrincipe", "namibian", "ofSintMaarten", "syrian", "swazilian", "ofTheTurksAndCaicosIslands", "chadan", "togolese", "thaian", "tajikistanese", "tokelauan", "ofTimorLeste", "turkmenistanese", "tunisian", "tonganese", "turkish", "ofTrinidadAndTobago", "tuvaluan", "ukrainian", "ukrainian_UKR", "american", "uruguayan", "uzbekistanese", "ofTheVaticanCityState", "ofSaintVincentAndTheGrenadines", "ofTheUkVirginIslands", "ofTheUsVirginIslands", "vietnamese", "vanuatuan", "gambian", "ofSierraLeon", "nigerian_WAN", "ofWallisAndFutuma", "samoan_WS", "kosovian", "unknown", "stateless", "yemenitian", "mayottian", "venezuelan", "zambian", "southAfrican", "zimbabwian" ],
+  "x-enum-labels": {
+    "austrian": {
+      "fr": "autrichienne",
+      "nl": "Oostenrijkse"
+    },
+    "emriatian": {
+      "fr": "émirien",
+      "nl": "van de Verenigde Arabische Emiraten"
+    },
+    "afghan": {
+      "fr": "afghane",
+      "nl": "Afghaanse"
+    },
+    "antiguan": {
+      "fr": "antiguais et barbudien",
+      "nl": "van Antigua en Barbuda"
+    },
+    "anguillan": {
+      "fr": "d'Anguilla",
+      "nl": "Anguillaanse"
+    },
+    "albanian": {
+      "fr": "albanaise",
+      "nl": "Albanese"
+    },
+    "armenian": {
+      "fr": "arménienne",
+      "nl": "Armeense"
+    },
+    "andorran": {
+      "fr": "andorrane",
+      "nl": "Andorrese"
+    },
+    "antillian": {
+      "fr": "antillaise",
+      "nl": "Nederlands-Antilliaanse"
+    },
+    "angolan": {
+      "fr": "angolaise",
+      "nl": "Angolese"
+    },
+    "antartican": {
+      "fr": "antarctique",
+      "nl": "Antarctische"
+    },
+    "samoan": {
+      "fr": "samoan",
+      "nl": "Amerikaans-Samoaanse"
+    },
+    "australian": {
+      "fr": "australienne",
+      "nl": "Australische"
+    },
+    "arubian": {
+      "fr": "arubain",
+      "nl": "Arubaanse"
+    },
+    "alander": {
+      "fr": "des îles Alander",
+      "nl": "Alander"
+    },
+    "azerbauan": {
+      "fr": "azerbaïdjanaise",
+      "nl": "Azerbaidjaanse"
+    },
+    "belgian": {
+      "fr": "belge",
+      "nl": "Belgische"
+    },
+    "bengalese": {
+      "fr": "bangladais",
+      "nl": "Bengalese"
+    },
+    "bermudian": {
+      "fr": "bermudienne",
+      "nl": "Bermudaanse"
+    },
+    "burkinasian": {
+      "fr": "burkinabé",
+      "nl": "Burkinese"
+    },
+    "bulgarian": {
+      "fr": "bulgare",
+      "nl": "Bulgaarse"
+    },
+    "bahrainian": {
+      "fr": "bahreïnien",
+      "nl": "Bahreinse"
+    },
+    "burundisian": {
+      "fr": "burundaise",
+      "nl": "Burundese"
+    },
+    "bosnian": {
+      "fr": "bosniaque",
+      "nl": "van Bosnië en Herzegovina"
+    },
+    "beninese": {
+      "fr": "béninoise",
+      "nl": "Beninese"
+    },
+    "saintBarthian": {
+      "fr": "de Saint Barhélemy",
+      "nl": "van Saint Barthélemy"
+    },
+    "bolivian": {
+      "fr": "bolivienne",
+      "nl": "Boliviaanse"
+    },
+    "barbadosian": {
+      "fr": "barbadienne",
+      "nl": "Barbadaanse"
+    },
+    "ofBonaireSintEustatiusAndSaba": {
+      "fr": "de Bonaire, Sint Eustatius et Saba",
+      "nl": "van Bonaire, Sint Eustatius en Saba"
+    },
+    "brazilian": {
+      "fr": "brésilienne",
+      "nl": "Braziliaanse"
+    },
+    "bruneian": {
+      "fr": "brunéienne",
+      "nl": "Bruneise"
+    },
+    "bahamian": {
+      "fr": "bahamienne",
+      "nl": "Bahamiaanse"
+    },
+    "bhutanese": {
+      "fr": "bhoutanais",
+      "nl": "Bhutaanse"
+    },
+    "ofBouvetIsland": {
+      "fr": "de l'Ile Bouvet",
+      "nl": "van Bouveteiland"
+    },
+    "botswanian": {
+      "fr": "botswanaise",
+      "nl": "Botswaanse"
+    },
+    "belarussian": {
+      "fr": "biélorusse",
+      "nl": "Belarussische"
+    },
+    "belizian": {
+      "fr": "bélizien",
+      "nl": "Belizaanse"
+    },
+    "cuban": {
+      "fr": "cubaine",
+      "nl": "Cubaanse"
+    },
+    "cameroon": {
+      "fr": "camérounaise",
+      "nl": "Kameroense"
+    },
+    "ofTheCocosIslands": {
+      "fr": "des îles des Cocos",
+      "nl": "Cocoseilandse"
+    },
+    "canadian": {
+      "fr": "canadienne",
+      "nl": "Canadese"
+    },
+    "centralAfrican": {
+      "fr": "centrafricain",
+      "nl": "Centraal-Afrikaanse"
+    },
+    "congolese": {
+      "fr": "congolaise",
+      "nl": "Congolese"
+    },
+    "swiss": {
+      "fr": "suisse",
+      "nl": "Zwitserse"
+    },
+    "ivoryCoastan": {
+      "fr": "ivoirienne",
+      "nl": "Ivoriaanse"
+    },
+    "ofTheCookIslands": {
+      "fr": "des îles Cook",
+      "nl": "Cookeilandse"
+    },
+    "chinese": {
+      "fr": "chinoise",
+      "nl": "Chinese"
+    },
+    "colombian": {
+      "fr": "colombienne",
+      "nl": "Columbiaanse"
+    },
+    "costaRican": {
+      "fr": "costaricaine",
+      "nl": "Costaricaanse"
+    },
+    "capeVerdean": {
+      "fr": "cap-Verdienne",
+      "nl": "Kaapverdische"
+    },
+    "ofCuraçao": {
+      "fr": "de Curaçao",
+      "nl": "van Curaçao"
+    },
+    "ofTheChristmasIsland": {
+      "fr": "de l'île Christmas",
+      "nl": "Christmaseilandse"
+    },
+    "cyprian": {
+      "fr": "chypriote",
+      "nl": "Cypriotische"
+    },
+    "czech": {
+      "fr": "tchéque",
+      "nl": "Tsjechische"
+    },
+    "german": {
+      "fr": "allemande",
+      "nl": "Duitse"
+    },
+    "djiboutian": {
+      "fr": "djiboutienne",
+      "nl": "Djiboutiaanse"
+    },
+    "danish": {
+      "fr": "danoise",
+      "nl": "Deense"
+    },
+    "dominican": {
+      "fr": "dominiquais",
+      "nl": "van Dominica"
+    },
+    "dominicanese": {
+      "fr": "dominicaine",
+      "nl": "Dominicaanse"
+    },
+    "algerian": {
+      "fr": "algérienne",
+      "nl": "Algerijnse"
+    },
+    "spanish": {
+      "fr": "espagnole",
+      "nl": "Spaanse"
+    },
+    "tanzanian": {
+      "fr": "tanzanienne",
+      "nl": "Tanzaniaanse"
+    },
+    "ugandese": {
+      "fr": "ougandaise",
+      "nl": "Oegandese"
+    },
+    "egyptian": {
+      "fr": "égyptienne",
+      "nl": "Egyptische"
+    },
+    "westernSaharian": {
+      "fr": "du Sahara Occidental",
+      "nl": "Saharaanse"
+    },
+    "salvadorese": {
+      "fr": "salvadorienne",
+      "nl": "Salvadoriaanse"
+    },
+    "eritrean": {
+      "fr": "érythréienne",
+      "nl": "Eritrese"
+    },
+    "ethiopian": {
+      "fr": "éthiopienne",
+      "nl": "Ethiopische"
+    },
+    "estonian": {
+      "fr": "estonienne",
+      "nl": "Estlandse"
+    },
+    "equatorian": {
+      "fr": "équatorienne",
+      "nl": "Ecuadoraanse"
+    },
+    "french": {
+      "fr": "française",
+      "nl": "Franse"
+    },
+    "fuan": {
+      "fr": "fidjienne",
+      "nl": "Fijische"
+    },
+    "malvinian": {
+      "fr": "des îles Falkland",
+      "nl": "Falklandeilandse"
+    },
+    "lichtensteiner": {
+      "fr": "lichtensteinoise",
+      "nl": "Lichtensteinse"
+    },
+    "micronesian": {
+      "fr": "micronésien",
+      "nl": "Micronesische"
+    },
+    "faroean": {
+      "fr": "féroïen",
+      "nl": "Faeröerse"
+    },
+    "gabonese": {
+      "fr": "gabonaise",
+      "nl": "Gabonese"
+    },
+    "british": {
+      "fr": "britanique",
+      "nl": "Britse"
+    },
+    "ofGibraltar": {
+      "fr": "de Gibraltar",
+      "nl": "Gibraltarese"
+    },
+    "guatemala": {
+      "fr": "guatémaltèque",
+      "nl": "Guatemalaanse"
+    },
+    "georgian": {
+      "fr": "géorgienne",
+      "nl": "Georgische"
+    },
+    "frenchGuianan": {
+      "fr": "guyanais",
+      "nl": "Frans-Guyaanse"
+    },
+    "guernseyan": {
+      "fr": "de Guernsey",
+      "nl": "van Guernsey"
+    },
+    "ghanese": {
+      "fr": "ghanéenne",
+      "nl": "Ghanese"
+    },
+    "greenlandish": {
+      "fr": "groenlandais",
+      "nl": "Groenlandse"
+    },
+    "guadeloupian": {
+      "fr": "guadeloupéen",
+      "nl": "Guadeloupse"
+    },
+    "equatorialGuinese": {
+      "fr": "guinéenne-équatoriale",
+      "nl": "Equatoriaal-Guinese"
+    },
+    "greec": {
+      "fr": "grecque",
+      "nl": "Griekse"
+    },
+    "grenadian": {
+      "fr": "grenadienne",
+      "nl": "Grenadaanse"
+    },
+    "guamese": {
+      "fr": "de Guam",
+      "nl": "Guamese"
+    },
+    "guyanese": {
+      "fr": "guyanienne",
+      "nl": "Guyaanse"
+    },
+    "guineaBissauan": {
+      "fr": "de Guinée-Bissau",
+      "nl": "van Guinea-Bissau"
+    },
+    "hungarian": {
+      "fr": "hongroise",
+      "nl": "Hongaarse"
+    },
+    "ofHongKong": {
+      "fr": "honkongaise",
+      "nl": "Honkongse"
+    },
+    "hondurese": {
+      "fr": "hondurienne",
+      "nl": "Hondurese"
+    },
+    "croatian": {
+      "fr": "croate",
+      "nl": "Kroatische"
+    },
+    "italian": {
+      "fr": "italienne",
+      "nl": "Italiaanse"
+    },
+    "israelian": {
+      "fr": "israélienne",
+      "nl": "Israelische"
+    },
+    "ofTheIsleOfMan": {
+      "fr": "de Isle of Man",
+      "nl": "van Isle of Man"
+    },
+    "indian": {
+      "fr": "indienne",
+      "nl": "Indische"
+    },
+    "iranian": {
+      "fr": "iranienne",
+      "nl": "Iraanse"
+    },
+    "irish": {
+      "fr": "irlandaise",
+      "nl": "Ierse"
+    },
+    "iraqian": {
+      "fr": "irakienne",
+      "nl": "Irakese"
+    },
+    "icelandic": {
+      "fr": "islandaise",
+      "nl": "IJslandse"
+    },
+    "japanese": {
+      "fr": "japonaise",
+      "nl": "Japanse"
+    },
+    "jamaican": {
+      "fr": "jamaïcaine",
+      "nl": "Jamaicaanse"
+    },
+    "jerseyan": {
+      "fr": "de Jersey",
+      "nl": "van Jersey"
+    },
+    "jordanian": {
+      "fr": "jordanienne",
+      "nl": "Jordaanse"
+    },
+    "kenyan": {
+      "fr": "kényane",
+      "nl": "Keniaanse"
+    },
+    "kyrgyzstanian": {
+      "fr": "kirghize",
+      "nl": "Kirgizische"
+    },
+    "cambodian": {
+      "fr": "cambodgienne",
+      "nl": "Cambodjaanse"
+    },
+    "kiribatian": {
+      "fr": "kiribatien",
+      "nl": "Kiribatische"
+    },
+    "comoroan": {
+      "fr": "comorienne",
+      "nl": "Comoorse"
+    },
+    "ofSaintKittsAndNevis": {
+      "fr": "kittitien et névicien",
+      "nl": "van Saint Kitts en Nevis"
+    },
+    "korean": {
+      "fr": "coréenne",
+      "nl": "Noord-Koreaanse"
+    },
+    "cayman": {
+      "fr": "koweïtienne",
+      "nl": "Koeweitse"
+    },
+    "ofTheCaymanIslands": {
+      "fr": "caïmanais",
+      "nl": "Caymaneilandse"
+    },
+    "kazakhstanese": {
+      "fr": "kazakh",
+      "nl": "Kazakse"
+    },
+    "luxembourger": {
+      "fr": "luxembourgeoise",
+      "nl": "Luxemburgse"
+    },
+    "laotian": {
+      "fr": "laotienne",
+      "nl": "Laotiaanse"
+    },
+    "libian": {
+      "fr": "libyen",
+      "nl": "Libische"
+    },
+    "saintLucian": {
+      "fr": "saint-lucien",
+      "nl": "Saint-Luciaanse"
+    },
+    "sriLankese": {
+      "fr": "sri-lankais",
+      "nl": "Srilankaanse"
+    },
+    "libian_LR": {
+      "fr": "libérienne",
+      "nl": "Liberiaanse"
+    },
+    "lesothoan": {
+      "fr": "de Lesotho",
+      "nl": "van Lesotho"
+    },
+    "lithuanian": {
+      "fr": "lituanienne",
+      "nl": "Litouwse"
+    },
+    "latvian": {
+      "fr": "letton",
+      "nl": "Letlandse"
+    },
+    "maltese": {
+      "fr": "maltaise",
+      "nl": "Maltese"
+    },
+    "moroccan": {
+      "fr": "marocaine",
+      "nl": "Marokkaanse"
+    },
+    "malayan": {
+      "fr": "malaise",
+      "nl": "Maleise"
+    },
+    "monacoan": {
+      "fr": "monégasque",
+      "nl": "Monegaskische"
+    },
+    "moldovian": {
+      "fr": "moldave",
+      "nl": "Moldavische"
+    },
+    "montenegroan": {
+      "fr": "monténégrienne",
+      "nl": "Montenegrijnse"
+    },
+    "mexican": {
+      "fr": "mexicaine",
+      "nl": "Mexicaanse"
+    },
+    "saintMartinese": {
+      "fr": "de Saint Martin",
+      "nl": "van Saint Martin"
+    },
+    "marshallian": {
+      "fr": "marshallais",
+      "nl": "Marshalleilandse"
+    },
+    "macedonian": {
+      "fr": "macédoine",
+      "nl": "Macedonische"
+    },
+    "myanmarese": {
+      "fr": "du Myanmar",
+      "nl": "Myanmarese"
+    },
+    "mongolian": {
+      "fr": "mongol",
+      "nl": "Mongolische"
+    },
+    "macaoan": {
+      "fr": "de Macao",
+      "nl": "Macause"
+    },
+    "mozambiquan": {
+      "fr": "mozambicaine",
+      "nl": "Mozambikaanse"
+    },
+    "northernMarianan": {
+      "fr": "des îles Mariannes du Nord",
+      "nl": "Mariaanse"
+    },
+    "martiniquian": {
+      "fr": "martiniquais",
+      "nl": "Martinikaanse"
+    },
+    "montserratian": {
+      "fr": "de Montserrat",
+      "nl": "Montserrataanse"
+    },
+    "mauritian": {
+      "fr": "mauricienne",
+      "nl": "Mauritiaanse"
+    },
+    "maldivian": {
+      "fr": "maldivien",
+      "nl": "Maldivische"
+    },
+    "malawian": {
+      "fr": "malawienne",
+      "nl": "Malawische"
+    },
+    "norwegian": {
+      "fr": "norvégienne",
+      "nl": "Noorse"
+    },
+    "newCaledonian": {
+      "fr": "néo-calédonien",
+      "nl": "Nieuw-Caledonische"
+    },
+    "norfolkish": {
+      "fr": "de l'île Norfolk",
+      "nl": "Norfolkeilandse"
+    },
+    "nicaraguan": {
+      "fr": "nicaraguayenne",
+      "nl": "Nicaraguaanse"
+    },
+    "dutch": {
+      "fr": "néerlandaise",
+      "nl": "Nederlandse"
+    },
+    "nepalese": {
+      "fr": "népalais",
+      "nl": "Nepalese"
+    },
+    "nauruan": {
+      "fr": "nauruan",
+      "nl": "Nauruaanse"
+    },
+    "niuean": {
+      "fr": "niouéen",
+      "nl": "van Niue"
+    },
+    "newZealandian": {
+      "fr": "néo-Zélandaise",
+      "nl": "Nieuw-Zeelandse"
+    },
+    "omanese": {
+      "fr": "omanais",
+      "nl": "Omaanse"
+    },
+    "portuguese": {
+      "fr": "portugaise",
+      "nl": "Portugese"
+    },
+    "panamese": {
+      "fr": "panaméenne",
+      "nl": "Panamese"
+    },
+    "pakistanese": {
+      "fr": "pakistanaise",
+      "nl": "Pakistaanse"
+    },
+    "peruvian": {
+      "fr": "péruvienne",
+      "nl": "Peruaanse"
+    },
+    "polynesian": {
+      "fr": "polynésien",
+      "nl": "Frans-Polynesische"
+    },
+    "papuaNewGuinean": {
+      "fr": "papouan-néo-guinéen",
+      "nl": "van Papoea-Nieuw-Guinea"
+    },
+    "polish": {
+      "fr": "polonaise",
+      "nl": "Poolse"
+    },
+    "ofSaintPierreAndMiquelon": {
+      "fr": "saint-pierrais et miquelonnais",
+      "nl": "van Saint-Pierre en Miquelon"
+    },
+    "pitcairnese": {
+      "fr": "des îles Pitcairn",
+      "nl": "Pitcairneilandse"
+    },
+    "portorican": {
+      "fr": "portoricaine",
+      "nl": "Puertoricaanse"
+    },
+    "palestinian": {
+      "fr": "palestine",
+      "nl": "palestijnse"
+    },
+    "palauan": {
+      "fr": "palauan",
+      "nl": "Palause"
+    },
+    "paraguayan": {
+      "fr": "paraguayenne",
+      "nl": "Paraguyaanse"
+    },
+    "qatarese": {
+      "fr": "qatarien",
+      "nl": "Qatarese"
+    },
+    "argentinian": {
+      "fr": "argentine",
+      "nl": "Argentijnse"
+    },
+    "belarussian_RB": {
+      "fr": "biélorusse",
+      "nl": "Belarussische"
+    },
+    "taiwanese": {
+      "fr": "taïwanaise",
+      "nl": "Taiwanese"
+    },
+    "ofTheDemocraticRepublikOfTheCongo": {
+      "fr": "de la République démocratique du Congo",
+      "nl": "van de Democratische Republiek Congo"
+    },
+    "chilian": {
+      "fr": "chilienne",
+      "nl": "Chileense"
+    },
+    "reunion": {
+      "fr": "réunionaise",
+      "nl": "Reunionese"
+    },
+    "guinean": {
+      "fr": "guinéenne",
+      "nl": "Guinese"
+    },
+    "haitian": {
+      "fr": "haïtienne",
+      "nl": "Haïtiaanse"
+    },
+    "indonesian": {
+      "fr": "indonésienne",
+      "nl": "Indonesische"
+    },
+    "mauritian_RIM": {
+      "fr": "mauritanien",
+      "nl": "Mauritaanse"
+    },
+    "lebanese": {
+      "fr": "libanaise",
+      "nl": "Libanese"
+    },
+    "malgachian": {
+      "fr": "malgache",
+      "nl": "Madagas"
+    },
+    "malinese": {
+      "fr": "malienne",
+      "nl": "Malische"
+    },
+    "nigerian": {
+      "fr": "nigérienne",
+      "nl": "Nigerese"
+    },
+    "romanian": {
+      "fr": "roumaine",
+      "nl": "Roemeense"
+    },
+    "southKorean": {
+      "fr": "sud-coréenne",
+      "nl": "Zuid-Koreaanse"
+    },
+    "russian": {
+      "fr": "russe",
+      "nl": "Russische"
+    },
+    "philippine": {
+      "fr": "philippine",
+      "nl": "Filippijnse"
+    },
+    "serbian": {
+      "fr": "serbienne",
+      "nl": "Servische"
+    },
+    "sanMarinoan": {
+      "fr": "sanmarinoise",
+      "nl": "Sanmarinese"
+    },
+    "russian_RU": {
+      "fr": "soviète",
+      "nl": "Russische"
+    },
+    "rwandese": {
+      "fr": "rwandaise",
+      "nl": "Roeandese"
+    },
+    "swedish": {
+      "fr": "suèdoise",
+      "nl": "Zweedse"
+    },
+    "saudiArabian": {
+      "fr": "arabe",
+      "nl": "Saudi-Arabische"
+    },
+    "salomonesian": {
+      "fr": "salomonais",
+      "nl": "van de Salomonseilanden"
+    },
+    "seychellian": {
+      "fr": "seychellois",
+      "nl": "Seychelse"
+    },
+    "sudanese": {
+      "fr": "de Soudan",
+      "nl": "van Soedan"
+    },
+    "finnish": {
+      "fr": "finlandaise",
+      "nl": "Finse"
+    },
+    "singaporese": {
+      "fr": "singapourienne",
+      "nl": "Singaporeaanse"
+    },
+    "ofSaintHelena": {
+      "fr": "de Sainte-Hélène",
+      "nl": "Sint-Heleense"
+    },
+    "ofSvalbardAndJanMayen": {
+      "fr": "de Svalbard",
+      "nl": "van Svalbard en Jan Mayen"
+    },
+    "slovakian": {
+      "fr": "slovaque",
+      "nl": "Slowaakse"
+    },
+    "slovenian": {
+      "fr": "slovène",
+      "nl": "Sloveense"
+    },
+    "surinamian": {
+      "fr": "surinamienne",
+      "nl": "Surinaamse"
+    },
+    "senegalese": {
+      "fr": "sénégalaise",
+      "nl": "Senegalese"
+    },
+    "somalian": {
+      "fr": "somalienne",
+      "nl": "Somalische"
+    },
+    "southSudanese": {
+      "fr": "sud-soudanaise",
+      "nl": "Zuid Soedanese"
+    },
+    "ofSaoTomeAndPrincipe": {
+      "fr": "de Sao Tomé-et-Principe",
+      "nl": "van Sao Tome & Principe"
+    },
+    "namibian": {
+      "fr": "namibienne",
+      "nl": "Namibische"
+    },
+    "ofSintMaarten": {
+      "fr": "de Sint-Maarten",
+      "nl": "van Sint-Maarten"
+    },
+    "syrian": {
+      "fr": "syrienne",
+      "nl": "Syrische"
+    },
+    "swazilian": {
+      "fr": "swazi",
+      "nl": "Swazische"
+    },
+    "ofTheTurksAndCaicosIslands": {
+      "fr": "des îles Turks-et-Caicos",
+      "nl": "van de Turks- en Caicoseilanden"
+    },
+    "chadan": {
+      "fr": "tchadienne",
+      "nl": "Tsjadische"
+    },
+    "togolese": {
+      "fr": "togolaise",
+      "nl": "Togolese"
+    },
+    "thaian": {
+      "fr": "thaïlandaise",
+      "nl": "Thaïse"
+    },
+    "tajikistanese": {
+      "fr": "tadjik",
+      "nl": "Tadzjiekse"
+    },
+    "tokelauan": {
+      "fr": "tokélaouen",
+      "nl": "Tokelau-eilandse"
+    },
+    "ofTimorLeste": {
+      "fr": "timorais",
+      "nl": "Oost-Timorese"
+    },
+    "turkmenistanese": {
+      "fr": "turkmène",
+      "nl": "Turkmeense"
+    },
+    "tunisian": {
+      "fr": "tunisienne",
+      "nl": "Tunesische"
+    },
+    "tonganese": {
+      "fr": "tonguien",
+      "nl": "Tongaanse"
+    },
+    "turkish": {
+      "fr": "turque",
+      "nl": "Turkse"
+    },
+    "ofTrinidadAndTobago": {
+      "fr": "trinidadien",
+      "nl": "van Trinidad en Tobago"
+    },
+    "tuvaluan": {
+      "fr": "tuvaluan",
+      "nl": "Tuvaluaanse"
+    },
+    "ukrainian": {
+      "fr": "ukrainienne",
+      "nl": "Oekraïnse"
+    },
+    "ukrainian_UKR": {
+      "fr": "ukrainienne",
+      "nl": "Oekraïnse"
+    },
+    "american": {
+      "fr": "américaine",
+      "nl": "Amerikaanse"
+    },
+    "uruguayan": {
+      "fr": "urugayenne",
+      "nl": "Urugayaanse"
+    },
+    "uzbekistanese": {
+      "fr": "ouzbek",
+      "nl": "Oezbeekse"
+    },
+    "ofTheVaticanCityState": {
+      "fr": "vaticane",
+      "nl": "Vaticaanse"
+    },
+    "ofSaintVincentAndTheGrenadines": {
+      "fr": "saint-vincentais et grenadin",
+      "nl": "van Saint Vincent en de Grenadines"
+    },
+    "ofTheUkVirginIslands": {
+      "fr": "des îles Vierges britanniques",
+      "nl": "van de Britse Maagdeneilanden"
+    },
+    "ofTheUsVirginIslands": {
+      "fr": "des Iles Vierges américaines",
+      "nl": "van de Amerikaanse Maagdeneilanden"
+    },
+    "vietnamese": {
+      "fr": "vietnamienne",
+      "nl": "Vietnamese"
+    },
+    "vanuatuan": {
+      "fr": "vanuatuan",
+      "nl": "Vanuatuaanse"
+    },
+    "gambian": {
+      "fr": "gambienne",
+      "nl": "Gambiaanse"
+    },
+    "ofSierraLeon": {
+      "fr": "sierra-Léonaise",
+      "nl": "Sierraleonische"
+    },
+    "nigerian_WAN": {
+      "fr": "nigériane",
+      "nl": "Nigeriaanse"
+    },
+    "ofWallisAndFutuma": {
+      "fr": "de Wallis-et-Futuna",
+      "nl": "van Wallis en Futuna"
+    },
+    "samoan_WS": {
+      "fr": "samoane",
+      "nl": "Samoaanse"
+    },
+    "kosovian": {
+      "fr": "kosovienne",
+      "nl": "Kosovaarse"
+    },
+    "unknown": {
+      "fr": "inconnue",
+      "nl": "onbekende"
+    },
+    "stateless": {
+      "fr": "apatride",
+      "nl": "statenloze"
+    },
+    "yemenitian": {
+      "fr": "yéménite",
+      "nl": "Jemenitische"
+    },
+    "mayottian": {
+      "fr": "moharaise",
+      "nl": "van Mayotte"
+    },
+    "venezuelan": {
+      "fr": "vénézuélienne",
+      "nl": "Venezolaanse"
+    },
+    "zambian": {
+      "fr": "zambienne",
+      "nl": "Zambiaanse"
+    },
+    "southAfrican": {
+      "fr": "sud-Africaine",
+      "nl": "Zuid-Afrikaanse"
+    },
+    "zimbabwian": {
+      "fr": "zimbabwéenne",
+      "nl": "Zimbabwese"
+    }
+  }
+}

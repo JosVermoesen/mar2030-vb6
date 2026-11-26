@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json",
+  "title": "CoInsuranceCompanyType",
+  "description": "Telebib2 code list 'CoInsuranceCompanyType' — version 1.",
+  "type": "string",
+  "enum": [ "coInsuranceLeadingCompany", "coInsuranceNonLeadingCompany" ],
+  "x-enum-labels": {
+    "coInsuranceLeadingCompany": {
+      "fr": "Coassurance - compagnie apéritrice",
+      "nl": "Medeverzekering - leidende maatschappij"
+    },
+    "coInsuranceNonLeadingCompany": {
+      "fr": "Coassurance - compagnie non-apéritrice",
+      "nl": "Medeverzekering - niet leidende maatschappij"
+    }
+  }
+}

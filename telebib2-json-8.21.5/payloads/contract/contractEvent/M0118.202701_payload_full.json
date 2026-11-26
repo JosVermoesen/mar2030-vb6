@@ -1,0 +1,1308 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0118-EXCH-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0118",
+    "exchangeUnitBusinessContentDescriptionVersion": 23,
+    "domain": "noDomainSpecified",
+    "isInformationalContractForRiskCoverageManagement": {
+      "processingIndicatorValueCoded": true
+    },
+    "policyType": "individualLife_branch21",
+    "product": {
+     "productCode": "PLAN",
+     "productIdentifier": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "Plan Habitation Confort"
+     }
+    },
+    "mainRenewalDateInMonthDay": "06-15",
+    "inceptionDate": "2026-06-15",
+    "contractInceptionDate": "2026-06-15",
+    "expiryDate": "2027-06-14",
+    "duration": {
+     "value": "X",
+     "durationUnit": "ddmmyyyy"
+    },
+    "contractContinuationPeriodInYears": {
+     "value": "X",
+     "durationUnit": "ddmmyyyy"
+    },
+    "nextInstalmentPremiumDate": "2026-01-15",
+    "lastPremiumDate": "2026-01-15",
+    "packagePolicyInclusionDate": "2026-01-15",
+    "depositPeriodicity": {
+     "value": "X",
+     "durationUnit": "ddmmyyyy"
+    },
+    "withdrawalPeriodicity": {
+     "value": "X",
+     "durationUnit": "ddmmyyyy"
+    },
+    "withdrawalMainDueDateInMonthDay": "01-15",
+    "policyReference": {
+     "referenceContent": "POL-2026-001234",
+     "statusCoded": "permanent"
+    },
+    "temporaryPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "replacedPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "assuraliaPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "fleetNumber": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "insurerQuotationReference": {
+     "referenceContent": "QUOT-2026-000789",
+     "statusCoded": "permanent"
+    },
+    "messageGuid": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "paymentReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "sepaPaymentReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "globalLocationNumber": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "procurementOnlineOrderReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "acceptanceStatus": "accepted",
+    "projectWithoutCoverAcceptanceStatus": "noConsequences",
+    "policyStatus": "validFrom1stPaymentOnwards",
+    "paymentPeriodicity": "quarterly",
+    "instalmentCollectionMethod": "intermediary",
+    "cashPremiumInvoiceCollectionMethod": "intermediary",
+    "policyDigitalPreference": {
+     "attributeValueCoded": "none",
+     "attributeDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "renewalNoticeDigitalPreference": {
+     "attributeValueCoded": "none",
+     "attributeDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "currencyCode": "australianDollar",
+    "taxExemptionGrade": "no",
+    "splittingCostsCommunicationCode": "chargesAndCosts",
+    "isPolicySoldRemotely": false,
+    "isPolicyInAlimony": true,
+    "isPolicyOnSubscription": true,
+    "isCoInsurancePolicy": false,
+    "isResponseToCommercialAction": true,
+    "isSplittingCostCalculatedOnTaxesAndCharges": true,
+    "isCommissionCalculatedOnSplittingCosts": true,
+    "isFiscalMaximumDesired": true,
+    "technicalOrPurePremium": {
+     "amount": "540.00",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "technicalCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "motorLiabilityMarketingCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "premiumDiscount": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "minimumPremium": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "netPremium": {
+     "amount": "575.50",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "otherCostsAddedToNetPremium": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "instalmentSurcharge": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "costs": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "charges": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "chargesAndCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "grossPremium": {
+     "amount": "612.34",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "premiumInvoiceCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "totalToBePaid": {
+     "amount": "612.34",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "estimatedAcquisitionCostsNonMotorGuarantees": "1",
+    "estimatedAdministrationCostsNonMotorGuarantees": "1",
+    "commission": {
+     "amount": "92.50",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "totalAcquisitionCommission": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "plannedGrossDepositAmount": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "plannedNetDepositAmount": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "plannedGrossWithdrawalAmount": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "plannedNetWithdrawalAmount": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "numberOfEnclosedDocuments": 2,
+    "coInsuranceSharePercentage": "1.0",
+    "coInsuranceCollectionPercentage": "-10.0",
+    "instalmentSurchargePercentage": "-10.0",
+    "linkedPolicy": [
+     {
+      "policyType": "individualLife_branch21",
+      "policyReference": {
+       "referenceContent": "POL-RELATED-2025-000111"
+      },
+      "fsmaNumber": {
+       "referenceContent": "FSMA-12345A"
+      },
+      "connexityReason": "packagePolicy"
+     }
+    ],
+    "acquiredPolicy": [
+     {
+      "contractInceptionDate": "2020-01-01",
+      "expiryDate": "2025-12-31",
+      "policyReference": {
+       "referenceContent": "POL-PRIOR-2020-000777"
+      },
+      "fsmaNumber": {
+       "referenceContent": "FSMA-67890B"
+      }
+     }
+    ],
+    "commercialProgram": [
+     {
+      "documentQualifier": "commercialProgram",
+      "documentIdentifier": "CP-2026-001",
+      "documentDetail": {
+       "value": "Programme habitation tous risques"
+      },
+      "statusCoded": "permanent",
+      "commercialProgramProduct": {
+       "productIdentifier": {
+        "value": "Pack Habitat Premium"
+       },
+       "productCode": "PACK"
+      },
+      "reference": {
+       "referenceContent": "CP-REF-2026-001"
+      },
+      "commercialProgramUrl": "https://insurer.example.be/programs/habpremium"
+     }
+    ],
+    "policyPackage": {
+     "documentQualifier": "groupPolicy",
+     "documentIdentifier": "GRP-DOC-007",
+     "documentDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "Fiche regroupement Habitat Famille"
+     },
+     "statusCoded": "permanent",
+     "commercialGrouping": {
+      "productCode": "PROG",
+      "productIdentifier": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "Programme Habitat Famille"
+      }
+     },
+     "policyGroupingReference": {
+      "referenceContent": "GRP-2026-000042",
+      "statusCoded": "permanent"
+     },
+     "groupingFileUrl": "https://insurer.example.be/groupings/habfam"
+    },
+    "generalConditionsClause": [
+     {
+      "generalConditionsReference": {
+       "referenceContent": "CG-HAB-2026-V1"
+      },
+      "clauseTitle": "Conditions générales habitation 2026"
+     }
+    ],
+    "specialClause": [
+     {
+      "clauseNumber": {
+       "referenceContent": "CS-001"
+      },
+      "specialConditionsReference": {
+       "referenceContent": "CP-HAB-2026-001"
+      },
+      "clauseTitle": "Conditions particulières"
+     }
+    ],
+    "textualClause": [
+     {
+      "clauseNumber": {
+       "referenceContent": "CL-001"
+      },
+      "clauseTitle": "Clause de renonciation",
+      "clauseFullText": "Le preneur dispose d'un droit de renonciation dans les 14 jours suivant la souscription."
+     }
+    ],
+    "ipidClause": [
+     {
+      "ipidDocumentReference": {
+       "referenceContent": "IPID-HAB-2026"
+      }
+     }
+    ],
+    "kidClause": [
+     {
+      "kidDocumentReference": {
+       "referenceContent": "KID-LIFE-2026"
+      }
+     }
+    ],
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0405.764.064",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "coInsuranceCompanyType": "coInsuranceLeadingCompany"
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "BRK-987654",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0876.543.210",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "relatedCorrespondent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "Dupont",
+       "firstName": [
+        "Marie"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "marie.dupont@brokerage.be"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Janssens",
+      "firstName": [
+       "Luc",
+       "Pierre"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "previousAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "postalAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "billingAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "relocationDate": "2026-01-15",
+     "bankAccountNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "iban": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "bic": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "fileReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "vatNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "inamiRizivNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "privatePhoneNumber": "X",
+     "officePhoneNumber": "X",
+     "mobilePhoneNumber": "X",
+     "faxNumber": "X",
+     "emailAddress": "X",
+     "billingEmailAddress": "X",
+     "naturalOrLegalPersonCode": "naturalPerson",
+     "communicationLanguage": "french",
+     "nationality": [
+      "austrian"
+     ],
+     "legalFormCode": "privateIndividual",
+     "socialStatus": "officer",
+     "taxStatus": "wageAndSalaryEarner",
+     "supplementaryTaxStatus": "withStatutoryHealthAndDisabilityAllowance",
+     "naceBel2025Code": [
+      {
+       "attributeValueCoded": "01.110",
+       "attributeDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      }
+     ],
+     "financialProfiling": {
+      "attributeValueCoded": "defensive",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "isOfficialAddressAuthentic": true,
+     "isPeppolEInvoiceReceiver": true,
+     "isPeppolContractingAuthority": true,
+     "foreignLegalForm": "X",
+     "hasOngoingInvestigations": true,
+     "isInsuranceRefusedCancelledOrContinuedUnderConditions": {
+      "value": true,
+      "difficultyType": "refused"
+     },
+     "relatedBankruptcyTrustee": {
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officialAddress": {
+       "streetName": "X",
+       "houseNumber": "X",
+       "boxNumber": "X",
+       "busBoiteIndicator": "bus",
+       "addressExtension": "X",
+       "addressIdentifier": "X",
+       "addressIdentifierResponsibleAgency": "dedale",
+       "postalCode": "X",
+       "cityName": "X",
+       "countryCode": "GS",
+       "countryName": "X"
+      },
+      "kboBceNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "establishmentUnitNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "legalEntityIdentifierReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "fileReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     },
+     "dateOfBirth": "1985-06-15"
+    },
+    "additionalPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Janssens",
+      "firstName": [
+       "Sophie"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "previousAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "postalAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "billingAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "relocationDate": "2026-01-15",
+     "bankAccountNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "iban": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "bic": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "fileReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "vatNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "inamiRizivNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "privatePhoneNumber": "X",
+     "officePhoneNumber": "X",
+     "mobilePhoneNumber": "X",
+     "faxNumber": "X",
+     "emailAddress": "X",
+     "billingEmailAddress": "X",
+     "naturalOrLegalPersonCode": "naturalPerson",
+     "communicationLanguage": "french",
+     "nationality": [
+      "austrian"
+     ],
+     "legalFormCode": "privateIndividual",
+     "socialStatus": "officer",
+     "taxStatus": "wageAndSalaryEarner",
+     "supplementaryTaxStatus": "withStatutoryHealthAndDisabilityAllowance",
+     "naceBel2025Code": [
+      {
+       "attributeValueCoded": "01.110",
+       "attributeDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      }
+     ],
+     "financialProfiling": {
+      "attributeValueCoded": "defensive",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "isOfficialAddressAuthentic": true,
+     "isPeppolEInvoiceReceiver": true,
+     "isPeppolContractingAuthority": true,
+     "foreignLegalForm": "X",
+     "hasOngoingInvestigations": true,
+     "isInsuranceRefusedCancelledOrContinuedUnderConditions": {
+      "value": true,
+      "difficultyType": "refused"
+     },
+     "relatedBankruptcyTrustee": {
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officialAddress": {
+       "streetName": "X",
+       "houseNumber": "X",
+       "boxNumber": "X",
+       "busBoiteIndicator": "bus",
+       "addressExtension": "X",
+       "addressIdentifier": "X",
+       "addressIdentifierResponsibleAgency": "dedale",
+       "postalCode": "X",
+       "cityName": "X",
+       "countryCode": "GS",
+       "countryName": "X"
+      },
+      "kboBceNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "establishmentUnitNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "legalEntityIdentifierReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "fileReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     },
+     "dateOfBirth": "1987-09-22",
+     "dateOfDeath": "2026-01-15",
+     "drivingLicenceBHeldSinceDate": "2026-01-15",
+     "authenticAddressCaptureDate": "2026-01-15",
+     "retirementDate": "2026-01-15",
+     "nationalRegisterNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "mainOccupation": {
+      "jobQualifier": "primaryOccupation",
+      "jobIdentifier": "X",
+      "jobDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      },
+      "jobCategoryCoded": "houseStaff",
+      "percentage": "-10.0"
+     },
+     "motherTongueLanguage": "french",
+     "sex": "unknown",
+     "maritalStatus": "unknown",
+     "driverType": "main",
+     "reducedCapacityType": "sickness",
+     "isEidDataCompliant": true,
+     "isPoliticallyExposedPerson": true,
+     "hasConvictions": {
+      "value": true,
+      "convictions": [
+       {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       }
+      ]
+     },
+     "hasDrivingLicenceBeenTerminated": {
+      "value": true,
+      "trafficViolations": {
+       "responseValueCoded": "driverLicenseRevocation",
+       "responseDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      },
+      "periodStartDate": "2026-01-15",
+      "periodEndDate": "2026-01-15",
+      "duration": {
+       "value": "X",
+       "durationUnit": "ddmmyyyy"
+      },
+      "numberOfLicenceTerminations": 0
+     },
+     "hasCompletedDefensiveDrivingCourse": true,
+     "hasPreventiveMeasuresTakenForTheDriver": {
+      "value": true,
+      "preventionMeasures": [
+       "alcolock"
+      ]
+     },
+     "financialStatement": [
+      {
+       "declarationDate": "2026-01-15",
+       "personScope": {
+        "responseValueCoded": "justForYourself",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialKnowledgeBySelfStudy": {
+        "responseValueCoded": "financialKnowledgeAcquired",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialKnowledgeProfessionally": {
+        "responseValueCoded": "financialKnowledgeAcquired",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "informationGatheringMethod": {
+        "responseValueCoded": "notOnMyOwnInitiative",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "knowledgeOfLifeInsuranceWithGuaranteedReturn": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInLifeWithGuaranteedReturn": "notFor5Years",
+       "investmentsInLifeWithGuaranteedReturnAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfLifeInsuranceWithoutGuaranteedReturn": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInLifeWithoutGuaranteedReturn": "notFor5Years",
+       "investmentsInLifeWithoutGuaranteedReturnAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfLifeInsuranceWithCapitalProtection": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInLifeWithCapitalProtection": "notFor5Years",
+       "investmentsInLifeWithCapitalProtectionAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfLifeInsuranceWithPartiallyGuaranteedReturn": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInLifeWithPartiallyGuaranteedReturn": "notFor5Years",
+       "investmentsInLifeWithPartiallyGuaranteedReturnAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfUnderlyingAssetsShares": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInUnderlyingAssetsShares": "notFor5Years",
+       "investmentsInUnderlyingAssetsSharesAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfUnderlyingAssetsBonds": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInUnderlyingAssetsBonds": "notFor5Years",
+       "investmentsInUnderlyingAssetsBondsAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfUnderlyingAssetsOther": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInUnderlyingAssetsOther": "notFor5Years",
+       "investmentsInUnderlyingAssetsOtherAmount": {
+        "amount": "1"
+       },
+       "investmentsUnderlyingAssetsOtherText": "X",
+       "knowledgeOfCapitalisationWithGuaranteedReturn": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInCapitalisationWithGuaranteedReturn": "notFor5Years",
+       "investmentsInCapitalisationWithGuaranteedReturnAmount": {
+        "amount": "1"
+       },
+       "knowledgeOfOtherFinancialProducts": {
+        "responseValueCoded": true,
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "investmentsInOtherFinancialProducts": "notFor5Years",
+       "investmentsInOtherFinancialProductsAmount": {
+        "amount": "1"
+       },
+       "investmentsOtherFinancialProductsText": "X",
+       "financialSituationMovableProperty": {
+        "responseValueCoded": "lessThan12500Eur",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialSituationImmovableProperty": {
+        "responseValueCoded": "noIAmNotAnOwnerOfAProperty",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialSituationNetMonthlyIncome": {
+        "responseValueCoded": "lessThan1500Eur",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialSituationMonthlyExpenses": {
+        "responseValueCoded": "lessThan750Eur",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialSituationMonthlySavings": {
+        "responseValueCoded": "lessThan250Eur",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "financialSituationOneYearOutlook": {
+        "responseValueCoded": "yesNegative",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "mainSavingsObjective": {
+        "responseValueCoded": "amountForSpecificFutureExpense",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "objectivesHorizon": {
+        "responseValueCoded": "upTo3Years",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "riskAttitudePreferences": {
+        "responseValueCoded": "capitalPreservationBeforeReturn",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "riskAttitudeShortTermDownturnTolerance": {
+        "responseValueCoded": "buyingOpportunity",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "riskAttitudeVolatilityTolerance": {
+        "responseValueCoded": "noReaction",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "riskAttitudeAlternativeAssets": {
+        "responseValueCoded": "veryDifficult",
+        "responseDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       }
+      }
+     ],
+     "identityCard": {
+      "validityStartDate": "2026-01-15",
+      "validityEndDate": "2026-01-15",
+      "documentNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      }
+     },
+     "drivingLicence": {
+      "documentQualifier": "driverLicense",
+      "drivingLicenceCategories": [
+       {
+        "hasOneOrMoreDrivingLicenceCategories": true,
+        "validityStartDate": "2026-01-15",
+        "validityEndDate": "2026-01-15",
+        "drivingLicenceCategory": "c1eTruckAndTrailer12t"
+       }
+      ],
+      "documentIdentifier": "X",
+      "documentDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      },
+      "statusCoded": "permanent",
+      "documentIssueDate": "2026-01-15",
+      "validityEndDate": "2026-01-15",
+      "documentNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "countryCode": "GS"
+     },
+     "nauticalLicence": {
+      "documentQualifier": "nauticalLicence",
+      "nauticalLicenceCategories": [
+       {
+        "hasOneOrMoreNauticalLicenceCategories": true,
+        "validityStartDate": "2026-01-15",
+        "validityEndDate": "2026-01-15",
+        "nauticalLicenceCategory": "generalLicence"
+       }
+      ],
+      "documentIdentifier": "X",
+      "documentDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      },
+      "statusCoded": "permanent",
+      "documentIssueDate": "2026-01-15",
+      "validityEndDate": "2026-01-15",
+      "documentNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "countryCode": "GS"
+     },
+     "aviationLicence": {
+      "documentQualifier": "aeornauticalLicence",
+      "aviationLicenceCategories": [
+       {
+        "hasOneOrMoreAviationLicenceCategories": true,
+        "validityStartDate": "2026-01-15",
+        "validityEndDate": "2026-01-15",
+        "aviationLicenceCategory": "lapl"
+       }
+      ],
+      "documentIdentifier": "X",
+      "documentDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      },
+      "statusCoded": "permanent",
+      "documentIssueDate": "2026-01-15",
+      "validityEndDate": "2026-01-15",
+      "documentNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "countryCode": "GS"
+     },
+     "relatedBankAccountHolder": {
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officialAddress": {
+       "streetName": "X",
+       "houseNumber": "X",
+       "boxNumber": "X",
+       "busBoiteIndicator": "bus",
+       "addressExtension": "X",
+       "addressIdentifier": "X",
+       "addressIdentifierResponsibleAgency": "dedale",
+       "postalCode": "X",
+       "cityName": "X",
+       "countryCode": "GS",
+       "countryName": "X"
+      },
+      "iban": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "bic": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      }
+     }
+    },
+    "riskObjects": [
+     {
+      "objectQualifier": "building",
+      "officialName": {
+       "lastName": "Habitation principale Janssens"
+      },
+      "riskAddress": {
+       "streetName": "Rue de la Loi",
+       "houseNumber": "16",
+       "postalCode": "1000",
+       "cityName": "Bruxelles",
+       "countryCode": "B"
+      },
+      "maximumInsuredAmount": {
+       "amount": "350000.00"
+      },
+      "constructionYear": "1995"
+     }
+    ]
+   }
+  }
+ ]
+}

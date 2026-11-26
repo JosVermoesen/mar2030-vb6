@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDodGen.202701.json",
+  "title": "DptDamDodGen",
+  "description": "Common damaged-object data for a claim (DOD generic base). Exposes the objectQualifier discriminator routing to the type-specific extension (dptDamDod001 vehicle, dptDamDod01x building, dptDamDod030 person). Carries the assessment data, damage amounts and the valuation block.",
+  "description_i18n": {
+    "fr": "Donnees communes d'objet endommage pour un sinistre (base generique DOD). Expose le discriminant objectQualifier routant vers l'extension specifique (dptDamDod001 vehicule, dptDamDod01x batiment, dptDamDod030 personne). Porte les donnees d'expertise, les montants de dommage et le bloc de valorisation.",
+    "nl": "Gemeenschappelijke schade-objectgegevens voor een schadegeval (generieke DOD-basis). Stelt de objectQualifier-discriminator ter beschikking die routeert naar de type-specifieke uitbreiding (dptDamDod001 voertuig, dptDamDod01x gebouw, dptDamDod030 persoon). Bevat de expertisegegevens, schadebedragen en het waarderingsblok."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Discriminator selecting which typed damaged-object payload is carried. The conditional if/then chain narrows this slot to bind in the appropriate family-specific extension (vehicles and mobile objects, buildings and contents, or individual persons).",
+      "description_i18n": {
+        "fr": "Discriminant indiquant le type de payload d'objet endommagé transporté. La chaîne conditionnelle if/then restreint cette valeur pour composer l'extension spécifique de famille appropriée (véhicules et objets mobiles, bâtiments et contenu, ou personne physique).",
+        "nl": "Discriminator die aanduidt welk getypeerd beschadigd-voorwerp payload wordt gedragen. De conditionele if/then-keten beperkt deze waarde om de juiste familie-specifieke uitbreiding samen te voegen (voertuigen en mobiele objecten, gebouwen en inhoud, of natuurlijk persoon)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json"
+    },
+    "damageObjectDefinedIn": {
+      "description": "Code identifying how the damaged object is defined.",
+      "description_i18n": {
+        "fr": "Code identifiant la manière dont l'objet endommagé est défini.",
+        "nl": "Code die aangeeft hoe het beschadigde voorwerp is gedefinieerd."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the object-of-damages-is-defined code list.",
+              "description_i18n": {
+                "fr": "Valeur codée restreinte à la liste de codes de définition de l'objet endommagé.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst definitie van het beschadigde voorwerp."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/damageObjectDefinedIn_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "isProportionalityRuleApplied": {
+      "description": "Indicates whether the proportionality rule is applied.",
+      "description_i18n": {
+        "fr": "Indique si la règle proportionnelle est appliquée.",
+        "nl": "Geeft aan of de evenredigheidsregel wordt toegepast."
+      },
+      "type": "boolean"
+    },
+    "damageEstimate": {
+      "description": "Estimated amount of the damages.",
+      "description_i18n": {
+        "fr": "Montant estimé des dommages.",
+        "nl": "Geraamd bedrag van de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "paidClaimAmount": {
+      "description": "Amount of the damages paid.",
+      "description_i18n": {
+        "fr": "Montant des dommages payés.",
+        "nl": "Bedrag van de betaalde schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "reservedClaimAmount": {
+      "description": "Amount of the damages reserved.",
+      "description_i18n": {
+        "fr": "Montant des dommages réservés.",
+        "nl": "Bedrag van de gereserveerde schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "recoverableClaimAmount": {
+      "description": "Amount of the recoverable damages.",
+      "description_i18n": {
+        "fr": "Montant des dommages récupérables.",
+        "nl": "Bedrag van de verhaalbare schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "damageWithinDeductibleAmount": {
+      "description": "Amount of the damages below the deductible.",
+      "description_i18n": {
+        "fr": "Montant des dommages inférieurs à la franchise.",
+        "nl": "Bedrag van de schade onder het eigen risico."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "claimVatRecoverabilityPercentage": {
+      "description": "Percentage of VAT recoverability applicable to the claim.",
+      "description_i18n": {
+        "fr": "Pourcentage de récupérabilité de la TVA applicable au sinistre.",
+        "nl": "Percentage van btw-recupereerbaarheid van toepassing op de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "valuations": {
+      "description": "Assessment and valuation blocks for the damaged object.",
+      "description_i18n": {
+        "fr": "Blocs d'expertise et d'évaluation de l'objet endommagé.",
+        "nl": "Expertise- en waarderingsblokken voor het beschadigde voorwerp."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Valuation"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod001.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod01x.201501.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "const": "personIndividual"
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod030.202701.json"
+      }
+    }
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "Valuation": {
+      "title": "Valuation",
+      "description": "Assessment and valuation block for a damaged object, carrying the assessment request and report dates, the deprivation duration, the assessor mission and assessment form codes, the knock-for-knock and total-loss indicators, and the assessed and ancillary cost amounts.",
+      "description_i18n": {
+        "fr": "Bloc d'expertise et d'évaluation d'un objet endommagé, portant les dates d'envoi de la demande et de réception du rapport, la durée de privation, les codes de mission de l'expert et de forme d'expertise, les indicateurs de renonciation à recours et de perte totale, ainsi que les montants évalués et frais annexes.",
+        "nl": "Expertise- en waarderingsblok voor een beschadigd voorwerp, met de datums van aanvraag en ontvangst van het verslag, de duur van de gebruiksderving, de codes voor de opdracht van de expert en de expertisevorm, de indicatoren afstand-van-verhaal en totaal verlies, alsook de geraamde bedragen en bijkomende kosten."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "expertiseInstructionSentDate": {
+          "description": "Date on which the assessment request was dispatched.",
+          "description_i18n": {
+            "fr": "Date d'envoi de la demande d'expertise.",
+            "nl": "Datum waarop de expertiseaanvraag is verzonden."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "expertiseReportReceiptDate": {
+          "description": "Date on which the assessment report was received.",
+          "description_i18n": {
+            "fr": "Date de réception du rapport d'expertise.",
+            "nl": "Datum waarop het expertiseverslag is ontvangen."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "lossOfUsePeriodInDays": {
+          "description": "Duration of the deprivation or loss of use of the damaged object, expressed as a number of days.",
+          "description_i18n": {
+            "fr": "Durée de la privation ou de la perte d'usage de l'objet endommagé, exprimée en nombre de jours.",
+            "nl": "Duur van de ontzegging of het verlies van gebruik van het beschadigde voorwerp, uitgedrukt in aantal dagen."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+        },
+        "expertiseRequestOrigin": {
+          "description": "Code identifying the origin of the assessment request.",
+          "description_i18n": {
+            "fr": "Code identifiant l'origine de la demande d'expertise.",
+            "nl": "Code die de oorsprong van de expertiseaanvraag aangeeft."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the origin-of-assessment-request code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste de codes d'origine de la demande d'expertise.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst oorsprong van de expertiseaanvraag."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseRequestOrigin_V1.json"
+                }
+              }
+            }
+          ]
+        },
+        "expertMandateType": {
+          "description": "Codes identifying the mission entrusted to the assessor.",
+          "description_i18n": {
+            "fr": "Codes identifiant la mission confiée à l'expert.",
+            "nl": "Codes die de aan de expert toevertrouwde opdracht aangeven."
+          },
+          "type": "array",
+          "items": {
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "description": "Coded value narrowed to the mission-of-the-assessor code list.",
+                    "description_i18n": {
+                      "fr": "Valeur codée restreinte à la liste de codes de mission de l'expert.",
+                      "nl": "Gecodeerde waarde beperkt tot de codelijst opdracht van de expert."
+                    },
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertMandateType_V3.json"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "expertiseForm": {
+          "description": "Code identifying the form of the assessment.",
+          "description_i18n": {
+            "fr": "Code identifiant la forme de l'expertise.",
+            "nl": "Code die de vorm van de expertise aangeeft."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the assessment-form code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste de codes de forme d'expertise.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst expertisevorm."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseForm_V1.json"
+                }
+              }
+            }
+          ]
+        },
+        "appointmentType": {
+          "description": "Code identifying the mission.",
+          "description_i18n": {
+            "fr": "Code identifiant la mission.",
+            "nl": "Code die de opdracht aangeeft."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the mission code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste de codes de mission.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst opdracht."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appointmentType_V2.json"
+                }
+              }
+            }
+          ]
+        },
+        "isRdrAgreementApplied": {
+          "description": "Indicates whether the knock-for-knock convention is applied.",
+          "description_i18n": {
+            "fr": "Indique si la convention de renonciation à recours est appliquée.",
+            "nl": "Geeft aan of de afstand-van-verhaalconventie wordt toegepast."
+          },
+          "type": "boolean"
+        },
+        "isTotalLoss": {
+          "description": "Indicates whether the assessment concludes a total loss.",
+          "description_i18n": {
+            "fr": "Indique si l'expertise conclut à une perte totale.",
+            "nl": "Geeft aan of de expertise tot totaal verlies besluit."
+          },
+          "type": "boolean"
+        },
+        "expertiseAssessmentAmount": {
+          "description": "First assessed value amount resulting from the valuation.",
+          "description_i18n": {
+            "fr": "Premier montant de valeur évaluée résultant de l'expertise.",
+            "nl": "Eerste geraamde waardebedrag voortvloeiend uit de waardering."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "towingCosts": {
+          "description": "Amount of the towing costs.",
+          "description_i18n": {
+            "fr": "Montant des frais de remorquage.",
+            "nl": "Bedrag van de sleepkosten."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "lossOfUseCosts": {
+          "description": "Amount of the costs linked to the deprivation or loss of use.",
+          "description_i18n": {
+            "fr": "Montant des frais liés à la privation ou à la perte d'usage.",
+            "nl": "Bedrag van de kosten verbonden aan de gebruiksderving of het verlies van gebruik."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "storageCosts": {
+          "description": "Amount of the garaging costs.",
+          "description_i18n": {
+            "fr": "Montant des frais de garage.",
+            "nl": "Bedrag van de stallingskosten."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        }
+      }
+    }
+  }
+}

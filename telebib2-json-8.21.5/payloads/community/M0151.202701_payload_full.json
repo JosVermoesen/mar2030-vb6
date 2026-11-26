@@ -1,0 +1,132 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "insurerA.telebib2.be",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "insurerB.telebib2.be",
+  "recipientTypeCoded": "receivingCompany"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "contract_ExchangeUnit",
+   "exchangeUnitActionCoded": "contractClaimsCertificateContractPart",
+   "exchangeUnitTypeVersionNumber": "1",
+   "exchangeUnitIssuingFormat": "json",
+   "senderExchangeUnitIdentifier": "M0151-2026-001",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0151",
+    "exchangeUnitBusinessContentDescriptionVersion": 3,
+    "domain": "motor",
+    "mainRenewalDateInMonthDay": "06-30",
+    "policyReference": {
+     "referenceContent": "POL-2018-4477821",
+     "statusCoded": "permanent"
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0451",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "BRU-01",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Assurances Continentales SA",
+      "firstName": [
+       "X"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Avenue des Arts",
+      "houseNumber": "44",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "CLT-99812",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dubois",
+      "firstName": [
+       "Jean",
+       "Marie"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "3",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1040",
+      "cityName": "Etterbeek",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0440204633",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     }
+    },
+    "motorisedVehicle": {
+     "objectQualifier": "tractorVehicle",
+     "numberPlate": {
+      "referenceContent": "1-ABC-123",
+      "statusCoded": "permanent"
+     },
+     "divVehicleTypeCode": "AC",
+     "sasInsuredVehicleUse": "mixedUse",
+     "motorThirdPartyLiabilityGuarantee": {
+      "guaranteeType": "cLMotor",
+      "inceptionDate": "2018-07-01",
+      "periodEndDate": "2026-06-30",
+      "appliedBonusMalusGrade": "_11"
+     }
+    }
+   }
+  }
+ ]
+}

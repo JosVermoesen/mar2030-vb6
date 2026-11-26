@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod001.202701.json",
+  "title": "DptDamDod001",
+  "description": "Vehicle-specific damaged-object data extending dptDamDodGen. Carries vehicle identification, condition attributes and the driver.",
+  "description_i18n": {
+    "fr": "Donnees specifiques d'objet endommage vehicule etendant dptDamDodGen. Porte l'identification du vehicule, les attributs d'etat et le conducteur.",
+    "nl": "Voertuigspecifieke schade-objectgegevens die dptDamDodGen uitbreiden. Bevat de voertuigidentificatie, toestandsattributen en de bestuurder."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. One of the vehicle-family qualifiers for this damaged-object variant.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. L'un des qualificateurs de la famille vehicule pour cette variante d'objet endommage.",
+        "nl": "Discriminant van het risicoobjecttype. Een van de voertuig-familie kwalificatoren voor deze variant van beschadigd object."
+      },
+      "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft" ]
+    },
+    "vehicleMakeModelType": {
+      "description": "Make, model and type designation of the damaged vehicle.",
+      "description_i18n": {
+        "fr": "Designation de la marque, du modele et du type du vehicule endommage.",
+        "nl": "Aanduiding van merk, model en type van het beschadigde voertuig."
+      },
+      "type": "object",
+      "properties": {
+        "makeName": {
+          "description": "Make of the vehicle.",
+          "description_i18n": {
+            "fr": "Marque du vehicule.",
+            "nl": "Merk van het voertuig."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "modelName": {
+          "description": "Model of the vehicle.",
+          "description_i18n": {
+            "fr": "Modele du vehicule.",
+            "nl": "Model van het voertuig."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "typeName": {
+          "description": "Type of the vehicle.",
+          "description_i18n": {
+            "fr": "Type du vehicule.",
+            "nl": "Type van het voertuig."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        }
+      }
+    },
+    "numberPlate": {
+      "description": "Registration plate number of the vehicle.",
+      "description_i18n": {
+        "fr": "Numéro de plaque d'immatriculation du véhicule.",
+        "nl": "Nummerplaat van het voertuig."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+        {
+          "properties": {
+            "statusCoded": {
+              "description": "Registration status narrowed to permanent for this context.",
+              "description_i18n": {
+                "fr": "Statut d'immatriculation restreint à définitif dans ce contexte.",
+                "nl": "Inschrijvingsstatus beperkt tot definitief in deze context."
+              },
+              "const": "permanent"
+            }
+          }
+        }
+      ]
+    },
+    "isVehicleImmobilised": {
+      "description": "Indicates whether the vehicle is out of service.",
+      "description_i18n": {
+        "fr": "Indique si le véhicule est hors service.",
+        "nl": "Geeft aan of het voertuig buiten dienst is."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/isVehicleImmobilised_V1.json"
+    },
+    "transmissionType": {
+      "description": "Type of transmission of the vehicle.",
+      "description_i18n": {
+        "fr": "Type de transmission du véhicule.",
+        "nl": "Type transmissie van het voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/transmissionType_V2.json"
+    },
+    "vehicleOnDeclaration": {
+      "description": "Indicates whether the vehicle is the one mentioned on the form.",
+      "description_i18n": {
+        "fr": "Indique si le véhicule est celui mentionné sur le formulaire.",
+        "nl": "Geeft aan of het voertuig dat op het formulier vermeld staat."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleOnDeclaration_V1.json"
+    },
+    "driver": {
+      "description": "Drivers of the damaged vehicle.",
+      "description_i18n": {
+        "fr": "Conducteurs du vehicule endommage.",
+        "nl": "Bestuurders van het beschadigde voertuig."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/PartyDriver"
+      }
+    }
+  },
+  "$defs": {
+    "PartyDriver": {
+      "title": "PartyDriver",
+      "description": "Driver of the damaged vehicle — standalone identification block carrying the driver's party identifications, seat or subsidiary identifier, name, address, date of birth and contact details.",
+      "description_i18n": {
+        "fr": "Conducteur du vehicule endommage — bloc d'identification autonome portant les identifications de partie du conducteur, son identifiant de siege ou de filiale, son nom, son adresse, sa date de naissance et ses coordonnees.",
+        "nl": "Bestuurder van het beschadigde voertuig — zelfstandig identificatieblok met de partij-identificaties van de bestuurder, zijn zetel- of dochteridentificatie, naam, adres, geboortedatum en contactgegevens."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Coded identifications of the driver, each scoped to a code list owner.",
+          "description_i18n": {
+            "fr": "Identifications codees du conducteur, chacune rattachee a un proprietaire de liste de codes.",
+            "nl": "Gecodeerde identificaties van de bestuurder, elk gekoppeld aan een codelijsteigenaar."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identification of the driver.",
+          "description_i18n": {
+            "fr": "Identification du siege ou de la filiale du conducteur.",
+            "nl": "Zetel- of dochteridentificatie van de bestuurder."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the driver.",
+          "description_i18n": {
+            "fr": "Nom officiel du conducteur.",
+            "nl": "Officiele naam van de bestuurder."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the driver.",
+          "description_i18n": {
+            "fr": "Adresse officielle du conducteur.",
+            "nl": "Officieel adres van de bestuurder."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "dateOfBirth": {
+          "description": "Date of birth of the driver.",
+          "description_i18n": {
+            "fr": "Date de naissance du conducteur.",
+            "nl": "Geboortedatum van de bestuurder."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "privatePhoneNumber": {
+          "description": "Private telephone number of the driver.",
+          "description_i18n": {
+            "fr": "Numero de telephone prive du conducteur.",
+            "nl": "Prive-telefoonnummer van de bestuurder."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "faxNumber": {
+          "description": "Fax number of the driver.",
+          "description_i18n": {
+            "fr": "Numero de fax du conducteur.",
+            "nl": "Faxnummer van de bestuurder."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "emailAddress": {
+          "description": "Email address of the driver.",
+          "description_i18n": {
+            "fr": "Adresse electronique du conducteur.",
+            "nl": "E-mailadres van de bestuurder."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0147-EXCH-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0147",
+    "exchangeUnitBusinessContentDescriptionVersion": 7,
+    "domain": "motor",
+    "inceptionDate": "2025-04-01",
+    "policyReference": {
+     "referenceContent": "POL-DIV-2025-0042",
+     "statusCoded": "permanent"
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "001",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     }
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0456",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "BRK-887766",
+       "codeListIdentifier": "valueSpecificToTheBroker"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "relatedCorrespondent": {
+      "officialName": {
+       "lastName": "Service Production",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "production@broker.example.be"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "PH-554433",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      },
+      {
+       "partyIdentifier": "BRK-PH-887766",
+       "codeListIdentifier": "valueSpecificToTheBroker"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dupont",
+      "firstName": [
+       "Jean",
+       "Pierre"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "dateOfBirth": "1985-06-15",
+     "nationalRegisterNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalFormCode": "privateIndividual"
+    },
+    "motorisedVehicle": {
+     "objectQualifier": "tractorVehicle",
+     "riskObjectIdentification": [
+      {
+       "objectIdentifier": "1-ABC-123",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "vehicleMakeModelType": {
+      "makeName": "Renault",
+      "modelName": "Megane",
+      "typeName": "Estate"
+     },
+     "lastRegistrationDate": "2025-04-01",
+     "numberPlateDeregistrationDate": "2026-01-15",
+     "firstRegistrationDate": "2024-09-15",
+     "numberPlate": {
+      "referenceContent": "1-ABC-123",
+      "statusCoded": "permanent"
+     },
+     "chassisNumber": {
+      "referenceContent": "VF1RFE00765432109",
+      "statusCoded": "permanent"
+     },
+     "vinUnifier": {
+      "referenceContent": "VFRFE00765432109",
+      "statusCoded": "permanent"
+     },
+     "chassisNumberCheckDigit": {
+      "referenceContent": "7",
+      "statusCoded": "permanent"
+     },
+     "pvaPvgNumber": {
+      "referenceContent": "PVA-2024-998877",
+      "statusCoded": "permanent"
+     },
+     "divMakeModelCode": {
+      "referenceContent": "RNL-MEG-2024",
+      "statusCoded": "permanent"
+     },
+     "febiacTechnicarId": {
+      "referenceContent": "FEB-554433",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeVariant": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeVersion": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "divApplicationFormReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "specialNumberPlateCode": "CD",
+     "divCommercialPlateCategory": "CAR",
+     "divVehicleTypeCode": "AA",
+     "fuelCode": "1",
+     "vehicleColour": "black",
+     "numberPlateFormat": "rectangular",
+     "pedalAssistance": "assistanceAndAutonomous",
+     "hasCustomisedNumberPlate": true,
+     "isSpeedPedelec": true,
+     "isVehicleNewAtInception": true,
+     "vehicleRegistrationTax": "495.00",
+     "engineCapacityInCC": "1461.00",
+     "enginePowerInKw": "85.00",
+     "maximumSpeedInKmPerHour": "1",
+     "tareInKg": "1",
+     "massInRunningOrderInKg": "1320.00",
+     "maximumAuthorisedWeightInKg": "1900.00",
+     "maximumTrainWeightInKg": "3200.00",
+     "numberOfDoors": 0,
+     "numberOfSeats": 5,
+     "numberOfStandingPlaces": 0,
+     "co2EmissionInGrPerKm": "1",
+     "co2WltpInGrPerKm": "1",
+     "wvtaCodeNumberFreeText": "X"
+    },
+    "trailer": {
+     "objectQualifier": "trailer",
+     "riskObjectIdentification": [
+      {
+       "objectIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "objectName": "X"
+      }
+     ],
+     "vehicleMakeModelType": {
+      "makeName": "Humbaur",
+      "modelName": "HA",
+      "typeName": "752513"
+     },
+     "lastRegistrationDate": "2025-04-01",
+     "numberPlateDeregistrationDate": "2026-01-15",
+     "firstRegistrationDate": "2024-09-15",
+     "numberPlate": {
+      "referenceContent": "Q-ABC-456",
+      "statusCoded": "permanent"
+     },
+     "chassisNumber": {
+      "referenceContent": "WHU752513A0099887",
+      "statusCoded": "permanent"
+     },
+     "vinUnifier": {
+      "referenceContent": "WHU752513A099887",
+      "statusCoded": "permanent"
+     },
+     "chassisNumberCheckDigit": {
+      "referenceContent": "3",
+      "statusCoded": "permanent"
+     },
+     "pvaPvgNumber": {
+      "referenceContent": "PVA-2024-887766",
+      "statusCoded": "permanent"
+     },
+     "divMakeModelCode": {
+      "referenceContent": "HUM-752513",
+      "statusCoded": "permanent"
+     },
+     "febiacTechnicarId": {
+      "referenceContent": "FEB-TR-998877",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeVariant": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeVersion": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "divApplicationFormReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "specialNumberPlateCode": "CD",
+     "divCommercialPlateCategory": "CAR",
+     "divVehicleTypeCode": "AA",
+     "numberPlateFormat": "rectangular",
+     "hasCustomisedNumberPlate": true,
+     "isVehicleNewAtInception": true,
+     "vehicleRegistrationTax": "61.50",
+     "tareInKg": "1",
+     "maximumAuthorisedWeightInKg": "750.00"
+    }
+   }
+  }
+ ]
+}

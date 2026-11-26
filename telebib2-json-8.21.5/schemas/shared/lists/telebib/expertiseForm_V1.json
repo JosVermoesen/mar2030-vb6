@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseForm_V1.json",
+  "title": "ExpertiseForm",
+  "description": "Telebib2 code list 'ExpertiseForm' — version 1.",
+  "type": "string",
+  "enum": [ "expertiseOnSite", "expertiseByTelecommunication" ],
+  "x-enum-labels": {
+    "expertiseOnSite": {
+      "fr": "Expertise en lieu et place",
+      "nl": "Expertise ter plaatse"
+    },
+    "expertiseByTelecommunication": {
+      "fr": "Télé-expertise",
+      "nl": "Tele-expertise"
+    }
+  }
+}

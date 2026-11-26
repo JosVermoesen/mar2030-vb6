@@ -1,0 +1,50 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0207",
+        "exchangeUnitBusinessContentDescriptionVersion": 7,
+        "domain": "noDomainSpecified",
+        "claimReference": {
+          "referenceContent": "SIN-2026-0048213"
+        },
+        "policyReference": {
+          "referenceContent": "POL-744-9981203"
+        },
+        "actions": [
+          { "actionQualifier": "managementAct", "msbCodeInsurerOrigin": "weAskForRepairSpecifications" }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0404483367", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "045123A", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "BRK-77120", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "intermediaryClaimReference": {
+            "referenceContent": "BRK-SIN-2026-3391"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "De Smet"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/beneficiaryType_V1.json",
+  "title": "BeneficiaryType",
+  "description": "Telebib2 code list 'BeneficiaryType' — version 1.",
+  "type": "string",
+  "enum": [ "insured", "employer", "thirdParty", "mutualHealthInsuranceCompany", "doctor", "lawyer", "expert", "other" ],
+  "x-enum-labels": {
+    "insured": {
+      "fr": "Assuré",
+      "nl": "Verzekerde"
+    },
+    "employer": {
+      "fr": "Employeur",
+      "nl": "Werkgever"
+    },
+    "thirdParty": {
+      "fr": "Tiers",
+      "nl": "Derde"
+    },
+    "mutualHealthInsuranceCompany": {
+      "fr": "Mutualité",
+      "nl": "Ziekenfonds"
+    },
+    "doctor": {
+      "fr": "Médecin",
+      "nl": "Arts"
+    },
+    "lawyer": {
+      "fr": "Avocat",
+      "nl": "Advokaat"
+    },
+    "expert": {
+      "fr": "Expert",
+      "nl": "Expert"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

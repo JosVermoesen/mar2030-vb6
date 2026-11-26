@@ -1,0 +1,347 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0304-2026-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0304",
+    "exchangeUnitBusinessContentDescriptionVersion": 16,
+    "domain": "noDomainSpecified",
+    "bookingDate": "2026-04-30",
+    "mainRenewalDateInMonthDay": "05-01",
+    "policyReference": {
+     "referenceContent": "POL-2026-78901",
+     "statusCoded": "permanent"
+    },
+    "policyGroupingReference": {
+     "referenceContent": "GRP-2026-12",
+     "statusCoded": "permanent"
+    },
+    "fleetNumber": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "assuraliaPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "companyPremiumInvoiceNumber": {
+     "referenceContent": "QUI-2026-Q2-00045",
+     "statusCoded": "permanent"
+    },
+    "paymentReference": {
+     "referenceContent": "+++123/4567/89002+++",
+     "statusCoded": "permanent"
+    },
+    "sepaPaymentReference": {
+     "referenceContent": "RF18539007547034",
+     "statusCoded": "permanent"
+    },
+    "messageGuid": {
+     "referenceContent": "550e8400-e29b-41d4-a716-446655440000",
+     "statusCoded": "permanent"
+    },
+    "globalLocationNumber": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "procurementOnlineOrderReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "premiumInvoiceCollectionMethod": "company",
+    "currencyCode": "euro",
+    "paymentPeriodicity": "quarterly",
+    "premiumInvoiceType": "term",
+    "statementType": "statementAsCalculated",
+    "communicationText": "Veuillez régler avant le 31/05/2026.",
+    "communicationNonLegal": "Merci pour votre confiance.",
+    "technicalActionUrl": "X",
+    "documentUrl": "https://example.com/receipt/2026/Q2/00045",
+    "isPremiumInvoiceWithConditionsImpact": {
+     "processingIndicatorValueCoded": "noNoLegalDisclaimer",
+     "processingIndicatorDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "policyType": "loansGeneric",
+    "product": {
+     "productCode": "LOAN",
+     "productIdentifier": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "Acme Mortgage Cover"
+     }
+    },
+    "distributionChannelType": [
+     {
+      "attributeValueCoded": "brokerZone"
+     }
+    ],
+    "technicalOrPurePremium": {
+     "amount": "720.00",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "technicalCosts": {
+     "amount": "30.00",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "motorLiabilityMarketingCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "netFractionalPremium": {
+     "amount": "703.50",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "netPremiumFractioned": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "otherCostsAddedToNetPremium": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "instalmentSurcharge": "5.00",
+    "premiumDiscount": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "costs": "12.50",
+    "charges": "8.00",
+    "premiumInvoiceCosts": "1",
+    "totalToBePaid": "775.50",
+    "estimatedAcquisitionCostsNonMotorGuarantees": "1",
+    "estimatedAdministrationCostsNonMotorGuarantees": "1",
+    "commission": "72.00",
+    "taxDeductibleLifePremiumPortion": "1",
+    "surrenderValuePreviousYearEnd": "1",
+    "numberOfEnclosedDocuments": 2,
+    "generalConditionsClause": [
+     {
+      "clauseIdentifier": "GC-2026-01",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "generalConditionsReference": {
+       "referenceContent": "GC-V11"
+      },
+      "generalConditionsUrl": "https://example.com/general-conditions/v11",
+      "clauseTitle": "Conditions générales V11"
+     }
+    ],
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "12345",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "BRK-007",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0405.123.456",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "INT-POL-78901",
+      "statusCoded": "permanent"
+     },
+     "relatedSubAgent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "kboBceNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "establishmentUnitNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "legalEntityIdentifierReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "intermediaryPolicyReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "commission": "1",
+      "totalAcquisitionCommission": "1"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "CL-444555",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dupont",
+      "firstName": [
+       "Jean"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "billingAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "billingEmailAddress": "jean.dupont@example.be",
+     "communicationLanguage": "french"
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0405765668",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "INS-CO-42",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0405.765.668",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "bic": {
+      "referenceContent": "GEBABEBB",
+      "statusCoded": "permanent"
+     },
+     "iban": {
+      "referenceContent": "BE68539007547034",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "coInsuranceCompanyType": "coInsuranceLeadingCompany"
+    },
+    "periodEntries": [
+     {
+      "periodQualifier": "insuredPeriod",
+      "periodStartDate": "2026-04-01",
+      "periodEndDate": "2026-06-30",
+      "riskObjects": [
+       {
+        "objectQualifier": "tractorVehicle",
+        "numberPlate": {
+         "referenceContent": "1-ABC-123"
+        },
+        "chassisNumber": {
+         "referenceContent": "WVWZZZ1KZAW123456"
+        }
+       }
+      ]
+     }
+    ],
+    "infraAnnualTerminationText": "X",
+    "isInfraAnnualTerminationApplicable": {
+     "processingIndicatorValueCoded": false,
+     "processingIndicatorDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseKIDInLifeInvestment.202701.json",
+  "title": "ClauseKIDInLifeInvestment",
+  "description": "KID life/investment clause block. Carries the clause identifier with its code list metadata, and a reference to the KID document for the life or investment product.",
+  "description_i18n": {
+    "fr": "Bloc de clause KID vie/investissement. Porte l'identifiant de clause avec ses métadonnées de liste de codes, et une référence au document KID pour le produit vie ou investissement.",
+    "nl": "Clausuleblok KID leven/belegging. Draagt de clausule-identificator met haar codelijstmetadata, en een referentie naar het KID-document voor het leven- of beleggingsproduct."
+  },
+  "type": "object",
+  "properties": {
+    "clauseIdentifier": {
+      "description": "Coded identifier of the clause.",
+      "description_i18n": {
+        "fr": "Identifiant codé de la clause.",
+        "nl": "Gecodeerde identificator van de clausule."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Identifier of the code list used for the clause identifier.",
+      "description_i18n": {
+        "fr": "Identifiant de la liste de codes utilisée pour l'identifiant de clause.",
+        "nl": "Identificator van de codelijst die wordt gebruikt voor de clausule-identificator."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by the clause identifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par l'identifiant de clause.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar de clausule-identificator verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "kidDocumentReference": {
+      "description": "Reference to the KID document for the life or investment product associated with this clause.",
+      "description_i18n": {
+        "fr": "Référence au document KID pour le produit vie ou investissement associé à cette clause.",
+        "nl": "Referentie naar het KID-document voor het leven- of beleggingsproduct dat aan deze clausule is gekoppeld."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    }
+  }
+}

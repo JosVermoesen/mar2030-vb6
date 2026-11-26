@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/roleOfThePolicyHolderInTheClaim_V1.json",
+  "title": "RoleOfThePolicyHolderInTheClaim",
+  "description": "Telebib2 code list 'RoleOfThePolicyHolderInTheClaim' — version 1.",
+  "type": "string",
+  "enum": [ "oppositeParty", "liable", "victim", "witness" ],
+  "x-enum-labels": {
+    "oppositeParty": {
+      "fr": "Partie adverse",
+      "nl": "Tegenpartij"
+    },
+    "liable": {
+      "fr": "Responsable",
+      "nl": "Aansprakelijke"
+    },
+    "victim": {
+      "fr": "Victime",
+      "nl": "Slachtoffer"
+    },
+    "witness": {
+      "fr": "Témoin",
+      "nl": "Getuige"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/exchangeUnitType_V1.json",
+  "title": "ExchangeUnitType",
+  "description": "Telebib2 code list 'ExchangeUnitType' — version 1.",
+  "type": "string",
+  "enum": [ "contract_ExchangeUnit", "claimFile_ExchangeUnit", "premiumNotification_ExchangeUnit", "request_ExchangeUnit", "assessment_ExchangeUnit", "summary_ExchangeUnit", "currentAccountStatement_ExchangeUnit", "claimClearingRDR_ExchangeUnit", "fraudPrevention_ExchangeUnit", "claimClearingERDR_ExchangeUnit", "vehicleDescription_ExchangeUnit", "partyDescription_ExchangeUnit", "financialProduct_ExchangeUnit", "portimaRequest_ExchangeUnit", "technicalObject_ExchangeUnit", "miscellaneousObject_ExchangeUnit", "productNotLinkedToInsurance_ExchangeUnit" ],
+  "x-enum-labels": {
+    "contract_ExchangeUnit": {
+      "fr": "Contrat",
+      "nl": "Contract"
+    },
+    "claimFile_ExchangeUnit": {
+      "fr": "Sinistre",
+      "nl": "Schadedossier"
+    },
+    "premiumNotification_ExchangeUnit": {
+      "fr": "Quittance",
+      "nl": "Kwijting"
+    },
+    "request_ExchangeUnit": {
+      "fr": "Demande",
+      "nl": "Vraag"
+    },
+    "assessment_ExchangeUnit": {
+      "fr": "Expertise",
+      "nl": "Expertise"
+    },
+    "summary_ExchangeUnit": {
+      "fr": "Récapitulation",
+      "nl": "Samenvatting"
+    },
+    "currentAccountStatement_ExchangeUnit": {
+      "fr": "Extrait de compte - Bordereau",
+      "nl": "Rekeninguittreksel - Borderel"
+    },
+    "claimClearingRDR_ExchangeUnit": {
+      "fr": "Règlement de sinistre (R.D.R.)",
+      "nl": "Schaderegeling (RDR)"
+    },
+    "fraudPrevention_ExchangeUnit": {
+      "fr": "Prévention de fraude",
+      "nl": "Fraudepreventie"
+    },
+    "claimClearingERDR_ExchangeUnit": {
+      "fr": "RDR e-plateforme sinistre",
+      "nl": "RDR e-platform schade"
+    },
+    "vehicleDescription_ExchangeUnit": {
+      "fr": "Description de véhicule",
+      "nl": "Beschrijving voertuig"
+    },
+    "partyDescription_ExchangeUnit": {
+      "fr": "Description d'un intervenant",
+      "nl": "Beschrijving betrokkene"
+    },
+    "financialProduct_ExchangeUnit": {
+      "fr": "Produit financier",
+      "nl": "Financieel product"
+    },
+    "portimaRequest_ExchangeUnit": {
+      "fr": "Requête Portima",
+      "nl": "Verzoek  Portima"
+    },
+    "technicalObject_ExchangeUnit": {
+      "fr": "Objet technique",
+      "nl": "Technisch object"
+    },
+    "miscellaneousObject_ExchangeUnit": {
+      "fr": "Objet divers",
+      "nl": "Divers object"
+    },
+    "productNotLinkedToInsurance_ExchangeUnit": {
+      "fr": "Produit non lié à l'assurance",
+      "nl": "Niet-verzekeringsproduct"
+    }
+  }
+}

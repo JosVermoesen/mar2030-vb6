@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/benefitFiscalRegime_V3.json",
+  "title": "BenefitFiscalRegime",
+  "description": "Telebib2 code list 'BenefitFiscalRegime' — version 3.",
+  "type": "string",
+  "enum": [ "fictionalInterestOnCapitalGuarantee", "fictionalInterestOnTheBenefit", "flatrateTaxOnTheCapitalGuarantee", "flatrateTaxOnTheDistribution", "anticipatoryTaxOnTheCapitalGuarantee", "anticipatoryTaxOnTheDistribution", "withholdingTaks", "withholdingTaksAnonymous", "none" ],
+  "x-enum-labels": {
+    "fictionalInterestOnCapitalGuarantee": {
+      "fr": "Rente fictive sur capital garanti",
+      "nl": "Fictieve rente op gewaarborgd kapitaal"
+    },
+    "fictionalInterestOnTheBenefit": {
+      "fr": "Rente fictive sur prestation",
+      "nl": "Fictieve rente op de uitkering"
+    },
+    "flatrateTaxOnTheCapitalGuarantee": {
+      "fr": "Taxation forfaitaire sur capital garanti",
+      "nl": "Forfaitaire belasting op het gewaarborgd kapitaal"
+    },
+    "flatrateTaxOnTheDistribution": {
+      "fr": "Taxation forfaitaire sur prestation",
+      "nl": "Forfaitaire belasting op de uitkering"
+    },
+    "anticipatoryTaxOnTheCapitalGuarantee": {
+      "fr": "Taxation anticipative forfaitaire sur capital garanti",
+      "nl": "Anticiperende belasting op het gewaarborgd kapitaal"
+    },
+    "anticipatoryTaxOnTheDistribution": {
+      "fr": "Taxation anticipative forfaitaire sur prestation",
+      "nl": "Anticiperende belasting op de uitkering"
+    },
+    "withholdingTaks": {
+      "fr": "Précompte mobilier",
+      "nl": "Roerende voorheffing"
+    },
+    "withholdingTaksAnonymous": {
+      "fr": "Précompte mobilier - anonymat",
+      "nl": "Roerende voorheffing - anoniem"
+    },
+    "none": {
+      "fr": "Aucune",
+      "nl": "Geen enkele"
+    }
+  }
+}

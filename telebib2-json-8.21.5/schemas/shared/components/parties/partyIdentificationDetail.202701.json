@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json",
+  "title": "partyIdentificationDetail",
+  "description": "One party identification entry — a party identifier qualified by a code list identifier that specifies the identification scheme (e.g. FSMA, company-specific, broker-specific, GBO Services). An array of these entries represents the repeated identification occurrences in a party segment.",
+  "description_i18n": {
+    "fr": "Une entrée d'identification de partie — un identifiant de partie qualifié par un identifiant de liste de codes précisant le schéma d'identification (p.ex. FSMA, propre à la compagnie, propre au courtier, GBO Services). Un tableau de ces entrées représente les occurrences répétées d'identification dans un segment de partie.",
+    "nl": "Eén partij-identificatie-vermelding — een partij-identificator gekwalificeerd door een codelijst-identificator die het identificatieschema specificeert (bijv. FSMA, bedrijfsspecifiek, makelaarspecifiek, GBO Services). Een reeks van deze vermeldingen vertegenwoordigt de herhaalde identificatievoorkomens in een partijsegment."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [ "partyIdentifier", "codeListIdentifier" ],
+  "properties": {
+    "partyIdentifier": {
+      "description": "The identifier value within the specified scheme (e.g. FSMA number, company internal reference).",
+      "description_i18n": {
+        "fr": "La valeur de l'identifiant dans le schéma spécifié (p.ex. numéro FSMA, référence interne de la compagnie).",
+        "nl": "De identificatorwaarde binnen het opgegeven schema (bijv. FSMA-nummer, interne bedrijfsreferentie)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Identifies the identification scheme used for the partyIdentifier (company-specific, broker-specific, FSMA, GBO Services, etc.).",
+      "description_i18n": {
+        "fr": "Identifie le schéma d'identification utilisé pour le partyIdentifier (propre à la compagnie, propre au courtier, FSMA, GBO Services, etc.).",
+        "nl": "Identificeert het identificatieschema dat wordt gebruikt voor de partyIdentifier (bedrijfsspecifiek, makelaarspecifiek, FSMA, GBO Services, enz.)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Identifies the agency responsible for the code list referenced by codeListIdentifier. Free-form coded value, no Telebib2 enumeration.",
+      "description_i18n": {
+        "fr": "Identifie l'organisme responsable de la liste de codes référencée par codeListIdentifier. Valeur codée libre, sans énumération Telebib2.",
+        "nl": "Identificeert de instantie die verantwoordelijk is voor de codelijst waarnaar codeListIdentifier verwijst. Vrij gecodeerde waarde, geen Telebib2-enumeratie."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    }
+  }
+}

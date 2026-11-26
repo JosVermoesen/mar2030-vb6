@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/renovatedComponents_V1.json",
+  "title": "RenovatedComponents",
+  "description": "Telebib2 code list 'RenovatedComponents' — version 1.",
+  "type": "string",
+  "enum": [ "roofing", "electricalInstallation", "hydraulicInstallation", "heating" ],
+  "x-enum-labels": {
+    "roofing": {
+      "fr": "Toiture",
+      "nl": "Dakbedekking"
+    },
+    "electricalInstallation": {
+      "fr": "Installation électrique",
+      "nl": "Electrische installatie"
+    },
+    "hydraulicInstallation": {
+      "fr": "Installation hydraulique",
+      "nl": "Hydraulische installatie"
+    },
+    "heating": {
+      "fr": "Chauffage",
+      "nl": "Verwarming"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0121",
+        "exchangeUnitBusinessContentDescriptionVersion": 19,
+        "domain": "noDomainSpecified",
+        "isInfraAnnualTerminationApplicable": {
+          "processingIndicatorValueCoded": false
+        },
+        "documentNature": {
+          "processingIndicatorValueCoded": "transferOfReserve"
+        },
+        "communicationType": {
+          "processingIndicatorValueCoded": "situationPostChanges"
+        },
+        "policyType": "investmentProducts",
+        "mainRenewalDateInMonthDay": "06-15",
+        "inceptionDate": "2024-01-01",
+        "policyReference": {
+          "referenceContent": "POL-2024-001"
+        },
+        "endorsementReference": {
+          "referenceContent": "END-2024-001"
+        },
+        "policyStatus": "valid",
+        "paymentPeriodicity": {
+          "attributeValueCoded": "yearly"
+        },
+        "instalmentCollectionMethod": {
+          "attributeValueCoded": "intermediary"
+        },
+        "cashPremiumInvoiceCollectionMethod": {
+          "attributeValueCoded": "intermediary"
+        },
+        "policyUpdateReason": "Indexation annuelle suite a la revision tarifaire 2024.",
+        "generalConditionsClause": [
+          {
+            "generalConditionsReference": {
+              "referenceContent": "CG-LIFE-2024-V1"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-887766", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dupont",
+            "firstName": [ "Jean" ]
+          },
+          "officialAddress": {
+            "streetName": "Rue de la Loi",
+            "houseNumber": "16",
+            "postalCode": "1000",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        },
+        "riskObjects": [
+          { "objectQualifier": "personIndividual" }
+        ]
+      }
+    }
+  ]
+}

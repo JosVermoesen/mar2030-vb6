@@ -1,0 +1,2849 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/contextual-exchange/claim/EvCDonClaim.202701.json",
+ "title": "EvCDonClaim",
+ "description": "Contextual exchange block — claim file data exported by the broker (EvC - Données dossier sinistre). Shortened, fully optional context data.",
+ "description_i18n": {
+  "fr": "Bloc d'échange contextuel — données du dossier sinistre exportées par le courtier (EvC - Données dossier sinistre). Contexte allégé, entièrement optionnel.",
+  "nl": "Contextuele uitwisselingsblok — schadedossiergegevens geëxporteerd door de makelaar. Verkort, volledig optioneel."
+ },
+ "type": "object",
+ "unevaluatedProperties": false,
+ "properties": {
+  "exchangeUnitBusinessContentDescription": {
+   "description": "MIG identifier. Always 'ECLAFILN' for this contextual claim block.",
+   "description_i18n": {
+    "fr": "Identifiant du MIG. Toujours 'ECLAFILN' pour ce bloc sinistre contextuel.",
+    "nl": "MIG-identificator. Altijd 'ECLAFILN' voor dit contextuele schadeblok."
+   },
+   "type": "string",
+   "const": "ECLAFILN"
+  },
+  "exchangeUnitBusinessContentDescriptionVersion": {
+   "description": "MIG version. Always 4 for this block.",
+   "description_i18n": {
+    "fr": "Version du MIG. Toujours 4 pour ce bloc.",
+    "nl": "MIG-versie. Altijd 4 voor dit blok."
+   },
+   "type": "integer",
+   "const": 4
+  },
+  "domain": {
+   "description": "Business domain of the message.",
+   "description_i18n": {
+    "fr": "Domaine métier du message.",
+    "nl": "Bedrijfsdomein van het bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+  },
+  "isReopenedClaim": {
+   "description": "Indicates whether the claim file is a reopened claim.",
+   "description_i18n": {
+    "fr": "Indique si le dossier de sinistre est un sinistre rouvert.",
+    "nl": "Geeft aan of het schadedossier een heropend schadegeval is."
+   },
+   "type": "boolean"
+  },
+  "policyType": {
+   "description": "Telebib policy product code identifying the type of policy.",
+   "description_i18n": {
+    "fr": "Code produit de police Telebib identifiant le type de police.",
+    "nl": "Telebib polisproductcode die het type polis identificeert."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json"
+  },
+  "product": {
+   "description": "Company-specific product carried on the policy.",
+   "description_i18n": {
+    "fr": "Produit propre à la compagnie porté par la police.",
+    "nl": "Bedrijfsspecifiek product op de polis."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json"
+  },
+  "eventDateTime": {
+   "description": "Date and time at which the event occurred.",
+   "description_i18n": {
+    "fr": "Date et heure de survenance de l'événement.",
+    "nl": "Datum en tijdstip waarop het schadegeval zich voordeed."
+   },
+   "anyOf": [
+    {
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    {
+     "type": "string",
+     "format": "date-time",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    }
+   ]
+  },
+  "submissionSentToInsurerDate": {
+   "description": "Date on which the submission was sent to the insurer.",
+   "description_i18n": {
+    "fr": "Date d'envoi de la déclaration à l'assureur.",
+    "nl": "Datum waarop de aangifte naar de verzekeraar werd verzonden."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "claimReference": {
+   "description": "Reference identifying the claim.",
+   "description_i18n": {
+    "fr": "Référence identifiant le sinistre.",
+    "nl": "Referentie ter identificatie van het schadegeval."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "relatedClaimReference": {
+   "description": "Reference identifying a related claim.",
+   "description_i18n": {
+    "fr": "Référence identifiant un sinistre lié.",
+    "nl": "Referentie ter identificatie van een gerelateerd schadegeval."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "policyReference": {
+   "description": "Reference identifying the policy.",
+   "description_i18n": {
+    "fr": "Référence identifiant le contrat.",
+    "nl": "Referentie ter identificatie van het contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "endorsementReference": {
+   "description": "Reference identifying the endorsement.",
+   "description_i18n": {
+    "fr": "Référence identifiant l'avenant.",
+    "nl": "Referentie ter identificatie van het bijvoegsel."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "otherInsurerPolicyReference": {
+   "description": "Reference identifying the policy held with another insurer.",
+   "description_i18n": {
+    "fr": "Référence du contrat auprès d'un autre assureur.",
+    "nl": "Referentie van het contract bij een andere verzekeraar."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "managedBy": {
+   "description": "Code indicating the party managing the claim.",
+   "description_i18n": {
+    "fr": "Code indiquant la partie gérant le sinistre.",
+    "nl": "Code die de beherende partij van het schadegeval aangeeft."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/managedBy_V2.json"
+  },
+  "liabilityOrProbableLiability": {
+   "description": "Code indicating the liability or probable liability.",
+   "description_i18n": {
+    "fr": "Code indiquant la responsabilité ou la responsabilité probable.",
+    "nl": "Code die de aansprakelijkheid of vermoedelijke aansprakelijkheid aangeeft."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityOrProbableLiability_V2.json"
+  },
+  "natureOfAccidentInLiability": {
+   "description": "Code indicating the nature of the accident in liability.",
+   "description_i18n": {
+    "fr": "Code indiquant la nature de l'accident en responsabilité.",
+    "nl": "Code die de aard van het ongeval inzake aansprakelijkheid aangeeft."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfAccidentInLiability_V1.json"
+  },
+  "isLiabilityDetermined": {
+   "description": "Indicates whether liability has been determined.",
+   "description_i18n": {
+    "fr": "Indique si la responsabilité a été déterminée.",
+    "nl": "Geeft aan of de aansprakelijkheid werd vastgesteld."
+   },
+   "type": "boolean"
+  },
+  "isExpertAppointed": {
+   "description": "Indicates whether an expert has been appointed.",
+   "description_i18n": {
+    "fr": "Indique si un expert a été désigné.",
+    "nl": "Geeft aan of een deskundige werd aangesteld."
+   },
+   "type": "boolean"
+  },
+  "hasAgreementToPayThirdParty": {
+   "description": "Indicates whether there is an agreement to pay the third party.",
+   "description_i18n": {
+    "fr": "Indique s'il existe un accord pour indemniser le tiers.",
+    "nl": "Geeft aan of er een akkoord is om de derde te vergoeden."
+   },
+   "type": "boolean"
+  },
+  "isThirdPartyProsecuted": {
+   "description": "Indicates whether the third party is prosecuted.",
+   "description_i18n": {
+    "fr": "Indique si le tiers est poursuivi.",
+    "nl": "Geeft aan of de derde wordt vervolgd."
+   },
+   "type": "boolean"
+  },
+  "insurer": {
+   "description": "Insurer of the policy under which the claim is declared.",
+   "description_i18n": {
+    "fr": "Assureur de la police au titre de laquelle le sinistre est déclaré.",
+    "nl": "Verzekeraar van de polis waaronder het schadegeval wordt aangegeven."
+   },
+   "$ref": "#/$defs/Insurer"
+  },
+  "intermediary": {
+   "description": "Intermediary managing the policy.",
+   "description_i18n": {
+    "fr": "Intermédiaire gérant la police.",
+    "nl": "Tussenpersoon die de polis beheert."
+   },
+   "$ref": "#/$defs/Intermediary"
+  },
+  "mainPolicyHolder": {
+   "description": "Main policyholder of the policy.",
+   "description_i18n": {
+    "fr": "Preneur d'assurance principal de la police.",
+    "nl": "Hoofdverzekeringnemer van de polis."
+   },
+   "$ref": "#/$defs/MainPolicyHolder"
+  },
+  "leadingInsurer": {
+   "description": "Leading insurer in a co-insurance arrangement.",
+   "description_i18n": {
+    "fr": "Apériteur dans le cadre d'une coassurance.",
+    "nl": "Leidende verzekeraar in een medeverzekering."
+   },
+   "$ref": "#/$defs/LeadingInsurer"
+  },
+  "claimsHandler": {
+   "description": "Party handling the claim.",
+   "description_i18n": {
+    "fr": "Partie gérant le sinistre.",
+    "nl": "Partij die het schadegeval behandelt."
+   },
+   "$ref": "#/$defs/ClaimsHandler"
+  },
+  "event": {
+   "description": "Loss event giving rise to the claim.",
+   "description_i18n": {
+    "fr": "Événement dommageable à l'origine du sinistre.",
+    "nl": "Schadegebeurtenis die aanleiding geeft tot de claim."
+   },
+   "$ref": "#/$defs/Event"
+  },
+  "claimants": {
+   "description": "Claimants or beneficiaries in the claim.",
+   "description_i18n": {
+    "fr": "Demandeurs ou bénéficiaires du sinistre.",
+    "nl": "Eisers of begunstigden in de claim."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Claimant"
+   },
+   "minItems": 1
+  }
+ },
+ "$defs": {
+  "Correspondent": {
+   "title": "Correspondent",
+   "description": "Correspondent contact block for a party, carrying its identifications, seat identifier and contact details.",
+   "description_i18n": {
+    "fr": "Bloc de correspondant d'une partie, portant ses identifications, son identifiant de siège et ses coordonnées.",
+    "nl": "Correspondentblok van een partij met identificaties, zetel-identificator en contactgegevens."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officePhoneNumber": {
+     "description": "Office telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone professionnel.",
+      "nl": "Telefoonnummer van het kantoor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "faxNumber": {
+     "description": "Fax number.",
+     "description_i18n": {
+      "fr": "Numéro de fax.",
+      "nl": "Faxnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "emailAddress": {
+     "description": "Electronic mail address.",
+     "description_i18n": {
+      "fr": "Adresse de courrier électronique.",
+      "nl": "E-mailadres."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    }
+   }
+  },
+  "Declarant": {
+   "title": "Declarant",
+   "description": "Declarant party block (person who reported the claim) with its identifications, contact details and relationship.",
+   "description_i18n": {
+    "fr": "Bloc de partie déclarant (personne ayant déclaré le sinistre) avec ses identifications, coordonnées et lien.",
+    "nl": "Aangeverpartijblok (persoon die het schadegeval aangaf) met identificaties, contactgegevens en relatie."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "claimFileReference": {
+     "description": "Reference of the claim file.",
+     "description_i18n": {
+      "fr": "Référence du dossier de sinistre.",
+      "nl": "Referentie van het schadedossier."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé.",
+      "nl": "Privételefoonnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "officePhoneNumber": {
+     "description": "Office telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone professionnel.",
+      "nl": "Telefoonnummer van het kantoor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mobilePhoneNumber": {
+     "description": "Mobile telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone mobile.",
+      "nl": "Nummer van de mobiele telefoon."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "emailAddress": {
+     "description": "Electronic mail address.",
+     "description_i18n": {
+      "fr": "Adresse de courrier électronique.",
+      "nl": "E-mailadres."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "communicationLanguage": {
+     "description": "Code of the communication language.",
+     "description_i18n": {
+      "fr": "Code de la langue de communication.",
+      "nl": "Code van de communicatietaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "relationshipToPolicyHolder": {
+     "description": "Code indicating the relationship to the policyholder.",
+     "description_i18n": {
+      "fr": "Code indiquant le lien avec le preneur d'assurance.",
+      "nl": "Code die de band met de verzekeringnemer aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToPolicyHolder_V4.json"
+    }
+   }
+  },
+  "CurrentInsurer": {
+   "title": "CurrentInsurer",
+   "description": "Current insurer party block with its identifications and policy/claim references.",
+   "description_i18n": {
+    "fr": "Bloc de partie assureur actuel avec ses identifications et références de police/sinistre.",
+    "nl": "Huidige verzekeraar-partijblok met identificaties en polis-/schadereferenties."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "policyReference": {
+     "description": "Reference of the policy.",
+     "description_i18n": {
+      "fr": "Référence de la police.",
+      "nl": "Referentie van de polis."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "claimReference": {
+     "description": "Reference of the claim.",
+     "description_i18n": {
+      "fr": "Référence du sinistre.",
+      "nl": "Referentie van het schadegeval."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    }
+   }
+  },
+  "ThirdParty": {
+   "title": "ThirdParty",
+   "description": "Third party involved in the event, with identifications, contact details, attributes and current insurer.",
+   "description_i18n": {
+    "fr": "Tiers impliqué dans l'événement, avec identifications, coordonnées, attributs et assureur actuel.",
+    "nl": "Bij de gebeurtenis betrokken derde, met identificaties, contactgegevens, attributen en huidige verzekeraar."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "dateOfBirth": {
+     "description": "Date of birth.",
+     "description_i18n": {
+      "fr": "Date de naissance.",
+      "nl": "Geboortedatum."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "bic": {
+     "description": "Bank identifier code.",
+     "description_i18n": {
+      "fr": "Code d'identification bancaire.",
+      "nl": "Bankidentificatiecode."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "iban": {
+     "description": "International bank account number.",
+     "description_i18n": {
+      "fr": "Numéro de compte bancaire international.",
+      "nl": "Internationaal bankrekeningnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "vatNumber": {
+     "description": "VAT number.",
+     "description_i18n": {
+      "fr": "Numéro de TVA.",
+      "nl": "Btw-nummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé.",
+      "nl": "Privételefoonnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "faxNumber": {
+     "description": "Fax number.",
+     "description_i18n": {
+      "fr": "Numéro de fax.",
+      "nl": "Faxnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "emailAddress": {
+     "description": "Electronic mail address.",
+     "description_i18n": {
+      "fr": "Adresse de courrier électronique.",
+      "nl": "E-mailadres."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mainOccupation": {
+     "description": "Main occupation of the party.",
+     "description_i18n": {
+      "fr": "Profession principale de la partie.",
+      "nl": "Hoofdberoep van de partij."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json"
+      },
+      {
+       "properties": {
+        "jobQualifier": {
+         "description": "Occupation type narrowed to the primary occupation.",
+         "description_i18n": {
+          "fr": "Type de profession restreint à la profession principale.",
+          "nl": "Beroepstype beperkt tot het hoofdberoep."
+         },
+         "const": "primaryOccupation"
+        }
+       }
+      }
+     ]
+    },
+    "communicationLanguage": {
+     "description": "Code of the communication language.",
+     "description_i18n": {
+      "fr": "Code de la langue de communication.",
+      "nl": "Code van de communicatietaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "sex": {
+     "description": "Code indicating the sex.",
+     "description_i18n": {
+      "fr": "Code indiquant le sexe.",
+      "nl": "Code die het geslacht aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+    },
+    "naturalOrLegalPersonCode": {
+     "description": "Code indicating whether the party is a natural or a legal person.",
+     "description_i18n": {
+      "fr": "Code indiquant si la partie est une personne physique ou morale.",
+      "nl": "Code die aangeeft of de partij een natuurlijke of een rechtspersoon is."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json"
+    },
+    "hasBreathTestPerformed": {
+     "description": "Indicates whether a breath test was performed.",
+     "description_i18n": {
+      "fr": "Indique si un test d'haleine a été effectué.",
+      "nl": "Geeft aan of een ademtest werd uitgevoerd."
+     },
+     "type": "boolean"
+    },
+    "claimVatRecoverabilityPercentage": {
+     "description": "VAT recoverability percentage applicable to the claim.",
+     "description_i18n": {
+      "fr": "Pourcentage de récupérabilité de la T.V.A. applicable au sinistre.",
+      "nl": "Btw-recupereerbaarheidspercentage van toepassing op de schade."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "relatedCurrentInsurer": {
+     "description": "Current insurer of the party.",
+     "description_i18n": {
+      "fr": "Assureur actuel de la partie.",
+      "nl": "Huidige verzekeraar van de partij."
+     },
+     "$ref": "#/$defs/CurrentInsurer"
+    }
+   }
+  },
+  "InterveningAuthority": {
+   "title": "InterveningAuthority",
+   "description": "Authority intervening in the event (e.g. police), with its type, district and police report.",
+   "description_i18n": {
+    "fr": "Autorité intervenant dans l'événement (p.ex. police), avec son type, son arrondissement et son procès-verbal.",
+    "nl": "Bij de gebeurtenis tussenkomende overheid (bv. politie), met type, arrondissement en politieverslag."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "authorityType": {
+     "description": "Code indicating the type of intervening authority.",
+     "description_i18n": {
+      "fr": "Code indiquant le type d'autorité intervenante.",
+      "nl": "Code die het type tussenkomende overheid aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/authorityType_V3.json"
+    },
+    "district": {
+     "description": "District.",
+     "description_i18n": {
+      "fr": "Quartier.",
+      "nl": "Wijk."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "policeReport": {
+     "description": "Police report related to the event.",
+     "description_i18n": {
+      "fr": "Procès-verbal de police relatif à l'événement.",
+      "nl": "Politieverslag met betrekking tot de gebeurtenis."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+      },
+      {
+       "type": "object",
+       "properties": {
+        "documentIssueDate": {
+         "description": "Date on which the document was issued.",
+         "description_i18n": {
+          "fr": "Date d'émission du document.",
+          "nl": "Datum waarop het document werd uitgereikt."
+         },
+         "type": "string",
+         "format": "date",
+         "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "documentNumber": {
+         "description": "Number of the document.",
+         "description_i18n": {
+          "fr": "Numéro du document.",
+          "nl": "Nummer van het document."
+         },
+         "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "documentQualifier": {
+         "const": "report",
+         "description": "Document type fixed to 'report' at this usage site.",
+         "description_i18n": {
+          "fr": "Type de document fixé à « report » (Procès-verbal) pour cet usage.",
+          "nl": "Documenttype vast op 'report' (Proces-verbaal) op deze gebruikssite."
+         }
+        }
+       }
+      }
+     ],
+     "unevaluatedProperties": false
+    }
+   }
+  },
+  "Witness": {
+   "title": "Witness",
+   "description": "Witness to the event, with identifications, contact details and witness attributes.",
+   "description_i18n": {
+    "fr": "Témoin de l'événement, avec identifications, coordonnées et attributs de témoin.",
+    "nl": "Getuige van de gebeurtenis, met identificaties, contactgegevens en getuige-attributen."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "dateOfBirth": {
+     "description": "Date of birth.",
+     "description_i18n": {
+      "fr": "Date de naissance.",
+      "nl": "Geboortedatum."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé.",
+      "nl": "Privételefoonnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mainOccupation": {
+     "description": "Main occupation of the party.",
+     "description_i18n": {
+      "fr": "Profession principale de la partie.",
+      "nl": "Hoofdberoep van de partij."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json"
+      },
+      {
+       "properties": {
+        "jobQualifier": {
+         "description": "Occupation type narrowed to the primary occupation.",
+         "description_i18n": {
+          "fr": "Type de profession restreint à la profession principale.",
+          "nl": "Beroepstype beperkt tot het hoofdberoep."
+         },
+         "const": "primaryOccupation"
+        }
+       }
+      }
+     ]
+    },
+    "communicationLanguage": {
+     "description": "Code of the communication language.",
+     "description_i18n": {
+      "fr": "Code de la langue de communication.",
+      "nl": "Code van de communicatietaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "sex": {
+     "description": "Code indicating the sex.",
+     "description_i18n": {
+      "fr": "Code indiquant le sexe.",
+      "nl": "Code die het geslacht aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+    },
+    "witnessType": {
+     "description": "Code indicating the type of witness.",
+     "description_i18n": {
+      "fr": "Code indiquant le type de témoin.",
+      "nl": "Code die het type getuige aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/witnessType_V1.json"
+    }
+   }
+  },
+  "PartyInvolved": {
+   "title": "PartyInvolved",
+   "description": "Other party involved in the event, with identifications, contact details and attributes.",
+   "description_i18n": {
+    "fr": "Autre partie impliquée dans l'événement, avec identifications, coordonnées et attributs.",
+    "nl": "Andere bij de gebeurtenis betrokken partij, met identificaties, contactgegevens en attributen."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "dateOfBirth": {
+     "description": "Date of birth.",
+     "description_i18n": {
+      "fr": "Date de naissance.",
+      "nl": "Geboortedatum."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé.",
+      "nl": "Privételefoonnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mainOccupation": {
+     "description": "Main occupation of the party.",
+     "description_i18n": {
+      "fr": "Profession principale de la partie.",
+      "nl": "Hoofdberoep van de partij."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json"
+      },
+      {
+       "properties": {
+        "jobQualifier": {
+         "description": "Occupation type narrowed to the primary occupation.",
+         "description_i18n": {
+          "fr": "Type de profession restreint à la profession principale.",
+          "nl": "Beroepstype beperkt tot het hoofdberoep."
+         },
+         "const": "primaryOccupation"
+        }
+       }
+      }
+     ]
+    },
+    "communicationLanguage": {
+     "description": "Code of the communication language.",
+     "description_i18n": {
+      "fr": "Code de la langue de communication.",
+      "nl": "Code van de communicatietaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "sex": {
+     "description": "Code indicating the sex.",
+     "description_i18n": {
+      "fr": "Code indiquant le sexe.",
+      "nl": "Code die het geslacht aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+    },
+    "naturalOrLegalPersonCode": {
+     "description": "Code indicating whether the party is a natural or a legal person.",
+     "description_i18n": {
+      "fr": "Code indiquant si la partie est une personne physique ou morale.",
+      "nl": "Code die aangeeft of de partij een natuurlijke of een rechtspersoon is."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json"
+    }
+   }
+  },
+  "Event": {
+   "title": "Event",
+   "description": "Loss event giving rise to the claim, with its circumstances, attributes, third parties, witnesses, authorities and risk objects.",
+   "description_i18n": {
+    "fr": "Événement dommageable à l'origine du sinistre, avec ses circonstances, attributs, tiers, témoins, autorités et objets de risque.",
+    "nl": "Schadegebeurtenis die aanleiding geeft tot de claim, met omstandigheden, attributen, derden, getuigen, overheden en risico-objecten."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "eventDetail": {
+     "description": "Coded event identifier with its code list metadata.",
+     "description_i18n": {
+      "fr": "Identifiant codé de l'événement avec ses métadonnées de liste de codes.",
+      "nl": "Gecodeerde gebeurtenis-identificator met codelijstmetadata."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    },
+    "eventName": {
+     "description": "Free-text name of the event.",
+     "description_i18n": {
+      "fr": "Nom en texte libre de l'événement.",
+      "nl": "Vrije tekstnaam van de gebeurtenis."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 35
+    },
+    "eventAddress": {
+     "description": "Address at which the event occurred.",
+     "description_i18n": {
+      "fr": "Adresse de survenance de l'événement.",
+      "nl": "Adres waar de gebeurtenis plaatsvond."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "policeReportAddress": {
+     "description": "Address recorded on the police report.",
+     "description_i18n": {
+      "fr": "Adresse figurant sur le constat de police.",
+      "nl": "Adres vermeld op het politieverslag."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode"
+     ]
+    },
+    "eventDateTime": {
+     "description": "Date on which the event occurred.",
+     "description_i18n": {
+      "fr": "Date de survenance de l'événement.",
+      "nl": "Datum waarop de gebeurtenis plaatsvond."
+     },
+     "anyOf": [
+      {
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      {
+       "type": "string",
+       "format": "date-time",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+      }
+     ]
+    },
+    "naturalDisasterReference": {
+     "description": "Reference of the natural disaster.",
+     "description_i18n": {
+      "fr": "Référence de la catastrophe naturelle.",
+      "nl": "Referentie van de natuurramp."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "circumstancesOfAccident": {
+     "description": "Coded circumstances of the accident.",
+     "description_i18n": {
+      "fr": "Circonstances codées de l'accident.",
+      "nl": "Gecodeerde omstandigheden van het ongeval."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/circumstancesOfAccident_V5.json"
+     },
+     "maxItems": 4
+    },
+    "relationshipPolicyHolderToCauser": {
+     "description": "Code indicating the relationship between the policyholder and the party causing the accident.",
+     "description_i18n": {
+      "fr": "Code indiquant le lien entre le preneur d'assurance et la partie ayant causé l'accident.",
+      "nl": "Code die de band tussen de verzekeringnemer en de veroorzaker van het ongeval aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipPolicyHolderToCauser_V1.json"
+    },
+    "sectorAgreement": {
+     "description": "Coded sector agreement applicable to the claim.",
+     "description_i18n": {
+      "fr": "Convention sectorielle codée applicable au sinistre.",
+      "nl": "Gecodeerde sectorovereenkomst van toepassing op het schadegeval."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sectorAgreement_V4.json"
+    },
+    "hasPoliceReport": {
+     "description": "Indicates whether a police report exists.",
+     "description_i18n": {
+      "fr": "Indique s'il existe un constat de police.",
+      "nl": "Geeft aan of er een politieverslag bestaat."
+     },
+     "type": "boolean"
+    },
+    "hasWitnesses": {
+     "description": "Indicates whether there are witnesses.",
+     "description_i18n": {
+      "fr": "Indique s'il y a des témoins.",
+      "nl": "Geeft aan of er getuigen zijn."
+     },
+     "type": "boolean"
+    },
+    "hasFatalitiesOrInjuries": {
+     "description": "Indicates whether there are fatalities or injuries.",
+     "description_i18n": {
+      "fr": "Indique s'il y a des décès ou des blessés.",
+      "nl": "Geeft aan of er doden of gewonden zijn."
+     },
+     "type": "boolean"
+    },
+    "statementMentionsInjured": {
+     "description": "Indicates whether the statement mentions injured persons.",
+     "description_i18n": {
+      "fr": "Indique si la déclaration mentionne des blessés.",
+      "nl": "Geeft aan of de aangifte gewonden vermeldt."
+     },
+     "type": "boolean"
+    },
+    "hasMaterialDamage": {
+     "description": "Indicates whether there is material damage.",
+     "description_i18n": {
+      "fr": "Indique s'il y a des dégâts matériels.",
+      "nl": "Geeft aan of er materiële schade is."
+     },
+     "type": "boolean"
+    },
+    "hasOtherMaterialDamageOtherThanVehicleDamage": {
+     "description": "Indicates whether there is material damage other than vehicle damage.",
+     "description_i18n": {
+      "fr": "Indique s'il y a des dégâts matériels autres que les dégâts au véhicule.",
+      "nl": "Geeft aan of er andere materiële schade is dan voertuigschade."
+     },
+     "type": "boolean"
+    },
+    "hasNonMaterialDamage": {
+     "description": "Indicates whether there is non-material damage.",
+     "description_i18n": {
+      "fr": "Indique s'il y a des dommages non matériels.",
+      "nl": "Geeft aan of er niet-materiële schade is."
+     },
+     "type": "boolean"
+    },
+    "isSectorAgreementApplied": {
+     "description": "Indicates whether a sector agreement is applied.",
+     "description_i18n": {
+      "fr": "Indique si une convention sectorielle est appliquée.",
+      "nl": "Geeft aan of een sectorovereenkomst wordt toegepast."
+     },
+     "type": "boolean"
+    },
+    "isInsuredCoveredInLiability": {
+     "description": "Indicates whether the insured is covered for liability.",
+     "description_i18n": {
+      "fr": "Indique si l'assuré est couvert en responsabilité.",
+      "nl": "Geeft aan of de verzekerde gedekt is in aansprakelijkheid."
+     },
+     "type": "boolean"
+    },
+    "isRdrAgreementSignedByInsurer": {
+     "description": "Indicates whether the RDR agreement has been signed by the insurer.",
+     "description_i18n": {
+      "fr": "Indique si la convention RDR a été signée par l'assureur.",
+      "nl": "Geeft aan of de RDR-overeenkomst door de verzekeraar werd ondertekend."
+     },
+     "type": "boolean"
+    },
+    "hasAccidentOccurredInBelgium": {
+     "description": "Indicates whether the accident occurred in Belgium.",
+     "description_i18n": {
+      "fr": "Indique si l'accident est survenu en Belgique.",
+      "nl": "Geeft aan of het ongeval in België plaatsvond."
+     },
+     "type": "boolean"
+    },
+    "areVehiclesSubjectToCompulsoryInsurance": {
+     "description": "Indicates whether the vehicles are subject to compulsory insurance.",
+     "description_i18n": {
+      "fr": "Indique si les véhicules sont soumis à l'assurance obligatoire.",
+      "nl": "Geeft aan of de voertuigen onderworpen zijn aan de verplichte verzekering."
+     },
+     "type": "boolean"
+    },
+    "meetsRdrCriteria": {
+     "description": "Indicates whether the RDR criteria are met.",
+     "description_i18n": {
+      "fr": "Indique si les critères RDR sont remplis.",
+      "nl": "Geeft aan of aan de RDR-criteria is voldaan."
+     },
+     "type": "boolean"
+    },
+    "description": {
+     "description": "Free-text description.",
+     "description_i18n": {
+      "fr": "Description en texte libre.",
+      "nl": "Vrije tekstbeschrijving."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "placeOfEventDescription": {
+     "description": "Description of the place of the event.",
+     "description_i18n": {
+      "fr": "Description du lieu de l'événement.",
+      "nl": "Beschrijving van de plaats van de gebeurtenis."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "circumstancesDescription": {
+     "description": "Description of the circumstances.",
+     "description_i18n": {
+      "fr": "Description des circonstances.",
+      "nl": "Beschrijving van de omstandigheden."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "thirdParty": {
+     "description": "Third parties involved in the event.",
+     "description_i18n": {
+      "fr": "Tiers impliqués dans l'événement.",
+      "nl": "Bij de gebeurtenis betrokken derden."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ThirdParty"
+     }
+    },
+    "interveningAuthority": {
+     "description": "Authority intervening in the event.",
+     "description_i18n": {
+      "fr": "Autorité intervenant dans l'événement.",
+      "nl": "Bij de gebeurtenis tussenkomende overheid."
+     },
+     "$ref": "#/$defs/InterveningAuthority"
+    },
+    "witness": {
+     "description": "Witnesses to the event.",
+     "description_i18n": {
+      "fr": "Témoins de l'événement.",
+      "nl": "Getuigen van de gebeurtenis."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Witness"
+     }
+    },
+    "parties": {
+     "description": "Other parties involved in the event.",
+     "description_i18n": {
+      "fr": "Autres parties impliquées dans l'événement.",
+      "nl": "Andere bij de gebeurtenis betrokken partijen."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/PartyInvolved"
+     }
+    },
+    "riskObjects": {
+     "description": "Risk object(s) involved in the event.",
+     "description_i18n": {
+      "fr": "Objet(s) de risque impliqué(s) dans l'événement.",
+      "nl": "Risico-object(en) betrokken bij de gebeurtenis."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/eventRiskObject.202701.json"
+     },
+     "minItems": 1
+    }
+   }
+  },
+  "CurrentInsurer2": {
+   "title": "CurrentInsurer2",
+   "description": "Current insurer party block with its identifications and policy/claim references.",
+   "description_i18n": {
+    "fr": "Bloc de partie assureur actuel avec ses identifications et références de police/sinistre.",
+    "nl": "Huidige verzekeraar-partijblok met identificaties en polis-/schadereferenties."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "policyReference": {
+     "description": "Reference of the policy.",
+     "description_i18n": {
+      "fr": "Référence de la police.",
+      "nl": "Referentie van de polis."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    }
+   }
+  },
+  "Mutuality": {
+   "title": "Mutuality",
+   "description": "Mutuality (health insurance fund) party block with its identifications and address.",
+   "description_i18n": {
+    "fr": "Bloc de partie mutualité avec ses identifications et son adresse.",
+    "nl": "Ziekenfonds-partijblok met identificaties en adres."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    }
+   }
+  },
+  "Claimant": {
+   "title": "Claimant",
+   "description": "Claimant or beneficiary in the claim, with identifications, attributes, amounts, current insurer, mutuality and damages.",
+   "description_i18n": {
+    "fr": "Demandeur ou bénéficiaire du sinistre, avec identifications, attributs, montants, assureur actuel, mutualité et dommages.",
+    "nl": "Eiser of begunstigde in de claim, met identificaties, attributen, bedragen, huidige verzekeraar, ziekenfonds en schade."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "spouseName": {
+     "description": "Name of the spouse.",
+     "description_i18n": {
+      "fr": "Nom du conjoint.",
+      "nl": "Naam van de echtgenoot."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+     "required": [
+      "firstName"
+     ]
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "postalAddress": {
+     "description": "Postal address.",
+     "description_i18n": {
+      "fr": "Adresse postale.",
+      "nl": "Postadres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "dateOfBirth": {
+     "description": "Date of birth.",
+     "description_i18n": {
+      "fr": "Date de naissance.",
+      "nl": "Geboortedatum."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "bic": {
+     "description": "Bank identifier code.",
+     "description_i18n": {
+      "fr": "Code d'identification bancaire.",
+      "nl": "Bankidentificatiecode."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "iban": {
+     "description": "International bank account number.",
+     "description_i18n": {
+      "fr": "Numéro de compte bancaire international.",
+      "nl": "Internationaal bankrekeningnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "vatNumber": {
+     "description": "VAT number.",
+     "description_i18n": {
+      "fr": "Numéro de TVA.",
+      "nl": "Btw-nummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé.",
+      "nl": "Privételefoonnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mainOccupation": {
+     "description": "Main occupation of the party.",
+     "description_i18n": {
+      "fr": "Profession principale de la partie.",
+      "nl": "Hoofdberoep van de partij."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json"
+      },
+      {
+       "properties": {
+        "jobQualifier": {
+         "description": "Occupation type narrowed to the primary occupation.",
+         "description_i18n": {
+          "fr": "Type de profession restreint à la profession principale.",
+          "nl": "Beroepstype beperkt tot het hoofdberoep."
+         },
+         "const": "primaryOccupation"
+        }
+       }
+      }
+     ]
+    },
+    "maritalStatus": {
+     "description": "Code indicating the marital status.",
+     "description_i18n": {
+      "fr": "Code indiquant l'état civil.",
+      "nl": "Code die de burgerlijke staat aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/maritalStatus_V5.json"
+    },
+    "sex": {
+     "description": "Code indicating the sex.",
+     "description_i18n": {
+      "fr": "Code indiquant le sexe.",
+      "nl": "Code die het geslacht aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+    },
+    "nationality": {
+     "description": "Nationality.",
+     "description_i18n": {
+      "fr": "Nationalité.",
+      "nl": "Nationaliteit."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+    },
+    "naturalOrLegalPersonCode": {
+     "description": "Code indicating whether the party is a natural or a legal person.",
+     "description_i18n": {
+      "fr": "Code indiquant si la partie est une personne physique ou morale.",
+      "nl": "Code die aangeeft of de partij een natuurlijke of een rechtspersoon is."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json"
+    },
+    "communicationLanguage": {
+     "description": "Code of the communication language.",
+     "description_i18n": {
+      "fr": "Code de la langue de communication.",
+      "nl": "Code van de communicatietaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "mutualityAffiliationType": {
+     "description": "Code indicating the type of mutuality affiliation.",
+     "description_i18n": {
+      "fr": "Code indiquant le type d'affiliation à la mutualité.",
+      "nl": "Code die het type van aansluiting bij het ziekenfonds aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mutualityAffiliationType_V1.json"
+    },
+    "relationshipToPolicyHolder": {
+     "description": "Code indicating the relationship to the policyholder.",
+     "description_i18n": {
+      "fr": "Code indiquant le lien avec le preneur d'assurance.",
+      "nl": "Code die de band met de verzekeringnemer aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToPolicyHolder_V4.json"
+    },
+    "relationshipToThirdParty": {
+     "description": "Code indicating the relationship to the third party.",
+     "description_i18n": {
+      "fr": "Code indiquant le lien avec le tiers.",
+      "nl": "Code die de band met de derde aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToThirdParty_V1.json"
+    },
+    "claimAmount": {
+     "description": "Claimed amount.",
+     "description_i18n": {
+      "fr": "Montant réclamé.",
+      "nl": "Geclaimd bedrag."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "totalPaidToInsured": {
+     "description": "Total amount paid to the insured.",
+     "description_i18n": {
+      "fr": "Montant total payé à l'assuré.",
+      "nl": "Totaal bedrag betaald aan de verzekerde."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "totalPaidToThirdParty": {
+     "description": "Total amount paid to the third party.",
+     "description_i18n": {
+      "fr": "Montant total payé au tiers.",
+      "nl": "Totaal bedrag betaald aan de derde."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "claimVatRecoverabilityPercentage": {
+     "description": "VAT recoverability percentage applicable to the claim.",
+     "description_i18n": {
+      "fr": "Pourcentage de récupérabilité de la T.V.A. applicable au sinistre.",
+      "nl": "Btw-recupereerbaarheidspercentage van toepassing op de schade."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "birthPlace": {
+     "description": "Place of birth.",
+     "description_i18n": {
+      "fr": "Lieu de naissance.",
+      "nl": "Geboorteplaats."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "relatedCurrentInsurer": {
+     "description": "Current insurer of the party.",
+     "description_i18n": {
+      "fr": "Assureur actuel de la partie.",
+      "nl": "Huidige verzekeraar van de partij."
+     },
+     "$ref": "#/$defs/CurrentInsurer2"
+    },
+    "relatedMutuality": {
+     "description": "Mutuality (health insurance fund) of the claimant.",
+     "description_i18n": {
+      "fr": "Mutualité du demandeur.",
+      "nl": "Ziekenfonds van de eiser."
+     },
+     "$ref": "#/$defs/Mutuality"
+    },
+    "damages": {
+     "description": "Damage entries for this claimant.",
+     "description_i18n": {
+      "fr": "Postes de dommage pour ce demandeur.",
+      "nl": "Schadeposten voor deze eiser."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDamGen.202701.json"
+     },
+     "minItems": 1
+    }
+   }
+  },
+  "Insurer": {
+   "title": "Insurer",
+   "description": "Insurer party block carrying its identifications, seat identifier, attributes and correspondent.",
+   "description_i18n": {
+    "fr": "Bloc de partie assureur portant ses identifications, son identifiant de siège, ses attributs et son correspondant.",
+    "nl": "Verzekeraar-partijblok met identificaties, zetel-identificator, attributen en correspondent."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "typeOfDocumentSentToInsurer": {
+     "description": "Coded type of document sent to the insurer.",
+     "description_i18n": {
+      "fr": "Type codé de document envoyé à l'assureur.",
+      "nl": "Gecodeerd type document verzonden naar de verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfDocumentSentToInsurer_V1.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    }
+   },
+   "required": [
+    "partyIdentification"
+   ]
+  },
+  "Intermediary": {
+   "title": "Intermediary",
+   "description": "Intermediary party block carrying its identifications, references and correspondent.",
+   "description_i18n": {
+    "fr": "Bloc de partie intermédiaire portant ses identifications, ses références et son correspondant.",
+    "nl": "Tussenpersoon-partijblok met identificaties, referenties en correspondent."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "intermediaryPolicyReference": {
+     "description": "Policy reference at the intermediary.",
+     "description_i18n": {
+      "fr": "Référence de police chez l'intermédiaire.",
+      "nl": "Polisreferentie bij de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "intermediaryClaimReference": {
+     "description": "Claim reference at the intermediary.",
+     "description_i18n": {
+      "fr": "Référence du sinistre chez l'intermédiaire.",
+      "nl": "Schadereferentie bij de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "relatedCorrespondent": {
+     "description": "Correspondent for this party.",
+     "description_i18n": {
+      "fr": "Correspondant pour cette partie.",
+      "nl": "Correspondent voor deze partij."
+     },
+     "allOf": [
+      {
+       "$ref": "#/$defs/Correspondent"
+      },
+      {
+       "type": "object"
+      }
+     ]
+    }
+   },
+   "required": [
+    "partyIdentification"
+   ]
+  },
+  "MainPolicyHolder": {
+   "title": "MainPolicyHolder",
+   "description": "Main policyholder party block with its identifications, contact details, attributes and declarant.",
+   "description_i18n": {
+    "fr": "Bloc de partie preneur d'assurance principal avec ses identifications, coordonnées, attributs et déclarant.",
+    "nl": "Hoofdverzekeringnemer-partijblok met identificaties, contactgegevens, attributen en aangever."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "houseNumber",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "dateOfBirth": {
+     "description": "Date of birth.",
+     "description_i18n": {
+      "fr": "Date de naissance.",
+      "nl": "Geboortedatum."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "bic": {
+     "description": "Bank identifier code.",
+     "description_i18n": {
+      "fr": "Code d'identification bancaire.",
+      "nl": "Bankidentificatiecode."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "iban": {
+     "description": "International bank account number.",
+     "description_i18n": {
+      "fr": "Numéro de compte bancaire international.",
+      "nl": "Internationaal bankrekeningnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "policyHolderClaimReference": {
+     "description": "Claim reference at the policyholder.",
+     "description_i18n": {
+      "fr": "Référence du sinistre chez le preneur d'assurance.",
+      "nl": "Schadereferentie bij de verzekeringnemer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "vatNumber": {
+     "description": "VAT number.",
+     "description_i18n": {
+      "fr": "Numéro de TVA.",
+      "nl": "Btw-nummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé.",
+      "nl": "Privételefoonnummer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "officePhoneNumber": {
+     "description": "Office telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone professionnel.",
+      "nl": "Telefoonnummer van het kantoor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mobilePhoneNumber": {
+     "description": "Mobile telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone mobile.",
+      "nl": "Nummer van de mobiele telefoon."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "emailAddress": {
+     "description": "Electronic mail address.",
+     "description_i18n": {
+      "fr": "Adresse de courrier électronique.",
+      "nl": "E-mailadres."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "mainOccupation": {
+     "description": "Main occupation of the party.",
+     "description_i18n": {
+      "fr": "Profession principale de la partie.",
+      "nl": "Hoofdberoep van de partij."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json"
+      },
+      {
+       "properties": {
+        "jobQualifier": {
+         "description": "Occupation type narrowed to the primary occupation.",
+         "description_i18n": {
+          "fr": "Type de profession restreint à la profession principale.",
+          "nl": "Beroepstype beperkt tot het hoofdberoep."
+         },
+         "const": "primaryOccupation"
+        }
+       }
+      }
+     ]
+    },
+    "communicationLanguage": {
+     "description": "Code of the communication language.",
+     "description_i18n": {
+      "fr": "Code de la langue de communication.",
+      "nl": "Code van de communicatietaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "roleOfThePolicyHolderInTheClaim": {
+     "description": "Code indicating the role of the policyholder in the claim.",
+     "description_i18n": {
+      "fr": "Code indiquant le rôle du preneur d'assurance dans le sinistre.",
+      "nl": "Code die de rol van de verzekeringnemer in het schadegeval aangeeft."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/roleOfThePolicyHolderInTheClaim_V1.json"
+    },
+    "naceBel2025Code": {
+     "description": "NACE-BEL 2025 business activity code.",
+     "description_i18n": {
+      "fr": "Code d'activité NACE-BEL 2025.",
+      "nl": "NACE-BEL 2025 activiteitscode."
+     },
+     "type": "array",
+     "items": {
+      "allOf": [
+       {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+       },
+       {
+        "properties": {
+         "attributeValueCoded": {
+          "description": "Coded value narrowed to the applicable code list.",
+          "description_i18n": {
+           "fr": "Valeur codée restreinte à la liste de codes applicable.",
+           "nl": "Gecodeerde waarde beperkt tot de toepasselijke codelijst."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+         }
+        }
+       }
+      ]
+     },
+     "maxItems": 5
+    },
+    "relatedDeclarant": {
+     "description": "Person who declared the claim on behalf of the policyholder.",
+     "description_i18n": {
+      "fr": "Personne ayant déclaré le sinistre au nom du preneur d'assurance.",
+      "nl": "Persoon die het schadegeval aangaf namens de verzekeringnemer."
+     },
+     "$ref": "#/$defs/Declarant"
+    }
+   }
+  },
+  "LeadingInsurer": {
+   "title": "LeadingInsurer",
+   "description": "Leading insurer party block with its identifications and correspondent.",
+   "description_i18n": {
+    "fr": "Bloc de partie apériteur avec ses identifications et son correspondant.",
+    "nl": "Leidende verzekeraar-partijblok met identificaties en correspondent."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "typeOfDocumentSentToInsurer": {
+     "description": "Coded type of document sent to the insurer.",
+     "description_i18n": {
+      "fr": "Type codé de document envoyé à l'assureur.",
+      "nl": "Gecodeerd type document verzonden naar de verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfDocumentSentToInsurer_V1.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "relatedCorrespondent": {
+     "description": "Correspondent for this party.",
+     "description_i18n": {
+      "fr": "Correspondant pour cette partie.",
+      "nl": "Correspondent voor deze partij."
+     },
+     "$ref": "#/$defs/Correspondent"
+    }
+   },
+   "required": [
+    "partyIdentification"
+   ]
+  },
+  "ClaimsHandler": {
+   "title": "ClaimsHandler",
+   "description": "Claims handler party block with its identifications, contact details and correspondent.",
+   "description_i18n": {
+    "fr": "Bloc de partie gestionnaire de sinistre avec ses identifications, coordonnées et correspondant.",
+    "nl": "Schadebeheerder-partijblok met identificaties, contactgegevens en correspondent."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries (identifier qualified by a code list scheme).",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie (identifiant qualifié par un schéma de liste de codes).",
+      "nl": "Partij-identificatie-items (identificator gekwalificeerd door een codelijstschema)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the party.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la partie.",
+      "nl": "Zetel- of filiaal-identificator van de partij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name.",
+     "description_i18n": {
+      "fr": "Nom officiel.",
+      "nl": "Officiële naam."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address.",
+     "description_i18n": {
+      "fr": "Adresse officielle.",
+      "nl": "Officieel adres."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "countryCode",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "claimFileReference": {
+     "description": "Reference of the claim file.",
+     "description_i18n": {
+      "fr": "Référence du dossier de sinistre.",
+      "nl": "Referentie van het schadedossier."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE.",
+      "nl": "KBO-ondernemingsnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement.",
+      "nl": "Vestigingseenheidsnummer."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique.",
+      "nl": "Identificatie van de juridische entiteit."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this reference in this context.",
+         "description_i18n": {
+          "fr": "Statut restreint pour cette référence dans ce contexte.",
+          "nl": "Status beperkt voor deze referentie in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ]
+    },
+    "officePhoneNumber": {
+     "description": "Office telephone number.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone professionnel.",
+      "nl": "Telefoonnummer van het kantoor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "relatedCorrespondent": {
+     "description": "Correspondent for this party.",
+     "description_i18n": {
+      "fr": "Correspondant pour cette partie.",
+      "nl": "Correspondent voor deze partij."
+     },
+     "allOf": [
+      {
+       "$ref": "#/$defs/Correspondent"
+      },
+      {
+       "type": "object"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "required": [
+  "exchangeUnitBusinessContentDescription",
+  "exchangeUnitBusinessContentDescriptionVersion",
+  "domain"
+ ]
+}

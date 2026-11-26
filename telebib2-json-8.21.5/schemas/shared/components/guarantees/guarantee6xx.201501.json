@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee6xx.201501.json",
+  "title": "Guarantee6xx",
+  "description": "Workers' compensation and occupational risk guarantee specific data. Applied when the guarantee code falls in the 6xx range (work accidents, labour risk, collective accidents, guaranteed salary, health, etc.).",
+  "description_i18n": {
+    "fr": "Données spécifiques aux garanties accidents du travail et risques professionnels. Appliqué lorsque le code de garantie appartient à la plage 6xx (accidents du travail, risque travail, accidents collectifs, salaire garanti, santé, etc.).",
+    "nl": "Specifieke gegevens voor arbeidsongevallen- en beroepsrisicogaranties. Toegepast wanneer de garantiecode in het 6xx-bereik valt (arbeidsongevallen, arbeidsrisico, collectieve ongevallen, gewaarborgd loon, gezondheid, enz.)."
+  },
+  "type": "object",
+  "properties": {
+    "isPremiumAdjustableToEvolutionOfRisk": {
+      "description": "Indicates whether the premium is adaptable to risk evolution.",
+      "description_i18n": {
+        "fr": "Indique si la prime est adaptable à l'évolution du risque.",
+        "nl": "Geeft aan of de premie aanpasbaar is aan de risicoevolutie."
+      },
+      "type": "boolean"
+    },
+    "premiumPerUnit": {
+      "description": "Premium amount per unit of risk.",
+      "description_i18n": {
+        "fr": "Montant de prime par unité de risque.",
+        "nl": "Premiebedrag per risico-eenheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "premiumRate": {
+      "description": "Premium rate expressed as a percentage of the insured base.",
+      "description_i18n": {
+        "fr": "Taux de prime exprimé en pourcentage de la base assurée.",
+        "nl": "Premietarief uitgedrukt als percentage van de verzekerde basis."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    }
+  }
+}

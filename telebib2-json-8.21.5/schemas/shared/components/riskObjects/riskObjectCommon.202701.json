@@ -1,0 +1,243 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json",
+ "title": "RiskObjectCommon",
+ "description": "Common properties shared by all risk object types. Base component for risk object extensions.",
+ "description_i18n": {
+  "fr": "Propriétés communes à tous les types d'objets de risque. Composant de base pour les extensions d'objets de risque.",
+  "nl": "Gemeenschappelijke eigenschappen voor alle risicoobjecttypen. Basiscomponent voor risicoobject-extensies."
+ },
+ "type": "object",
+ "properties": {
+  "officialName": {
+   "description": "Name of the risk object.",
+   "description_i18n": {
+    "fr": "Nom de l'objet de risque.",
+    "nl": "Naam van het risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+  },
+  "riskAddress": {
+   "description": "Address of the risk object.",
+   "description_i18n": {
+    "fr": "Adresse de l'objet de risque.",
+    "nl": "Adres van het risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+  },
+  "maximumInsuredAmount": {
+   "description": "Maximum insured capital or value amount.",
+   "description_i18n": {
+    "fr": "Capital ou montant de valeur assuré maximum.",
+    "nl": "Maximaal verzekerd kapitaal of waardebedrag."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "minimumPremium": {
+   "description": "Minimal premium amount applicable to this risk object.",
+   "description_i18n": {
+    "fr": "Montant de prime minimal applicable à cet objet de risque.",
+    "nl": "Minimaal premiebedrag van toepassing op dit risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "invoicedAmount": {
+   "description": "Invoiced value amount VAT inclusive.",
+   "description_i18n": {
+    "fr": "Montant facturé TVA comprise.",
+    "nl": "Gefactureerd bedrag inclusief btw."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "invoicedAmountExcludingVat": {
+   "description": "Invoiced value amount VAT exclusive.",
+   "description_i18n": {
+    "fr": "Montant facturé hors TVA.",
+    "nl": "Gefactureerd bedrag exclusief btw."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "vatRate": {
+   "description": "VAT rate applicable to this risk object.",
+   "description_i18n": {
+    "fr": "Taux de TVA applicable à cet objet de risque.",
+    "nl": "BTW-tarief van toepassing op dit risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+  },
+  "specificName": {
+   "description": "Free-text instance name or label of the risk object.",
+   "description_i18n": {
+    "fr": "Nom ou libellé libre de l'instance de l'objet de risque.",
+    "nl": "Vrije tekstnaam of label van de risicoobjectinstantie."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 350
+  },
+  "description": {
+   "description": "Free-text description of the risk object.",
+   "description_i18n": {
+    "fr": "Description libre de l'objet de risque.",
+    "nl": "Vrije tekstomschrijving van het risicoobject."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 350
+  },
+  "fileTrackingURL": {
+   "description": "URL for tracking the file associated with this risk object.",
+   "description_i18n": {
+    "fr": "URL de suivi du dossier associé à cet objet de risque.",
+    "nl": "URL voor het opvolgen van het dossier gekoppeld aan dit risicoobject."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 350
+  },
+  "movementCode": {
+   "description": "Message function process code for this risk object.",
+   "description_i18n": {
+    "fr": "Code de processus de fonction de message pour cet objet de risque.",
+    "nl": "Berichtfunctie-procescode voor dit risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/movementCode_V1.json"
+  },
+  "billingRecipient": {
+   "description": "Billing recipient process code for this risk object.",
+   "description_i18n": {
+    "fr": "Code de processus du destinataire de facturation pour cet objet de risque.",
+    "nl": "Facturatie-ontvanger-procescode voor dit risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/billingRecipient_V1.json"
+  },
+  "geographicalCoordinatesSet": {
+   "description": "Geographical coordinates of the risk object location.",
+   "description_i18n": {
+    "fr": "Coordonnées géographiques de l'emplacement de l'objet de risque.",
+    "nl": "Geografische coördinaten van de locatie van het risicoobject."
+   },
+   "type": "object",
+   "unevaluatedProperties": false,
+   "properties": {
+    "geographicalCoordinateSystem": {
+     "description": "Coordinate system used to express the geographical coordinates.",
+     "description_i18n": {
+      "fr": "Système de coordonnées utilisé pour exprimer les coordonnées géographiques.",
+      "nl": "Coördinatensysteem gebruikt om de geografische coördinaten uit te drukken."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/geographicalCoordinateSystem_V1.json"
+    },
+    "latitude": {
+     "description": "Geographical latitude of the risk object location.",
+     "description_i18n": {
+      "fr": "Latitude géographique de l'emplacement de l'objet de risque.",
+      "nl": "Geografische breedtegraad van de locatie van het risicoobject."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    },
+    "longitude": {
+     "description": "Geographical longitude of the risk object location.",
+     "description_i18n": {
+      "fr": "Longitude géographique de l'emplacement de l'objet de risque.",
+      "nl": "Geografische lengtegraad van de locatie van het risicoobject."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    },
+    "altitude": {
+     "description": "Geographical altitude of the risk object location in metres.",
+     "description_i18n": {
+      "fr": "Altitude géographique de l'emplacement de l'objet de risque en mètres.",
+      "nl": "Geografische hoogte van de locatie van het risicoobject in meter."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    },
+    "geographicalCoordinateDescription": {
+     "description": "Free-text description of the geographical coordinates.",
+     "description_i18n": {
+      "fr": "Description libre des coordonnées géographiques.",
+      "nl": "Vrije tekstomschrijving van de geografische coördinaten."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   }
+  },
+  "creditor": {
+   "description": "Creditor parties linked to this risk object.",
+   "description_i18n": {
+    "fr": "Parties créancières liées à cet objet de risque.",
+    "nl": "Schuldeiserpartijen gekoppeld aan dit risicoobject."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+   }
+  },
+  "partyLeasingCompanies": {
+   "description": "Leasing companies linked to this risk object.",
+   "description_i18n": {
+    "fr": "Sociétés de leasing liées à cet objet de risque.",
+    "nl": "Leasingmaatschappijen gekoppeld aan dit risicoobject."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+   }
+  },
+  "partyFinancingCompanies": {
+   "description": "Financing companies linked to this risk object.",
+   "description_i18n": {
+    "fr": "Sociétés de financement liées à cet objet de risque.",
+    "nl": "Financieringsmaatschappijen gekoppeld aan dit risicoobject."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+   }
+  },
+  "representative": {
+   "description": "Representative party for this risk object.",
+   "description_i18n": {
+    "fr": "Partie représentante de cet objet de risque.",
+    "nl": "Vertegenwoordigingspartij voor dit risicoobject."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+  },
+  "guarantees": {
+   "description": "Guarantees applicable to this risk object.",
+   "description_i18n": {
+    "fr": "Garanties applicables à cet objet de risque.",
+    "nl": "Garanties van toepassing op dit risicoobject."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee.202701.json"
+   }
+  },
+  "subsidiaryRiskObjects": {
+   "description": "Subsidiary risk objects nested within this risk object.",
+   "description_i18n": {
+    "fr": "Objets de risque subsidiaires imbriqués dans cet objet de risque.",
+    "nl": "Ondergeschikte risicoobjecten genest binnen dit risicoobject."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json"
+   }
+  },
+  "riskObjectIdentification": {
+   "description": "Risk object identification entries (up to 3 distinct identifiers from different code-list referentials, e.g. internal company ID, broker ID, insurer ID).",
+   "description_i18n": {
+    "fr": "Entrées d'identification de l'objet de risque (jusqu'à 3 identifiants distincts issus de différents référentiels, ex. identifiant interne compagnie, identifiant courtier, identifiant assureur).",
+    "nl": "Identificatievermeldingen van het risicoobject (tot 3 verschillende identificators uit verschillende referentielijsten, bv. interne identificator van de maatschappij, makelaar, verzekeraar)."
+   },
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json"
+   }
+  }
+ }
+}

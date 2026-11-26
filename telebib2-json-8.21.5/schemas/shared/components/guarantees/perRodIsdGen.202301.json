@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIsdGen.202301.json",
+  "title": "PerRodIsdGen",
+  "description": "Common sub-cover (ISDGen) data carried by a period/risk-object block in a premium notification or related message. Mirror of perRodIcdGen for sub-covers: same shape minus the parent-cover-only fields, used when an ICDGen is decomposed into more granular ISD sub-covers. Branch-specific extensions are merged via the conditional allOf chain.",
+  "description_i18n": {
+    "fr": "Données communes de sous-garantie (ISDGen) portées par un bloc période / objet de risque. Miroir de perRodIcdGen pour les sous-garanties : même structure moins les champs propres aux garanties parentes, utilisée quand une ICDGen est décomposée en sous-garanties plus fines. Les extensions spécifiques à la branche sont composées via la chaîne conditionnelle allOf.",
+    "nl": "Gemeenschappelijke sub-dekkingsgegevens (ISDGen) gedragen door een periode-/risico-objectblok. Spiegel van perRodIcdGen voor sub-dekkingen: zelfde vorm minus de dekking-specifieke velden, gebruikt wanneer een ICDGen wordt opgesplitst in fijnere ISD-sub-dekkingen. Tak-specifieke uitbreidingen worden samengevoegd via de conditionele allOf-keten."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "properties": {
+    "guaranteeType": {
+      "description": "Guarantee type qualifier. Acts as the discriminant for range-specific schema dispatch.",
+      "description_i18n": {
+        "fr": "Qualificateur de type de garantie. Sert de discriminant pour le dispatch vers le schéma spécifique à la plage.",
+        "nl": "Garantietype-kwalificator. Dient als discriminant voor de bereikspecifieke schema-dispatch."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json"
+    },
+    "inceptionDate": {
+      "description": "Inception date of the sub-guarantee.",
+      "description_i18n": {
+        "fr": "Date d'effet.",
+        "nl": "Aanvangsdatum."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "expiryDate": {
+      "description": "Expiry date of the sub-guarantee.",
+      "description_i18n": {
+        "fr": "Date d'expiration.",
+        "nl": "Afloopdatum."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "communicationNonLegal": {
+      "description": "Non-legal communication text relating to the sub-guarantee.",
+      "description_i18n": {
+        "fr": "Texte de communication (non légale).",
+        "nl": "Communicatie-tekst (non-legal)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1050
+    },
+    "formula": {
+      "description": "Formula associated with the sub-guarantee — carries the formula type qualifier and optional free-text formula name.",
+      "description_i18n": {
+        "fr": "Formule associée à la sous-garantie — porte le qualificateur de type de formule et le nom libre optionnel de la formule.",
+        "nl": "Formule gekoppeld aan de onderwaarborg — draagt de formule-type-kwalificator en de optionele vrije tekstnaam van de formule."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json"
+    },
+    "maximumInsuredAmount": {
+      "description": "Maximum insured amount for the sub-guarantee, optionally indexed.",
+      "description_i18n": {
+        "fr": "Montant maximum assuré pour la sous-garantie, éventuellement indexé.",
+        "nl": "Maximaal verzekerd bedrag voor de onderwaarborg, eventueel geïndexeerd."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "technicalOrPurePremium": {
+      "description": "Base premium amount for the sub-guarantee, optionally indexed.",
+      "description_i18n": {
+        "fr": "Prime de base pour la sous-garantie, éventuellement indexée.",
+        "nl": "Basispremie voor de onderwaarborg, eventueel geïndexeerd."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "technicalCosts": {
+      "description": "Technical expenses amount included in the premium breakdown.",
+      "description_i18n": {
+        "fr": "Montant des frais techniques inclus dans la décomposition de prime.",
+        "nl": "Bedrag van de technische kosten in de premieopbouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "motorLiabilityMarketingCosts": {
+      "description": "Commercialization expenses amount specific to motor liability coverages.",
+      "description_i18n": {
+        "fr": "Frais de commercialisation propres aux garanties responsabilité civile véhicule automoteur.",
+        "nl": "Commercialisatiekosten eigen aan motorrijtuig-aansprakelijkheidswaarborgen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "netFractionalPremium": {
+      "description": "Net premium amount after split-billing allocation.",
+      "description_i18n": {
+        "fr": "Prime nette après ventilation du fractionnement.",
+        "nl": "Nettopremie na verdeling van de splitsing."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "netPremiumFractioned": {
+      "description": "Net premium amount after splitting, alternative split-billing view.",
+      "description_i18n": {
+        "fr": "Prime nette fractionnée, vue alternative du fractionnement.",
+        "nl": "Netto gesplitste premie, alternatieve weergave van de splitsing."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "otherCostsAddedToNetPremium": {
+      "description": "Other costs to be added on top of the net premium.",
+      "description_i18n": {
+        "fr": "Autres frais à ajouter à la prime nette.",
+        "nl": "Andere kosten toe te voegen aan de nettopremie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "instalmentSurcharge": {
+      "description": "Split-billing costs charged on top of the premium.",
+      "description_i18n": {
+        "fr": "Frais de fractionnement facturés en supplément de la prime.",
+        "nl": "Splitsingskosten bovenop de premie aangerekend."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "premiumDiscount": {
+      "description": "Discount applied to the premium amount.",
+      "description_i18n": {
+        "fr": "Remise appliquée au montant de la prime.",
+        "nl": "Korting toegepast op het premiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "costs": {
+      "description": "Cost amount associated with the sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant des coûts associés à la sous-garantie.",
+        "nl": "Kostenbedrag verbonden aan de onderwaarborg."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "charges": {
+      "description": "Charges amount applied to the sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant des charges appliquées à la sous-garantie.",
+        "nl": "Bedrag van de lasten toegepast op de onderwaarborg."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "estimatedAcquisitionCostsNonMotorGuarantees": {
+      "description": "Estimated acquisition costs for sub-guarantees that are not motor liability.",
+      "description_i18n": {
+        "fr": "Frais d'acquisition estimés pour les sous-garanties hors responsabilité civile véhicule.",
+        "nl": "Geraamde acquisitiekosten voor onderwaarborgen buiten motorrijtuigaansprakelijkheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "estimatedAdministrationCostsNonMotorGuarantees": {
+      "description": "Estimated administration costs for sub-guarantees that are not motor liability.",
+      "description_i18n": {
+        "fr": "Frais d'administration estimés pour les sous-garanties hors responsabilité civile véhicule.",
+        "nl": "Geraamde administratiekosten voor onderwaarborgen buiten motorrijtuigaansprakelijkheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "commission": {
+      "description": "Commission amount allocated on the sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant de commission alloué sur la sous-garantie.",
+        "nl": "Commissiebedrag toegewezen aan de onderwaarborg."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    }
+  },
+  "required": [ "guaranteeType", "netFractionalPremium" ],
+  "allOf": [
+    {
+      "if": {
+        "required": [ "guaranteeType" ],
+        "properties": {
+          "guaranteeType": {
+            "enum": [ "lifeInsurance", "lifeAndDeathInsuranceMixed", "temporaryDeath", "debtBalance", "funeralInsurance", "lifetimeInsurance", "antenuptial", "additionalCovers", "acra", "acrh", "familyAc", "aiirPremium", "aiirAllowance", "aiirAdvance", "equalizationAdditionalPensionSchemesForSelfEmployed", "aiirCapital", "aiirFixedCosts", "acraDisablement", "dependence", "youngstersAdditional", "insuranceCoupon" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIxD1xx.202301.json"
+      }
+    },
+    {
+      "if": {
+        "required": [ "guaranteeType" ],
+        "properties": {
+          "guaranteeType": {
+            "enum": [ "cLMotor", "legalProtectionInMotor", "insolvencyOfThirdParties", "occupants", "driver", "totalComprehensiveInsurance", "ownAcidentalDamage", "partialComprehensiveInsurance", "fireInMotor", "theftInMotor", "windscreenInMotor", "naturalDisasterInMotor", "repatriation", "deprivationLossOfUse", "collisionWithWildAnimals", "vandalismInMotor", "civilLiabilityFunctioning" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIxD5xx.202201.json"
+      }
+    }
+  ]
+}

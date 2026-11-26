@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipPolicyHolderToCauser_V1.json",
+  "title": "RelationshipPolicyHolderToCauser",
+  "description": "Telebib2 code list 'RelationshipPolicyHolderToCauser' — version 1.",
+  "type": "string",
+  "enum": [ "owner", "guard" ],
+  "x-enum-labels": {
+    "owner": {
+      "fr": "Propriétaire",
+      "nl": "Eigenaar"
+    },
+    "guard": {
+      "fr": "Gardien",
+      "nl": "Bewaker"
+    }
+  }
+}

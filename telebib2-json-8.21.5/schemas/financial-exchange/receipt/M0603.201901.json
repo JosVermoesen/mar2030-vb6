@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0603.201901.json",
+  "title": "M0603 — Premium-notification file control totals",
+  "description": "Control totals message for one or more PRENOT (premium-notification) exchange files. Carries the accounting date, message GUID, monetary unit, notification-collection mode, document counts (sent and attached), three monetary totals (net premium splitted, commission, total to be paid) and the intermediary plus insurer party blocks. Used as a reconciliation summary for the receipt family (M0304/M0308).",
+  "description_i18n": {
+    "fr": "Message de récapitulation des totaux de contrôle pour un ou plusieurs fichiers PRENOT (notifications de prime). Porte la date comptable, le GUID du message, l'unité monétaire, le mode d'encaissement, les comptages de documents (envoyés et joints), trois totaux monétaires (prime nette fractionnée, commission, total à payer) ainsi que les blocs intermédiaire et assureur. Sert de récapitulatif de réconciliation pour la famille des quittances (M0304/M0308).",
+    "nl": "Recapitulatieboodschap met controletotalen voor één of meer PRENOT-bestanden (premiekennisgevingen). Bevat de boekingsdatum, het bericht-GUID, de munteenheid, de inningswijze, de documenttellingen (verzonden en toegevoegd), drie monetaire totalen (netto gesplitste premie, commissie, totaal te betalen) en de tussenpersoon- en verzekeraarsblokken. Dient als reconciliatieoverzicht voor de kwijtingenfamilie (M0304/M0308)."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "properties": {
+    "exchangeUnitBusinessContentDescription": {
+      "description": "MIG identifier. Always 'M0603' for this schema.",
+      "description_i18n": {
+        "fr": "Identifiant du MIG. Toujours 'M0603' pour ce schéma.",
+        "nl": "MIG-identificator. Altijd 'M0603' voor dit schema."
+      },
+      "type": "string",
+      "const": "M0603"
+    },
+    "exchangeUnitBusinessContentDescriptionVersion": {
+      "description": "MIG version. Always 3 for this schema (release 201901).",
+      "description_i18n": {
+        "fr": "Version du MIG. Toujours 3 pour ce schéma (version 201901).",
+        "nl": "MIG-versie. Altijd 3 voor dit schema (uitgave 201901)."
+      },
+      "type": "integer",
+      "const": 3
+    },
+    "domain": {
+      "description": "Business domain of the message. Always 'noDomainSpecified' for this message.",
+      "description_i18n": {
+        "fr": "Domaine métier du message. Toujours 'noDomainSpecified' pour ce message.",
+        "nl": "Bedrijfsdomein van het bericht. Altijd 'noDomainSpecified' voor dit bericht."
+      },
+      "type": "string",
+      "const": "noDomainSpecified"
+    },
+    "bookingDate": {
+      "description": "Accounting reference date for the PRENOT control totals recap.",
+      "description_i18n": {
+        "fr": "Date comptable de référence pour la récapitulation des totaux de contrôle PRENOT.",
+        "nl": "Boekhoudkundige referentiedatum voor de PRENOT controletotalenrecapitulatie."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "messageGuid": {
+      "description": "Globally unique identifier of the message.",
+      "description_i18n": {
+        "fr": "Identifiant global unique du message.",
+        "nl": "Wereldwijd unieke identificatie van het bericht."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "premiumInvoiceCollectionMethod": {
+      "description": "Code indicating the premium-notification collection mode.",
+      "description_i18n": {
+        "fr": "Code indiquant le mode d'encaissement de la notification de prime.",
+        "nl": "Code die de inningswijze van de premienotificatie aangeeft."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCollectionMethod_V1.json"
+    },
+    "currencyCode": {
+      "description": "Code identifying the monetary unit used for amounts in the message.",
+      "description_i18n": {
+        "fr": "Code identifiant l'unité monétaire utilisée pour les montants du message.",
+        "nl": "Code die de monetaire eenheid voor de bedragen in het bericht aangeeft."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/currencyCode_V3.json"
+    },
+    "numberOfDocumentsSent": {
+      "description": "Total number of documents sent in the PRENOT batch.",
+      "description_i18n": {
+        "fr": "Nombre total de documents envoyés dans le lot PRENOT.",
+        "nl": "Totaal aantal verzonden documenten in de PRENOT-batch."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfEnclosedDocuments": {
+      "description": "Total number of documents attached to the PRENOT batch.",
+      "description_i18n": {
+        "fr": "Nombre total de documents joints au lot PRENOT.",
+        "nl": "Totaal aantal documenten toegevoegd aan de PRENOT-batch."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "netFractionalPremium": {
+      "description": "Net premium split amount: the share of the net premium allocated to this control-totals scope.",
+      "description_i18n": {
+        "fr": "Montant net de prime fractionné : part de la prime nette imputée au périmètre des totaux de contrôle.",
+        "nl": "Gefractioneerd nettopremiebedrag: deel van de nettopremie toegewezen aan het bereik van de controletotalen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "commission": {
+      "description": "Commission amount: the broker commission share included in the control totals.",
+      "description_i18n": {
+        "fr": "Montant de commission : part de la commission du courtier incluse dans les totaux de contrôle.",
+        "nl": "Commissiebedrag: aandeel van de makelaarscommissie opgenomen in de controletotalen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "totalToBePaid": {
+      "description": "Total amount to be paid: aggregate monetary balance covered by the control totals.",
+      "description_i18n": {
+        "fr": "Montant total à payer : solde monétaire agrégé couvert par les totaux de contrôle.",
+        "nl": "Totaal te betalen bedrag: het geaggregeerde monetaire saldo dat door de controletotalen wordt gedekt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "intermediary": {
+      "description": "Intermediary (broker) party block, with its identifications and broker-side references.",
+      "description_i18n": {
+        "fr": "Bloc partie intermédiaire (courtier), avec ses identifications et ses références propres au courtier.",
+        "nl": "Tussenpersoon-(makelaar-)partijblok, met zijn identificaties en tussenpersoon-eigen referenties."
+      },
+      "$ref": "#/$defs/Intermediary"
+    },
+    "insurer": {
+      "description": "Insurer party block, with its identifications and insurer-side references.",
+      "description_i18n": {
+        "fr": "Bloc partie assureur, avec ses identifications et ses références propres à l'assureur.",
+        "nl": "Verzekeraarpartijblok, met zijn identificaties en verzekeraar-eigen referenties."
+      },
+      "$ref": "#/$defs/Insurer"
+    }
+  },
+  "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion", "intermediary", "insurer", "domain" ],
+  "$defs": {
+    "Intermediary": {
+      "title": "Intermediary",
+      "description": "Intermediary/broker party block carrying its party identification entries, an optional seat or subsidiary identifier, and the broker-side references (Belgian enterprise number, establishment unit number, legal entity identifier). The first party identification entry must use the company-specific identification scheme.",
+      "description_i18n": {
+        "fr": "Bloc partie intermédiaire/courtier portant ses entrées d'identification de partie, un identifiant optionnel de siège ou de filiale, et les références propres au courtier (numéro d'entreprise belge, numéro d'unité d'établissement, identifiant d'entité juridique). La première entrée d'identification de partie doit utiliser le schéma propre à la compagnie.",
+        "nl": "Tussenpersoon-/makelaarpartijblok met zijn partij-identificatievermeldingen, een optionele zetel- of filiaalidentificator, en de tussenpersoon-eigen referenties (Belgisch ondernemingsnummer, vestigingseenheidsnummer, identificator juridische entiteit). De eerste partij-identificatievermelding moet het bedrijfsspecifieke identificatieschema gebruiken."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the intermediary. At least one entry must use the company-specific identification scheme.",
+          "description_i18n": {
+            "fr": "Entrées d'identification de l'intermédiaire. Au moins une entrée doit utiliser le schéma propre à la compagnie.",
+            "nl": "Identificatievermeldingen van de tussenpersoon. Ten minste één vermelding moet het bedrijfsspecifieke schema gebruiken."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "contains": {
+            "type": "object",
+            "properties": {
+              "codeListIdentifier": {
+                "const": "valueSpecificToTheCompany"
+              }
+            },
+            "required": [ "codeListIdentifier" ]
+          },
+          "maxItems": 3,
+          "minItems": 1
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the intermediary.",
+          "description_i18n": {
+            "fr": "Identifiant du siège ou de la filiale de l'intermédiaire.",
+            "nl": "Identificator van de zetel of het filiaal van de tussenpersoon."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "Belgian enterprise number (KBO/BCE) of the intermediary.",
+          "description_i18n": {
+            "fr": "Numéro d'entreprise belge (KBO/BCE) de l'intermédiaire.",
+            "nl": "Belgisch ondernemingsnummer (KBO/BCE) van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed to the permanent status for this reference.",
+                  "description_i18n": {
+                    "fr": "Statut restreint au statut permanent pour cette référence.",
+                    "nl": "Status beperkt tot de permanente status voor deze referentie."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the intermediary (Belgian unit-of-establishment identifier).",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement de l'intermédiaire (identifiant belge de l'unité d'établissement).",
+            "nl": "Vestigingseenheidsnummer van de tussenpersoon (Belgisch identificatienummer van de vestigingseenheid)."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed to the permanent status for this reference.",
+                  "description_i18n": {
+                    "fr": "Statut restreint au statut permanent pour cette référence.",
+                    "nl": "Status beperkt tot de permanente status voor deze referentie."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal Entity Identifier (LEI) reference of the intermediary.",
+          "description_i18n": {
+            "fr": "Référence d'identifiant d'entité juridique (LEI) de l'intermédiaire.",
+            "nl": "Identificator juridische entiteit (LEI)-referentie van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed to the permanent status for this reference.",
+                  "description_i18n": {
+                    "fr": "Statut restreint au statut permanent pour cette référence.",
+                    "nl": "Status beperkt tot de permanente status voor deze referentie."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        }
+      },
+      "required": [ "partyIdentification" ]
+    },
+    "Insurer": {
+      "title": "Insurer",
+      "description": "Insurer party block carrying its party identification entries, an optional seat or subsidiary identifier, and the insurer-side references (Belgian enterprise number, establishment unit number, legal entity identifier). The first party identification entry must use the FSMA identification scheme.",
+      "description_i18n": {
+        "fr": "Bloc partie assureur portant ses entrées d'identification de partie, un identifiant optionnel de siège ou de filiale, et les références propres à l'assureur (numéro d'entreprise belge, numéro d'unité d'établissement, identifiant d'entité juridique). La première entrée d'identification de partie doit utiliser le schéma FSMA.",
+        "nl": "Verzekeraarpartijblok met zijn partij-identificatievermeldingen, een optionele zetel- of filiaalidentificator, en de verzekeraar-eigen referenties (Belgisch ondernemingsnummer, vestigingseenheidsnummer, identificator juridische entiteit). De eerste partij-identificatievermelding moet het FSMA-identificatieschema gebruiken."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the insurer. At least one entry must use the FSMA identification scheme.",
+          "description_i18n": {
+            "fr": "Entrées d'identification de l'assureur. Au moins une entrée doit utiliser le schéma FSMA.",
+            "nl": "Identificatievermeldingen van de verzekeraar. Ten minste één vermelding moet het FSMA-schema gebruiken."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "contains": {
+            "type": "object",
+            "properties": {
+              "codeListIdentifier": {
+                "const": "valueSpecificToTheFsma"
+              }
+            },
+            "required": [ "codeListIdentifier" ]
+          },
+          "maxItems": 3,
+          "minItems": 1
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the insurer.",
+          "description_i18n": {
+            "fr": "Identifiant du siège ou de la filiale de l'assureur.",
+            "nl": "Identificator van de zetel of het filiaal van de verzekeraar."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "Belgian enterprise number (KBO/BCE) of the insurer.",
+          "description_i18n": {
+            "fr": "Numéro d'entreprise belge (KBO/BCE) de l'assureur.",
+            "nl": "Belgisch ondernemingsnummer (KBO/BCE) van de verzekeraar."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed to the permanent status for this reference.",
+                  "description_i18n": {
+                    "fr": "Statut restreint au statut permanent pour cette référence.",
+                    "nl": "Status beperkt tot de permanente status voor deze referentie."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the insurer (Belgian unit-of-establishment identifier).",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement de l'assureur (identifiant belge de l'unité d'établissement).",
+            "nl": "Vestigingseenheidsnummer van de verzekeraar (Belgisch identificatienummer van de vestigingseenheid)."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed to the permanent status for this reference.",
+                  "description_i18n": {
+                    "fr": "Statut restreint au statut permanent pour cette référence.",
+                    "nl": "Status beperkt tot de permanente status voor deze referentie."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal Entity Identifier (LEI) reference of the insurer.",
+          "description_i18n": {
+            "fr": "Référence d'identifiant d'entité juridique (LEI) de l'assureur.",
+            "nl": "Identificator juridische entiteit (LEI)-referentie van de verzekeraar."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed to the permanent status for this reference.",
+                  "description_i18n": {
+                    "fr": "Statut restreint au statut permanent pour cette référence.",
+                    "nl": "Status beperkt tot de permanente status voor deze referentie."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        }
+      },
+      "required": [ "partyIdentification" ]
+    }
+  }
+}

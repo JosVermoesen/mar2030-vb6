@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/beneficiaryRank_V2.json",
+  "title": "BeneficiaryRank",
+  "description": "Telebib2 code list 'BeneficiaryRank' — version 2.",
+  "type": "string",
+  "enum": [ "firstRank", "secondRank", "thirdRank", "fourthRank", "fivePlusRank" ],
+  "x-enum-labels": {
+    "firstRank": {
+      "fr": "Premier rang",
+      "nl": "Eerste rang"
+    },
+    "secondRank": {
+      "fr": "Second rang",
+      "nl": "Tweede rang"
+    },
+    "thirdRank": {
+      "fr": "Troisième rang",
+      "nl": "Derde rang"
+    },
+    "fourthRank": {
+      "fr": "Quatrième rang",
+      "nl": "Vierde rang"
+    },
+    "fivePlusRank": {
+      "fr": "Cinqième rang ou plus",
+      "nl": "Vijfde rang of hoger"
+    }
+  }
+}

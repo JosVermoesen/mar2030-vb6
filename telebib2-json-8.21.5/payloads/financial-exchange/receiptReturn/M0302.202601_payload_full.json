@@ -1,0 +1,135 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "COURTIER SPRL",
+  "senderUserAddress": "078945"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "ASSUREUR NV"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationBrb",
+   "exchangeUnitTypeVersionNumber": "6",
+   "senderExchangeUnitIdentifier": "M0302-2026-001",
+   "exchangeUnitIssueDateTime": "2026-01-15T10:30:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "BRB-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0302",
+    "exchangeUnitBusinessContentDescriptionVersion": 6,
+    "domain": "noDomainSpecified",
+    "brbOperation": "aModificationHasBeenMade",
+    "periodStartDate": "2026-01-01",
+    "companyPremiumInvoiceNumber": {
+     "referenceContent": "AVP-2026-0042",
+     "statusCoded": "permanent"
+    },
+    "policyReference": {
+     "referenceContent": "POL-998877-00",
+     "statusCoded": "permanent"
+    },
+    "globalLocationNumber": {
+     "referenceContent": "5400000000008",
+     "statusCoded": "permanent"
+    },
+    "procurementOnlineOrderReference": {
+     "referenceContent": "CMD-2026-1187",
+     "statusCoded": "permanent"
+    },
+    "currencyCode": "euro",
+    "totalToBePaid": "1452.50",
+    "commission": "145.25",
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "012345A",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "BRK-77001",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      },
+      {
+       "partyIdentifier": "GBO-55002",
+       "codeListIdentifier": "exchangeCardIdGboServices"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "SIEGE-01",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0123456789",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "2123456789",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "549300ABCDEF12345678",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "INT-POL-4455",
+      "statusCoded": "permanent"
+     }
+    },
+    "mainPolicyHolder": {
+     "officialName": {
+      "lastName": "Dupont",
+      "firstName": [
+       "Jean",
+       "Marie"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0987654321",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "2987654321",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "549300ZYXWVU87654321",
+      "statusCoded": "permanent"
+     }
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "INS-0044",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "INS-SIEGE",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0404494849",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "2404494849",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "549300INSURER1234567",
+      "statusCoded": "permanent"
+     }
+    }
+   }
+  }
+ ]
+}

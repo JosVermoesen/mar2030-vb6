@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/droneFlightExecutionCategory_V1.json",
+  "title": "DroneFlightExecutionCategory",
+  "description": "Telebib2 code list 'DroneFlightExecutionCategory' — version 1.",
+  "type": "string",
+  "enum": [ "open", "specific", "certified" ],
+  "x-enum-labels": {
+    "open": {
+      "fr": "Open",
+      "nl": "Open"
+    },
+    "specific": {
+      "fr": "Specific",
+      "nl": "Specific"
+    },
+    "certified": {
+      "fr": "Certified",
+      "nl": "Certified"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfAccidentInLiability_V1.json",
+  "title": "NatureOfAccidentInLiability",
+  "description": "Telebib2 code list 'NatureOfAccidentInLiability' — version 1.",
+  "type": "string",
+  "enum": [ "privateLife", "workRoute", "professionalOccupation" ],
+  "x-enum-labels": {
+    "privateLife": {
+      "fr": "Vie privée",
+      "nl": "Privé-leven"
+    },
+    "workRoute": {
+      "fr": "Chemin du travail",
+      "nl": "Arbeidsweg"
+    },
+    "professionalOccupation": {
+      "fr": "Activité professionnelle",
+      "nl": "Beroepsactiviteit"
+    }
+  }
+}

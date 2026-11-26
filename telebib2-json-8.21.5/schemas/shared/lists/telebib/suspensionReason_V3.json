@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/suspensionReason_V3.json",
+  "title": "SuspensionReason",
+  "description": "Telebib2 code list 'SuspensionReason' — version 3.",
+  "type": "string",
+  "enum": [ "temporarySuspensionOfTheRisk", "goneAbroad", "nonPaymentOfPremium", "cessationOfActivities", "bankruptPolicyholder" ],
+  "x-enum-labels": {
+    "temporarySuspensionOfTheRisk": {
+      "fr": "Disparition temporaire du risque",
+      "nl": "Tijdelijke verdwijning van het risico"
+    },
+    "goneAbroad": {
+      "fr": "Départ à l'étranger",
+      "nl": "Vertrek naar het buitenland"
+    },
+    "nonPaymentOfPremium": {
+      "fr": "Non-paiement de la prime",
+      "nl": "Niet-betaling van de premie"
+    },
+    "cessationOfActivities": {
+      "fr": "Cessation d’activités",
+      "nl": "Stopzetten van de activiteiten"
+    },
+    "bankruptPolicyholder": {
+      "fr": "Faillite du preneur d’assurance",
+      "nl": "Bankroet verzekeringsnemer"
+    }
+  }
+}

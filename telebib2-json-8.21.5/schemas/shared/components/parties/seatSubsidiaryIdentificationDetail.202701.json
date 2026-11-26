@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json",
+  "title": "SeatSubsidiaryIdentificationDetail",
+  "description": "Identification of a specific seat or subsidiary of a party. Carries the identifier together with code list metadata that specifies the identification scheme.",
+  "description_i18n": {
+    "fr": "Identification d'un siège ou d'une filiale spécifique d'une partie. Porte l'identifiant ainsi que les métadonnées de liste de codes qui précisent le schéma d'identification.",
+    "nl": "Identificatie van een specifieke zetel of dochteronderneming van een partij. Bevat de identificator samen met codelijstmetadata die het identificatieschema specificeren."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [ "seatSubsidiaryIdentifier" ],
+  "properties": {
+    "seatSubsidiaryIdentifier": {
+      "description": "Seat or subsidiary identifier value.",
+      "description_i18n": {
+        "fr": "Valeur de l'identifiant de siège ou de filiale.",
+        "nl": "Waarde van de zetel- of filiaalidentificator."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Identifies the code list scheme used for the seat / subsidiary identifier.",
+      "description_i18n": {
+        "fr": "Identifie le schéma de liste de codes utilisé pour l'identifiant de siège ou de filiale.",
+        "nl": "Identificeert het codelijstschema dat wordt gebruikt voor de zetel- of filiaalidentificator."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by codeListIdentifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par codeListIdentifier.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar codeListIdentifier verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    }
+  }
+}

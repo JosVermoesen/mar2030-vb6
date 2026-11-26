@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/standardBeneficiaryType_V3.json",
+  "title": "StandardBeneficiaryType",
+  "description": "Telebib2 code list 'StandardBeneficiaryType' — version 3.",
+  "type": "string",
+  "enum": [ "insured", "policyholder", "insuredHusbandSpouseCohabitant", "insuredChildren", "insuredParents", "groupInsuranceProcedureRules", "policyholderHusbandSpouseCohabitant", "policyholderChildren", "policyholderParents", "insuredLegalHeirs", "policyholderLegalHeirs", "insuredBrothersSisters", "policyholderBrothersSisters", "insuredGrandChildren", "policyholderGrandChildren" ],
+  "x-enum-labels": {
+    "insured": {
+      "fr": "L'assuré / affilié",
+      "nl": "De verzekerde / aangeslotene"
+    },
+    "policyholder": {
+      "fr": "Le preneur d'assurance",
+      "nl": "De verzekeringsnemer"
+    },
+    "insuredHusbandSpouseCohabitant": {
+      "fr": "L'époux/épouse ou cohabitant de l'assuré / affilié",
+      "nl": "Echtgeno(o)t(e) van of samenwonende met verzekerde/aangeslo."
+    },
+    "insuredChildren": {
+      "fr": "Les enfants de l'assuré / affilié",
+      "nl": "De kinderen van de verzekerde / aangeslotene"
+    },
+    "insuredParents": {
+      "fr": "Les parents de l'assuré / affilié",
+      "nl": "De ouders van de verzekerde / aangeslotene"
+    },
+    "groupInsuranceProcedureRules": {
+      "fr": "Conformément au règlement de l'assurance groupe",
+      "nl": "Volgens het reglement van de groepsverzekering"
+    },
+    "policyholderHusbandSpouseCohabitant": {
+      "fr": "L'époux/épouse ou cohabitant du preneur d'assurance",
+      "nl": "De echtgeno(o)t(e) van of samenwonende met de verz.nemer"
+    },
+    "policyholderChildren": {
+      "fr": "Les enfants du preneur d'assurance",
+      "nl": "De kinderen van de verzekeringnemer"
+    },
+    "policyholderParents": {
+      "fr": "Les parents du preneur d'assurance",
+      "nl": "De ouders van de verzekeringnemer"
+    },
+    "insuredLegalHeirs": {
+      "fr": "Les héritiers légaux de l'assuré / affilié",
+      "nl": "De wettelijke erfgenamen van de verzekerde / aangeslotene"
+    },
+    "policyholderLegalHeirs": {
+      "fr": "Les héritiers légaux du preneur d'assurance",
+      "nl": "De wettelijke erfgenamen van de verzekeringnemer"
+    },
+    "insuredBrothersSisters": {
+      "fr": "Les frères et/ou soeurs de l'assuré / affilié",
+      "nl": "De broers en/of zussen van de verzekerde / aangeslotene"
+    },
+    "policyholderBrothersSisters": {
+      "fr": "Les frères et/ou soeurs du preneur d'assurance",
+      "nl": "De broers en/of zussen van de verzekeringnemer"
+    },
+    "insuredGrandChildren": {
+      "fr": "Les petits-enfants de l'assuré / affilié",
+      "nl": "De kleinkinderen van de verzekerde / aangeslotene"
+    },
+    "policyholderGrandChildren": {
+      "fr": "Les petits-enfants du preneur d'assurance",
+      "nl": "De kleinkinderen van de verzekeringnemer"
+    }
+  }
+}

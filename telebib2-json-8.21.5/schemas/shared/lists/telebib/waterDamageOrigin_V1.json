@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/waterDamageOrigin_V1.json",
+  "title": "WaterDamageOrigin",
+  "description": "Telebib2 code list 'WaterDamageOrigin' — version 1.",
+  "type": "string",
+  "enum": [ "leakOrLineBreak", "flood", "waterDamageInfiltration", "changeInTheWeather", "other" ],
+  "x-enum-labels": {
+    "leakOrLineBreak": {
+      "fr": "Fuite ou rupture de conduite",
+      "nl": "Lek of leidingbreuk"
+    },
+    "flood": {
+      "fr": "Inondation",
+      "nl": "Overlopen"
+    },
+    "waterDamageInfiltration": {
+      "fr": "Infiltration",
+      "nl": "Insijpeling"
+    },
+    "changeInTheWeather": {
+      "fr": "Changement de temps",
+      "nl": "Weersverandering"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

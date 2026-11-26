@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod004.202001.json",
+  "title": "RiskObjectROD004",
+  "description": "ROD004 — Fleet risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'fleet'.",
+  "description_i18n": {
+    "fr": "ROD004 — Fragment d'objet de risque flotte. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'fleet'.",
+    "nl": "ROD004 — Risicoobjectfragment vloot. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'fleet'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'fleet' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'fleet' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'fleet' voor dit fragment."
+      },
+      "const": "fleet"
+    },
+    "fleetType": {
+      "description": "Fleet type or classification code.",
+      "description_i18n": {
+        "fr": "Code de type ou de classification de la flotte.",
+        "nl": "Vloottype- of classificatiecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/fleetType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "numberOfVehicles": {
+      "description": "Number of vehicles in the fleet.",
+      "description_i18n": {
+        "fr": "Nombre de véhicules dans la flotte.",
+        "nl": "Aantal voertuigen in de vloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    }
+  }
+}

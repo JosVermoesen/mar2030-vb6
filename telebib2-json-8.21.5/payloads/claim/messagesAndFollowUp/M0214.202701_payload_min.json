@@ -1,0 +1,57 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0214",
+        "exchangeUnitBusinessContentDescriptionVersion": 8,
+        "domain": "noDomainSpecified",
+        "policyType": "travelPolicies",
+        "managedBy": {
+          "attributeValueCoded": "company"
+        },
+        "claimReference": {
+          "referenceContent": "CLM-2025-004871"
+        },
+        "policyReference": {
+          "referenceContent": "POL-77124-08"
+        },
+        "fileStatus": "ongoing",
+        "actionGeneric": [
+          { "managementActionScheduledDate": "2025-03-17", "isActionExecuted": true, "description": "Acknowledgement of the claim sent to the policyholder." }
+        ],
+        "insurer": {
+          "relatedCorrespondent": {
+            "officialName": {
+              "lastName": "Janssens"
+            },
+            "emailAddress": "claims@insurer.example.be"
+          }
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue" }
+          ],
+          "intermediaryClaimReference": {
+            "referenceContent": "BRK-CLM-2025-117"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dupont"
+          }
+        }
+      }
+    }
+  ]
+}

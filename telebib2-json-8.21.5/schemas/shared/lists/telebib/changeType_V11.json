@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/changeType_V11.json",
+  "title": "ChangeType",
+  "description": "Telebib2 code list 'ChangeType' — version 11.",
+  "type": "string",
+  "enum": [ "modificationOfGuaranteesAndInsuredRisk", "multipleModifications", "arbitrationOfFunds", "singlePremiumCashedIn", "modificationOfInterveningParties", "modificationOfThePlan", "reductionForLackOfPayment", "capitalisation", "changeOfTariff", "changeOfFleetReference", "seeTheManagementAct", "anticipatoryTaks", "administrativeUpdate", "suspensionOfGuaranteesBecauseOfNonPayment", "reactivationOfGuaranteesFollowingLatePayment", "valuesUpdateBranch21-23", "modificationOfGuarantees", "modificationOfInsuredRisk", "modificationOfAModality" ],
+  "x-enum-labels": {
+    "modificationOfGuaranteesAndInsuredRisk": {
+      "fr": "Modification des garanties et risque assuré",
+      "nl": "Wijziging waarborgen en verzekerd risico"
+    },
+    "multipleModifications": {
+      "fr": "Modifications multiples",
+      "nl": "Meervoudige wijziging"
+    },
+    "arbitrationOfFunds": {
+      "fr": "Arbitrage des fonds",
+      "nl": "Arbitrage van fondsen"
+    },
+    "singlePremiumCashedIn": {
+      "fr": "Réception prime unique",
+      "nl": "Ontvangst enige premie"
+    },
+    "modificationOfInterveningParties": {
+      "fr": "Modification intervenants",
+      "nl": "Wijziging tussenkomende partijen"
+    },
+    "modificationOfThePlan": {
+      "fr": "Modification planning",
+      "nl": "Wijziging planning"
+    },
+    "reductionForLackOfPayment": {
+      "fr": "Réduction pour non paiement",
+      "nl": "Reducering wegens niet-betaling"
+    },
+    "capitalisation": {
+      "fr": "Capitalisation",
+      "nl": "Kapitalisatie"
+    },
+    "changeOfTariff": {
+      "fr": "Modification tarifaire",
+      "nl": "Tariefwijziging"
+    },
+    "changeOfFleetReference": {
+      "fr": "Changement de la référence flotte",
+      "nl": "Wijziging referte vloot"
+    },
+    "seeTheManagementAct": {
+      "fr": "Voir code message production CMPA ou -B",
+      "nl": "Zie codering productiebericht CMPA of -B"
+    },
+    "anticipatoryTaks": {
+      "fr": "Taxation anticipative",
+      "nl": "Anticipatieve heffing"
+    },
+    "administrativeUpdate": {
+      "fr": "Actualisation administrative",
+      "nl": "Administratieve actualisatie"
+    },
+    "suspensionOfGuaranteesBecauseOfNonPayment": {
+      "fr": "Suspension garanties pour non-paiement",
+      "nl": "Schorsing waarborgen wegens niet-betaling"
+    },
+    "reactivationOfGuaranteesFollowingLatePayment": {
+      "fr": "Remise en vigueur garanties suite paiement tardif",
+      "nl": "Wederinvoegestelling waarborgen na late betaling"
+    },
+    "valuesUpdateBranch21-23": {
+      "fr": "Actualisation valeurs branches 21-23",
+      "nl": "Actualisatie waardes takken 21-23"
+    },
+    "modificationOfGuarantees": {
+      "fr": "Modification des garanties",
+      "nl": "Wijziging van de waarborgen"
+    },
+    "modificationOfInsuredRisk": {
+      "fr": "Modification du risque assuré",
+      "nl": "Wijziging van het verzekerd risico"
+    },
+    "modificationOfAModality": {
+      "fr": "Modification d'une modalité",
+      "nl": "Wijziging van een modaliteit"
+    }
+  }
+}

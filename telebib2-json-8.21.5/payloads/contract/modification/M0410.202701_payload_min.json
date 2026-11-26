@@ -1,0 +1,77 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0410",
+        "exchangeUnitBusinessContentDescriptionVersion": 15,
+        "domain": "noDomainSpecified",
+        "updatePartyName": {
+          "processingIndicatorValueCoded": true
+        },
+        "isPolicyHolderAddressUpdated": {
+          "processingIndicatorValueCoded": true
+        },
+        "updatePolicyHolderCorrespondenceAddress": {
+          "processingIndicatorValueCoded": true
+        },
+        "updateBillingAddress": {
+          "processingIndicatorValueCoded": true
+        },
+        "updateContactInformation": {
+          "processingIndicatorValueCoded": true
+        },
+        "updateNationality": {
+          "processingIndicatorValueCoded": true
+        },
+        "updateLegalForm": {
+          "processingIndicatorValueCoded": true
+        },
+        "bulkCustomerDataExchange": {
+          "processingIndicatorValueCoded": true
+        },
+        "endorsementAndReturnRecordExpected": {
+          "processingIndicatorValueCoded": true
+        },
+        "policyReference": {
+          "referenceContent": "POL-2026-099123"
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-77881", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Janssens",
+            "firstName": [ "Pieter" ]
+          },
+          "officialAddress": {
+            "streetName": "Rue de la Loi",
+            "houseNumber": "16",
+            "postalCode": "1000",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        }
+      }
+    }
+  ]
+}

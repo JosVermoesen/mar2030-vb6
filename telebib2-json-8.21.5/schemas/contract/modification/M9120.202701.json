@@ -1,0 +1,585 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/contract/modification/M9120.202701.json",
+ "title": "M9120 — M9120_202701",
+ "description": "Telebib2 party description — CRM data. Issued to communicate customer-relationship-management data for a party (intervenant), including identification, contact details, the commercial programme the party is enrolled in, segmentation criteria, and the current insurer reference.",
+ "description_i18n": {
+  "fr": "Description Telebib2 d'intervenant — données CRM. Émise pour communiquer les données de gestion de la relation client d'un intervenant : identification, coordonnées, programme commercial associé, critères de segmentation et référence à l'assureur actuel.",
+  "nl": "Telebib2-beschrijving van een tussenkomende — CRM-gegevens. Uitgegeven om de gegevens van klantrelatiebeheer van een tussenkomende mee te delen: identificatie, contactgegevens, het bijbehorende commerciële programma, segmentatiecriteria en de referentie naar de huidige verzekeraar."
+ },
+ "type": "object",
+ "unevaluatedProperties": false,
+ "properties": {
+  "exchangeUnitBusinessContentDescription": {
+   "description": "MIG identifier. Always 'M9120' for this schema.",
+   "description_i18n": {
+    "fr": "Identifiant du MIG. Toujours 'M9120' pour ce schéma.",
+    "nl": "MIG-identificator. Altijd 'M9120' voor dit schema."
+   },
+   "type": "string",
+   "const": "M9120"
+  },
+  "exchangeUnitBusinessContentDescriptionVersion": {
+   "description": "MIG version. Always 5 for this schema (release 202701).",
+   "description_i18n": {
+    "fr": "Version du MIG. Toujours 5 pour ce schéma (version 202701).",
+    "nl": "MIG-versie. Altijd 5 voor dit schema (uitgave 202701)."
+   },
+   "type": "integer",
+   "const": 5
+  },
+  "domain": {
+   "description": "Business domain of the message.",
+   "description_i18n": {
+    "fr": "Domaine métier du message.",
+    "nl": "Bedrijfsdomein van het bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+  },
+  "officialName": {
+   "description": "Official name of the party.",
+   "description_i18n": {
+    "fr": "Nom officiel de la partie.",
+    "nl": "Officiële naam van de partij."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+  },
+  "officialAddress": {
+   "description": "Official address of the party.",
+   "description_i18n": {
+    "fr": "Adresse officielle de la partie.",
+    "nl": "Officieel adres van de partij."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+   "required": [
+    "countryCode",
+    "postalCode",
+    "streetName"
+   ]
+  },
+  "emailAddress": {
+   "description": "Email address.",
+   "description_i18n": {
+    "fr": "Adresse e-mail.",
+    "nl": "E-mailadres."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 70
+  },
+  "billingEmailAddress": {
+   "description": "Email address used for billing correspondence.",
+   "description_i18n": {
+    "fr": "Adresse e-mail utilisée pour la facturation.",
+    "nl": "E-mailadres gebruikt voor facturatie."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 70
+  },
+  "mobilePhoneNumber": {
+   "description": "Mobile phone number.",
+   "description_i18n": {
+    "fr": "Numéro de téléphone mobile.",
+    "nl": "Mobiel telefoonnummer."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 70
+  },
+  "dateOfBirth": {
+   "description": "Date of birth.",
+   "description_i18n": {
+    "fr": "Date de naissance.",
+    "nl": "Geboortedatum."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "kboBceNumber": {
+   "description": "KBO/BCE enterprise number (Belgian Crossroads Bank for Enterprises).",
+   "description_i18n": {
+    "fr": "Numéro d'entreprise BCE.",
+    "nl": "KBO-ondernemingsnummer."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "establishmentUnitNumber": {
+   "description": "Establishment unit number (KBO/BCE).",
+   "description_i18n": {
+    "fr": "Numéro d'unité d'établissement (BCE).",
+    "nl": "Vestigingseenheidsnummer (KBO)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "legalEntityIdentifierReference": {
+   "description": "Legal Entity Identifier (LEI) reference.",
+   "description_i18n": {
+    "fr": "Référence Legal Entity Identifier (LEI).",
+    "nl": "Legal Entity Identifier (LEI)-referentie."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "commercialProgram": {
+   "description": "Commercial programme block carrying the document identification, movement indicator, product, dates, references, segmentation criteria and free-text annotations.",
+   "description_i18n": {
+    "fr": "Bloc programme commercial portant l'identification du document, l'indicateur de mouvement, le produit, les dates, les références, les critères de segmentation et les annotations en texte libre.",
+    "nl": "Commercieel-programmablok met de documentidentificatie, de bewegingsindicator, het product, de datums, de referenties, de segmenteringscriteria en de vrije-tekstannotaties."
+   },
+   "$ref": "#/$defs/DocumentCommercialProgram"
+  },
+  "relatedCurrentInsurer": {
+   "description": "Current insurer block — related party occurrence carrying the insurer's identification entries and the contractual references held with that insurer.",
+   "description_i18n": {
+    "fr": "Bloc assureur actuel — occurrence de partie liée portant les entrées d'identification de l'assureur et les références contractuelles tenues auprès de cet assureur.",
+    "nl": "Huidige verzekeraarblok — gerelateerde-partijoccurrentie met de identificatievermeldingen van de verzekeraar en de contractuele referenties bij die verzekeraar."
+   },
+   "$ref": "#/$defs/CurrentInsurer"
+  }
+ },
+ "required": [
+  "exchangeUnitBusinessContentDescription",
+  "exchangeUnitBusinessContentDescriptionVersion",
+  "commercialProgram",
+  "relatedCurrentInsurer",
+  "domain"
+ ],
+ "$defs": {
+  "DocumentCommercialProgram": {
+   "title": "DocumentCommercialProgram",
+   "description": "Commercial programme block. Carries the document-level identification of the programme together with its movement indicator, the underlying product, the issuance and update dates, the internal references and any segmentation-criterion or free-text annotation.",
+   "description_i18n": {
+    "fr": "Bloc programme commercial. Porte l'identification au niveau document du programme avec son indicateur de mouvement, le produit sous-jacent, les dates d'émission et de mise à jour, les références internes et toute annotation de critère de segmentation ou de texte libre.",
+    "nl": "Commercieel-programmablok. Bevat de documentidentificatie van het programma met de bewegingsindicator, het onderliggende product, de uitgifte- en bijwerkdatums, de interne referenties en eventuele segmenteringscriterium- of vrije-tekstannotaties."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "type": "object",
+     "required": [
+      "movementInCommercialProgramme",
+      "commercialProgramProduct",
+      "documentIssueDate",
+      "lastUpdateDate",
+      "reference"
+     ],
+     "properties": {
+      "movementInCommercialProgramme": {
+       "description": "Process indicator describing the movement applied to this commercial programme (new entry, change, removal, final status).",
+       "description_i18n": {
+        "fr": "Indicateur de processus décrivant le mouvement appliqué à ce programme commercial (nouvelle entrée, modification, suppression, statut final).",
+        "nl": "Procesindicator die de beweging beschrijft die op dit commercieel programma wordt toegepast (nieuwe inschrijving, wijziging, verwijdering, eindstatus)."
+       },
+       "allOf": [
+        {
+         "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+        },
+        {
+         "properties": {
+          "processingIndicatorValueCoded": {
+           "description": "Coded value narrowed to the movement-in-commercial-programme process code list.",
+           "description_i18n": {
+            "fr": "Valeur codée restreinte à la liste de codes de processus de mouvement en programme commercial.",
+            "nl": "Gecodeerde waarde beperkt tot de codelijst voor proces beweging in commercieel programma."
+           },
+           "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/movementInCommercialProgramme_V2.json"
+          }
+         }
+        }
+       ]
+      },
+      "commercialProgramProduct": {
+       "description": "Insurance product carried by the commercial programme: short product code and typed identifier with free-text product name.",
+       "description_i18n": {
+        "fr": "Produit d'assurance porté par le programme commercial : code court du produit et identifiant typé avec nom libre du produit.",
+        "nl": "Verzekeringsproduct gedragen door het commercieel programma: korte productcode en getypeerde identificator met vrije productnaam."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json",
+       "required": [
+        "productCode"
+       ]
+      },
+      "documentIssueDate": {
+       "description": "Date on which the commercial programme document was issued.",
+       "description_i18n": {
+        "fr": "Date d'émission du document de programme commercial.",
+        "nl": "Uitgiftedatum van het commercieel-programmadocument."
+       },
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "lastUpdateDate": {
+       "description": "Date of the most recent update applied to the commercial programme.",
+       "description_i18n": {
+        "fr": "Date de la dernière mise à jour appliquée au programme commercial.",
+        "nl": "Datum van de laatste bijwerking op het commercieel programma."
+       },
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "managementActionScheduledDate": {
+       "description": "Date on which the management action on the commercial programme is assumed to be executed.",
+       "description_i18n": {
+        "fr": "Date à laquelle l'acte de gestion sur le programme commercial est supposé exécuté.",
+        "nl": "Datum waarop de beheersdaad op het commercieel programma verondersteld wordt uitgevoerd te zijn."
+       },
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "reference": {
+       "description": "Internal reference of the commercial programme.",
+       "description_i18n": {
+        "fr": "Référence interne du programme commercial.",
+        "nl": "Interne referentie van het commercieel programma."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "policyReference": {
+       "description": "Policy number associated with this commercial programme.",
+       "description_i18n": {
+        "fr": "Numéro de police associé à ce programme commercial.",
+        "nl": "Polisnummer dat aan dit commercieel programma is gekoppeld."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "segmentationCriterion": {
+       "description": "Coded segmentation criteria that apply to the commercial programme. Carries the coded value and an optional qualifiedValue with code list metadata and a free-text segmentation criterion value.",
+       "description_i18n": {
+        "fr": "Critères de segmentation codés applicables au programme commercial. Porte la valeur codée et une qualifiedValue optionnelle avec métadonnées de liste de codes et une valeur libre du critère de segmentation.",
+        "nl": "Gecodeerde segmenteringscriteria die van toepassing zijn op het commercieel programma. Bevat de gecodeerde waarde en een optionele qualifiedValue met codelijstmetadata en een vrije-tekstwaarde van het segmenteringscriterium."
+       },
+       "type": "array",
+       "items": {
+        "allOf": [
+         {
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+         },
+         {
+          "properties": {
+           "attributeValueCoded": {
+            "description": "Coded value narrowed to the segmentation criterion code list.",
+            "description_i18n": {
+             "fr": "Valeur codée restreinte à la liste des critères de segmentation.",
+             "nl": "Gecodeerde waarde beperkt tot de codelijst van segmenteringscriteria."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/segmentationCriterion_V1.json"
+           }
+          }
+         }
+        ]
+       }
+      },
+      "communicationText": {
+       "description": "Free-text communication content attached to the commercial programme.",
+       "description_i18n": {
+        "fr": "Contenu libre d'une communication attachée au programme commercial.",
+        "nl": "Vrije tekst van een communicatie gekoppeld aan het commercieel programma."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "commercialProgramUrl": {
+       "description": "URL associated with the commercial programme.",
+       "description_i18n": {
+        "fr": "URL associée au programme commercial.",
+        "nl": "URL gekoppeld aan het commercieel programma."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "technicalActionUrl": {
+       "description": "URL describing a business action to perform on a specific file linked to the commercial programme.",
+       "description_i18n": {
+        "fr": "URL décrivant une action métier à exécuter sur un dossier spécifique lié au programme commercial.",
+        "nl": "URL die een bedrijfsactie beschrijft op een specifiek dossier dat aan het commercieel programma is gekoppeld."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "documentQualifier": {
+       "const": "commercialProgram",
+       "description": "Document type fixed to 'commercialProgram' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « commercialProgram » (Programme commercial) pour cet usage.",
+        "nl": "Documenttype vast op 'commercialProgram' (Commercieel programma) op deze gebruikssite."
+       }
+      }
+     }
+    }
+   ],
+   "unevaluatedProperties": false
+  },
+  "CurrentInsurer": {
+   "title": "CurrentInsurer",
+   "description": "Current insurer block carried by the related party occurrence. Holds the insurer identification entries (FSMA-scheme entry and company-specific entry required), an optional seat or subsidiary identifier and the contractual references held with that insurer (KBO/BCE, establishment unit, LEI, policy, grouping, intermediary policy reference, insurer-assigned party identification and file reference).",
+   "description_i18n": {
+    "fr": "Bloc assureur actuel porté par l'occurrence de partie liée. Contient les entrées d'identification de l'assureur (entrée en schéma FSMA et entrée propre à la compagnie requises), un identifiant optionnel de siège ou de filiale et les références contractuelles tenues auprès de cet assureur (BCE, unité d'établissement, LEI, police, regroupement, référence police de l'intermédiaire, identification de la partie attribuée par l'assureur et référence du dossier).",
+    "nl": "Huidige verzekeraarblok gedragen door de gerelateerde-partijoccurrentie. Bevat de identificatievermeldingen van de verzekeraar (FSMA-schemavermelding en bedrijfsspecifieke vermelding vereist), een optionele zetel- of filiaalidentificator en de contractuele referenties bij die verzekeraar (KBO, vestigingseenheid, LEI, polis, groepering, polisreferentie van de tussenpersoon, door de verzekeraar toegekende partijidentificatie en dossierreferentie)."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the current insurer. At least one entry must use the FSMA identification scheme and one entry must use the company-specific scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'assureur actuel. Au moins une entrée doit utiliser le schéma FSMA et une entrée doit utiliser le schéma propre à la compagnie.",
+      "nl": "Identificatievermeldingen van de huidige verzekeraar. Ten minste één vermelding moet het FSMA-schema gebruiken en één vermelding moet het bedrijfsspecifieke schema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "allOf": [
+      {
+       "contains": {
+        "type": "object",
+        "properties": {
+         "codeListIdentifier": {
+          "const": "valueSpecificToTheFsma"
+         }
+        },
+        "required": [
+         "codeListIdentifier"
+        ]
+       }
+      },
+      {
+       "contains": {
+        "type": "object",
+        "properties": {
+         "codeListIdentifier": {
+          "const": "valueSpecificToTheCompany"
+         }
+        },
+        "required": [
+         "codeListIdentifier"
+        ]
+       }
+      }
+     ],
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary of the current insurer.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale de l'assureur actuel.",
+      "nl": "Identificator van de zetel of het filiaal van de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "KBO/BCE enterprise number of the current insurer.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise BCE de l'assureur actuel.",
+      "nl": "KBO-ondernemingsnummer van de huidige verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number of the current insurer.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement de l'assureur actuel.",
+      "nl": "Vestigingseenheidsnummer van de huidige verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal Entity Identifier (LEI) reference of the current insurer.",
+     "description_i18n": {
+      "fr": "Référence d'identifiant d'entité juridique (LEI) de l'assureur actuel.",
+      "nl": "Referentie van de identificatiecode voor juridische entiteiten (LEI) van de huidige verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "policyReference": {
+     "description": "Policy reference held with the current insurer.",
+     "description_i18n": {
+      "fr": "Référence de la police auprès de l'assureur actuel.",
+      "nl": "Polisreferentie bij de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "policyGroupingReference": {
+     "description": "Policy grouping number held with the current insurer.",
+     "description_i18n": {
+      "fr": "Numéro de regroupement de polices auprès de l'assureur actuel.",
+      "nl": "Polisgroeperingsnummer bij de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "intermediaryPolicyReference": {
+     "description": "Policy reference as known by the intermediary towards the current insurer.",
+     "description_i18n": {
+      "fr": "Référence de la police telle que connue par l'intermédiaire auprès de l'assureur actuel.",
+      "nl": "Polisreferentie zoals bekend bij de tussenpersoon ten aanzien van de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "partyIdentificationNumberAtInsurer": {
+     "description": "Party identification reference as assigned by the current insurer.",
+     "description_i18n": {
+      "fr": "Référence d'identification de la partie telle qu'attribuée par l'assureur actuel.",
+      "nl": "Referentie van de partij-identificatie zoals toegekend door de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "fileReference": {
+     "description": "File reference held with the current insurer.",
+     "description_i18n": {
+      "fr": "Référence du dossier auprès de l'assureur actuel.",
+      "nl": "Dossierreferentie bij de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    }
+   },
+   "required": [
+    "partyIdentification"
+   ]
+  }
+ }
+}

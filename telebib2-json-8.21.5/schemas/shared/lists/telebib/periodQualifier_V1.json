@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/periodQualifier_V1.json",
+  "title": "PeriodQualifier",
+  "description": "Telebib2 code list 'PeriodQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "lessProportion", "plusProportion", "insuredPeriod", "voluntaryDeposit", "advanceOnSettlement", "advanceBalanced", "withdrawal", "fundArbitration", "indemnificationPeriodAsAssessed", "indemnificationPeriodAsCashedOut" ],
+  "x-enum-labels": {
+    "lessProportion": {
+      "fr": "Prorata moins",
+      "nl": "Prorata min"
+    },
+    "plusProportion": {
+      "fr": "Prorata plus",
+      "nl": "Prorata plus"
+    },
+    "insuredPeriod": {
+      "fr": "Période assurée",
+      "nl": "Verzekerde periode"
+    },
+    "voluntaryDeposit": {
+      "fr": "Versement libre",
+      "nl": "Vrije storting"
+    },
+    "advanceOnSettlement": {
+      "fr": "Avance sur décompte",
+      "nl": "Voorschot op afrekening"
+    },
+    "advanceBalanced": {
+      "fr": "Avance portée en compte",
+      "nl": "Voorschot verrekend"
+    },
+    "withdrawal": {
+      "fr": "Retrait",
+      "nl": "Opname"
+    },
+    "fundArbitration": {
+      "fr": "Fonds-Arbitrage",
+      "nl": "Fondsen-Arbitrage"
+    },
+    "indemnificationPeriodAsAssessed": {
+      "fr": "Période de l'indemnisation, comme expertisée",
+      "nl": "Vergoedingsperiode volgens expertise"
+    },
+    "indemnificationPeriodAsCashedOut": {
+      "fr": "Période de l'indemnisation, payée",
+      "nl": "Vergoedingsperiode, betaalde"
+    }
+  }
+}

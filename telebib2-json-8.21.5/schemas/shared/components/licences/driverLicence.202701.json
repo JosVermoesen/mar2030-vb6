@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/licences/driverLicence.202701.json",
+ "title": "DriverLicence",
+ "description": "Driver licence document. Extends licence with the list of driving categories granted.",
+ "description_i18n": {
+  "fr": "Permis de conduire. Étend licence avec les catégories de conduite accordées.",
+  "nl": "Rijbewijs. Breidt vergunning uit met de toegekende rijcategorieën."
+ },
+ "allOf": [
+  {
+   "$ref": "https://json.telebib2.org/schemas/shared/components/licences/licence.202701.json"
+  },
+  {
+   "type": "object",
+   "properties": {
+    "drivingLicenceCategories": {
+     "description": "List of driving licence categories granted by this document.",
+     "description_i18n": {
+      "fr": "Liste des catégories de permis de conduire accordées par ce document.",
+      "nl": "Lijst van rijbewijscategorieën toegekend door dit document."
+     },
+     "type": "array",
+     "items": {
+      "type": "object",
+      "unevaluatedProperties": false,
+      "properties": {
+       "hasOneOrMoreDrivingLicenceCategories": {
+        "description": "Declaration indicating whether a driving licence is held for this category.",
+        "description_i18n": {
+         "fr": "Déclaration indiquant si un permis de conduire est détenu pour cette catégorie.",
+         "nl": "Verklaring die aangeeft of een rijbewijs voor deze categorie wordt gehouden."
+        },
+        "type": "boolean"
+       },
+       "validityStartDate": {
+        "description": "Start date of validity for this driving category.",
+        "description_i18n": {
+         "fr": "Date de début de validité de cette catégorie de conduite.",
+         "nl": "Begindatum van geldigheid voor deze rijcategorie."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "validityEndDate": {
+        "description": "Expiry date of this driving category.",
+        "description_i18n": {
+         "fr": "Date d'expiration de cette catégorie de conduite.",
+         "nl": "Vervaldatum van deze rijcategorie."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "drivingLicenceCategory": {
+        "description": "Driving licence category code.",
+        "description_i18n": {
+         "fr": "Code de catégorie de permis de conduire.",
+         "nl": "Code van de rijbewijscategorie."
+        },
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/drivingLicenceCategory_V5.json"
+       }
+      }
+     }
+    },
+    "documentQualifier": {
+     "const": "driverLicense",
+     "description": "Document type fixed to 'driverLicense' at this usage site.",
+     "description_i18n": {
+      "fr": "Type de document fixé à « driverLicense » (Permis de conduire) pour cet usage.",
+      "nl": "Documenttype vast op 'driverLicense' (Rijbewijs) op deze gebruikssite."
+     }
+    }
+   }
+  }
+ ],
+ "unevaluatedProperties": false
+}

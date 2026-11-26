@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/adrClassesCode_V1.json",
+  "title": "AdrClassesCode",
+  "description": "Telebib2 code list 'AdrClassesCode' — version 1. ADR Class. Classes per ECE/TRANS/275 (Vol. I), ADR applicable as from 1 January 2019, Part 2 Classification.",
+  "description_i18n": {
+    "fr": "ADR Class",
+    "nl": "ADR Class"
+  },
+  "type": "string",
+  "oneOf": [
+    { "const": "1", "title": "Explosive substances and articles" },
+    { "const": "2", "title": "Gases" },
+    { "const": "3", "title": "Flammable liquids" },
+    { "const": "41", "title": "Flammable solids/ self-reactive/ polymerizing/ d.explosives" },
+    { "const": "42", "title": "Substances liable to spontaneous combustion" },
+    { "const": "43", "title": "Substances emitting flammable gases in contact with water" },
+    { "const": "51", "title": "Oxidizing substances" },
+    { "const": "52", "title": "Organic peroxides" },
+    { "const": "61", "title": "Toxic substances" },
+    { "const": "62", "title": "Infectious substances" },
+    { "const": "7", "title": "Radioactive material" },
+    { "const": "8", "title": "Corrosive substances" },
+    { "const": "9", "title": "Miscellaneous dangerous substances and articles" }
+  ]
+}

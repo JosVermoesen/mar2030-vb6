@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod120.202701.json",
+  "title": "RiskObjectROD120",
+  "description": "ROD120 — Machines and appliances risk object fragment (industrial machinery, household appliances, technical equipment with serial number, make/model, dates of construction, first use and purchase). To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'machinesAndAppliances'.",
+  "description_i18n": {
+    "fr": "ROD120 — Fragment d'objet de risque machines et appareils (machines industrielles, appareils ménagers, équipements techniques avec numéro de série, marque/modèle, dates de construction, première mise en service et achat). À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'machinesAndAppliances'.",
+    "nl": "ROD120 — Risicoobjectfragment machines en apparaten (industriële machines, huishoudtoestellen, technische uitrusting met serienummer, merk/model, datums van bouw, eerste ingebruikname en aankoop). Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'machinesAndAppliances'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'machinesAndAppliances' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'machinesAndAppliances' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'machinesAndAppliances' voor dit fragment."
+      },
+      "const": "machinesAndAppliances"
+    },
+    "makeName": {
+      "description": "Make (brand name) of the machine or appliance.",
+      "description_i18n": {
+        "fr": "Marque de la machine ou de l'appareil.",
+        "nl": "Merk van de machine of het apparaat."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "modelName": {
+      "description": "Model name of the machine or appliance.",
+      "description_i18n": {
+        "fr": "Nom du modèle de la machine ou de l'appareil.",
+        "nl": "Modelnaam van de machine of het apparaat."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "typeName": {
+      "description": "Type or variant designation of the machine or appliance.",
+      "description_i18n": {
+        "fr": "Désignation du type ou de la variante de la machine ou de l'appareil.",
+        "nl": "Type- of variantaanduiding van de machine of het apparaat."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "firstRegistrationDate": {
+      "description": "Date of first use or first registration of the machine.",
+      "description_i18n": {
+        "fr": "Date de première mise en service ou de première immatriculation de la machine.",
+        "nl": "Datum van eerste ingebruikname of eerste registratie van de machine."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "purchaseDate": {
+      "description": "Date the machine or appliance was purchased.",
+      "description_i18n": {
+        "fr": "Date d'achat de la machine ou de l'appareil.",
+        "nl": "Aankoopdatum van de machine of het apparaat."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "constructionYear": {
+      "description": "Date of construction (production) of the machine or appliance.",
+      "description_i18n": {
+        "fr": "Date de construction (production) de la machine ou de l'appareil.",
+        "nl": "Bouwdatum (productie) van de machine of het apparaat."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "serialNumber": {
+      "description": "Serial number of the machine or appliance.",
+      "description_i18n": {
+        "fr": "Numéro de série de la machine ou de l'appareil.",
+        "nl": "Serienummer van de machine of het apparaat."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    }
+  }
+}

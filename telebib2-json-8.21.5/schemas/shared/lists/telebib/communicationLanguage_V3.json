@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json",
+  "title": "CommunicationLanguage",
+  "description": "Telebib2 code list 'CommunicationLanguage' — version 3.",
+  "type": "string",
+  "enum": [ "french", "dutch", "german", "english" ],
+  "x-enum-labels": {
+    "french": {
+      "fr": "Français",
+      "nl": "Frans"
+    },
+    "dutch": {
+      "fr": "Néerlandais",
+      "nl": "Nederlands"
+    },
+    "german": {
+      "fr": "Allemand",
+      "nl": "Duits"
+    },
+    "english": {
+      "fr": "Anglais",
+      "nl": "Engels"
+    }
+  }
+}

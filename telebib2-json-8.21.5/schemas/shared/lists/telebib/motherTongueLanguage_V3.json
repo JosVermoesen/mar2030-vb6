@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/motherTongueLanguage_V3.json",
+  "title": "MotherTongueLanguage",
+  "description": "Telebib2 code list 'MotherTongueLanguage' — version 3.",
+  "type": "string",
+  "enum": [ "french", "greec", "turkish", "finnish", "estonian", "hungarian", "latvian", "lithuanian", "maltese", "polish", "slovenian", "netherlands", "slovakian", "czech", "korean", "german", "english", "italian", "spanish", "portuguese", "swedish", "danish", "romanian" ],
+  "x-enum-labels": {
+    "french": {
+      "fr": "Français",
+      "nl": "Frans"
+    },
+    "greec": {
+      "fr": "Grec",
+      "nl": "Grieks"
+    },
+    "turkish": {
+      "fr": "Turc",
+      "nl": "Turks"
+    },
+    "finnish": {
+      "fr": "Finlandais",
+      "nl": "Fins"
+    },
+    "estonian": {
+      "fr": "Estonien",
+      "nl": "Ests"
+    },
+    "hungarian": {
+      "fr": "Hongrois",
+      "nl": "Hongaars"
+    },
+    "latvian": {
+      "fr": "Letton",
+      "nl": "Lets"
+    },
+    "lithuanian": {
+      "fr": "Lituanien",
+      "nl": "Litouws"
+    },
+    "maltese": {
+      "fr": "Maltais",
+      "nl": "Maltees"
+    },
+    "polish": {
+      "fr": "Polonais",
+      "nl": "Pools"
+    },
+    "slovenian": {
+      "fr": "Slovène",
+      "nl": "Sloveens"
+    },
+    "netherlands": {
+      "fr": "Néerlandais",
+      "nl": "Nederlands"
+    },
+    "slovakian": {
+      "fr": "Slovaque",
+      "nl": "Slowaaks"
+    },
+    "czech": {
+      "fr": "Tchèque",
+      "nl": "Tsjechisch"
+    },
+    "korean": {
+      "fr": "Coréen",
+      "nl": "Koreaans"
+    },
+    "german": {
+      "fr": "Allemand",
+      "nl": "Duits"
+    },
+    "english": {
+      "fr": "Anglais",
+      "nl": "Engels"
+    },
+    "italian": {
+      "fr": "Italien",
+      "nl": "Italiaans"
+    },
+    "spanish": {
+      "fr": "Espagnol",
+      "nl": "Spaans"
+    },
+    "portuguese": {
+      "fr": "Portugues",
+      "nl": "Portugees"
+    },
+    "swedish": {
+      "fr": "Suèdois",
+      "nl": "Zweeds"
+    },
+    "danish": {
+      "fr": "Danois",
+      "nl": "Deens"
+    },
+    "romanian": {
+      "fr": "Roumain",
+      "nl": "Roemeens"
+    }
+  }
+}

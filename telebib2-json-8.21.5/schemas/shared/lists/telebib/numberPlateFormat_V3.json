@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/numberPlateFormat_V3.json",
+  "title": "NumberPlateFormat",
+  "description": "Telebib2 code list 'NumberPlateFormat' — version 3.",
+  "type": "string",
+  "enum": [ "rectangular", "square", "squareSmall", "squareMini" ],
+  "x-enum-labels": {
+    "rectangular": {
+      "fr": "Rectangulaire",
+      "nl": "Rechthoekig"
+    },
+    "square": {
+      "fr": "Carrée",
+      "nl": "Vierkant"
+    },
+    "squareSmall": {
+      "fr": "Carrée (petit format)",
+      "nl": "Vierkant - klein"
+    },
+    "squareMini": {
+      "fr": "Carrée (mini format)",
+      "nl": "Vierkant - mini"
+    }
+  }
+}

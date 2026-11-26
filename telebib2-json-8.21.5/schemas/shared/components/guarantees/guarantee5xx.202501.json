@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee5xx.202501.json",
+  "title": "Guarantee5xx",
+  "description": "Motor guarantee specific data. Applied when the guarantee code falls in the 5xx range (motor liability, comprehensive, driver, occupants, windscreen, etc.). Carries no-claims bonus levels, vehicle insured values, and reduction rates.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux garanties auto. Appliqué lorsque le code de garantie appartient à la plage 5xx (RC auto, omnium, conducteur, occupants, bris de glace, etc.). Porte les niveaux de bonus-malus, les valeurs assurées du véhicule et les taux de réduction.",
+    "nl": "Motorvoertuiggarantie-specifieke gegevens. Toegepast wanneer de garantiecode in het 5xx-bereik valt (motorrijtuigaansprakelijkheid, omnium, bestuurder, inzittenden, glasbreuk, enz.). Draagt bonus-malusklassen, verzekerde voertuigwaarden en kortingspercentages."
+  },
+  "type": "object",
+  "properties": {
+    "appliedBonusMalusGrade": {
+      "description": "Current no-claims bonus level code.",
+      "description_i18n": {
+        "fr": "Code du niveau de bonus-malus actuel.",
+        "nl": "Huidige bonus-malusniveaucode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusGrade_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "referenceBonusMalusGrade": {
+      "description": "Reference level used for no-claims bonus calculation.",
+      "description_i18n": {
+        "fr": "Niveau de référence utilisé pour le calcul du bonus-malus.",
+        "nl": "Referentieniveau voor de berekening van bonus-malus."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/referenceBonusMalusGrade_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "previousBonusMalusGrade": {
+      "description": "Previous no-claims bonus level code.",
+      "description_i18n": {
+        "fr": "Code du niveau de bonus-malus précédent.",
+        "nl": "Vorige bonus-malusniveaucode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/previousBonusMalusGrade_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "appliedBonusMalusClass": {
+      "description": "Current no-claims bonus class code.",
+      "description_i18n": {
+        "fr": "Code de la classe de bonus-malus actuelle.",
+        "nl": "Huidige bonus-malusklassecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusClass_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "previousBonusMalusClass": {
+      "description": "Previous no-claims bonus class code.",
+      "description_i18n": {
+        "fr": "Code de la classe de bonus-malus précédente.",
+        "nl": "Vorige bonus-malusklassecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/previousBonusMalusClass_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "referenceBonusMalusClass": {
+      "description": "Referenced no-claims bonus class code.",
+      "description_i18n": {
+        "fr": "Code de la classe de bonus-malus de référence.",
+        "nl": "Gerefereerde bonus-malusklassecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/referenceBonusMalusClass_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "vehicleValueCalculationBasisType": {
+      "description": "Code identifying the type of value covered for motorised vehicles.",
+      "description_i18n": {
+        "fr": "Code identifiant le type de valeur couverte pour les véhicules motorisés.",
+        "nl": "Code die het type verzekerde waarde voor gemotoriseerde voertuigen identificeert."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleValueCalculationBasisType_V9.json"
+            }
+          }
+        }
+      ]
+    },
+    "vehicleCompensationValueBasisType": {
+      "description": "Code identifying the type of value reimbursed for motorised vehicles.",
+      "description_i18n": {
+        "fr": "Code identifiant le type de valeur remboursée pour les véhicules motorisés.",
+        "nl": "Code die het type terugbetaalde waarde voor gemotoriseerde voertuigen identificeert."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleCompensationValueBasisType_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "insuredValueExcludingVat": {
+      "description": "Insured vehicle value as assessed by the insurer, VAT excluded.",
+      "description_i18n": {
+        "fr": "Valeur assurée du véhicule évaluée par l'assureur, TVA exclue.",
+        "nl": "Verzekerde voertuigwaarde zoals vastgesteld door de verzekeraar, excl. btw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "insuredValueIncludingVat": {
+      "description": "Insured vehicle value as assessed by the insurer, VAT inclusive.",
+      "description_i18n": {
+        "fr": "Valeur assurée du véhicule évaluée par l'assureur, TVA incluse.",
+        "nl": "Verzekerde voertuigwaarde zoals vastgesteld door de verzekeraar, incl. btw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "pluralityDiscountPercentage": {
+      "description": "Reduction percentage applied when other insurance covers the same risk.",
+      "description_i18n": {
+        "fr": "Pourcentage de réduction appliqué lorsqu'une autre assurance couvre le même risque.",
+        "nl": "Kortingspercentage toegepast wanneer een andere verzekering hetzelfde risico dekt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    }
+  }
+}

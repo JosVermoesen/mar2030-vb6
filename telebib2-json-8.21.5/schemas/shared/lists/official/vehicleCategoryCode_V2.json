@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/vehicleCategoryCode_V2.json",
+  "title": "VehicleCategoryCode",
+  "description": "Telebib2 code list 'VehicleCategoryCode' — version 2. Vehicle category.",
+  "description_i18n": {
+    "fr": "Catégorie de véhicule",
+    "nl": "Categorie voertuig"
+  },
+  "type": "string",
+  "oneOf": [
+    { "const": "A", "title": "Car" },
+    { "const": "B", "title": "Motorcycle" },
+    { "const": "C", "title": "(Small) Truck or tractor" },
+    { "const": "D", "title": "Moped" },
+    { "const": "E", "title": "Coach or bus" },
+    { "const": "F", "title": "Trailer" },
+    { "const": "G", "title": "Other" }
+  ]
+}

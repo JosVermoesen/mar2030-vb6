@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/towBarPullCapacity_V2.json",
+  "title": "TowBarPullCapacity",
+  "description": "Telebib2 code list 'TowBarPullCapacity' — version 2.",
+  "type": "string",
+  "enum": [ "noHook", "hookUpTo500Kg", "hookUpTo3500Kg", "hookGreaterThan3500Kg" ],
+  "x-enum-labels": {
+    "noHook": {
+      "fr": "pas de crochet d'attelage",
+      "nl": "geen trekhaak"
+    },
+    "hookUpTo500Kg": {
+      "fr": "crochet jusqu'à 500 kg",
+      "nl": "trekhaak tot 500 kg"
+    },
+    "hookUpTo3500Kg": {
+      "fr": "crochet jusqu'à 3500 kg",
+      "nl": "trekhaak tot 3500 kg"
+    },
+    "hookGreaterThan3500Kg": {
+      "fr": "crochet > 3500 kg",
+      "nl": "trekhaak > 3500 kg"
+    }
+  }
+}

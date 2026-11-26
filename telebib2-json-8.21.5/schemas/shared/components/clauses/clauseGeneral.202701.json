@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseGeneral.202701.json",
+  "title": "ClauseGeneral",
+  "description": "General clause block. Carries the clause identifier with its code list metadata, a general conditions reference, and optional URL and title texts.",
+  "description_i18n": {
+    "fr": "Bloc de clause générale. Porte l'identifiant de clause avec ses métadonnées de liste de codes, une référence aux conditions générales, et des textes URL et titre optionnels.",
+    "nl": "Algemeen clausuleblok. Draagt de clausule-identificator met haar codelijstmetadata, een referentie naar de algemene voorwaarden en optionele URL- en titelteksten."
+  },
+  "type": "object",
+  "properties": {
+    "clauseIdentifier": {
+      "description": "Coded identifier of the clause.",
+      "description_i18n": {
+        "fr": "Identifiant codé de la clause.",
+        "nl": "Gecodeerde identificator van de clausule."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Identifier of the code list used for the clause identifier.",
+      "description_i18n": {
+        "fr": "Identifiant de la liste de codes utilisée pour l'identifiant de clause.",
+        "nl": "Identificator van de codelijst die wordt gebruikt voor de clausule-identificator."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by the clause identifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par l'identifiant de clause.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar de clausule-identificator verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "generalConditionsReference": {
+      "description": "Reference to the general conditions document.",
+      "description_i18n": {
+        "fr": "Référence au document de conditions générales.",
+        "nl": "Referentie naar het document met algemene voorwaarden."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "generalConditionsUrl": {
+      "description": "URL pointing to the general clauses document.",
+      "description_i18n": {
+        "fr": "URL pointant vers le document des clauses générales.",
+        "nl": "URL die verwijst naar het algemene clausuledocument."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "clauseTitle": {
+      "description": "Title of the clause.",
+      "description_i18n": {
+        "fr": "Titre de la clause.",
+        "nl": "Titel van de clausule."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "productSheetUrl": {
+      "description": "URL pointing to the product description document.",
+      "description_i18n": {
+        "fr": "URL pointant vers le document de description du produit.",
+        "nl": "URL die verwijst naar het productbeschrijvingsdocument."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  }
+}

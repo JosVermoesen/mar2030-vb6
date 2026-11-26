@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/informexDeductibleType_V1.json",
+  "title": "InformexDeductibleType",
+  "description": "Telebib2 code list 'InformexDeductibleType' — version 1.",
+  "type": "string",
+  "enum": [ "amount", "percentageOfTheInsuredValue", "percentageOfTheDamage" ],
+  "x-enum-labels": {
+    "amount": {
+      "fr": "Montant",
+      "nl": "Bedrag"
+    },
+    "percentageOfTheInsuredValue": {
+      "fr": "% de la valeur assurée",
+      "nl": "% van de verzekerde waarde"
+    },
+    "percentageOfTheDamage": {
+      "fr": "% du sinistre",
+      "nl": "% van de schade"
+    }
+  }
+}

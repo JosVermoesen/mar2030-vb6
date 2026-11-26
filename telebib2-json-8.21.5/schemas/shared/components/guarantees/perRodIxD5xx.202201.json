@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIxD5xx.202201.json",
+  "title": "PerRodIxD5xx",
+  "description": "Motor-branch specific data (5xx range) that extends perRodIcdGen/perRodIsdGen when the guarantee qualifier identifies a motor insurance cover (motor liability, comprehensive, driver, occupants, windscreen, etc.). Carries the no-claims bonus level and class codes used to compute or justify the motor premium.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux garanties de la branche Auto (plage 5xx) qui étendent perRodIcdGen/perRodIsdGen lorsque le qualifiant de garantie identifie une couverture automobile (RC auto, omnium, conducteur, occupants, bris de glace, etc.). Porte le niveau et la classe de bonus-malus utilisés pour calculer ou justifier la prime auto.",
+    "nl": "Tak-specifieke gegevens voor Motorrijtuigen (5xx-bereik) die perRodIcdGen/perRodIsdGen uitbreiden wanneer de garantiequalifier een autoverzekeringsdekking identificeert (BA auto, omnium, bestuurder, inzittenden, glasbreuk enz.). Bevat het niveau en de klasse van de bonus-malus die worden gebruikt om de autopremie te berekenen of te motiveren."
+  },
+  "type": "object",
+  "properties": {
+    "appliedBonusMalusGrade": {
+      "description": "Actual no claims bonus level applied to the motor guarantee.",
+      "description_i18n": {
+        "fr": "Degré bonus/malus d'application sur la garantie automobile.",
+        "nl": "Toegepaste bonus/malusgraad voor de autowaarborg."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusGrade_V2.json"
+    },
+    "appliedBonusMalusClass": {
+      "description": "Actual no claims bonus class applied to the motor guarantee.",
+      "description_i18n": {
+        "fr": "Classe de bonus/malus d'application sur la garantie automobile.",
+        "nl": "Toegepaste bonus/malus klasse voor de autowaarborg."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusClass_V3.json"
+    }
+  }
+}

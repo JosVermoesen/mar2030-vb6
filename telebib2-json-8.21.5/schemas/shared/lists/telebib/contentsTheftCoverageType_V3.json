@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/contentsTheftCoverageType_V3.json",
+  "title": "ContentsTheftCoverageType",
+  "description": "Telebib2 code list 'ContentsTheftCoverageType' — version 3.",
+  "type": "string",
+  "enum": [ "totalValue", "partialValue", "firstRisk_fully", "partialFirstRisk" ],
+  "x-enum-labels": {
+    "totalValue": {
+      "fr": "Valeur totale",
+      "nl": "Totale waarde"
+    },
+    "partialValue": {
+      "fr": "Valeur partielle",
+      "nl": "Gedeeltelijke waarde"
+    },
+    "firstRisk_fully": {
+      "fr": "Premier risque pur",
+      "nl": "Volledige eerste risico"
+    },
+    "partialFirstRisk": {
+      "fr": "Premier risque partiel",
+      "nl": "Gedeeltelijke eerste risico"
+    }
+  }
+}

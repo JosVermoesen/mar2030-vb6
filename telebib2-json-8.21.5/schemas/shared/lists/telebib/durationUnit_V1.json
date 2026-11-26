@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/durationUnit_V1.json",
+  "title": "DurationUnit",
+  "description": "Telebib2 code list for DateTimeFormatQualifier (version 1).",
+  "type": "string",
+  "enum": [ "ddmmyyyy", "ddmmyyyyhhmmss", "ddmm", "yyyy", "mmyyyy", "mmyy", "hhmm", "ddmmyyyyhhmm", "mm", "yyyymmdd", "yymm", "ddmmyy", "numberOfHours", "numberOfDays", "numberOfWeeks", "numberOfMonths", "numberOfYears", "numberOfDaysWithOneDecimal" ],
+  "x-enum-labels": {
+    "ddmmyyyy": {
+      "fr": "JJMMAAAA",
+      "nl": "DDMMJJJJ"
+    },
+    "ddmmyyyyhhmmss": {
+      "fr": "JJMMAAAAHHMMSS",
+      "nl": "DDMMJJJJUUMMSS"
+    },
+    "ddmm": {
+      "fr": "JJMM",
+      "nl": "DDMM"
+    },
+    "yyyy": {
+      "fr": "AAAA",
+      "nl": "JJJJ"
+    },
+    "mmyyyy": {
+      "fr": "MMAAAA",
+      "nl": "MMJJJJ"
+    },
+    "mmyy": {
+      "fr": "MMAA",
+      "nl": "MMJJ"
+    },
+    "hhmm": {
+      "fr": "HHMM",
+      "nl": "UUMM"
+    },
+    "ddmmyyyyhhmm": {
+      "fr": "JJMMAAAAHHMM",
+      "nl": "DDMMJJJJUUMM"
+    },
+    "mm": {
+      "fr": "MM",
+      "nl": "MM"
+    },
+    "yyyymmdd": {
+      "fr": "AAAAMMJJ",
+      "nl": "JJJJMMDD"
+    },
+    "yymm": {
+      "fr": "AAMM",
+      "nl": "JJMM"
+    },
+    "ddmmyy": {
+      "fr": "JJMMAA",
+      "nl": "DDMMJJ"
+    },
+    "numberOfHours": {
+      "fr": "Nombre d'heures",
+      "nl": "Aantal uren"
+    },
+    "numberOfDays": {
+      "fr": "Nombre de jours",
+      "nl": "Aantal dagen"
+    },
+    "numberOfWeeks": {
+      "fr": "Nombre de semaines",
+      "nl": "Aantal weken"
+    },
+    "numberOfMonths": {
+      "fr": "Nombre de mois",
+      "nl": "Aantal maanden"
+    },
+    "numberOfYears": {
+      "fr": "Nombre d'années",
+      "nl": "Aantal jaren"
+    },
+    "numberOfDaysWithOneDecimal": {
+      "fr": "Nombre de jours (JJ.J)",
+      "nl": "Aantal dagen (DD.D)"
+    }
+  }
+}

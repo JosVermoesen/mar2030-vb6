@@ -1,0 +1,87 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M0603-EXCH-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0603",
+        "exchangeUnitBusinessContentDescriptionVersion": 3,
+        "domain": "noDomainSpecified",
+        "bookingDate": "2026-04-30",
+        "messageGuid": {
+          "referenceContent": "550e8400-e29b-41d4-a716-446655440000",
+          "statusCoded": "permanent"
+        },
+        "premiumInvoiceCollectionMethod": "company",
+        "currencyCode": "euro",
+        "numberOfDocumentsSent": 42,
+        "numberOfEnclosedDocuments": 5,
+        "netFractionalPremium": "12450.50",
+        "commission": "1245.00",
+        "totalToBePaid": "13695.50",
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-007", "codeListIdentifier": "valueSpecificToTheCompany" },
+            { "partyIdentifier": "12345", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "BRK-HQ-01",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0405.123.456",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2.123.456.789",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "5493001KJTIIGC8Y1R12",
+            "statusCoded": "permanent"
+          }
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0405765668", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "INS-CO-42", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "INS-HQ-BE",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0405.765.668",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2.999.888.777",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "549300DRQTI23ZQODX08",
+            "statusCoded": "permanent"
+          }
+        }
+      }
+    }
+  ]
+}

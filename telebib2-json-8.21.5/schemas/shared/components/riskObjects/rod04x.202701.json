@@ -1,0 +1,380 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod04x.202701.json",
+  "title": "RiskObjectROD04x",
+  "description": "ROD04x — Group of persons risk object fragment (family, workers, office workers, collective, all employees). To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier in {groupOfPersonsFamily, groupOfPersonsWorkers, groupOfPersonsOfficeWorkers, groupOfPersonsPrivateOrPublicInstitutions, groupOfPersonsCollective, groupOfPersonsAllEmployees}.",
+  "description_i18n": {
+    "fr": "ROD04x — Fragment d'objet de risque groupe de personnes (famille, ouvriers, employés, collectif, tous employés). À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier dans {groupOfPersonsFamily, groupOfPersonsWorkers, groupOfPersonsOfficeWorkers, groupOfPersonsPrivateOrPublicInstitutions, groupOfPersonsCollective, groupOfPersonsAllEmployees}.",
+    "nl": "ROD04x — Risicoobjectfragment groep van personen (familie, arbeiders, bedienden, collectief, alle werknemers). Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier in {groupOfPersonsFamily, groupOfPersonsWorkers, groupOfPersonsOfficeWorkers, groupOfPersonsPrivateOrPublicInstitutions, groupOfPersonsCollective, groupOfPersonsAllEmployees}."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant for the group-of-persons family.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque pour la famille groupe de personnes.",
+        "nl": "Discriminant van het risicoobjecttype voor de groep-van-personen-familie."
+      },
+      "enum": [ "groupOfPersonsFamily", "groupOfPersonsWorkers", "groupOfPersonsOfficeWorkers", "groupOfPersonsPrivateOrPublicInstitutions", "groupOfPersonsCollective", "groupOfPersonsAllEmployees" ]
+    },
+    "officialName": {
+      "description": "Official name of the insured group.",
+      "description_i18n": {
+        "fr": "Nom officiel du groupe assuré.",
+        "nl": "Officiële naam van de verzekerde groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official address of the insured group.",
+      "description_i18n": {
+        "fr": "Adresse officielle du groupe assuré.",
+        "nl": "Officieel adres van de verzekerde groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "numberPlate": {
+      "description": "Registration plate reference number.",
+      "description_i18n": {
+        "fr": "Numéro de plaque d'immatriculation.",
+        "nl": "Nummerplaatidentificatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "jointCommitteeCode": {
+      "description": "Joint committee code applicable to the group.",
+      "description_i18n": {
+        "fr": "Code de commission paritaire applicable au groupe.",
+        "nl": "Code van het paritair comité van toepassing op de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/official/jointCommitteeCode_V1.json"
+    },
+    "naceBel2025Code": {
+      "description": "NACE-BEL 2025 activity codes of the group (up to 5).",
+      "description_i18n": {
+        "fr": "Codes d'activité NACE-BEL 2025 du groupe (jusqu'à 5).",
+        "nl": "NACE-BEL 2025 activiteitscodes van de groep (tot 5)."
+      },
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "allOf": [
+          { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+          {
+            "properties": {
+              "attributeValueCoded": {
+                "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "blueCollarRiskClass": {
+      "description": "Risk class code for workers covered by the group contract.",
+      "description_i18n": {
+        "fr": "Code de classe de risque pour les ouvriers couverts par le contrat de groupe.",
+        "nl": "Risicoklassecode voor de arbeiders gedekt door het groepscontract."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/blueCollarRiskClass_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "whiteCollarRiskClass": {
+      "description": "Risk class code for employees covered by the group contract.",
+      "description_i18n": {
+        "fr": "Code de classe de risque pour les employés couverts par le contrat de groupe.",
+        "nl": "Risicoklassecode voor de bedienden gedekt door het groepscontract."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/whiteCollarRiskClass_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "hasNonSubjectEmployees": {
+      "description": "Indicates whether the group is not subject to workers' compensation legislation.",
+      "description_i18n": {
+        "fr": "Indique si le groupe n'est pas soumis à la législation sur les accidents du travail.",
+        "nl": "Geeft aan of de groep niet onderworpen is aan de arbeidsongevallenwetgeving."
+      },
+      "type": "boolean"
+    },
+    "wageBillWithinStatutoryCap": {
+      "description": "Total salary mass up to the legal maximum, with optional indexation.",
+      "description_i18n": {
+        "fr": "Masse salariale totale jusqu'au plafond légal, avec indexation optionnelle.",
+        "nl": "Totale loonmassa tot het wettelijk maximum, met optionele indexatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "wageBillExceedingStatutoryCap": {
+      "description": "Total salary mass exceeding the legal maximum, with optional indexation.",
+      "description_i18n": {
+        "fr": "Masse salariale totale au-delà du plafond légal, avec indexation optionnelle.",
+        "nl": "Totale loonmassa boven het wettelijk maximum, met optionele indexatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "blueCollarTotalWageBill": {
+      "description": "Total salary mass of workers, with optional indexation.",
+      "description_i18n": {
+        "fr": "Masse salariale totale des ouvriers, avec indexation optionnelle.",
+        "nl": "Totale loonmassa van arbeiders, met optionele indexatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "whiteCollarTotalWageBill": {
+      "description": "Total salary mass of employees, with optional indexation.",
+      "description_i18n": {
+        "fr": "Masse salariale totale des employés, avec indexation optionnelle.",
+        "nl": "Totale loonmassa van bedienden, met optionele indexatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "numberOfInsuredInGroup": {
+      "description": "Number of persons insured within the group.",
+      "description_i18n": {
+        "fr": "Nombre de personnes assurées au sein du groupe.",
+        "nl": "Aantal personen verzekerd binnen de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfEmployees": {
+      "description": "Number of employees in the group.",
+      "description_i18n": {
+        "fr": "Nombre d'employés dans le groupe.",
+        "nl": "Aantal bedienden in de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "totalSurfaceAreaInM2": {
+      "description": "Total surface area covered by the group contract, in square metres (2 decimal places).",
+      "description_i18n": {
+        "fr": "Surface totale couverte par le contrat de groupe, en mètres carrés (2 décimales).",
+        "nl": "Totale oppervlakte gedekt door het groepscontract, in vierkante meter (2 decimalen)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "numberOfVehicles": {
+      "description": "Number of vehicles covered by the group contract.",
+      "description_i18n": {
+        "fr": "Nombre de véhicules couverts par le contrat de groupe.",
+        "nl": "Aantal voertuigen gedekt door het groepscontract."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfGoodsRented": {
+      "description": "Quantity of rented goods covered by the group contract (2 decimal places, unit conveyed by context).",
+      "description_i18n": {
+        "fr": "Quantité de biens loués couverts par le contrat de groupe (2 décimales, unité dans le contexte).",
+        "nl": "Hoeveelheid gehuurde goederen gedekt door het groepscontract (2 decimalen, eenheid uit de context)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "insured": {
+      "description": "List of individual insured persons within the group (0..n).",
+      "description_i18n": {
+        "fr": "Liste des personnes assurées individuellement au sein du groupe (0..n).",
+        "nl": "Lijst van individueel verzekerde personen binnen de groep (0..n)."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "officialName": {
+            "description": "Official name of the insured individual.",
+            "description_i18n": {
+              "fr": "Nom officiel de la personne assurée individuellement.",
+              "nl": "Officiële naam van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+          },
+          "officialAddress": {
+            "description": "Official domicile address of the insured individual.",
+            "description_i18n": {
+              "fr": "Adresse domiciliaire officielle de la personne assurée individuellement.",
+              "nl": "Officieel domicilieadres van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "dateOfBirth": {
+            "description": "Date of birth of the insured individual.",
+            "description_i18n": {
+              "fr": "Date de naissance de la personne assurée individuellement.",
+              "nl": "Geboortedatum van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "authenticAddressCaptureDate": {
+            "description": "Date on which the official address of the insured individual was authenticated.",
+            "description_i18n": {
+              "fr": "Date à laquelle l'adresse officielle de la personne assurée a été authentifiée.",
+              "nl": "Datum waarop het officieel adres van de individueel verzekerde werd geverifieerd."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "nationalRegisterNumber": {
+            "description": "National Register identification number of the insured individual.",
+            "description_i18n": {
+              "fr": "Numéro d'identification au Registre National de la personne assurée.",
+              "nl": "Identificatienummer in het Rijksregister van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "privatePhoneNumber": {
+            "description": "Private telephone number of the insured individual.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone privé de la personne assurée.",
+              "nl": "Privé-telefoonnummer van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "officePhoneNumber": {
+            "description": "Office telephone number of the insured individual.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone professionnel de la personne assurée.",
+              "nl": "Professioneel telefoonnummer van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "mobilePhoneNumber": {
+            "description": "Mobile telephone number of the insured individual.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone mobile de la personne assurée.",
+              "nl": "Mobiel telefoonnummer van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "faxNumber": {
+            "description": "Fax number of the insured individual.",
+            "description_i18n": {
+              "fr": "Numéro de fax de la personne assurée.",
+              "nl": "Faxnummer van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "emailAddress": {
+            "description": "Email address of the insured individual.",
+            "description_i18n": {
+              "fr": "Adresse email de la personne assurée.",
+              "nl": "E-mailadres van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "mainOccupation": {
+            "description": "Primary occupation of the insured individual.",
+            "description_i18n": {
+              "fr": "Profession principale de la personne assurée.",
+              "nl": "Hoofdberoep van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json" },
+              {
+                "properties": {
+                  "jobQualifier": {
+                    "const": "primaryOccupation"
+                  }
+                }
+              }
+            ]
+          },
+          "communicationLanguage": {
+            "description": "Preferred communication language of the insured individual.",
+            "description_i18n": {
+              "fr": "Langue de communication préférée de la personne assurée.",
+              "nl": "Voorkeurstaal voor communicatie van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+                  }
+                }
+              }
+            ]
+          },
+          "nationality": {
+            "description": "Nationality of the insured individual.",
+            "description_i18n": {
+              "fr": "Nationalité de la personne assurée.",
+              "nl": "Nationaliteit van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+                  }
+                }
+              }
+            ]
+          },
+          "sex": {
+            "description": "Gender of the insured individual.",
+            "description_i18n": {
+              "fr": "Sexe de la personne assurée.",
+              "nl": "Geslacht van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+                  }
+                }
+              }
+            ]
+          },
+          "isEidDataCompliant": {
+            "description": "Indicates whether the eID card data of the insured individual is unchanged and compliant.",
+            "description_i18n": {
+              "fr": "Indique si les données de la carte eID de la personne assurée sont inchangées et conformes.",
+              "nl": "Geeft aan of de eID-kaartgegevens van de individueel verzekerde ongewijzigd en conform zijn."
+            },
+            "type": "boolean"
+          },
+          "isOfficialAddressAuthentic": {
+            "description": "Indicates whether the official address of the insured individual has been authenticated.",
+            "description_i18n": {
+              "fr": "Indique si l'adresse officielle de la personne assurée a été authentifiée.",
+              "nl": "Geeft aan of het officieel adres van de individueel verzekerde geverifieerd is."
+            },
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

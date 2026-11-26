@@ -1,0 +1,516 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDam001.202701.json",
+  "title": "DptDam001",
+  "description": "Material loss/damage extension of dptDamGen. Carries the assessment data, loss amounts and the related expert and repairer parties.",
+  "description_i18n": {
+    "fr": "Extension dommage materiel de dptDamGen. Porte les donnees d'expertise, les montants de perte et les parties expert et reparateur liees.",
+    "nl": "Materiele-schade-uitbreiding van dptDamGen. Bevat de expertisegegevens, verliesbedragen en de gerelateerde expert- en hersteller-partijen."
+  },
+  "type": "object",
+  "properties": {
+    "lossQualifier": {
+      "description": "Discriminator identifying this loss entry as a material loss/damage.",
+      "description_i18n": {
+        "fr": "Discriminant identifiant cette entrée de perte comme un dommage matériel.",
+        "nl": "Onderscheidende waarde die deze verliesvermelding identificeert als materiële schade."
+      },
+      "const": "lossMaterial"
+    },
+    "expertiseInstructionSentDate": {
+      "description": "Date on which the assessment request was sent.",
+      "description_i18n": {
+        "fr": "Date d'expédition de la demande d'expertise.",
+        "nl": "Datum van verzending van de aanvraag tot expertise."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "expertiseReportReceiptDate": {
+      "description": "Date on which the assessment report was received.",
+      "description_i18n": {
+        "fr": "Date de réception du rapport d'expertise.",
+        "nl": "Datum van ontvangst van het expertiseverslag."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lossOfUsePeriodInDays": {
+      "description": "Duration of deprivation or loss of use.",
+      "description_i18n": {
+        "fr": "Durée de privation ou de perte de jouissance.",
+        "nl": "Duur van de derving of het verlies van genot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "rdrScaleCode": {
+      "description": "Knock-for-knock tariff code applied to the loss.",
+      "description_i18n": {
+        "fr": "Code du tarif de recours forfaitaire appliqué au dommage.",
+        "nl": "Code van het forfaitaire verhaaltarief toegepast op de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/official/rdrScaleCode_V1.json"
+    },
+    "expertiseRequestOrigin": {
+      "description": "Code identifying the origin of the assessment request.",
+      "description_i18n": {
+        "fr": "Code identifiant l'origine de la demande d'expertise.",
+        "nl": "Code die de oorsprong van de aanvraag tot expertise aanduidt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseRequestOrigin_V1.json"
+    },
+    "expertiseTrigger": {
+      "description": "Code identifying the reason for the assessment.",
+      "description_i18n": {
+        "fr": "Code identifiant le motif de l'expertise.",
+        "nl": "Code die de reden voor de expertise aanduidt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseTrigger_V1.json"
+    },
+    "appointmentType": {
+      "description": "Code identifying the mission.",
+      "description_i18n": {
+        "fr": "Code identifiant la mission.",
+        "nl": "Code die de opdracht aanduidt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appointmentType_V2.json"
+    },
+    "expertMandateType": {
+      "description": "Code identifying the mission of the assessor.",
+      "description_i18n": {
+        "fr": "Code identifiant la mission de l'expert.",
+        "nl": "Code die de opdracht van de expert aanduidt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertMandateType_V3.json"
+    },
+    "expertiseForm": {
+      "description": "Code identifying the form of the assessment.",
+      "description_i18n": {
+        "fr": "Code identifiant la forme de l'expertise.",
+        "nl": "Code die de vorm van de expertise aanduidt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseForm_V1.json"
+    },
+    "isTotalLoss": {
+      "description": "Indicates whether the assessment concludes to a total loss.",
+      "description_i18n": {
+        "fr": "Indique si l'expertise conclut à une perte totale.",
+        "nl": "Geeft aan of de expertise tot totaal verlies besluit."
+      },
+      "type": "boolean"
+    },
+    "expertiseAssessmentAmount": {
+      "description": "First assessment value of the loss.",
+      "description_i18n": {
+        "fr": "Première valeur d'expertise du dommage.",
+        "nl": "Eerste expertisewaarde van de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "totalLossAmount": {
+      "description": "Total amount of the loss.",
+      "description_i18n": {
+        "fr": "Montant total du dommage.",
+        "nl": "Totaal bedrag van de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "towingCosts": {
+      "description": "Towing costs related to the loss.",
+      "description_i18n": {
+        "fr": "Frais de remorquage liés au dommage.",
+        "nl": "Sleepkosten verbonden aan de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "lossOfUseCosts": {
+      "description": "Costs of deprivation or loss of use.",
+      "description_i18n": {
+        "fr": "Frais de privation ou de perte de jouissance.",
+        "nl": "Kosten van derving of verlies van genot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "storageCosts": {
+      "description": "Garaging costs related to the loss.",
+      "description_i18n": {
+        "fr": "Frais de gardiennage liés au dommage.",
+        "nl": "Stallingskosten verbonden aan de schade."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "damageDescription": {
+      "description": "Free-text description of the damages.",
+      "description_i18n": {
+        "fr": "Description en texte libre des dommages.",
+        "nl": "Vrije-tekstbeschrijving van de schade."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "expert": {
+      "description": "Expert (assessor) appointed for the material loss.",
+      "description_i18n": {
+        "fr": "Expert désigné pour le dommage matériel.",
+        "nl": "Voor de materiële schade aangestelde expert."
+      },
+      "$ref": "#/$defs/PartyExpert"
+    },
+    "repairer": {
+      "description": "Repairer (garage) handling the material loss.",
+      "description_i18n": {
+        "fr": "Réparateur (garage) traitant le dommage matériel.",
+        "nl": "Hersteller (garage) die de materiële schade behandelt."
+      },
+      "$ref": "#/$defs/PartyRepairer"
+    }
+  },
+  "$defs": {
+    "PartyExpert": {
+      "title": "PartyExpert",
+      "description": "Expert (assessor) party block: carries the expert's identification, seat, name, address, references, contact details and assessment-related coded attributes.",
+      "description_i18n": {
+        "fr": "Bloc de la partie expert: porte l'identification de l'expert, son siège, son nom, son adresse, ses références, ses coordonnées et les attributs codés liés à l'expertise.",
+        "nl": "Blok van de expertpartij: bevat de identificatie van de expert, zijn zetel, naam, adres, referenties, contactgegevens en de aan de expertise gekoppelde gecodeerde attributen."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification numbers of the party.",
+          "description_i18n": {
+            "fr": "Numéros d'identification de la partie.",
+            "nl": "Identificatienummers van de partij."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identifier of the party.",
+          "description_i18n": {
+            "fr": "Identifiant de siège ou de filiale de la partie.",
+            "nl": "Zetel- of vestigingsidentificatie van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the party.",
+          "description_i18n": {
+            "fr": "Nom officiel de la partie.",
+            "nl": "Officiële naam van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the party.",
+          "description_i18n": {
+            "fr": "Adresse officielle de la partie.",
+            "nl": "Officieel adres van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "KBO/BCE enterprise number of the party.",
+          "description_i18n": {
+            "fr": "Numéro d'entreprise BCE de la partie.",
+            "nl": "KBO-ondernemingsnummer van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the party.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement de la partie.",
+            "nl": "Vestigingseenheidsnummer van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "vatNumber": {
+          "description": "VAT number of the party.",
+          "description_i18n": {
+            "fr": "Numéro de TVA de la partie.",
+            "nl": "Btw-nummer van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "expertApprovalNumber": {
+          "description": "Approval reference of the expert.",
+          "description_i18n": {
+            "fr": "Référence d'agrément de l'expert.",
+            "nl": "Erkenningsreferentie van de expert."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "fileReference": {
+          "description": "File reference of the party.",
+          "description_i18n": {
+            "fr": "Référence de dossier de la partie.",
+            "nl": "Dossierreferentie van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "officePhoneNumber": {
+          "description": "Office telephone number of the party.",
+          "description_i18n": {
+            "fr": "Numéro de téléphone du bureau de la partie.",
+            "nl": "Telefoonnummer van het kantoor van de partij."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "expertType": {
+          "description": "Code identifying the expert.",
+          "description_i18n": {
+            "fr": "Code identifiant l'expert.",
+            "nl": "Code die de expert aanduidt."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertType_V2.json"
+        },
+        "expertAppointmentType": {
+          "description": "Code identifying the appointment of the assessor.",
+          "description_i18n": {
+            "fr": "Code identifiant la désignation de l'expert.",
+            "nl": "Code die de aanstelling van de expert aanduidt."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertAppointmentType_V1.json"
+        },
+        "expertiseType": {
+          "description": "Code identifying the assessment.",
+          "description_i18n": {
+            "fr": "Code identifiant l'expertise.",
+            "nl": "Code die de expertise aanduidt."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseType_V2.json"
+        },
+        "fileTrackingURL": {
+          "description": "URL for tracking the file.",
+          "description_i18n": {
+            "fr": "URL de suivi du dossier.",
+            "nl": "URL voor het opvolgen van het dossier."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350
+        }
+      }
+    },
+    "PartyRepairer": {
+      "title": "PartyRepairer",
+      "description": "Repairer (garage) party block: carries the repairer's identification, seat, name, address, references, the applicable convention code and the recognized-garage indicator.",
+      "description_i18n": {
+        "fr": "Bloc de la partie réparateur: porte l'identification du réparateur, son siège, son nom, son adresse, ses références, le code de convention applicable et l'indicateur de garage agréé.",
+        "nl": "Blok van de herstellerpartij: bevat de identificatie van de hersteller, zijn zetel, naam, adres, referenties, de toepasselijke conventiecode en de indicator erkende garage."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "kboBceNumber" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification numbers of the party.",
+          "description_i18n": {
+            "fr": "Numéros d'identification de la partie.",
+            "nl": "Identificatienummers van de partij."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identifier of the party.",
+          "description_i18n": {
+            "fr": "Identifiant de siège ou de filiale de la partie.",
+            "nl": "Zetel- of vestigingsidentificatie van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the party.",
+          "description_i18n": {
+            "fr": "Nom officiel de la partie.",
+            "nl": "Officiële naam van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the party.",
+          "description_i18n": {
+            "fr": "Adresse officielle de la partie.",
+            "nl": "Officieel adres van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "KBO/BCE enterprise number of the party.",
+          "description_i18n": {
+            "fr": "Numéro d'entreprise BCE de la partie.",
+            "nl": "KBO-ondernemingsnummer van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the party.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement de la partie.",
+            "nl": "Vestigingseenheidsnummer van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "vatNumber": {
+          "description": "VAT number of the party.",
+          "description_i18n": {
+            "fr": "Numéro de TVA de la partie.",
+            "nl": "Btw-nummer van de partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "conventionType": {
+          "description": "Convention code applicable to the repairer.",
+          "description_i18n": {
+            "fr": "Code de convention applicable au réparateur.",
+            "nl": "Conventiecode van toepassing op de hersteller."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/conventionType_V2.json"
+        },
+        "isRecognisedRepairer": {
+          "description": "Indicates whether the repairer is a recognized garage.",
+          "description_i18n": {
+            "fr": "Indique si le réparateur est un garage agréé.",
+            "nl": "Geeft aan of de hersteller een erkende garage is."
+          },
+          "type": "boolean"
+        },
+        "fileTrackingURL": {
+          "description": "URL for tracking the file.",
+          "description_i18n": {
+            "fr": "URL de suivi du dossier.",
+            "nl": "URL voor het opvolgen van het dossier."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350
+        }
+      }
+    }
+  }
+}

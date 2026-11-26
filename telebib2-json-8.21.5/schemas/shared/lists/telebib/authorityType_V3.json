@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/authorityType_V3.json",
+  "title": "AuthorityType",
+  "description": "Telebib2 code list 'AuthorityType' — version 3.",
+  "type": "string",
+  "enum": [ "localPolice", "federalPolice", "fireBrigade", "bookingAgent", "foreignAuthority" ],
+  "x-enum-labels": {
+    "localPolice": {
+      "fr": "Police locale",
+      "nl": "Lokale politie"
+    },
+    "federalPolice": {
+      "fr": "Police fédérale",
+      "nl": "Federale politie"
+    },
+    "fireBrigade": {
+      "fr": "Pompiers",
+      "nl": "Brandweer"
+    },
+    "bookingAgent": {
+      "fr": "Agent sanctionnateur",
+      "nl": "Verbaliserende agent"
+    },
+    "foreignAuthority": {
+      "fr": "Autorité étrangère",
+      "nl": "Buitenlandse autoriteit"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/placementMandateStatus_V1.json",
+  "title": "PlacementMandateStatus",
+  "description": "Telebib2 code list 'PlacementMandateStatus' — version 1.",
+  "type": "string",
+  "enum": [ "noPlacementMandate", "placementMandateToProducersDisadvantage", "placementMandateToProducersAdvantageNoComm", "placementMandateToProducersAdvantageWithComm" ],
+  "x-enum-labels": {
+    "noPlacementMandate": {
+      "fr": "Pas de mandat de placement",
+      "nl": "Geen plaatsingsmandaat"
+    },
+    "placementMandateToProducersDisadvantage": {
+      "fr": "Mandat placement en désavantage du producteur",
+      "nl": "Plaatsingsmandaat ten nadele producent"
+    },
+    "placementMandateToProducersAdvantageNoComm": {
+      "fr": "Mandat placement en faveur du producteur, pas  de commission",
+      "nl": "Plaatsingsmandaat ten voordele producent, geen commissie"
+    },
+    "placementMandateToProducersAdvantageWithComm": {
+      "fr": "Mandat placement en faveur du producteur, avec commission",
+      "nl": "Plaatsingsmandaat ten voordele producent, met commissie"
+    }
+  }
+}

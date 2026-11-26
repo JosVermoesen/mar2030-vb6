@@ -1,0 +1,1184 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/contract/contractEvent/M0147.202701.json",
+ "title": "M0147 — La DIV émet un message de retour après immatriculation (New situation)",
+ "description": "Telebib2 DIV (Direction pour l'Immatriculation des Véhicules) return message. Issued by the Belgian vehicle registration authority back to the insurer after a vehicle registration request has been processed. Carries the policy reference, the registered vehicle (and optional trailer), the parties involved, and the registration tax.",
+ "description_i18n": {
+  "fr": "Message de retour DIV (Direction pour l'Immatriculation des Véhicules) Telebib2. Émis par l'administration belge des immatriculations vers la compagnie après traitement d'une demande d'immatriculation. Porte la référence de police, le véhicule immatriculé (et la remorque éventuelle), les parties impliquées et la taxe de mise en circulation.",
+  "nl": "Telebib2 DIV-retourbericht (Directie voor de Inschrijving van Voertuigen). Uitgegeven door de Belgische inschrijvingsadministratie naar de maatschappij na verwerking van een inschrijvingsaanvraag. Bevat de polisreferentie, het ingeschreven voertuig (en eventuele aanhangwagen), de betrokken partijen en de belasting op inverkeerstelling."
+ },
+ "type": "object",
+ "unevaluatedProperties": false,
+ "properties": {
+  "exchangeUnitBusinessContentDescription": {
+   "description": "MIG identifier. Always 'M0147' for this schema.",
+   "description_i18n": {
+    "fr": "Identifiant du MIG. Toujours 'M0147' pour ce schéma.",
+    "nl": "MIG-identificator. Altijd 'M0147' voor dit schema."
+   },
+   "type": "string",
+   "const": "M0147"
+  },
+  "exchangeUnitBusinessContentDescriptionVersion": {
+   "description": "MIG version. Always 7 for this schema (release 202701).",
+   "description_i18n": {
+    "fr": "Version du MIG. Toujours 7 pour ce schéma (version 202701).",
+    "nl": "MIG-versie. Altijd 7 voor dit schema (uitgave 202701)."
+   },
+   "type": "integer",
+   "const": 7
+  },
+  "domain": {
+   "description": "Business domain of the message. Always 'motor' for this message.",
+   "description_i18n": {
+    "fr": "Domaine métier du message. Toujours 'motor' pour ce message.",
+    "nl": "Bedrijfsdomein van het bericht. Altijd 'motor' voor dit bericht."
+   },
+   "type": "string",
+   "const": "motor"
+  },
+  "inceptionDate": {
+   "description": "Inception date.",
+   "description_i18n": {
+    "fr": "Date d'effet.",
+    "nl": "Aanvangsdatum."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "policyReference": {
+   "description": "Policy number.",
+   "description_i18n": {
+    "fr": "Numéro de police.",
+    "nl": "Polisnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "insurer": {
+   "description": "Insurance company carrying the policy.",
+   "description_i18n": {
+    "fr": "Compagnie d'assurance porteuse du contrat.",
+    "nl": "Verzekeringsmaatschappij die de polis draagt."
+   },
+   "$ref": "#/$defs/Insurer"
+  },
+  "intermediary": {
+   "description": "Intermediary (broker) handling the policy on behalf of the policyholder.",
+   "description_i18n": {
+    "fr": "Intermédiaire (courtier) gérant le contrat pour le compte du preneur.",
+    "nl": "Tussenpersoon (makelaar) die de polis beheert namens de verzekeringnemer."
+   },
+   "$ref": "#/$defs/Intermediary"
+  },
+  "mainPolicyHolder": {
+   "description": "Main policyholder of the policy.",
+   "description_i18n": {
+    "fr": "Preneur principal du contrat.",
+    "nl": "Hoofdverzekeringnemer van de polis."
+   },
+   "$ref": "#/$defs/MainPolicyHolder"
+  },
+  "motorisedVehicle": {
+   "description": "Insured motorised tractor vehicle.",
+   "description_i18n": {
+    "fr": "Véhicule automoteur tracteur assuré.",
+    "nl": "Verzekerd motorvoertuig (trekvoertuig)."
+   },
+   "$ref": "#/$defs/MotorisedVehicle"
+  },
+  "trailer": {
+   "description": "Insured trailer.",
+   "description_i18n": {
+    "fr": "Remorque assurée.",
+    "nl": "Verzekerde aanhangwagen."
+   },
+   "$ref": "#/$defs/Trailer"
+  }
+ },
+ "required": [
+  "exchangeUnitBusinessContentDescription",
+  "exchangeUnitBusinessContentDescriptionVersion",
+  "inceptionDate",
+  "policyReference",
+  "insurer",
+  "intermediary",
+  "mainPolicyHolder",
+  "domain"
+ ],
+ "$defs": {
+  "Insurer": {
+   "title": "Insurer",
+   "description": "Insurer party — standalone identification block carrying the insurance company's identifications (FSMA-typed) and seat or subsidiary identifier.",
+   "description_i18n": {
+    "fr": "Compagnie d'assurance — bloc d'identification autonome portant les identifications de la compagnie (typées FSMA) et l'identifiant de siège ou de filiale.",
+    "nl": "Verzekeraar — zelfstandig identificatieblok met de identificaties van de verzekeringsmaatschappij (FSMA-getypeerd) en de zetel- of filiaalidentificator."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Insurer identifications. The first identification entry carries the FSMA value as enforced by the contains constraint; up to three identifications are allowed (FSMA, company-specific, GBO Services slots).",
+     "description_i18n": {
+      "fr": "Identifications de la compagnie. La première entrée porte la valeur FSMA comme l'impose la contrainte contains; jusqu'à trois identifications sont permises (emplacements FSMA, propre à la compagnie, GBO Services).",
+      "nl": "Identificaties van de verzekeraar. De eerste identificatievermelding draagt de FSMA-waarde zoals afgedwongen door de contains-beperking; tot drie identificaties zijn toegestaan (FSMA-, bedrijfsspecifieke en GBO Services-posities)."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheFsma"
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the insurer.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de la compagnie.",
+      "nl": "Zetel- of filiaalidentificator van de verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    }
+   }
+  },
+  "Intermediary": {
+   "title": "Intermediary",
+   "description": "Intermediary party — standalone identification block for the broker carrying party identifications (FSMA and broker-specific) and seat or subsidiary identifier; nests the optional correspondent contact data.",
+   "description_i18n": {
+    "fr": "Intermédiaire — bloc d'identification autonome pour le courtier portant les identifications de partie (FSMA et propre au courtier) et l'identifiant de siège ou de filiale; imbrique les données de contact optionnelles du correspondant.",
+    "nl": "Tussenpersoon — zelfstandig identificatieblok voor de makelaar met partij-identificaties (FSMA en makelaarspecifiek) en zetel- of filiaalidentificator; nest de optionele correspondent-contactgegevens."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Intermediary identifications. The contains constraints require both an FSMA-typed entry and a broker-specific entry; up to three identifications are allowed.",
+     "description_i18n": {
+      "fr": "Identifications de l'intermédiaire. Les contraintes contains exigent à la fois une entrée typée FSMA et une entrée propre au courtier; jusqu'à trois identifications sont permises.",
+      "nl": "Identificaties van de tussenpersoon. De contains-beperkingen vereisen zowel een FSMA-getypeerde vermelding als een makelaarspecifieke vermelding; tot drie identificaties zijn toegestaan."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "allOf": [
+      {
+       "contains": {
+        "type": "object",
+        "properties": {
+         "codeListIdentifier": {
+          "const": "valueSpecificToTheFsma"
+         }
+        },
+        "required": [
+         "codeListIdentifier"
+        ]
+       }
+      },
+      {
+       "contains": {
+        "type": "object",
+        "properties": {
+         "codeListIdentifier": {
+          "const": "valueSpecificToTheBroker"
+         }
+        },
+        "required": [
+         "codeListIdentifier"
+        ]
+       }
+      }
+     ],
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the intermediary.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale de l'intermédiaire.",
+      "nl": "Zetel- of filiaalidentificator van de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "relatedCorrespondent": {
+     "description": "Optional correspondent contact data attached to the intermediary — name and communication channels.",
+     "description_i18n": {
+      "fr": "Données de contact optionnelles du correspondant rattaché à l'intermédiaire — nom et canaux de communication.",
+      "nl": "Optionele correspondent-contactgegevens gekoppeld aan de tussenpersoon — naam en communicatiekanalen."
+     },
+     "$ref": "#/$defs/Correspondent"
+    }
+   }
+  },
+  "Correspondent": {
+   "title": "Correspondent",
+   "description": "Correspondent contact data — official name and communication channels (office phone, fax, email).",
+   "description_i18n": {
+    "fr": "Données de contact du correspondant — nom officiel et canaux de communication (téléphone bureau, fax, courriel).",
+    "nl": "Correspondent-contactgegevens — officiële naam en communicatiekanalen (kantoortelefoon, fax, e-mail)."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "officialName": {
+     "description": "Official name of the correspondent.",
+     "description_i18n": {
+      "fr": "Nom officiel du correspondant.",
+      "nl": "Officiële naam van de correspondent."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+     "required": [
+      "firstName"
+     ]
+    },
+    "officePhoneNumber": {
+     "description": "Office phone number of the correspondent.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone bureau du correspondant.",
+      "nl": "Kantoortelefoonnummer van de correspondent."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 35
+    },
+    "faxNumber": {
+     "description": "Fax number of the correspondent.",
+     "description_i18n": {
+      "fr": "Numéro de fax du correspondant.",
+      "nl": "Faxnummer van de correspondent."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 35
+    },
+    "emailAddress": {
+     "description": "Email address of the correspondent.",
+     "description_i18n": {
+      "fr": "Adresse électronique du correspondant.",
+      "nl": "E-mailadres van de correspondent."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70,
+     "format": "email"
+    }
+   }
+  },
+  "MainPolicyHolder": {
+   "title": "MainPolicyHolder",
+   "description": "Main policyholder — standalone identification block carrying party identifications (company-specific and broker-specific), seat or subsidiary identifier, official name, official address, date of birth and the company-registry references (national register, KBO/BCE, establishment unit) plus the legal form code.",
+   "description_i18n": {
+    "fr": "Preneur principal — bloc d'identification autonome portant les identifications de partie (propre à la compagnie et propre au courtier), l'identifiant de siège ou de filiale, le nom officiel, l'adresse officielle, la date de naissance et les références aux registres d'entreprises (registre national, BCE/KBO, unité d'établissement) ainsi que le code de forme juridique.",
+    "nl": "Hoofdverzekeringnemer — zelfstandig identificatieblok met partij-identificaties (bedrijfsspecifiek en makelaarspecifiek), zetel- of filiaalidentificator, officiële naam, officieel adres, geboortedatum en de ondernemingsregisterreferenties (rijksregister, KBO/BCE, vestigingseenheid) plus de rechtsvormcode."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification",
+    "officialName",
+    "officialAddress",
+    "legalFormCode"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Policyholder identifications. The contains constraints require both a company-specific entry and a broker-specific entry; up to three identifications are allowed.",
+     "description_i18n": {
+      "fr": "Identifications du preneur. Les contraintes contains exigent à la fois une entrée propre à la compagnie et une entrée propre au courtier; jusqu'à trois identifications sont permises.",
+      "nl": "Identificaties van de verzekeringnemer. De contains-beperkingen vereisen zowel een bedrijfsspecifieke vermelding als een makelaarspecifieke vermelding; tot drie identificaties zijn toegestaan."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "allOf": [
+      {
+       "contains": {
+        "type": "object",
+        "properties": {
+         "codeListIdentifier": {
+          "const": "valueSpecificToTheCompany"
+         }
+        },
+        "required": [
+         "codeListIdentifier"
+        ]
+       }
+      },
+      {
+       "contains": {
+        "type": "object",
+        "properties": {
+         "codeListIdentifier": {
+          "const": "valueSpecificToTheBroker"
+         }
+        },
+        "required": [
+         "codeListIdentifier"
+        ]
+       }
+      }
+     ],
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identifier of the policyholder.",
+     "description_i18n": {
+      "fr": "Identifiant de siège ou de filiale du preneur.",
+      "nl": "Zetel- of filiaalidentificator van de verzekeringnemer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name of the policyholder.",
+     "description_i18n": {
+      "fr": "Nom officiel du preneur.",
+      "nl": "Officiële naam van de verzekeringnemer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address of the policyholder.",
+     "description_i18n": {
+      "fr": "Adresse officielle du preneur.",
+      "nl": "Officieel adres van de verzekeringnemer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+     "required": [
+      "cityName",
+      "houseNumber",
+      "postalCode",
+      "streetName"
+     ]
+    },
+    "dateOfBirth": {
+     "description": "Date of birth of the policyholder when the party is a natural person.",
+     "description_i18n": {
+      "fr": "Date de naissance du preneur lorsque la partie est une personne physique.",
+      "nl": "Geboortedatum van de verzekeringnemer wanneer de partij een natuurlijke persoon is."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nationalRegisterNumber": {
+     "description": "Belgian national register number of the policyholder when the party is a natural person.",
+     "description_i18n": {
+      "fr": "Numéro de registre national belge du preneur lorsque la partie est une personne physique.",
+      "nl": "Belgisch rijksregisternummer van de verzekeringnemer wanneer de partij een natuurlijke persoon is."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "kboBceNumber": {
+     "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) company number of the policyholder when the party is a legal entity.",
+     "description_i18n": {
+      "fr": "Numéro d'entreprise à la Banque-Carrefour des Entreprises (BCE/KBO) du preneur lorsque la partie est une personne morale.",
+      "nl": "Ondernemingsnummer in de Kruispuntbank van Ondernemingen (KBO/BCE) van de verzekeringnemer wanneer de partij een rechtspersoon is."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number issued by the Crossroads Bank for Enterprises identifying the operating site of the policyholder.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement délivré par la Banque-Carrefour des Entreprises identifiant le site d'exploitation du preneur.",
+      "nl": "Vestigingseenheidnummer afgegeven door de Kruispuntbank van Ondernemingen, dat de exploitatievestiging van de verzekeringnemer identificeert."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "legalFormCode": {
+     "description": "Legal form code of the policyholder (limited liability company, sole proprietorship, etc.).",
+     "description_i18n": {
+      "fr": "Code de la forme juridique du preneur (SRL, entreprise individuelle, etc.).",
+      "nl": "Rechtsvormcode van de verzekeringnemer (BV, eenmanszaak, enz.)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/legalFormCode_V15.json"
+    }
+   }
+  },
+  "MotorisedVehicle": {
+   "title": "MotorisedVehicle",
+   "description": "Insured motorised tractor vehicle — make/model/type, registration plate and chassis identification, certification references, technical specifications (mass, capacity, emissions) and the registration tax amount communicated by the Belgian Vehicle Registration Office (DIV).",
+   "description_i18n": {
+    "fr": "Véhicule automoteur tracteur assuré — marque/modèle/type, identifications plaque et châssis, références de certification, caractéristiques techniques (masse, capacité, émissions) et taxe de mise en circulation communiquée par la Direction pour l'Immatriculation des Véhicules (DIV).",
+    "nl": "Verzekerd motorvoertuig (trekvoertuig) — merk/model/type, kenteken- en chassisidentificatie, certificeringsreferenties, technische gegevens (massa, capaciteit, emissies) en inverkeerstellingsbelasting meegedeeld door de Dienst Inschrijving Voertuigen (DIV)."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "objectQualifier",
+    "vehicleMakeModelType",
+    "lastRegistrationDate",
+    "firstRegistrationDate",
+    "numberPlate",
+    "chassisNumber",
+    "vinUnifier",
+    "chassisNumberCheckDigit",
+    "pvaPvgNumber",
+    "divMakeModelCode",
+    "febiacTechnicarId",
+    "specialNumberPlateCode",
+    "divVehicleTypeCode",
+    "fuelCode",
+    "vehicleColour",
+    "pedalAssistance",
+    "vehicleRegistrationTax",
+    "engineCapacityInCC",
+    "enginePowerInKw",
+    "massInRunningOrderInKg",
+    "maximumAuthorisedWeightInKg",
+    "maximumTrainWeightInKg",
+    "numberOfSeats",
+    "numberOfStandingPlaces"
+   ],
+   "properties": {
+    "objectQualifier": {
+     "description": "Risk object discriminator: tractor vehicle.",
+     "description_i18n": {
+      "fr": "Discriminateur d'objet de risque : véhicule tracteur.",
+      "nl": "Discriminator van risico-object: trekvoertuig."
+     },
+     "const": "tractorVehicle"
+    },
+    "riskObjectIdentification": {
+     "description": "Risk object identification entries — up to three identifications qualified by the relevant code list scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'objet de risque — jusqu'à trois identifications qualifiées par le schéma de liste de codes pertinent.",
+      "nl": "Identificatievermeldingen van het risicoobject — tot drie identificaties gekwalificeerd door het relevante codelijstschema."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "vehicleMakeModelType": {
+     "description": "Make, model and type designation of the vehicle.",
+     "description_i18n": {
+      "fr": "Désignation marque, modèle et type du véhicule.",
+      "nl": "Merk-, model- en typeaanduiding van het voertuig."
+     },
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "makeName": {
+       "description": "Make (brand) name of the vehicle.",
+       "description_i18n": {
+        "fr": "Marque (constructeur) du véhicule.",
+        "nl": "Merk (fabrikant) van het voertuig."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 35
+      },
+      "modelName": {
+       "description": "Model name of the vehicle.",
+       "description_i18n": {
+        "fr": "Nom du modèle du véhicule.",
+        "nl": "Modelnaam van het voertuig."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 35
+      },
+      "typeName": {
+       "description": "Type or variant designation of the vehicle.",
+       "description_i18n": {
+        "fr": "Désignation du type ou de la variante du véhicule.",
+        "nl": "Type- of variantaanduiding van het voertuig."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 35
+      }
+     }
+    },
+    "lastRegistrationDate": {
+     "description": "Date of the most recent registration of the vehicle with the DIV.",
+     "description_i18n": {
+      "fr": "Date de la dernière immatriculation du véhicule auprès de la DIV.",
+      "nl": "Datum van de meest recente inschrijving van het voertuig bij de DIV."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "numberPlateDeregistrationDate": {
+     "description": "Date on which the registration plate was cancelled.",
+     "description_i18n": {
+      "fr": "Date à laquelle la plaque d'immatriculation a été radiée.",
+      "nl": "Datum waarop de kentekenplaat werd geschrapt."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "firstRegistrationDate": {
+     "description": "Date of first use or first registration of the vehicle.",
+     "description_i18n": {
+      "fr": "Date de première mise en circulation ou première immatriculation du véhicule.",
+      "nl": "Datum van eerste ingebruikname of eerste inschrijving van het voertuig."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "numberPlate": {
+     "description": "Vehicle registration plate reference.",
+     "description_i18n": {
+      "fr": "Référence de plaque d'immatriculation du véhicule.",
+      "nl": "Kentekenreferentie van het voertuig."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "chassisNumber": {
+     "description": "Vehicle chassis number (VIN).",
+     "description_i18n": {
+      "fr": "Numéro de châssis (VIN) du véhicule.",
+      "nl": "Chassisnummer (VIN) van het voertuig."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "vinUnifier": {
+     "description": "VIN unifier cross-reference code.",
+     "description_i18n": {
+      "fr": "Code de référence croisée unificateur VIN.",
+      "nl": "VIN-unifier kruisverwijzingscode."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "chassisNumberCheckDigit": {
+     "description": "Check digit computed from the chassis number.",
+     "description_i18n": {
+      "fr": "Chiffre de contrôle calculé à partir du numéro de châssis.",
+      "nl": "Controlecijfer berekend op basis van het chassisnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "pvaPvgNumber": {
+     "description": "PVA/PVG (approval report) reference number.",
+     "description_i18n": {
+      "fr": "Numéro de référence PVA/PVG (procès-verbal d'agréation).",
+      "nl": "Referentienummer PVA/PVG (proces-verbaal van goedkeuring)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "divMakeModelCode": {
+     "description": "DIV (Belgian Vehicle Registration Office) code identifying the make and model.",
+     "description_i18n": {
+      "fr": "Code DIV (Direction pour l'Immatriculation des Véhicules) identifiant la marque et le modèle.",
+      "nl": "DIV-code (Dienst Inschrijving Voertuigen) die merk en model identificeert."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "febiacTechnicarId": {
+     "description": "FEBIAC/Technicar technical vehicle identifier.",
+     "description_i18n": {
+      "fr": "Identifiant technique du véhicule FEBIAC/Technicar.",
+      "nl": "Technische voertuigidentificator FEBIAC/Technicar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "wvtaCodeNumber": {
+     "description": "Whole-vehicle type-approval (WVTA) code number.",
+     "description_i18n": {
+      "fr": "Numéro de code de réception européenne par type complet de véhicule (WVTA).",
+      "nl": "Codenummer van de Europese typegoedkeuring voor het volledige voertuig (WVTA)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "wvtaCodeVariant": {
+     "description": "Whole-vehicle type-approval (WVTA) variant code.",
+     "description_i18n": {
+      "fr": "Code variante de réception européenne par type complet de véhicule (WVTA).",
+      "nl": "Variantcode van de Europese typegoedkeuring voor het volledige voertuig (WVTA)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "wvtaCodeVersion": {
+     "description": "Whole-vehicle type-approval (WVTA) version code.",
+     "description_i18n": {
+      "fr": "Code version de réception européenne par type complet de véhicule (WVTA).",
+      "nl": "Versiecode van de Europese typegoedkeuring voor het volledige voertuig (WVTA)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "divApplicationFormReference": {
+     "description": "Reference of the DIV application form filed for the registration.",
+     "description_i18n": {
+      "fr": "Référence du formulaire de demande DIV introduit pour l'immatriculation.",
+      "nl": "Referentie van het bij de DIV ingediende aanvraagformulier voor de inschrijving."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "specialNumberPlateCode": {
+     "description": "Special number plate code (e.g. trade plate, transit plate, dealer plate).",
+     "description_i18n": {
+      "fr": "Code de plaque d'immatriculation spéciale (p.ex. plaque commerciale, plaque transit, plaque marchand).",
+      "nl": "Code voor speciale kentekenplaat (bijv. handelaarsplaat, transitplaat, verkoperplaat)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/specialNumberPlateCode_V4.json"
+    },
+    "divCommercialPlateCategory": {
+     "description": "Category of the special licence plate.",
+     "description_i18n": {
+      "fr": "Catégorie de la plaque d'immatriculation spéciale.",
+      "nl": "Categorie van de speciale kentekenplaat."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divCommercialPlateCategory_V1.json"
+    },
+    "divVehicleTypeCode": {
+     "description": "DIV vehicle type code (passenger car, light truck, motorcycle, ...).",
+     "description_i18n": {
+      "fr": "Code DIV du type de véhicule (voiture, camionnette, moto, ...).",
+      "nl": "DIV-code van het voertuigtype (personenwagen, lichte vrachtwagen, motorfiets, ...)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divVehicleTypeCode_V7.json"
+    },
+    "fuelCode": {
+     "description": "Fuel code (petrol, diesel, electric, hybrid, ...).",
+     "description_i18n": {
+      "fr": "Code carburant (essence, diesel, électrique, hybride, ...).",
+      "nl": "Brandstofcode (benzine, diesel, elektrisch, hybride, ...)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/fuelCode_V8.json"
+    },
+    "vehicleColour": {
+     "description": "Colour of the vehicle.",
+     "description_i18n": {
+      "fr": "Couleur du véhicule.",
+      "nl": "Kleur van het voertuig."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleColour_V1.json"
+    },
+    "numberPlateFormat": {
+     "description": "Format of the number plate (standard format, custom format, foreign format, ...).",
+     "description_i18n": {
+      "fr": "Format de la plaque d'immatriculation (format standard, format personnalisé, format étranger, ...).",
+      "nl": "Formaat van de kentekenplaat (standaardformaat, gepersonaliseerd formaat, buitenlands formaat, ...)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/numberPlateFormat_V3.json"
+    },
+    "pedalAssistance": {
+     "description": "Pedal assistance code for cycles (no assistance, electric assistance, ...).",
+     "description_i18n": {
+      "fr": "Code d'assistance au pédalage pour les cycles (sans assistance, assistance électrique, ...).",
+      "nl": "Code voor trapondersteuning voor fietsen (zonder ondersteuning, elektrische ondersteuning, ...)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/pedalAssistance_V1.json"
+    },
+    "hasCustomisedNumberPlate": {
+     "description": "Indicates whether the vehicle carries a personalised number plate.",
+     "description_i18n": {
+      "fr": "Indique si le véhicule porte une plaque personnalisée.",
+      "nl": "Geeft aan of het voertuig een gepersonaliseerde kentekenplaat draagt."
+     },
+     "type": "boolean"
+    },
+    "isSpeedPedelec": {
+     "description": "Indicates whether the cycle is a speed pedelec.",
+     "description_i18n": {
+      "fr": "Indique si le cycle est un speed pedelec.",
+      "nl": "Geeft aan of de fiets een speed pedelec is."
+     },
+     "type": "boolean"
+    },
+    "isVehicleNewAtInception": {
+     "description": "Indicates whether the policy application targets a brand-new vehicle.",
+     "description_i18n": {
+      "fr": "Indique si la demande de police porte sur un véhicule neuf.",
+      "nl": "Geeft aan of de polisaanvraag een nieuw voertuig betreft."
+     },
+     "type": "boolean"
+    },
+    "vehicleRegistrationTax": {
+     "description": "Vehicle registration tax (taxe de mise en circulation) communicated for the vehicle, expressed in euro with 2 decimals.",
+     "description_i18n": {
+      "fr": "Taxe de mise en circulation communiquée pour le véhicule, exprimée en euros avec 2 décimales.",
+      "nl": "Inverkeerstellingsbelasting meegedeeld voor het voertuig, uitgedrukt in euro met 2 decimalen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "engineCapacityInCC": {
+     "description": "Engine capacity expressed in cubic centimetres.",
+     "description_i18n": {
+      "fr": "Cylindrée du moteur exprimée en centimètres cubes.",
+      "nl": "Cilinderinhoud van de motor uitgedrukt in kubieke centimeter."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "enginePowerInKw": {
+     "description": "Engine power expressed in kilowatts.",
+     "description_i18n": {
+      "fr": "Puissance du moteur exprimée en kilowatts.",
+      "nl": "Motorvermogen uitgedrukt in kilowatt."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "maximumSpeedInKmPerHour": {
+     "description": "Maximum design speed of the vehicle.",
+     "description_i18n": {
+      "fr": "Vitesse maximale de construction du véhicule.",
+      "nl": "Maximale ontwerpsnelheid van het voertuig."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "tareInKg": {
+     "description": "Tare (unladen weight) of the vehicle expressed in kilograms.",
+     "description_i18n": {
+      "fr": "Tare (poids à vide) du véhicule exprimée en kilogrammes.",
+      "nl": "Tarra (leeggewicht) van het voertuig uitgedrukt in kilogram."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "massInRunningOrderInKg": {
+     "description": "Mass in running order of the vehicle expressed in kilograms.",
+     "description_i18n": {
+      "fr": "Masse en ordre de marche du véhicule exprimée en kilogrammes.",
+      "nl": "Massa in rijklare staat van het voertuig uitgedrukt in kilogram."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "maximumAuthorisedWeightInKg": {
+     "description": "Maximum authorised mass of the vehicle expressed in kilograms.",
+     "description_i18n": {
+      "fr": "Masse maximale autorisée du véhicule exprimée en kilogrammes.",
+      "nl": "Maximaal toegestane massa van het voertuig uitgedrukt in kilogram."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "maximumTrainWeightInKg": {
+     "description": "Maximum authorised train mass (vehicle plus trailer) expressed in kilograms.",
+     "description_i18n": {
+      "fr": "Masse maximale autorisée du train (véhicule plus remorque) exprimée en kilogrammes.",
+      "nl": "Maximaal toegestane treinmassa (voertuig plus aanhangwagen) uitgedrukt in kilogram."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "numberOfDoors": {
+     "description": "Number of doors of the vehicle.",
+     "description_i18n": {
+      "fr": "Nombre de portes du véhicule.",
+      "nl": "Aantal deuren van het voertuig."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfSeats": {
+     "description": "Number of seated places (driver included).",
+     "description_i18n": {
+      "fr": "Nombre de places assises (conducteur compris).",
+      "nl": "Aantal zitplaatsen (bestuurder inbegrepen)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfStandingPlaces": {
+     "description": "Number of standing places authorised in the vehicle.",
+     "description_i18n": {
+      "fr": "Nombre de places debout autorisées dans le véhicule.",
+      "nl": "Aantal toegestane staanplaatsen in het voertuig."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "co2EmissionInGrPerKm": {
+     "description": "CO2 emission of the vehicle expressed in grams per kilometre (NEDC).",
+     "description_i18n": {
+      "fr": "Émission de CO2 du véhicule exprimée en grammes par kilomètre (NEDC).",
+      "nl": "CO2-uitstoot van het voertuig uitgedrukt in gram per kilometer (NEDC)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "co2WltpInGrPerKm": {
+     "description": "CO2 emission of the vehicle expressed in grams per kilometre measured under WLTP.",
+     "description_i18n": {
+      "fr": "Émission de CO2 du véhicule exprimée en grammes par kilomètre mesurée selon la procédure WLTP.",
+      "nl": "CO2-uitstoot van het voertuig uitgedrukt in gram per kilometer gemeten volgens WLTP."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "wvtaCodeNumberFreeText": {
+     "description": "Free-text complement clarifying the WVTA code reference.",
+     "description_i18n": {
+      "fr": "Texte libre complétant la référence WVTA.",
+      "nl": "Vrije tekst ter verduidelijking van de WVTA-referentie."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   }
+  },
+  "Trailer": {
+   "title": "Trailer",
+   "description": "Insured trailer risk object — make/model/type, registration plate and chassis identification, certification references, applicable special-plate codes and the registration tax amount communicated by the Belgian Vehicle Registration Office (DIV). Carries fewer technical attributes than a tractor vehicle (no engine specs, only tare and authorised weight).",
+   "description_i18n": {
+    "fr": "Objet de risque remorque assuré — marque/modèle/type, identifications plaque et châssis, références de certification, codes de plaque spéciale applicables et taxe de mise en circulation communiquée par la Direction pour l'Immatriculation des Véhicules (DIV). Porte moins de caractéristiques techniques qu'un véhicule tracteur (pas de spécifications moteur, uniquement la tare et le poids autorisé).",
+    "nl": "Verzekerd risicoobject aanhangwagen — merk/model/type, kenteken- en chassisidentificatie, certificeringsreferenties, toepasselijke speciale-kentekenplaatcodes en inverkeerstellingsbelasting meegedeeld door de Dienst Inschrijving Voertuigen (DIV). Draagt minder technische attributen dan een trekvoertuig (geen motorspecificaties, enkel tarra en toegestaan gewicht)."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "objectQualifier",
+    "vehicleMakeModelType",
+    "lastRegistrationDate",
+    "firstRegistrationDate",
+    "numberPlate",
+    "chassisNumber",
+    "vinUnifier",
+    "chassisNumberCheckDigit",
+    "pvaPvgNumber",
+    "divMakeModelCode",
+    "febiacTechnicarId",
+    "specialNumberPlateCode",
+    "divVehicleTypeCode",
+    "vehicleRegistrationTax",
+    "maximumAuthorisedWeightInKg"
+   ],
+   "properties": {
+    "objectQualifier": {
+     "description": "Risk object discriminator: trailer.",
+     "description_i18n": {
+      "fr": "Discriminateur d'objet de risque : remorque.",
+      "nl": "Discriminator van risico-object: aanhangwagen."
+     },
+     "const": "trailer"
+    },
+    "riskObjectIdentification": {
+     "description": "Risk object identification entries — up to three identifications qualified by the relevant code list scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'objet de risque — jusqu'à trois identifications qualifiées par le schéma de liste de codes pertinent.",
+      "nl": "Identificatievermeldingen van het risicoobject — tot drie identificaties gekwalificeerd door het relevante codelijstschema."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "vehicleMakeModelType": {
+     "description": "Make, model and type designation of the trailer.",
+     "description_i18n": {
+      "fr": "Désignation marque, modèle et type de la remorque.",
+      "nl": "Merk-, model- en typeaanduiding van de aanhangwagen."
+     },
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "makeName": {
+       "description": "Make (brand) name of the trailer.",
+       "description_i18n": {
+        "fr": "Marque (constructeur) de la remorque.",
+        "nl": "Merk (fabrikant) van de aanhangwagen."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 35
+      },
+      "modelName": {
+       "description": "Model name of the trailer.",
+       "description_i18n": {
+        "fr": "Nom du modèle de la remorque.",
+        "nl": "Modelnaam van de aanhangwagen."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 35
+      },
+      "typeName": {
+       "description": "Type or variant designation of the trailer.",
+       "description_i18n": {
+        "fr": "Désignation du type ou de la variante de la remorque.",
+        "nl": "Type- of variantaanduiding van de aanhangwagen."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 35
+      }
+     }
+    },
+    "lastRegistrationDate": {
+     "description": "Date of the most recent registration of the trailer with the DIV.",
+     "description_i18n": {
+      "fr": "Date de la dernière immatriculation de la remorque auprès de la DIV.",
+      "nl": "Datum van de meest recente inschrijving van de aanhangwagen bij de DIV."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "numberPlateDeregistrationDate": {
+     "description": "Date on which the registration plate of the trailer was cancelled.",
+     "description_i18n": {
+      "fr": "Date à laquelle la plaque d'immatriculation de la remorque a été radiée.",
+      "nl": "Datum waarop de kentekenplaat van de aanhangwagen werd geschrapt."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "firstRegistrationDate": {
+     "description": "Date of first use or first registration of the trailer.",
+     "description_i18n": {
+      "fr": "Date de première mise en circulation ou première immatriculation de la remorque.",
+      "nl": "Datum van eerste ingebruikname of eerste inschrijving van de aanhangwagen."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "numberPlate": {
+     "description": "Trailer registration plate reference.",
+     "description_i18n": {
+      "fr": "Référence de plaque d'immatriculation de la remorque.",
+      "nl": "Kentekenreferentie van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "chassisNumber": {
+     "description": "Trailer chassis number (VIN).",
+     "description_i18n": {
+      "fr": "Numéro de châssis (VIN) de la remorque.",
+      "nl": "Chassisnummer (VIN) van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "vinUnifier": {
+     "description": "VIN unifier cross-reference code of the trailer.",
+     "description_i18n": {
+      "fr": "Code de référence croisée unificateur VIN de la remorque.",
+      "nl": "VIN-unifier kruisverwijzingscode van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "chassisNumberCheckDigit": {
+     "description": "Check digit computed from the chassis number of the trailer.",
+     "description_i18n": {
+      "fr": "Chiffre de contrôle calculé à partir du numéro de châssis de la remorque.",
+      "nl": "Controlecijfer berekend op basis van het chassisnummer van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "pvaPvgNumber": {
+     "description": "PVA/PVG (approval report) reference number for the trailer.",
+     "description_i18n": {
+      "fr": "Numéro de référence PVA/PVG (procès-verbal d'agréation) de la remorque.",
+      "nl": "Referentienummer PVA/PVG (proces-verbaal van goedkeuring) van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "divMakeModelCode": {
+     "description": "DIV code identifying the make and model of the trailer.",
+     "description_i18n": {
+      "fr": "Code DIV identifiant la marque et le modèle de la remorque.",
+      "nl": "DIV-code die merk en model van de aanhangwagen identificeert."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "febiacTechnicarId": {
+     "description": "FEBIAC/Technicar technical identifier of the trailer.",
+     "description_i18n": {
+      "fr": "Identifiant technique FEBIAC/Technicar de la remorque.",
+      "nl": "Technische FEBIAC/Technicar-identificator van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "wvtaCodeNumber": {
+     "description": "Whole-vehicle type-approval (WVTA) code number for the trailer.",
+     "description_i18n": {
+      "fr": "Numéro de code de réception européenne par type complet (WVTA) pour la remorque.",
+      "nl": "Codenummer van de Europese typegoedkeuring voor het volledige voertuig (WVTA) voor de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "wvtaCodeVariant": {
+     "description": "Whole-vehicle type-approval (WVTA) variant code for the trailer.",
+     "description_i18n": {
+      "fr": "Code variante de réception européenne par type complet (WVTA) pour la remorque.",
+      "nl": "Variantcode van de Europese typegoedkeuring voor het volledige voertuig (WVTA) voor de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "wvtaCodeVersion": {
+     "description": "Whole-vehicle type-approval (WVTA) version code for the trailer.",
+     "description_i18n": {
+      "fr": "Code version de réception européenne par type complet (WVTA) pour la remorque.",
+      "nl": "Versiecode van de Europese typegoedkeuring voor het volledige voertuig (WVTA) voor de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "divApplicationFormReference": {
+     "description": "Reference of the DIV application form filed for the trailer's registration.",
+     "description_i18n": {
+      "fr": "Référence du formulaire de demande DIV introduit pour l'immatriculation de la remorque.",
+      "nl": "Referentie van het bij de DIV ingediende aanvraagformulier voor de inschrijving van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "specialNumberPlateCode": {
+     "description": "Special number plate code applicable to the trailer.",
+     "description_i18n": {
+      "fr": "Code de plaque d'immatriculation spéciale applicable à la remorque.",
+      "nl": "Code voor speciale kentekenplaat van toepassing op de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/specialNumberPlateCode_V4.json"
+    },
+    "divCommercialPlateCategory": {
+     "description": "Category of the special licence plate of the trailer.",
+     "description_i18n": {
+      "fr": "Catégorie de la plaque d'immatriculation spéciale de la remorque.",
+      "nl": "Categorie van de speciale kentekenplaat van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divCommercialPlateCategory_V1.json"
+    },
+    "divVehicleTypeCode": {
+     "description": "DIV vehicle type code applicable to the trailer.",
+     "description_i18n": {
+      "fr": "Code DIV du type de véhicule applicable à la remorque.",
+      "nl": "DIV-code van het voertuigtype voor de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divVehicleTypeCode_V7.json"
+    },
+    "numberPlateFormat": {
+     "description": "Format of the trailer's number plate.",
+     "description_i18n": {
+      "fr": "Format de la plaque d'immatriculation de la remorque.",
+      "nl": "Formaat van de kentekenplaat van de aanhangwagen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/numberPlateFormat_V3.json"
+    },
+    "hasCustomisedNumberPlate": {
+     "description": "Indicates whether the trailer carries a personalised number plate.",
+     "description_i18n": {
+      "fr": "Indique si la remorque porte une plaque personnalisée.",
+      "nl": "Geeft aan of de aanhangwagen een gepersonaliseerde kentekenplaat draagt."
+     },
+     "type": "boolean"
+    },
+    "isVehicleNewAtInception": {
+     "description": "Indicates whether the policy application targets a brand-new trailer.",
+     "description_i18n": {
+      "fr": "Indique si la demande de police porte sur une remorque neuve.",
+      "nl": "Geeft aan of de polisaanvraag een nieuwe aanhangwagen betreft."
+     },
+     "type": "boolean"
+    },
+    "vehicleRegistrationTax": {
+     "description": "Vehicle registration tax (taxe de mise en circulation) communicated for the trailer, expressed in euro with 2 decimals.",
+     "description_i18n": {
+      "fr": "Taxe de mise en circulation communiquée pour la remorque, exprimée en euros avec 2 décimales.",
+      "nl": "Inverkeerstellingsbelasting meegedeeld voor de aanhangwagen, uitgedrukt in euro met 2 decimalen."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "tareInKg": {
+     "description": "Tare (unladen weight) of the trailer expressed in kilograms.",
+     "description_i18n": {
+      "fr": "Tare (poids à vide) de la remorque exprimée en kilogrammes.",
+      "nl": "Tarra (leeggewicht) van de aanhangwagen uitgedrukt in kilogram."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "maximumAuthorisedWeightInKg": {
+     "description": "Maximum authorised mass of the trailer expressed in kilograms.",
+     "description_i18n": {
+      "fr": "Masse maximale autorisée de la remorque exprimée en kilogrammes.",
+      "nl": "Maximaal toegestane massa van de aanhangwagen uitgedrukt in kilogram."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    }
+   }
+  }
+ }
+}

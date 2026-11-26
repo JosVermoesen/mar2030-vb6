@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/referenceBonusMalusClass_V3.json",
+  "title": "ReferenceBonusMalusClass",
+  "description": "Telebib2 code list 'ReferenceBonusMalusClass' — version 3.",
+  "type": "string",
+  "enum": [ "classA", "classB", "classC", "classD", "classR" ],
+  "x-enum-labels": {
+    "classA": {
+      "fr": "Classe A",
+      "nl": "Klasse A"
+    },
+    "classB": {
+      "fr": "Classe B",
+      "nl": "Klasse B"
+    },
+    "classC": {
+      "fr": "Classe C",
+      "nl": "Klasse C"
+    },
+    "classD": {
+      "fr": "Classe D",
+      "nl": "Klasse D"
+    },
+    "classR": {
+      "fr": "Classe R",
+      "nl": "Klasse R"
+    }
+  }
+}

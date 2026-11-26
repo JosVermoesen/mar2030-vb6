@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRod001.202701.json",
+  "title": "EvtRod001",
+  "description": "Vehicle-specific event risk-object data extending evtRodGen for motorised vehicles, trailers, vessels, fleets, non-motorised vehicles or aircraft. Carries the vehicle identification, value attributes and the driver.",
+  "description_i18n": {
+    "fr": "Donnees specifiques d'objet de risque vehicule etendant evtRodGen pour vehicules automoteurs, remorques, engins nautiques, flottes, vehicules non automoteurs ou engins aeriens. Porte l'identification du vehicule, les attributs de valeur et le conducteur.",
+    "nl": "Voertuigspecifieke gebeurtenis-risico-objectgegevens die evtRodGen uitbreiden voor motorvoertuigen, aanhangwagens, vaartuigen, vloten, niet-gemotoriseerde voertuigen of luchtvaartuigen. Bevat de voertuigidentificatie, waarde-attributen en de bestuurder."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. One of the vehicle-family qualifiers for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. L'un des qualificateurs de la famille vehicule pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Een van de voertuig-familie kwalificatoren voor dit fragment."
+      },
+      "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft" ]
+    },
+    "riskObjectIdentification": {
+      "description": "Risk object identification details (identifier, code list, name). Up to three.",
+      "description_i18n": {
+        "fr": "Détails d'identification de l'objet de risque (identifiant, liste de codes, nom). Jusqu'à trois.",
+        "nl": "Identificatiegegevens van het risico-object (identificator, codelijst, naam). Tot drie."
+      },
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json"
+      }
+    },
+    "vehicleMakeModelType": {
+      "description": "Make, model and type designation of the vehicle.",
+      "description_i18n": {
+        "fr": "Marque, modele et designation de type du vehicule.",
+        "nl": "Merk, model en type-aanduiding van het voertuig."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "makeName": {
+          "description": "Vehicle make (brand name).",
+          "description_i18n": {
+            "fr": "Marque du vehicule.",
+            "nl": "Merk van het voertuig."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "modelName": {
+          "description": "Vehicle model name.",
+          "description_i18n": {
+            "fr": "Nom du modele du vehicule.",
+            "nl": "Modelnaam van het voertuig."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "typeName": {
+          "description": "Vehicle type or variant designation.",
+          "description_i18n": {
+            "fr": "Designation du type ou de la variante du vehicule.",
+            "nl": "Type- of variantaanduiding van het voertuig."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        }
+      }
+    },
+    "numberPlate": {
+      "description": "Registration plate number of the vehicle.",
+      "description_i18n": {
+        "fr": "Numero de plaque d'immatriculation du vehicule.",
+        "nl": "Nummerplaat van het voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "chassisNumber": {
+      "description": "Chassis (vehicle identification) number of the vehicle.",
+      "description_i18n": {
+        "fr": "Numero de chassis du vehicule.",
+        "nl": "Chassisnummer van het voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "divVehicleTypeCode": {
+      "description": "Vehicle type, coded.",
+      "description_i18n": {
+        "fr": "Type de vehicule, code.",
+        "nl": "Voertuigtype, gecodeerd."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the vehicle code list.",
+              "description_i18n": {
+                "fr": "Valeur codee restreinte a la liste des codes vehicule.",
+                "nl": "Gecodeerde waarde beperkt tot de voertuigcodelijst."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divVehicleTypeCode_V7.json"
+            }
+          }
+        }
+      ]
+    },
+    "vehicleUse": {
+      "description": "Use of the vehicle, coded.",
+      "description_i18n": {
+        "fr": "Usage du vehicule, code.",
+        "nl": "Gebruik van het voertuig, gecodeerd."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the vehicle usage code list.",
+              "description_i18n": {
+                "fr": "Valeur codee restreinte a la liste des codes d'usage vehicule.",
+                "nl": "Gecodeerde waarde beperkt tot de voertuiggebruikcodelijst."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleUse_V7.json"
+            }
+          }
+        }
+      ]
+    },
+    "vehicleValueCalculationBasisType": {
+      "description": "Value covered for motorised vehicles, coded.",
+      "description_i18n": {
+        "fr": "Valeur couverte pour vehicules motorises, code.",
+        "nl": "Gedekte waarde voor gemotoriseerde voertuigen, gecodeerd."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the covered-value-for-motorised-vehicles code list.",
+              "description_i18n": {
+                "fr": "Valeur codee restreinte a la liste des codes de valeur couverte pour vehicules motorises.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst van gedekte waarde voor gemotoriseerde voertuigen."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleValueCalculationBasisType_V9.json"
+            }
+          }
+        }
+      ]
+    },
+    "isFinanced": {
+      "description": "Indicates whether the vehicle is financed.",
+      "description_i18n": {
+        "fr": "Indique si le vehicule est finance.",
+        "nl": "Geeft aan of het voertuig gefinancierd is."
+      },
+      "type": "boolean"
+    },
+    "listPriceExcludingVat": {
+      "description": "List price of the vehicle excluding VAT.",
+      "description_i18n": {
+        "fr": "Prix catalogue du vehicule hors TVA.",
+        "nl": "Catalogusprijs van het voertuig exclusief btw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "insuredValueExcludingVat": {
+      "description": "Insured value as set by the insurer.",
+      "description_i18n": {
+        "fr": "Valeur assuree fixee par l'assureur.",
+        "nl": "Verzekerde waarde vastgesteld door de verzekeraar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "insuredValueIncludingVat": {
+      "description": "Insured value as set by the insurer, VAT inclusive.",
+      "description_i18n": {
+        "fr": "Valeur assuree fixee par l'assureur, TVA comprise.",
+        "nl": "Verzekerde waarde vastgesteld door de verzekeraar, btw inbegrepen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "driver": {
+      "description": "Driver of the vehicle.",
+      "description_i18n": {
+        "fr": "Conducteur du vehicule.",
+        "nl": "Bestuurder van het voertuig."
+      },
+      "$ref": "#/$defs/PartyDriver"
+    },
+    "guarantees": {
+      "description": "Guarantees (ICD) applicable to this risk-object block. At least one.",
+      "description_i18n": {
+        "fr": "Garanties (ICD) applicables a ce bloc objet de risque. Au moins une.",
+        "nl": "Waarborgen (ICD) van toepassing op dit risico-objectblok. Ten minste een."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Guarantee"
+      }
+    }
+  },
+  "$defs": {
+    "PartyDriver": {
+      "title": "PartyDriver",
+      "description": "Driver of the vehicle. Standalone party block carrying the driver's identifications, seat/subsidiary identifier, name, address, date of birth and breath-test indicator.",
+      "description_i18n": {
+        "fr": "Conducteur du vehicule. Bloc de partie autonome portant les identifications du conducteur, l'identifiant de siege ou de filiale, le nom, l'adresse, la date de naissance et l'indicateur de test d'haleine.",
+        "nl": "Bestuurder van het voertuig. Zelfstandig partijblok met de identificaties van de bestuurder, de zetel- of filiaalidentificatie, de naam, het adres, de geboortedatum en de ademtestindicator."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Identifications of the driver.",
+          "description_i18n": {
+            "fr": "Identifications du conducteur.",
+            "nl": "Identificaties van de bestuurder."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identifier of the driver.",
+          "description_i18n": {
+            "fr": "Identifiant de siege ou de filiale du conducteur.",
+            "nl": "Zetel- of filiaalidentificatie van de bestuurder."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the driver.",
+          "description_i18n": {
+            "fr": "Nom officiel du conducteur.",
+            "nl": "Officiele naam van de bestuurder."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the driver.",
+          "description_i18n": {
+            "fr": "Adresse officielle du conducteur.",
+            "nl": "Officieel adres van de bestuurder."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "dateOfBirth": {
+          "description": "Date of birth of the driver.",
+          "description_i18n": {
+            "fr": "Date de naissance du conducteur.",
+            "nl": "Geboortedatum van de bestuurder."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "hasBreathTestPerformed": {
+          "description": "Indicates whether a breath test was performed on the driver.",
+          "description_i18n": {
+            "fr": "Indique si un test d'haleine a ete effectue sur le conducteur.",
+            "nl": "Geeft aan of er een ademtest werd uitgevoerd bij de bestuurder."
+          },
+          "type": "boolean"
+        }
+      }
+    },
+    "Guarantee": {
+      "title": "Guarantee",
+      "description": "One guarantee (ICD) of the event risk object: its qualifier and optional free name, an optional deductible, and the covers it groups.",
+      "description_i18n": {
+        "fr": "Une garantie (ICD) de l'objet de risque de l'evenement : son qualifiant et son nom libre optionnel, une franchise optionnelle, et les couvertures qu'elle regroupe.",
+        "nl": "Een waarborg (ICD) van het gebeurtenis-risico-object: zijn kwalificator en optionele vrije naam, een optionele vrijstelling, en de dekkingen die hij groepeert."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "guaranteeType" ],
+      "properties": {
+        "guaranteeType": {
+          "description": "Guarantee type qualifier.",
+          "description_i18n": {
+            "fr": "Qualifiant du type de garantie.",
+            "nl": "Kwalificator van het waarborgtype."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json"
+        },
+        "guaranteeDetail": {
+          "description": "Optional guarantee detail: the code list identifier, the responsible agency, and the free-text guarantee name.",
+          "description_i18n": {
+            "fr": "Detail optionnel de la garantie: l'identifiant de la liste de codes, l'agence responsable et le nom libre de la garantie.",
+            "nl": "Optioneel waarborgdetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstnaam van de waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+        },
+        "formula": {
+          "description": "Rating/pricing formula (IFD) attached to this guarantee.",
+          "description_i18n": {
+            "fr": "Formule de tarification (IFD) attachée à cette garantie.",
+            "nl": "Tariferingsformule (IFD) gekoppeld aan deze waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json"
+        },
+        "deductibleAmount": {
+          "description": "Deductible borne by the insured for this guarantee, with its optional index context.",
+          "description_i18n": {
+            "fr": "Franchise a charge de l'assure pour cette garantie, avec son contexte d'indexation optionnel.",
+            "nl": "Vrijstelling ten laste van de verzekerde voor deze dekking, met haar optionele indexcontext."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "coverages": {
+          "description": "Covers (IDD) grouped within this guarantee.",
+          "description_i18n": {
+            "fr": "Couvertures (IDD) regroupees dans cette garantie.",
+            "nl": "Dekkingen (IDD) gegroepeerd binnen deze waarborg."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/coverIdentificationDetail.202701.json"
+          }
+        }
+      }
+    }
+  }
+}

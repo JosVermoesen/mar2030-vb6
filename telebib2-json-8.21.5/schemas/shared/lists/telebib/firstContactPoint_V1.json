@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/firstContactPoint_V1.json",
+  "title": "FirstContactPoint",
+  "description": "Telebib2 code list 'FirstContactPoint' — version 1.",
+  "type": "string",
+  "enum": [ "frontsideLeft", "frontsideMiddle", "frontsideRight", "backsideLeft", "backsideMiddle", "backsideRight", "leftsideFront", "leftsideMiddle", "leftsideBack", "rightsideFront", "rightsideMiddle", "rightsideBack" ],
+  "x-enum-labels": {
+    "frontsideLeft": {
+      "fr": "Avant à gauche",
+      "nl": "Voorzijde links"
+    },
+    "frontsideMiddle": {
+      "fr": "Avant au milieu",
+      "nl": "Voorzijde midden"
+    },
+    "frontsideRight": {
+      "fr": "Avant à droite",
+      "nl": "Voorzijde rechts"
+    },
+    "backsideLeft": {
+      "fr": "Arrière à gauche",
+      "nl": "Achterzijde links"
+    },
+    "backsideMiddle": {
+      "fr": "Arrière au milieu",
+      "nl": "Achterzijde midden"
+    },
+    "backsideRight": {
+      "fr": "Arrière à droite",
+      "nl": "Achterzijde rechts"
+    },
+    "leftsideFront": {
+      "fr": "Sur la gauche en avant",
+      "nl": "Aan de linkerkant vooraan"
+    },
+    "leftsideMiddle": {
+      "fr": "Sur la gauche au milieu",
+      "nl": "Aan de linkerkant in het midden"
+    },
+    "leftsideBack": {
+      "fr": "Sur la gauche en arrière",
+      "nl": "Aan de linkerkant achteraan"
+    },
+    "rightsideFront": {
+      "fr": "Sur la droite en avant",
+      "nl": "Aan de rechterkant vooraan"
+    },
+    "rightsideMiddle": {
+      "fr": "Sur la droite au milieu",
+      "nl": "Aan de rechterkant in het midden"
+    },
+    "rightsideBack": {
+      "fr": "Sur la droite en arrière",
+      "nl": "Aan de rechterkant achteraan"
+    }
+  }
+}

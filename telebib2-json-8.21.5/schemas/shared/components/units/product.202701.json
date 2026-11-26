@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json",
+  "title": "Product",
+  "description": "Insurance product carried by the message: short product code plus a typed identifier whose value carries the free-text product name when available.",
+  "description_i18n": {
+    "fr": "Produit d'assurance porté par le message: code court accompagné d'un identifiant typé dont la valeur porte le nom libre du produit lorsque disponible.",
+    "nl": "Verzekeringsproduct gedragen door het bericht: korte code met een getypeerde identificator waarvan de waarde de vrije productnaam draagt wanneer beschikbaar."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "productCode": {
+      "description": "Short product code (up to 4 characters).",
+      "description_i18n": {
+        "fr": "Code court du produit (maximum 4 caractères).",
+        "nl": "Korte productcode (maximaal 4 tekens)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4
+    },
+    "productIdentifier": {
+      "description": "Typed product identifier with code list metadata; its value carries the free-text product name.",
+      "description_i18n": {
+        "fr": "Identifiant typé du produit avec métadonnées de liste de codes; sa valeur porte le nom libre du produit.",
+        "nl": "Getypeerde productidentificator met codelijstmetadata; de waarde draagt de vrije productnaam."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    }
+  }
+}

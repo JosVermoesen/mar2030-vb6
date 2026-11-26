@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationMonthlyExpenses_V1.json",
+  "title": "FinancialSituationMonthlyExpenses",
+  "description": "Telebib2 code list 'FinancialSituationMonthlyExpenses' — version 1.",
+  "type": "string",
+  "enum": [ "lessThan750Eur", "from750UpTo1500Eur", "from1500UpTo2500Eur", "_2500EurAndMore" ],
+  "x-enum-labels": {
+    "lessThan750Eur": {
+      "fr": "Moins de 750 EUR",
+      "nl": "Minder dan 750 EUR"
+    },
+    "from750UpTo1500Eur": {
+      "fr": "De 750 jusque 1.500 EUR",
+      "nl": "Van 750 tot 1.500 EUR"
+    },
+    "from1500UpTo2500Eur": {
+      "fr": "De 1.500 jusque 2.500 EUR",
+      "nl": "Van 1.500 tot 2.500 EUR"
+    },
+    "_2500EurAndMore": {
+      "fr": "2.500 EUR ou plus",
+      "nl": "2.500 EUR of meer"
+    }
+  }
+}

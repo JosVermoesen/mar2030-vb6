@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod05x.200801.json",
+  "title": "PerRod05x",
+  "description": "Group/person carrying out an activity specific risk object data (05x range) that extends perRodGen when the objectQualifier identifies a person carrying out an activity (e.g. self-employed practitioner) or a business engaged in some activity. Carries the official name.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux objets de risque groupe/personne exerçant une activité (plage 05x) qui étendent perRodGen lorsque le qualifiant objectQualifier identifie une personne exerçant une activité (par ex. indépendant) ou une entreprise menant une activité. Porte le nom officiel.",
+    "nl": "Groep/persoon-activiteit-specifieke risico-objectgegevens (05x-bereik) die perRodGen uitbreiden wanneer de objectQualifier een persoon die een activiteit uitoefent (bv. zelfstandige) of een onderneming die een activiteit uitoefent identificeert. Bevat de officiële naam."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant for the activity-bearing party family. Identifies whether the insured is a natural person carrying out an activity or a business engaged in some activity.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque pour la famille des parties exerçant une activité. Indique si l'assuré est une personne physique exerçant une activité ou une entreprise exerçant une activité.",
+        "nl": "Discriminant van het risicoobjecttype voor de familie van actief uitoefenende partijen. Geeft aan of de verzekerde een natuurlijke persoon is die een activiteit uitoefent of een onderneming die een activiteit uitoefent."
+      },
+      "enum": [ "personCarryingOutAnActivity", "businessEngagedInSomeActivity" ]
+    },
+    "officialName": {
+      "description": "Official name of the person carrying out the activity or of the business engaged in the activity.",
+      "description_i18n": {
+        "fr": "Nom officiel de la personne exerçant l'activité ou de l'entreprise concernée.",
+        "nl": "Officiële naam van de persoon die de activiteit uitoefent of van de betrokken onderneming."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "guarantees": {
+      "description": "Guarantees applicable to this risk-object block.",
+      "description_i18n": {
+        "fr": "Garanties applicables à ce bloc objet de risque.",
+        "nl": "Dekkingen van toepassing op dit risico-objectblok."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0308",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "bookingDate": "2026-04-30",
+        "policyReference": {
+          "referenceContent": "POL-2026-001234"
+        },
+        "companyPremiumInvoiceNumber": {
+          "referenceContent": "QC-2026-0099"
+        },
+        "premiumInvoiceCollectionMethod": "company",
+        "premiumInvoiceType": "settlementPayable",
+        "isPremiumInvoiceWithConditionsImpact": {
+          "processingIndicatorValueCoded": "yesWithLegalDisclaimer"
+        },
+        "policyType": "fireSirResidential_simpleRisks",
+        "netFractionalPremium": {
+          "amount": "410.50"
+        },
+        "totalToBePaid": "478.50",
+        "commission": "45.00",
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "012345", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "BRK-9087", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0987", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "periodEntries": [
+          { "periodQualifier": "insuredPeriod", "periodStartDate": "2026-01-01", "periodEndDate": "2026-12-31" }
+        ]
+      }
+    }
+  ]
+}

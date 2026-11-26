@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod090.202701.json",
+  "title": "RiskObjectROD090",
+  "description": "ROD090 — Animal risk object fragment (pets, livestock, working animals). To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'animal'.",
+  "description_i18n": {
+    "fr": "ROD090 — Fragment d'objet de risque animal (animaux de compagnie, bétail, animaux de travail). À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'animal'.",
+    "nl": "ROD090 — Risicoobjectfragment dier (huisdieren, vee, werkdieren). Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'animal'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'animal' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'animal' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'animal' voor dit fragment."
+      },
+      "const": "animal"
+    },
+    "officialName": {
+      "description": "Official name of the animal.",
+      "description_i18n": {
+        "fr": "Nom officiel de l'animal.",
+        "nl": "Officiële naam van het dier."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "dateOfBirth": {
+      "description": "Date of birth of the animal.",
+      "description_i18n": {
+        "fr": "Date de naissance de l'animal.",
+        "nl": "Geboortedatum van het dier."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "purchaseDate": {
+      "description": "Date the animal was acquired.",
+      "description_i18n": {
+        "fr": "Date d'acquisition de l'animal.",
+        "nl": "Datum waarop het dier werd verworven."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "chipNumber": {
+      "description": "Microchip number of the animal: the unique identifier stored in the electronic microchip implanted in the animal, used for its identification, traceability and linking to its owner in official databases. Usually 15 digits; older chip numbers may deviate from that format.",
+      "description_i18n": {
+        "fr": "Numéro de microchip de l'animal : identifiant unique enregistré dans la puce électronique implantée chez l'animal, utilisé pour son identification, sa traçabilité et son association à son propriétaire dans les bases de données officielles. Généralement 15 chiffres ; d'anciens numéros de puce peuvent s'écarter de ce format.",
+        "nl": "Microchipnummer van het dier: het unieke identificatienummer dat is opgeslagen in de bij het dier geïmplanteerde elektronische chip, gebruikt voor de identificatie, de traceerbaarheid en de koppeling aan de eigenaar in officiële databanken. Doorgaans 15 cijfers; oudere chipnummers kunnen van dat formaat afwijken."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "passportNumber": {
+      "description": "Unique identification number of the official animal passport. Recorded on the passport document, it identifies the passport and links the information it contains to the animal.",
+      "description_i18n": {
+        "fr": "Numéro d'identification unique du passeport officiel pour animaux. Il figure sur le document de passeport et sert à identifier le passeport et à associer les données qu'il contient à l'animal concerné.",
+        "nl": "Uniek identificatienummer van het officiële dierenpaspoort. Het staat op het paspoortdocument en dient om het paspoort te identificeren en de daarin opgenomen gegevens aan het betreffende dier te koppelen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "animalType": {
+      "description": "Type of animal, identified explicitly (dog, cat, horse, rabbit, parrot) rather than by category, per the Telebib animal type list.",
+      "description_i18n": {
+        "fr": "Type d'animal, identifié explicitement (chien, chat, cheval, lapin, perroquet) plutôt que par catégorie, selon la liste Telebib des types d'animal.",
+        "nl": "Type dier, expliciet geïdentificeerd (hond, kat, paard, konijn, papegaai) in plaats van per categorie, volgens de Telebib-lijst van diertypes."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/animalType_V2.json"
+    },
+    "sex": {
+      "description": "Sex of the animal.",
+      "description_i18n": {
+        "fr": "Sexe de l'animal.",
+        "nl": "Geslacht van het dier."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+    },
+    "isAnimalVaccinated": {
+      "description": "Indicates whether the animal is vaccinated.",
+      "description_i18n": {
+        "fr": "Indique si l'animal est vacciné.",
+        "nl": "Geeft aan of het dier gevaccineerd is."
+      },
+      "type": "boolean"
+    },
+    "isAnimalMicrochipped": {
+      "description": "Indicates whether the animal carries an electronic identification chip.",
+      "description_i18n": {
+        "fr": "Indique si l'animal est pucé.",
+        "nl": "Geeft aan of het dier gechipt is."
+      },
+      "type": "boolean"
+    },
+    "numberOfPets": {
+      "description": "Number of animals covered by this risk object entry (e.g. for a herd or kennel insured as a single object).",
+      "description_i18n": {
+        "fr": "Nombre d'animaux couverts par cette entrée d'objet de risque (ex. troupeau ou chenil assurés comme un seul objet).",
+        "nl": "Aantal dieren gedekt door deze risicoobjectvermelding (bv. kudde of kennel verzekerd als één enkel object)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "animalBreed": {
+      "description": "Breed of the animal.",
+      "description_i18n": {
+        "fr": "Race de l'animal.",
+        "nl": "Ras van het dier."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "description": {
+      "description": "Free-text description of the animal (markings, breed details, distinctive characteristics,...).",
+      "description_i18n": {
+        "fr": "Description libre de l'animal (marques, détails de race, signes distinctifs,...).",
+        "nl": "Vrije-tekstbeschrijving van het dier (kenmerken, rasbijzonderheden, onderscheidende eigenschappen,...)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

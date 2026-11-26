@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/supplementaryTaxStatus_V2.json",
+  "title": "SupplementaryTaxStatus",
+  "description": "Telebib2 code list 'SupplementaryTaxStatus' — version 2.",
+  "type": "string",
+  "enum": [ "withStatutoryHealthAndDisabilityAllowance", "farmer", "withReplacementIncome", "withForeignIncome", "withPersonalVariousIncome", "withOtherMiscellaneousIncome", "withRemunerationAsOperatingPartner", "withRemunerationAsADirector", "withProfits", "withIncome" ],
+  "x-enum-labels": {
+    "withStatutoryHealthAndDisabilityAllowance": {
+      "fr": "Avec indemnités INAMI",
+      "nl": "Met wett. ZIV uitkering"
+    },
+    "farmer": {
+      "fr": "Fermier",
+      "nl": "Landbouwer"
+    },
+    "withReplacementIncome": {
+      "fr": "Avec revenus de remplacement",
+      "nl": "Met vervangingsinkomen"
+    },
+    "withForeignIncome": {
+      "fr": "Avec revenus étrangers",
+      "nl": "Met buitenlandse inkomsten"
+    },
+    "withPersonalVariousIncome": {
+      "fr": "Avec revenus mobiliers",
+      "nl": "Met roerende diverse inkomsten"
+    },
+    "withOtherMiscellaneousIncome": {
+      "fr": "Avec revenus divers",
+      "nl": "Met andere diverse inkomsten"
+    },
+    "withRemunerationAsOperatingPartner": {
+      "fr": "Avec revenus d'associé actif",
+      "nl": "Met bezoldiging als werkend vennoot"
+    },
+    "withRemunerationAsADirector": {
+      "fr": "Avec revenus comme administrateur",
+      "nl": "Met bezoldiging als bestuurder"
+    },
+    "withProfits": {
+      "fr": "Avec bénéfices",
+      "nl": "Met winsten"
+    },
+    "withIncome": {
+      "fr": "Avec gains",
+      "nl": "Met baten"
+    }
+  }
+}

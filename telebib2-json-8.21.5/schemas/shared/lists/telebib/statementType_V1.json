@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/statementType_V1.json",
+  "title": "StatementType",
+  "description": "Telebib2 code list 'StatementType' — version 1.",
+  "type": "string",
+  "enum": [ "statementAsImposed", "statementAsCalculated" ],
+  "x-enum-labels": {
+    "statementAsImposed": {
+      "fr": "Décompte forfaitaire",
+      "nl": "Afrekening ambtshalve"
+    },
+    "statementAsCalculated": {
+      "fr": "Décompte calculé",
+      "nl": "Afrekening berekend"
+    }
+  }
+}

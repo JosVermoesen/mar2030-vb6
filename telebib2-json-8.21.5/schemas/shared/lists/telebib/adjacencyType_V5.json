@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/adjacencyType_V5.json",
+  "title": "AdjacencyType",
+  "description": "Telebib2 code list 'AdjacencyType' — version 5.",
+  "type": "string",
+  "enum": [ "twoSides", "oneSide_partialAdjoining", "isolated", "threeSides" ],
+  "x-enum-labels": {
+    "twoSides": {
+      "fr": "Deux côtés",
+      "nl": "Beide zijden"
+    },
+    "oneSide_partialAdjoining": {
+      "fr": "Un seul côté",
+      "nl": "Een zijde ( Gedeeltelijk belendend )"
+    },
+    "isolated": {
+      "fr": "Isolé",
+      "nl": "Alleenstaand"
+    },
+    "threeSides": {
+      "fr": "Trois côtés",
+      "nl": "Drie zijden ( Volledig belendend )"
+    }
+  }
+}

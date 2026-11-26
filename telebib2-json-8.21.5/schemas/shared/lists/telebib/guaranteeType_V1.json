@@ -1,0 +1,834 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json",
+  "title": "GuaranteeType",
+  "description": "Telebib2 code list 'GuaranteeType' — version 1.",
+  "type": "string",
+  "enum": [ "mortgageLoan", "individualCredit", "financing", "investmentCredit", "cashCredit", "bankSecurity", "lifeInsurance", "lifeAndDeathInsuranceMixed", "temporaryDeath", "debtBalance", "funeralInsurance", "lifetimeInsurance", "antenuptial", "additionalCovers", "acra", "acrh", "familyAc", "aiirPremium", "aiirAllowance", "aiirAdvance", "equalizationAdditionalPensionSchemesForSelfEmployed", "aiirCapital", "aiirFixedCosts", "acraDisablement", "dependence", "youngstersAdditional", "insuranceCoupon", "generalAccidents", "privateAccidents", "death", "permanentDisability", "temporaryDisability", "preOrPostsurgeryExpenses", "hospitalExpenses", "fixedCostsAllowance", "sickness", "ambulatoryMedicalExpenses", "seriousIllnessTreatmentExpenses", "medicalExpenses", "dentalTreatmentExpenses", "dailyHospitalizationAllowance", "careInsurance", "antesubscriptionAgreement", "assault", "searchAndSaveCosts", "repatriationAndFuneralExpenses", "adaptationsAndAidsExpenses", "plasticSurgery", "funeralExpenses", "guaranteedIncome", "lossOfPilotLicence", "revenueInsurance", "generalFire", "fireOnly", "stormAndHailAndHeavySnow", "electricity", "strikesAndRiots", "earthquake", "naturalCalamitySpecific", "naturalCalamityRatingOffice", "neighbourlyRecourse", "additionalGuanranteesInFire", "burns", "waterDamage", "inundationAndFlood", "smokeDamage", "sprinklerLeakage", "temperatureFluctuation", "glassBreakage", "theft", "transportsOfValuables", "valuablesAccomodatedInHomeOwnedSafe", "valuablesAccomodatedInSafeAtBank", "valuablesOutsideSafe", "valuablesInCashRegister", "valuablesAccomodatedByAppointed", "theftOfValuables", "burglaryDamages", "cLGoods", "dependenceOnSuppliers", "guaranteedSalaryOperationalLosses", "indirectLosses", "economicalCommercialLoss", "attacksAndTerrorism", "attacksAndWorkConflicts", "exploitationLoss", "vandalismAndMalevolence", "realEstateDamages", "personalEstateDamages", "contactWithVehicles", "parkedVehicles", "vehiclesEverywhere", "assessmentExpenses", "assessmentCostsOnLossOfProfits", "cLGeneral", "cLFamilyRD", "cLExtensions", "cLCustodian", "professionalCL", "cLExploitation", "cLAfterDelivery", "cLProducts", "cLMaterialDamage", "cLInjured", "cLObjectsUnderCustody", "cLCompanyAgentsAndRepresentatives", "cLHunting", "cLOwnerHuntingGround", "cLRoundUpOrDrives", "cLGameWarden", "cLConsequentialNonMaterialDamages", "cLNonMaterialDamages", "cLNeighbourlyNuisanceAcquiredByContract", "tenYearsLiabilityInConstruction", "cLToolsUnderCustody", "objectiveLiabilityFireAndExplosion", "clEnvironment", "decontamination", "fertilizationDamages", "sprayingDamages", "recallAndTracingExpenses", "replacementExpenses", "initialPublicOfferingLiability", "cLMotor", "legalProtectionInMotor", "insolvencyOfThirdParties", "occupants", "driver", "totalComprehensiveInsurance", "ownAcidentalDamage", "partialComprehensiveInsurance", "fireInMotor", "theftInMotor", "windscreenInMotor", "naturalDisasterInMotor", "repatriation", "deprivationLossOfUse", "collisionWithWildAnimals", "vandalismInMotor", "civilLiabilityFunctioning", "workRelatedAccidents", "workRoute", "labourRisk", "collectiveAccidents", "workRouteExtraLaw", "labourRiskSurplus", "personalAccident", "guaranteedSalary", "guaranteedIncome_640", "excedent", "householdStaff", "medicalCheckUp", "health", "fireInNonFlexaFireSpecialRisks", "constructionCollapseInFireSpecialRisks", "stormAndHailInFireSpecialRisks", "heavySnowInFireSpecialRisks", "hullOfMeansOfTransport", "transportedGoods", "clTransporter", "allinTransports", "article6pt5", "article6pt6", "goodsAccomodated", "clAgentOrShippingAgent", "searchingSalvagingRefloating", "hullAndAppurtenances", "disposalAndSalvagingAndDestruction", "clWithRespectToWaterSkier", "clWithRespectToPassenger", "clWithRespectToAdmittedPAX", "technicalInsurance", "brokenMachine", "allinBuildingSite", "controlInsurance", "assembly", "supplierGuarantee", "electricityAndElectronics", "allinBuildingSiteDamagesToPreExistingProperty", "internalRisk", "travelInsurance", "travelAccidents", "luggage", "cancellation", "assistance", "repatriationInCaseOfRiskOfWar", "allin", "reconstructionCosts", "valuablesInShopWindow", "internalMalpracticeAndFraud", "legalProtection", "legalProtectionPrivateLife", "legalProtectionHabitation", "legalProtectionTraffic", "legalProtectionConsumerRights", "legalProtectionOccupation", "licenceWithdrawal", "criminalCaution", "legalAssistanceRD", "animalInsurance", "heavyEnduringRain", "drought", "nightFrost", "blackIce", "financialLosses", "nonDefinedGuarantee" ],
+  "x-enum-labels": {
+    "mortgageLoan": {
+      "fr": "Crédit hypothécaire",
+      "nl": "Hypothecair krediet"
+    },
+    "individualCredit": {
+      "fr": "Crédit personnel",
+      "nl": "Persoonlijk krediet"
+    },
+    "financing": {
+      "fr": "Financement",
+      "nl": "Financiering"
+    },
+    "investmentCredit": {
+      "fr": "Crédit d'investissement",
+      "nl": "Investeringskrediet"
+    },
+    "cashCredit": {
+      "fr": "Crédit de caisse",
+      "nl": "Kaskrediet"
+    },
+    "bankSecurity": {
+      "fr": "Garantie bancaire",
+      "nl": "Bankwaarborg"
+    },
+    "lifeInsurance": {
+      "fr": "Vie",
+      "nl": "Leven"
+    },
+    "lifeAndDeathInsuranceMixed": {
+      "fr": "Vie mixte",
+      "nl": "Gemengde (leven)"
+    },
+    "temporaryDeath": {
+      "fr": "Décès",
+      "nl": "Overlijden"
+    },
+    "debtBalance": {
+      "fr": "Solde restant dû",
+      "nl": "Schuldsaldo"
+    },
+    "funeralInsurance": {
+      "fr": "Obsèques",
+      "nl": "Uitvaart"
+    },
+    "lifetimeInsurance": {
+      "fr": "Vie Entière",
+      "nl": "Levenslange"
+    },
+    "antenuptial": {
+      "fr": "Nuptialité",
+      "nl": "Huwelijksvoorzorg"
+    },
+    "additionalCovers": {
+      "fr": "Garanties complémentaires",
+      "nl": "Aanvullende waarborgen"
+    },
+    "acra": {
+      "fr": "ACRA",
+      "nl": "AVRO"
+    },
+    "acrh": {
+      "fr": "ACRH",
+      "nl": "AVRH"
+    },
+    "familyAc": {
+      "fr": "AC Familiale",
+      "nl": "AV Familiale"
+    },
+    "aiirPremium": {
+      "fr": "ACRI prime",
+      "nl": "AVRI premie"
+    },
+    "aiirAllowance": {
+      "fr": "ACRI rente",
+      "nl": "AVRI rente"
+    },
+    "aiirAdvance": {
+      "fr": "ACRI avance",
+      "nl": "AVRI voorschot"
+    },
+    "equalizationAdditionalPensionSchemesForSelfEmployed": {
+      "fr": "Solidarité PLCI",
+      "nl": "Solidariteit VAPZ"
+    },
+    "aiirCapital": {
+      "fr": "ACRI capital",
+      "nl": "AVRI kapitaal"
+    },
+    "aiirFixedCosts": {
+      "fr": "ACRI frais généraux",
+      "nl": "AVRI vaste kosten"
+    },
+    "acraDisablement": {
+      "fr": "ACRA Invalidité",
+      "nl": "AVRO Invaliditeit"
+    },
+    "dependence": {
+      "fr": "Dépendance",
+      "nl": "Afhankelijkheid"
+    },
+    "youngstersAdditional": {
+      "fr": "Additionnelle jeunes",
+      "nl": "Jongeren, bijkomende"
+    },
+    "insuranceCoupon": {
+      "fr": "Bon d'assurance",
+      "nl": "Verzekeringsbon"
+    },
+    "generalAccidents": {
+      "fr": "Accidents généraux",
+      "nl": "Ongevallen algemeen"
+    },
+    "privateAccidents": {
+      "fr": "Accidents vie privée",
+      "nl": "Ongevallen privé leven"
+    },
+    "death": {
+      "fr": "Décès par accident",
+      "nl": "Overlijden na ongeval"
+    },
+    "permanentDisability": {
+      "fr": "Invalidité permanente",
+      "nl": "Bestendige invaliditeit"
+    },
+    "temporaryDisability": {
+      "fr": "Invalidité temporaire",
+      "nl": "Tijdelijke invaliditeit"
+    },
+    "preOrPostsurgeryExpenses": {
+      "fr": "Frais médicaux pré et post- opératoires",
+      "nl": "Pre- en post- hospitalisatiekosten"
+    },
+    "hospitalExpenses": {
+      "fr": "Frais hospitalisation",
+      "nl": "Ziekenhuisopname"
+    },
+    "fixedCostsAllowance": {
+      "fr": "Rente pour frais permanents",
+      "nl": "Rente voor vaste kosten"
+    },
+    "sickness": {
+      "fr": "Maladie",
+      "nl": "Ziekte"
+    },
+    "ambulatoryMedicalExpenses": {
+      "fr": "Frais médicaux ambulatoires",
+      "nl": "Ambulante medische kosten"
+    },
+    "seriousIllnessTreatmentExpenses": {
+      "fr": "Frais de traitement en cas de maladie grave",
+      "nl": "Behandelingskosten van zware ziekten"
+    },
+    "medicalExpenses": {
+      "fr": "Frais médicaux",
+      "nl": "Medische Kosten"
+    },
+    "dentalTreatmentExpenses": {
+      "fr": "Frais de traitement dentaire",
+      "nl": "Tandbehandelingskosten"
+    },
+    "dailyHospitalizationAllowance": {
+      "fr": "Indemnisation journalière suite à hospitalisation",
+      "nl": "Dagvergoeding hospitalisatie"
+    },
+    "careInsurance": {
+      "fr": "Assurance des soins",
+      "nl": "Zorgverzekering"
+    },
+    "antesubscriptionAgreement": {
+      "fr": "Contrat d'attente",
+      "nl": "Wachtcontract"
+    },
+    "assault": {
+      "fr": "Agression",
+      "nl": "Aanranding"
+    },
+    "searchAndSaveCosts": {
+      "fr": "Coûts de recherche et de sauvetage",
+      "nl": "Opzoekings- en Reddingskosten"
+    },
+    "repatriationAndFuneralExpenses": {
+      "fr": "Frais de rapatriement et funéraires",
+      "nl": "Kosten van repatriëring en uitvaart"
+    },
+    "adaptationsAndAidsExpenses": {
+      "fr": "Frais d'aide et d'adaptations",
+      "nl": "Kosten van hulpmiddelen en aanpassing"
+    },
+    "plasticSurgery": {
+      "fr": "Chirurgie plastique",
+      "nl": "Plastische chirurgie"
+    },
+    "funeralExpenses": {
+      "fr": "Frais funéraires",
+      "nl": "Begrafeniskosten"
+    },
+    "guaranteedIncome": {
+      "fr": "Revenu garanti",
+      "nl": "Gewaarborgd inkomen"
+    },
+    "lossOfPilotLicence": {
+      "fr": "Perte de la licence d'aviation",
+      "nl": "Verlies van het vliegbrevet"
+    },
+    "revenueInsurance": {
+      "fr": "Assurance chiffre d'affaires",
+      "nl": "Omzetverzekering"
+    },
+    "generalFire": {
+      "fr": "Incendie générale",
+      "nl": "Brand Algemeen"
+    },
+    "fireOnly": {
+      "fr": "Incendie seule",
+      "nl": "Brand alleen"
+    },
+    "stormAndHailAndHeavySnow": {
+      "fr": "Tempête, Grêle & Pression de la neige",
+      "nl": "Storm, Hagel en Sneeuwdruk"
+    },
+    "electricity": {
+      "fr": "Electricité",
+      "nl": "Elektriciteit"
+    },
+    "strikesAndRiots": {
+      "fr": "Grèves & Emeutes",
+      "nl": "Staking & Oproer"
+    },
+    "earthquake": {
+      "fr": "Tremblement de terre",
+      "nl": "Aardbeving"
+    },
+    "naturalCalamitySpecific": {
+      "fr": "Catastrophes naturelles (spécifique)",
+      "nl": "Natuurrampen (specifiek)"
+    },
+    "naturalCalamityRatingOffice": {
+      "fr": "Catastrophes naturelles (Bureau de tarification)",
+      "nl": "Natuurrampen (Tarificatiebureau)"
+    },
+    "neighbourlyRecourse": {
+      "fr": "Recours des voisins",
+      "nl": "Verhaal van buren"
+    },
+    "additionalGuanranteesInFire": {
+      "fr": "Garanties complémentaires (Incendie)",
+      "nl": "Aanvullende waarborgen (Brand)"
+    },
+    "burns": {
+      "fr": "Brûlures",
+      "nl": "Brandwonden"
+    },
+    "waterDamage": {
+      "fr": "Dégâts des eaux",
+      "nl": "Waterschade"
+    },
+    "inundationAndFlood": {
+      "fr": "Inondation",
+      "nl": "Overstroming"
+    },
+    "smokeDamage": {
+      "fr": "Dégats de fumées",
+      "nl": "Rookschade"
+    },
+    "sprinklerLeakage": {
+      "fr": "Fuite du dispositif d'arrosage",
+      "nl": "Sprinklerlekkage"
+    },
+    "temperatureFluctuation": {
+      "fr": "Changement de température",
+      "nl": "Wijziging van temperatuur"
+    },
+    "glassBreakage": {
+      "fr": "Bris de vitrage",
+      "nl": "Glasbraak"
+    },
+    "theft": {
+      "fr": "Vol",
+      "nl": "Diefstal"
+    },
+    "transportsOfValuables": {
+      "fr": "Transport de valeurs",
+      "nl": "Vervoer van waarden"
+    },
+    "valuablesAccomodatedInHomeOwnedSafe": {
+      "fr": "Séjour de valeurs en coffre-fort propre",
+      "nl": "Verblijf van waarden in eigen kluis"
+    },
+    "valuablesAccomodatedInSafeAtBank": {
+      "fr": "Séjour de valeurs en coffre-fort bancaire",
+      "nl": "Verblijf van waarden in bankkluis"
+    },
+    "valuablesOutsideSafe": {
+      "fr": "Séjour de valeurs hors coffre-fort",
+      "nl": "Verblijf van waarden buiten kluis"
+    },
+    "valuablesInCashRegister": {
+      "fr": "Séjour de valeurs en caisse",
+      "nl": "Verblijf waarden in kassa"
+    },
+    "valuablesAccomodatedByAppointed": {
+      "fr": "Séjour de valeurs chez préposé",
+      "nl": "Verblijf van waarden bij aangestelde"
+    },
+    "theftOfValuables": {
+      "fr": "Vol de valeurs",
+      "nl": "Diefstal van waarden"
+    },
+    "burglaryDamages": {
+      "fr": "Dégâts d'effraction",
+      "nl": "Inbraakschade"
+    },
+    "cLGoods": {
+      "fr": "RC Biens",
+      "nl": "BA Bezittingen"
+    },
+    "dependenceOnSuppliers": {
+      "fr": "Dépendance de fournisseur",
+      "nl": "Leveranciersafhankelijkheid"
+    },
+    "guaranteedSalaryOperationalLosses": {
+      "fr": "Salaire garanti (PEx.)",
+      "nl": "Gewaarborgd loon (Bedr.S)"
+    },
+    "indirectLosses": {
+      "fr": "Pertes indirectes",
+      "nl": "Indirecte Verliezen"
+    },
+    "economicalCommercialLoss": {
+      "fr": "Chômage commercial",
+      "nl": "Commerciële onbruikbaarheid"
+    },
+    "attacksAndTerrorism": {
+      "fr": "Attentats et Terrorisme",
+      "nl": "Aanslagen en Terrorisme"
+    },
+    "attacksAndWorkConflicts": {
+      "fr": "Attentats et Conflits de travail",
+      "nl": "Aanslagen en Arbeidsconflicten"
+    },
+    "exploitationLoss": {
+      "fr": "Perte d'exploitation",
+      "nl": "Bedrijfsschade"
+    },
+    "vandalismAndMalevolence": {
+      "fr": "Vandalisme et malveillance",
+      "nl": "Vandalisme en kwaadwilligheid"
+    },
+    "realEstateDamages": {
+      "fr": "Détérioration immobilière",
+      "nl": "Beschadiging onroerende"
+    },
+    "personalEstateDamages": {
+      "fr": "Détériorations mobilières",
+      "nl": "Beschadiging roerende goederen"
+    },
+    "contactWithVehicles": {
+      "fr": "Heurt véhicules",
+      "nl": "Aanraking voertuigen"
+    },
+    "parkedVehicles": {
+      "fr": "Véhicules au repos",
+      "nl": "Voertuigen in rust"
+    },
+    "vehiclesEverywhere": {
+      "fr": "Véhicules partout",
+      "nl": "Voertuigen overal"
+    },
+    "assessmentExpenses": {
+      "fr": "Frais d'expertise",
+      "nl": "Expertisekosten"
+    },
+    "assessmentCostsOnLossOfProfits": {
+      "fr": "Frais d'expertise en pertes d'exploitation",
+      "nl": "Expertise kosten bedrijfsschade"
+    },
+    "cLGeneral": {
+      "fr": "RC Générale",
+      "nl": "BA Algemeen"
+    },
+    "cLFamilyRD": {
+      "fr": "RC Familiale (AR)",
+      "nl": "BA Gezin (KB)"
+    },
+    "cLExtensions": {
+      "fr": "RC familiale (AR + extensions)",
+      "nl": "BA gezin (KB + waarborguitbreidingen)"
+    },
+    "cLCustodian": {
+      "fr": "RC Dépositaire",
+      "nl": "BA Bewaarnemer"
+    },
+    "professionalCL": {
+      "fr": "RC Professionnelle",
+      "nl": "BA Beroep"
+    },
+    "cLExploitation": {
+      "fr": "RC Exploitation",
+      "nl": "BA Uitbating"
+    },
+    "cLAfterDelivery": {
+      "fr": "RC Après livraison",
+      "nl": "BA Na Levering"
+    },
+    "cLProducts": {
+      "fr": "RC Produits",
+      "nl": "BA Producten"
+    },
+    "cLMaterialDamage": {
+      "fr": "RC Dégâts matériels",
+      "nl": "BA Materiële schade"
+    },
+    "cLInjured": {
+      "fr": "RC Dégâts corporels",
+      "nl": "BA Lichamelijke schade"
+    },
+    "cLObjectsUnderCustody": {
+      "fr": "RC Objets confiés",
+      "nl": "BA Toevertrouwde voorwerpen"
+    },
+    "cLCompanyAgentsAndRepresentatives": {
+      "fr": "RC Mandataires sociaux",
+      "nl": "BA Lasthebbers van vennootschappen"
+    },
+    "cLHunting": {
+      "fr": "RC Chasseurs",
+      "nl": "BA Jagers"
+    },
+    "cLOwnerHuntingGround": {
+      "fr": "RC Propriétaire de chasse",
+      "nl": "BA Eigenaar jachtgebied"
+    },
+    "cLRoundUpOrDrives": {
+      "fr": "Traqueur/rabatteur de chasse",
+      "nl": "Klopjachten"
+    },
+    "cLGameWarden": {
+      "fr": "RC Garde chasse",
+      "nl": "BA Jachtwachter"
+    },
+    "cLConsequentialNonMaterialDamages": {
+      "fr": "RC dommages immatériels consécutifs",
+      "nl": "BA immateriële gevolgschade"
+    },
+    "cLNonMaterialDamages": {
+      "fr": "RC dommages immatériels",
+      "nl": "BA onstoffelijke schade"
+    },
+    "cLNeighbourlyNuisanceAcquiredByContract": {
+      "fr": "RC Troubles de voisinage, contractuellement acquise",
+      "nl": "BA Burenhinder, contractueel verworven"
+    },
+    "tenYearsLiabilityInConstruction": {
+      "fr": "Responsabilité Décennale Immeuble",
+      "nl": "Tienjarige Aansprakelijkheid Gebouw"
+    },
+    "cLToolsUnderCustody": {
+      "fr": "RC Matériel confié",
+      "nl": "BA Toevertrouwd gereedschap"
+    },
+    "objectiveLiabilityFireAndExplosion": {
+      "fr": "Responsabilité Objective Incendie & Explosion",
+      "nl": "Objectieve Aansprakelijkheid Brand & Ontploffing"
+    },
+    "clEnvironment": {
+      "fr": "RC Environnement",
+      "nl": "BA Milieu"
+    },
+    "decontamination": {
+      "fr": "Assainissement",
+      "nl": "Sanering"
+    },
+    "fertilizationDamages": {
+      "fr": "Dégâts par fumure",
+      "nl": "Bemestingsschade"
+    },
+    "sprayingDamages": {
+      "fr": "Dégâts par épandage",
+      "nl": "Sproeischade"
+    },
+    "recallAndTracingExpenses": {
+      "fr": "Frais de rappel et de dépistage",
+      "nl": "Recall- en opsporingskosten"
+    },
+    "replacementExpenses": {
+      "fr": "Frais de remplacement",
+      "nl": "Vervangingskosten"
+    },
+    "initialPublicOfferingLiability": {
+      "fr": "RC Initial Public Offering",
+      "nl": "BA Initial Public Offering"
+    },
+    "cLMotor": {
+      "fr": "RC Véhicule Automoteur",
+      "nl": "BA Motorvoertuig"
+    },
+    "legalProtectionInMotor": {
+      "fr": "Protection juridique (Véhicule)",
+      "nl": "Rechtsbijstand (Voertuig)"
+    },
+    "insolvencyOfThirdParties": {
+      "fr": "Insolvabilité des tiers",
+      "nl": "Insolventie van derden"
+    },
+    "occupants": {
+      "fr": "Occupants",
+      "nl": "Inzittenden"
+    },
+    "driver": {
+      "fr": "Conducteur",
+      "nl": "Bestuurder"
+    },
+    "totalComprehensiveInsurance": {
+      "fr": "Omnium Totale",
+      "nl": "Volledige Omnium"
+    },
+    "ownAcidentalDamage": {
+      "fr": "Dégâts Matériels",
+      "nl": "Eigen Schade"
+    },
+    "partialComprehensiveInsurance": {
+      "fr": "Omnium Partielle",
+      "nl": "Gedeeltelijke Omnium"
+    },
+    "fireInMotor": {
+      "fr": "Incendie (Véhicule)",
+      "nl": "Brand (Voertuig)"
+    },
+    "theftInMotor": {
+      "fr": "Vol (Véhicule)",
+      "nl": "Diefstal (Voertuig)"
+    },
+    "windscreenInMotor": {
+      "fr": "Bris de vitres (Véhicule)",
+      "nl": "Glasbraak (Voertuig)"
+    },
+    "naturalDisasterInMotor": {
+      "fr": "Forces de la nature (Véhicule)",
+      "nl": "Natuurkrachten (Voertuig)"
+    },
+    "repatriation": {
+      "fr": "Rapatriement",
+      "nl": "Repatriëring"
+    },
+    "deprivationLossOfUse": {
+      "fr": "Chômage",
+      "nl": "Gebruiksderving"
+    },
+    "collisionWithWildAnimals": {
+      "fr": "Choc de gibier (Véhicule)",
+      "nl": "Aanrijding met wild (Voertuig)"
+    },
+    "vandalismInMotor": {
+      "fr": "Vandalisme (Véhicule)",
+      "nl": "Vandalisme (Voertuig)"
+    },
+    "civilLiabilityFunctioning": {
+      "fr": "RC Fonctionnement",
+      "nl": "BA Werking"
+    },
+    "workRelatedAccidents": {
+      "fr": "Accidents de travail",
+      "nl": "Arbeidsongevallen"
+    },
+    "workRoute": {
+      "fr": "Chemin du travail",
+      "nl": "Weg Van en Naar het Werk"
+    },
+    "labourRisk": {
+      "fr": "Risque du travail",
+      "nl": "Arbeidsrisico"
+    },
+    "collectiveAccidents": {
+      "fr": "Accidents Collectifs",
+      "nl": "Collectieve Ongevallen"
+    },
+    "workRouteExtraLaw": {
+      "fr": "Chemin du travail (excédent)",
+      "nl": "Weg Van en Naar het Werk (excedent)"
+    },
+    "labourRiskSurplus": {
+      "fr": "Risque du travail (excédent)",
+      "nl": "Arbeidsrisico (excedent)"
+    },
+    "personalAccident": {
+      "fr": "Accident Vie Privée",
+      "nl": "Ongevallen privéleven"
+    },
+    "guaranteedSalary": {
+      "fr": "Salaire garanti",
+      "nl": "Gewaarborgd loon"
+    },
+    "guaranteedIncome_640": {
+      "fr": "Revenu garanti (Assurances Collectives)",
+      "nl": "Gewaarborgd inkomen (Collectieve Verzekeringen)"
+    },
+    "excedent": {
+      "fr": "Excédent",
+      "nl": "Excedent"
+    },
+    "householdStaff": {
+      "fr": "Gens de maison",
+      "nl": "Huispersoneel"
+    },
+    "medicalCheckUp": {
+      "fr": "Contrôle médical",
+      "nl": "Medische Controle"
+    },
+    "health": {
+      "fr": "Maladies (Assurances Collectives)",
+      "nl": "Ziekten (Collectieve Verzekeringen)"
+    },
+    "fireInNonFlexaFireSpecialRisks": {
+      "fr": "Incendie (non FLEXA - I.R.Sp.)",
+      "nl": "Brand (zonder FLEXA - B.S.R.)"
+    },
+    "constructionCollapseInFireSpecialRisks": {
+      "fr": "Effondrement (I.R.Sp.)",
+      "nl": "Instorting (B.S.R.)"
+    },
+    "stormAndHailInFireSpecialRisks": {
+      "fr": "Tempête et Grêle (I.R.Sp.)",
+      "nl": "Storm en Hagel (B.S.R.)"
+    },
+    "heavySnowInFireSpecialRisks": {
+      "fr": "Pression de la neige (I.R.Sp.)",
+      "nl": "Sneeuwdruk (B.S.R.)"
+    },
+    "hullOfMeansOfTransport": {
+      "fr": "Dégâts matériels au corps (engin de transport)",
+      "nl": "Casco (van het vervoermiddel)"
+    },
+    "transportedGoods": {
+      "fr": "Biens transportés",
+      "nl": "Vervoerde goederen"
+    },
+    "clTransporter": {
+      "fr": "RC transporteur",
+      "nl": "BA vervoerder"
+    },
+    "allinTransports": {
+      "fr": "Tous risques (Transport)",
+      "nl": "Alle risico's (Transport)"
+    },
+    "article6pt5": {
+      "fr": "Art. 6.5 de la Pol. d’Ass. d’Anvers sur Marchandises de 2004",
+      "nl": "Art. 6.5 van de Goederenverz.polis van Antwerpen van 2004"
+    },
+    "article6pt6": {
+      "fr": "Art. 6.6 de la Pol. d’Ass. d’Anvers sur Marchandises de 2004",
+      "nl": "Art. 6.6 van de Goederenverz.polis van Antwerpen van 2004"
+    },
+    "goodsAccomodated": {
+      "fr": "Séjour de marchandise",
+      "nl": "Verblijf van goederen"
+    },
+    "clAgentOrShippingAgent": {
+      "fr": "RC commissionnaire/expéditeur",
+      "nl": "BA commissionair/expediteur"
+    },
+    "searchingSalvagingRefloating": {
+      "fr": "Recherche - Sauvetage - Renflouement",
+      "nl": "Opzoeking -  Redding - Berging"
+    },
+    "hullAndAppurtenances": {
+      "fr": "Corps et machinerie",
+      "nl": "Casco en machines"
+    },
+    "disposalAndSalvagingAndDestruction": {
+      "fr": "Art. 13 de la Pol. d’Ass. d’Anvers sur Marchandises de 2004",
+      "nl": "Art. 13 van de Goederenverz.polis van Antwerpen van 2004"
+    },
+    "clWithRespectToWaterSkier": {
+      "fr": "RC vis-à-vis des skieurs nautiques",
+      "nl": "BA ten opzichte van waterskieërs"
+    },
+    "clWithRespectToPassenger": {
+      "fr": "Passengers Legal Liability (aviation)",
+      "nl": "Passengers Legal Liability (luchtvaart)"
+    },
+    "clWithRespectToAdmittedPAX": {
+      "fr": "Admitted PAX Liability (aviation)",
+      "nl": "Admitted PAX Liability (luchtvaart)"
+    },
+    "technicalInsurance": {
+      "fr": "Assurances techniques",
+      "nl": "Technische Verzekeringen"
+    },
+    "brokenMachine": {
+      "fr": "Bris de machine",
+      "nl": "Machinebreuk"
+    },
+    "allinBuildingSite": {
+      "fr": "Tous Risques Chantier",
+      "nl": "Alle Bouwwerf Risico's"
+    },
+    "controlInsurance": {
+      "fr": "Assurance contrôle",
+      "nl": "Controleverzekering"
+    },
+    "assembly": {
+      "fr": "Montage",
+      "nl": "Montage"
+    },
+    "supplierGuarantee": {
+      "fr": "Garantie du fournisseur",
+      "nl": "Waarborg leverancier"
+    },
+    "electricityAndElectronics": {
+      "fr": "Electricité & Electronique",
+      "nl": "Elektriciteit& Electronica"
+    },
+    "allinBuildingSiteDamagesToPreExistingProperty": {
+      "fr": "TRC - Dommages aux biens existants",
+      "nl": "ABR - Schade aan bestaand goed"
+    },
+    "internalRisk": {
+      "fr": "Risque interne",
+      "nl": "Intern risico"
+    },
+    "travelInsurance": {
+      "fr": "Assurance voyage",
+      "nl": "Reisverzekering"
+    },
+    "travelAccidents": {
+      "fr": "Accidents de voyage",
+      "nl": "Reisongevallen"
+    },
+    "luggage": {
+      "fr": "Bagage",
+      "nl": "Reisgoed"
+    },
+    "cancellation": {
+      "fr": "Annulation",
+      "nl": "Annulering"
+    },
+    "assistance": {
+      "fr": "Assistance",
+      "nl": "Bijstand"
+    },
+    "repatriationInCaseOfRiskOfWar": {
+      "fr": "Rapatriement risque de guerre",
+      "nl": "Repatriëring bij oorlogsrisico's"
+    },
+    "allin": {
+      "fr": "Tous Risques",
+      "nl": "Alle Risico's"
+    },
+    "reconstructionCosts": {
+      "fr": "Frais de reconstitution",
+      "nl": "Wedersamenstellingskosten"
+    },
+    "valuablesInShopWindow": {
+      "fr": "Séjour d'objets de valeurs en vitrine",
+      "nl": "Verblijf van waardevolle voorwerpen in vitrine"
+    },
+    "internalMalpracticeAndFraud": {
+      "fr": "Malversation interne et fraude",
+      "nl": "Intern misbruik en fraude"
+    },
+    "legalProtection": {
+      "fr": "Protection juridique",
+      "nl": "Rechtsbijstand"
+    },
+    "legalProtectionPrivateLife": {
+      "fr": "Protection juridique vie privée",
+      "nl": "Rechtsbijstand privé leven"
+    },
+    "legalProtectionHabitation": {
+      "fr": "Protection juridique habitation",
+      "nl": "Rechtsbijstand bewoning"
+    },
+    "legalProtectionTraffic": {
+      "fr": "Protection juridique circulation",
+      "nl": "Rechtsbijstand verkeer"
+    },
+    "legalProtectionConsumerRights": {
+      "fr": "Protection juridique droit à la consommation",
+      "nl": "Rechtsbijstand consumentenrecht"
+    },
+    "legalProtectionOccupation": {
+      "fr": "Protection Juridique professionnelle",
+      "nl": "Rechtsbijstand beroep"
+    },
+    "licenceWithdrawal": {
+      "fr": "Retrait de permis de conduire",
+      "nl": "Intrekking rijbewijs"
+    },
+    "criminalCaution": {
+      "fr": "Caution pénale",
+      "nl": "Strafrechtelijke borg"
+    },
+    "legalAssistanceRD": {
+      "fr": "Protection juridique (AR)",
+      "nl": "Rechtsbijstand (KB)"
+    },
+    "animalInsurance": {
+      "fr": "Assurance des animaux",
+      "nl": "Dierenverzekeringen"
+    },
+    "heavyEnduringRain": {
+      "fr": "Pluie forte/persistante",
+      "nl": "Hevige/aanhoudende regen"
+    },
+    "drought": {
+      "fr": "Sécheresse",
+      "nl": "Droogte"
+    },
+    "nightFrost": {
+      "fr": "Gel (de nuit)",
+      "nl": "(Nacht-)Vorst"
+    },
+    "blackIce": {
+      "fr": "Verglas",
+      "nl": "Ijzel"
+    },
+    "financialLosses": {
+      "fr": "Pertes financières",
+      "nl": "Geldelijke verliezen"
+    },
+    "nonDefinedGuarantee": {
+      "fr": "Garanties pas mentionnées individuellement",
+      "nl": "Niet-individueel genoemde waarborgen"
+    }
+  }
+}

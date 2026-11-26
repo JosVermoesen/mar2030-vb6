@@ -1,0 +1,830 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/coverQualifier_V1.json",
+  "title": "CoverQualifier",
+  "description": "Telebib2 code list 'CoverQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "decease", "surrenderValue", "orphanAllowance", "widowBenefit", "dcBurialExpenses", "dcCremationExpenses", "dcFuneralExpenses", "dcAdditionalFuneralExpenses", "dcSupplementaryAmount", "acraTraffic", "life", "lifeCurrentReserve", "lifeDecreasedCapital", "advanceOnContract", "postponedInterest", "interest", "permanentDisability", "progressivePermanentDisability", "temporaryDisability", "progressiveTemporaryDisability", "dailyHospitalizationAllowance", "dailySchoolDelayAllowance", "refresherCourseExpenses", "careerstopCompensation", "medicalExpensesInCaseOfAccident", "medicalExpensesInCaseOfSickness", "prosthesisExpenses", "denturesExpenses", "glassesExpenses", "rehabilitationExpenses", "hospitalizationExpenses", "ambulatoryMedicalExpenses", "pre-OrPosthospitalizationAmbulatoryExpenses", "surgicalExpenses", "assistanceInCaseOfPermanentDisability", "accomodationExpensesInCaseOfPermanentDisability", "disabilityOrSicknessAllowancePrivateLife", "dailySicknessAllowance", "monthlyDependencyAllowance", "assistanceExpenses", "transportationExpenses", "ambulatoryExpensesInCaseOfSevereDiseases", "one-dayClinic", "palliativeCare", "sit-inExpenses", "specialObjects", "moneyAndValuables", "burglaryDamages", "retrievalRecoursByNeighbours", "studentAppartment", "holidayResidence", "contentOnTheMove", "specialWindows", "objectsOutsideConstruction", "clearanceAndDemolition", "salvageAndPreservation", "assessmentExpenses", "electronicOfficeEquipment", "goods", "merchandise", "commoditiesOfThirdParties", "materials", "installations", "machines", "officeFurniture", "rawMaterials", "materialOfThirdParties", "worksOfArt", "collections", "animals", "livestock", "vehiclesOfThirdParties", "instruments", "electricLightSign", "unfreezingDamages", "riflesAndWeapons", "skylight", "recompilationExpenses", "vehiclesAtRest", "documentsArchivesModels", "dataCarriers", "inaccessibility", "dependenceOnSuppliers", "crops", "plantations", "woods", "harvests", "cropsOnStem", "extendedCoverage", "residentialAssistance", "juwelry", "silverware", "carpetsAndTapestry", "paintings", "goodsOutside", "permanentFixedCosts", "vehiclesOnCarPark", "damagesToTheGarden", "futureCrops", "damagedFences", "portableComputers", "physicalDamages", "materialDamages", "immaterialConsequentialLoss", "towingExpenses", "rescueExpenses", "retrievalExpenses", "garagingExpenses", "liabilityDamagesMixed", "temporaryTenancyLiability", "riggingEquipment", "factualMistakeIntentionalError", "recall", "deliveryWithdrawal", "liabilityByContract", "damagesToGoodsOfAppointeds", "goodsOnDeposit", "vehiclesFireOrExplosion", "environmentalDamages", "accidentalEnvironmentalDamages", "neighbourlyNuisances", "productsTerritoriallySpecific", "intimateMixturing", "manuringDamages", "sprayingDamages", "consumersDisputes", "constructionPrincipalsLiability", "poisoning", "theftByAppointed", "consequences", "precedings", "accessories", "dailyAllowanceInCaseOfTheft", "medicalAssistanceExpenses", "medicalRepatriationExpenses", "replacementVehiclePeriod", "paintwork", "audioEquipment", "equipmentCasing", "blower", "dischargeSystem", "derrick", "refrigerationSystem", "medicalExpenses", "managersLiability", "legalBasis", "exceedingTheLegalBasis", "accidentalLeakage", "brokenWrappings", "additionnalCosts", "sailsAndSuperstructures", "specialApparatus", "fragileGoods", "cmr", "loadAndUnload", "stock", "transit", "moving", "goodsInStore", "dutiesAndTaxes", "rewrapping", "penalties", "trailersAndContainersOfThirdParties", "contamination", "abandonment", "specie", "notes", "provisionalWork", "yardEquipment", "constructionMaterials", "executionDelay", "pipesAndWiring", "bail", "penalLegalAssistance", "civilLegalAssistance", "transactions", "clericalDisputes", "disputesOnDrivingLicences", "rentalDisputes", "socialDisputes", "familyDisputes", "maritalDisputes", "fiscalDisputes", "medicalDisputes", "legalAssistanceInCaseOfFire", "veterinaryExpenses", "nonAppearanceOfCast", "decontaminationOfSoils", "companyLawConflicts", "contractualConflicts", "fraudulentUseOfPaymentMethods", "identityTheft", "neighborNuisance", "educationalInstitutionLitigation", "cybercrime", "priorInventory", "disciplinaryDefense", "insuranceContractConflicts", "criminalDeposit", "contractualConflictsInConstruction", "conflictsToJusInReAliena", "conflictsToJusInRePropria", "laborLawConflicts", "adoptionPaternityNameChange", "intellectualRightsConflicts" ],
+  "x-enum-labels": {
+    "decease": {
+      "fr": "Déces",
+      "nl": "Overlijden"
+    },
+    "surrenderValue": {
+      "fr": "Montant du rachat",
+      "nl": "Afkoopbedrag"
+    },
+    "orphanAllowance": {
+      "fr": "Rente orphelin",
+      "nl": "Wezenrente/18 jaar"
+    },
+    "widowBenefit": {
+      "fr": "Rente survie",
+      "nl": "Jaarl.overlev.rente"
+    },
+    "dcBurialExpenses": {
+      "fr": "DC frais d'enterrement",
+      "nl": "OV begrafeniskosten"
+    },
+    "dcCremationExpenses": {
+      "fr": "DC frais de crématorium",
+      "nl": "OV crematiekosten"
+    },
+    "dcFuneralExpenses": {
+      "fr": "DC frais funéraires",
+      "nl": "OV uitvaartkosten"
+    },
+    "dcAdditionalFuneralExpenses": {
+      "fr": "DC fr.funér.supplém.",
+      "nl": "OV bijk.uitvaartk."
+    },
+    "dcSupplementaryAmount": {
+      "fr": "Montant complémentaire",
+      "nl": "OV aanvullend bedrag"
+    },
+    "acraTraffic": {
+      "fr": "Montant ACRA-circulation",
+      "nl": "Bedrag AVRO-verkeer"
+    },
+    "life": {
+      "fr": "Vie",
+      "nl": "Leven"
+    },
+    "lifeCurrentReserve": {
+      "fr": "Vie réserve actuelle",
+      "nl": "Leven actuele res."
+    },
+    "lifeDecreasedCapital": {
+      "fr": "Vie capital reduit",
+      "nl": "Leven gereduceerd"
+    },
+    "advanceOnContract": {
+      "fr": "Avance sur police",
+      "nl": "Voorschot op polis"
+    },
+    "postponedInterest": {
+      "fr": "Rente différée",
+      "nl": "Uitgestelde rente"
+    },
+    "interest": {
+      "fr": "Rente",
+      "nl": "Jaarlijkse rente"
+    },
+    "permanentDisability": {
+      "fr": "Invalidité permanente",
+      "nl": "Blijvende invalid."
+    },
+    "progressivePermanentDisability": {
+      "fr": "Invalid.progr.perm.",
+      "nl": "Progr.blijv.invalid."
+    },
+    "temporaryDisability": {
+      "fr": "Invalidité temporaire",
+      "nl": "Dagvergoeding TO"
+    },
+    "progressiveTemporaryDisability": {
+      "fr": "Invalidité temporaire progressive",
+      "nl": "Prog.dagvergoed.TO"
+    },
+    "dailyHospitalizationAllowance": {
+      "fr": "Indemn.journ.hospit.",
+      "nl": "Dagvergoed.hospital."
+    },
+    "dailySchoolDelayAllowance": {
+      "fr": "Ind.journ.pert.école",
+      "nl": "Dagverg.schoolverl."
+    },
+    "refresherCourseExpenses": {
+      "fr": "Frais cours ratrapp.",
+      "nl": "Kosten inhaalcursus"
+    },
+    "careerstopCompensation": {
+      "fr": "Indemn.fin carrière",
+      "nl": "Carrièrestopvergoed."
+    },
+    "medicalExpensesInCaseOfAccident": {
+      "fr": "Frais médic.accident",
+      "nl": "Med.kosten ongeval"
+    },
+    "medicalExpensesInCaseOfSickness": {
+      "fr": "Frais médic.maladie",
+      "nl": "Med.kosten ziekte"
+    },
+    "prosthesisExpenses": {
+      "fr": "Frais de prothèse",
+      "nl": "Prothesekosten"
+    },
+    "denturesExpenses": {
+      "fr": "Fr.proth.dentaires",
+      "nl": "Tandprothesekosten"
+    },
+    "glassesExpenses": {
+      "fr": "Frais de lunettes",
+      "nl": "Brilkosten"
+    },
+    "rehabilitationExpenses": {
+      "fr": "Frais de révalidation",
+      "nl": "Revalidatiekosten"
+    },
+    "hospitalizationExpenses": {
+      "fr": "Frais d'hospitalisation",
+      "nl": "Hospitalisatiekosten"
+    },
+    "ambulatoryMedicalExpenses": {
+      "fr": "Frais méd.ambulat.",
+      "nl": "Ambulante med.kosten"
+    },
+    "pre-OrPosthospitalizationAmbulatoryExpenses": {
+      "fr": "Fr.amb.pré/posthosp.",
+      "nl": "Pre/posthosp. kosten"
+    },
+    "surgicalExpenses": {
+      "fr": "Frais opératoires",
+      "nl": "Heelkundige kosten"
+    },
+    "assistanceInCaseOfPermanentDisability": {
+      "fr": "Assistance tiers Inv.Perm.",
+      "nl": "Hulp derden bij BI"
+    },
+    "accomodationExpensesInCaseOfPermanentDisability": {
+      "fr": "Fr.d'adaptation Inv.Perm. (du domicile, du véhicule, ...)",
+      "nl": "Aanpassingskosten BI"
+    },
+    "disabilityOrSicknessAllowancePrivateLife": {
+      "fr": "Rente inv.mal./AVP (accident vie privée)",
+      "nl": "Rente inv.ziekte/OPL (ongevallen privé leven)"
+    },
+    "dailySicknessAllowance": {
+      "fr": "Indemn.journ.maladie",
+      "nl": "Dagvergoeding ziekte"
+    },
+    "monthlyDependencyAllowance": {
+      "fr": "Indemn.mens.dépendance.",
+      "nl": "Maand.afh.vergoeding"
+    },
+    "assistanceExpenses": {
+      "fr": "Frais d'assistance",
+      "nl": "Bijstandskosten"
+    },
+    "transportationExpenses": {
+      "fr": "Frais de transport",
+      "nl": "Vervoerkosten"
+    },
+    "ambulatoryExpensesInCaseOfSevereDiseases": {
+      "fr": "Frais amb.mal.graves",
+      "nl": "Amb. kosten zw.ziekt"
+    },
+    "one-dayClinic": {
+      "fr": "One-day clinique",
+      "nl": "Limiet one-day clin."
+    },
+    "palliativeCare": {
+      "fr": "Soins palliatifs",
+      "nl": "Palliatieve zorgen"
+    },
+    "sit-inExpenses": {
+      "fr": "Frais de garde",
+      "nl": "Oppaskosten"
+    },
+    "specialObjects": {
+      "fr": "Objets spéciaux",
+      "nl": "Bijzond.voorwerpen"
+    },
+    "moneyAndValuables": {
+      "fr": "Argents et valeurs",
+      "nl": "Geld en waarden"
+    },
+    "burglaryDamages": {
+      "fr": "Domm.d'effraction",
+      "nl": "Inbraakschade"
+    },
+    "retrievalRecoursByNeighbours": {
+      "fr": "Recours des voisins",
+      "nl": "Verhaal der buren"
+    },
+    "studentAppartment": {
+      "fr": "Séjour étudiant",
+      "nl": "Studentenverblijf"
+    },
+    "holidayResidence": {
+      "fr": "Villégiature",
+      "nl": "Vakantieverblijf"
+    },
+    "contentOnTheMove": {
+      "fr": "Contenu en deplacem.",
+      "nl": "Inhoud op verplaatsing"
+    },
+    "specialWindows": {
+      "fr": "Vitres spéciales",
+      "nl": "Speciale ruiten"
+    },
+    "objectsOutsideConstruction": {
+      "fr": "Objets hors bâtiment",
+      "nl": "Voorw.buiten gebouw"
+    },
+    "clearanceAndDemolition": {
+      "fr": "Déblais & démolition",
+      "nl": "Afbraak & opruiming"
+    },
+    "salvageAndPreservation": {
+      "fr": "Sauvetage/conservat.",
+      "nl": "Redding & behoud"
+    },
+    "assessmentExpenses": {
+      "fr": "Frais d'expertise",
+      "nl": "Expertisekosten"
+    },
+    "electronicOfficeEquipment": {
+      "fr": "Bureautique",
+      "nl": "Burotica"
+    },
+    "goods": {
+      "fr": "Biens",
+      "nl": "Goederen"
+    },
+    "merchandise": {
+      "fr": "Marchandises",
+      "nl": "Koopwaar"
+    },
+    "commoditiesOfThirdParties": {
+      "fr": "Biens appartenant à tiers",
+      "nl": "Goederen van derden"
+    },
+    "materials": {
+      "fr": "Matériaux",
+      "nl": "Materiaal"
+    },
+    "installations": {
+      "fr": "Installations",
+      "nl": "Installaties"
+    },
+    "machines": {
+      "fr": "Machines",
+      "nl": "Machines"
+    },
+    "officeFurniture": {
+      "fr": "Meubles de bureau",
+      "nl": "Bureelmeubelen"
+    },
+    "rawMaterials": {
+      "fr": "Matières premières",
+      "nl": "Grondstoffen"
+    },
+    "materialOfThirdParties": {
+      "fr": "Matériaux de tiers",
+      "nl": "Materiaal van derden"
+    },
+    "worksOfArt": {
+      "fr": "Objets d'art",
+      "nl": "Kunstvoorwerpen"
+    },
+    "collections": {
+      "fr": "Collections",
+      "nl": "Verzamelingen"
+    },
+    "animals": {
+      "fr": "Animaux",
+      "nl": "Dieren"
+    },
+    "livestock": {
+      "fr": "Bétail",
+      "nl": "Vee"
+    },
+    "vehiclesOfThirdParties": {
+      "fr": "Véhicules de tiers",
+      "nl": "Voertuigen v.derden"
+    },
+    "instruments": {
+      "fr": "Instruments",
+      "nl": "Instrumenten"
+    },
+    "electricLightSign": {
+      "fr": "Enseigne lumineuse",
+      "nl": "Lichtreclame"
+    },
+    "unfreezingDamages": {
+      "fr": "Changement température",
+      "nl": "Ontvriezingsschade"
+    },
+    "riflesAndWeapons": {
+      "fr": "Armes",
+      "nl": "Geweren"
+    },
+    "skylight": {
+      "fr": "Toiture vitrée",
+      "nl": "Lichtstraten"
+    },
+    "recompilationExpenses": {
+      "fr": "Frais reconstitution",
+      "nl": "Wedersamenstellingskosten"
+    },
+    "vehiclesAtRest": {
+      "fr": "Véhicules a l'arrêt",
+      "nl": "Voertuigen in rust"
+    },
+    "documentsArchivesModels": {
+      "fr": "Doc./archiv./modèl.",
+      "nl": "Doc./archief/modell."
+    },
+    "dataCarriers": {
+      "fr": "Supports informatiques",
+      "nl": "Inform.dragers/soft"
+    },
+    "inaccessibility": {
+      "fr": "Inaccessibilité",
+      "nl": "Ontoegankelijkheid"
+    },
+    "dependenceOnSuppliers": {
+      "fr": "Dépend.de fourniss.",
+      "nl": "Leveranciersafhank."
+    },
+    "crops": {
+      "fr": "Végétaux",
+      "nl": "Gewassen"
+    },
+    "plantations": {
+      "fr": "Plantations",
+      "nl": "Aanplantingen"
+    },
+    "woods": {
+      "fr": "Bois",
+      "nl": "Bossen"
+    },
+    "harvests": {
+      "fr": "Récoltes",
+      "nl": "Oogsten"
+    },
+    "cropsOnStem": {
+      "fr": "Fruits sur pied",
+      "nl": "Vruchten op stam"
+    },
+    "extendedCoverage": {
+      "fr": "Extended coverage",
+      "nl": "Extended coverage"
+    },
+    "residentialAssistance": {
+      "fr": "Assistance habitat.",
+      "nl": "Bijstand woning"
+    },
+    "juwelry": {
+      "fr": "Bijoux",
+      "nl": "Juwelen"
+    },
+    "silverware": {
+      "fr": "Argenterie",
+      "nl": "Zilvergoed"
+    },
+    "carpetsAndTapestry": {
+      "fr": "Tapis",
+      "nl": "Tapijten"
+    },
+    "paintings": {
+      "fr": "Tableaux",
+      "nl": "Schilderijen"
+    },
+    "goodsOutside": {
+      "fr": "Biens hors bâtiment",
+      "nl": "Goederen buiten gebouw"
+    },
+    "permanentFixedCosts": {
+      "fr": "Frais génér. perman.",
+      "nl": "Alg.blijv.kosten"
+    },
+    "vehiclesOnCarPark": {
+      "fr": "véhicules s/parking",
+      "nl": "wagens op parking"
+    },
+    "damagesToTheGarden": {
+      "fr": "Dégâts au jardin",
+      "nl": "Tuinschade"
+    },
+    "futureCrops": {
+      "fr": "Récoltes à venir",
+      "nl": "Toekomstige oogsten"
+    },
+    "damagedFences": {
+      "fr": "Dommages aux clôtures",
+      "nl": "Schade aan afsluitingen"
+    },
+    "portableComputers": {
+      "fr": "ordinat. portable(s)",
+      "nl": "draagbare computer(s)"
+    },
+    "physicalDamages": {
+      "fr": "Domm.corporels",
+      "nl": "Lichamelijke schade"
+    },
+    "materialDamages": {
+      "fr": "Dommages matériels",
+      "nl": "Stoffelijke schade"
+    },
+    "immaterialConsequentialLoss": {
+      "fr": "Dommages immatériels",
+      "nl": "Onstoff.gevolgschade"
+    },
+    "towingExpenses": {
+      "fr": "Frais de remorquage/dépannage",
+      "nl": "Sleepkosten"
+    },
+    "rescueExpenses": {
+      "fr": "Frais de sauvetage",
+      "nl": "Reddingskosten"
+    },
+    "retrievalExpenses": {
+      "fr": "Frais de recherche",
+      "nl": "Opzoekingskosten"
+    },
+    "garagingExpenses": {
+      "fr": "Frais de remise",
+      "nl": "Stallingskosten"
+    },
+    "liabilityDamagesMixed": {
+      "fr": "RC Dommages confondus",
+      "nl": "BA vermengde schade"
+    },
+    "temporaryTenancyLiability": {
+      "fr": "Resp.locat.tempor.",
+      "nl": "Tijdel.huurgevaar"
+    },
+    "riggingEquipment": {
+      "fr": "Equipement/harnais",
+      "nl": "Tuigage/uitrusting"
+    },
+    "factualMistakeIntentionalError": {
+      "fr": "Err.mat./fautes intentionnelles",
+      "nl": "Mat.verg./int.fouten"
+    },
+    "recall": {
+      "fr": "Recall",
+      "nl": "Recall"
+    },
+    "deliveryWithdrawal": {
+      "fr": "Pose-dépose",
+      "nl": "Pose-depose"
+    },
+    "liabilityByContract": {
+      "fr": "Resp.contractuelle",
+      "nl": "Contractuele aanspr."
+    },
+    "damagesToGoodsOfAppointeds": {
+      "fr": "Domm.biens préposés",
+      "nl": "Sch.goed.aangestelde"
+    },
+    "goodsOnDeposit": {
+      "fr": "Biens en dépôt",
+      "nl": "Gedeponeerde goederen"
+    },
+    "vehiclesFireOrExplosion": {
+      "fr": "Inc./expl.véhicules",
+      "nl": "Brand/ontpl.voertuig"
+    },
+    "environmentalDamages": {
+      "fr": "Atteinte environnem.",
+      "nl": "Milieuverontreinig."
+    },
+    "accidentalEnvironmentalDamages": {
+      "fr": "Att.environn.accid.",
+      "nl": "Accid.milieuschade"
+    },
+    "neighbourlyNuisances": {
+      "fr": "Troubles voisinage",
+      "nl": "Buurhinder"
+    },
+    "productsTerritoriallySpecific": {
+      "fr": "Produits territoire spécifique (exemple USA/Canada)",
+      "nl": "Producten USA/Canada"
+    },
+    "intimateMixturing": {
+      "fr": "Mélange intime",
+      "nl": "Intieme vermenging"
+    },
+    "manuringDamages": {
+      "fr": "Domm.par fumure",
+      "nl": "Bemestingsschade"
+    },
+    "sprayingDamages": {
+      "fr": "Domm.par épandage",
+      "nl": "Sproeischade"
+    },
+    "consumersDisputes": {
+      "fr": "Conflits de consommation",
+      "nl": "Consumentengeschill."
+    },
+    "constructionPrincipalsLiability": {
+      "fr": "RC maître d'ouvrage",
+      "nl": "BA bouwheer"
+    },
+    "poisoning": {
+      "fr": "Intoxication",
+      "nl": "Intoxicatie"
+    },
+    "theftByAppointed": {
+      "fr": "Vol par préposé",
+      "nl": "Diefstal dr. Aangest."
+    },
+    "consequences": {
+      "fr": "Postériorité",
+      "nl": "Gevolgen"
+    },
+    "precedings": {
+      "fr": "Antériorité",
+      "nl": "Voorafgaande"
+    },
+    "accessories": {
+      "fr": "Accessoires",
+      "nl": "Bijhorigheden"
+    },
+    "dailyAllowanceInCaseOfTheft": {
+      "fr": "Indemnité forfaitaire vol",
+      "nl": "Dagvergoed.diefstal"
+    },
+    "medicalAssistanceExpenses": {
+      "fr": "Frais médicaux assistance",
+      "nl": "Med.kosten bijstand"
+    },
+    "medicalRepatriationExpenses": {
+      "fr": "Fr.médicaux rapatriement",
+      "nl": "Med.kost.na repatr."
+    },
+    "replacementVehiclePeriod": {
+      "fr": "Véhicule de remplacement",
+      "nl": "Aant.dagen verv.vtg."
+    },
+    "paintwork": {
+      "fr": "Peinture (logos, …)",
+      "nl": "Schildering"
+    },
+    "audioEquipment": {
+      "fr": "Installation audio",
+      "nl": "Audio-installatie"
+    },
+    "equipmentCasing": {
+      "fr": "Caisse matériel",
+      "nl": "Materieelkast"
+    },
+    "blower": {
+      "fr": "Soufflerie",
+      "nl": "Blaaspomp"
+    },
+    "dischargeSystem": {
+      "fr": "Système à basculer",
+      "nl": "Kipsysteem"
+    },
+    "derrick": {
+      "fr": "Grue",
+      "nl": "Kraan"
+    },
+    "refrigerationSystem": {
+      "fr": "Réfrigérateur",
+      "nl": "Koelsysteem"
+    },
+    "medicalExpenses": {
+      "fr": "Frais médicaux",
+      "nl": "Medische kosten"
+    },
+    "managersLiability": {
+      "fr": "RC patronale",
+      "nl": "BA patronale"
+    },
+    "legalBasis": {
+      "fr": "Base Loi",
+      "nl": "Basis Wet"
+    },
+    "exceedingTheLegalBasis": {
+      "fr": "excédent loi",
+      "nl": "Excedent wet"
+    },
+    "accidentalLeakage": {
+      "fr": "Coulage accidentel",
+      "nl": "Accident. Lekkage"
+    },
+    "brokenWrappings": {
+      "fr": "Bris des emballages",
+      "nl": "Schending verpakking"
+    },
+    "additionnalCosts": {
+      "fr": "Frais supplémentaires",
+      "nl": "Supplement. Kosten"
+    },
+    "sailsAndSuperstructures": {
+      "fr": "Voiles et/ou accastillage",
+      "nl": "Zeilen en/of bovenbouw"
+    },
+    "specialApparatus": {
+      "fr": "Appareils spéciaux",
+      "nl": "Speciale apparatuur"
+    },
+    "fragileGoods": {
+      "fr": "Biens fragiles",
+      "nl": "Breekbare goederen"
+    },
+    "cmr": {
+      "fr": "CMR",
+      "nl": "CMR"
+    },
+    "loadAndUnload": {
+      "fr": "Chargement/déchargement",
+      "nl": "Laden & lossen"
+    },
+    "stock": {
+      "fr": "Stock",
+      "nl": "Stock"
+    },
+    "transit": {
+      "fr": "Transit",
+      "nl": "Transit"
+    },
+    "moving": {
+      "fr": "Déménagement",
+      "nl": "Verhuis"
+    },
+    "goodsInStore": {
+      "fr": "Biens en magasin",
+      "nl": "Goederen in magazijn"
+    },
+    "dutiesAndTaxes": {
+      "fr": "Droit et taxes",
+      "nl": "Rechten en taksen"
+    },
+    "rewrapping": {
+      "fr": "Réemballage",
+      "nl": "Herverpakking"
+    },
+    "penalties": {
+      "fr": "Pénalités",
+      "nl": "Penaliteiten"
+    },
+    "trailersAndContainersOfThirdParties": {
+      "fr": "Remorque et conteneur de tiers",
+      "nl": "Trail.&cont.v.derden"
+    },
+    "contamination": {
+      "fr": "Contamination",
+      "nl": "Contaminatie"
+    },
+    "abandonment": {
+      "fr": "Délaissement",
+      "nl": "Abandonnement"
+    },
+    "specie": {
+      "fr": "Valeurs en pièces",
+      "nl": "Waarden in munten"
+    },
+    "notes": {
+      "fr": "Valeurs en billets,documents",
+      "nl": "Waarden/biljet./doc."
+    },
+    "provisionalWork": {
+      "fr": "Travaux provisoires",
+      "nl": "Voorlopige werken"
+    },
+    "yardEquipment": {
+      "fr": "Matériel de chantier",
+      "nl": "Werfmaterieel"
+    },
+    "constructionMaterials": {
+      "fr": "Matériaux de construction",
+      "nl": "Bouwmaterialen"
+    },
+    "executionDelay": {
+      "fr": "Retard exécution",
+      "nl": "Oponthoud werken"
+    },
+    "pipesAndWiring": {
+      "fr": "Conduites & cables",
+      "nl": "Leidingen & kabels"
+    },
+    "bail": {
+      "fr": "Cautionnement",
+      "nl": "Borgtocht"
+    },
+    "penalLegalAssistance": {
+      "fr": "Défense pénale",
+      "nl": "Strafverdediging"
+    },
+    "civilLegalAssistance": {
+      "fr": "Défense/recours civil",
+      "nl": "Burg.verded./verhaal"
+    },
+    "transactions": {
+      "fr": "Transactions",
+      "nl": "Transacties"
+    },
+    "clericalDisputes": {
+      "fr": "Conflits administr.",
+      "nl": "Administr.geschillen"
+    },
+    "disputesOnDrivingLicences": {
+      "fr": "Confl.permis cond.",
+      "nl": "Geschillen rijbewijs"
+    },
+    "rentalDisputes": {
+      "fr": "Conflits locatifs",
+      "nl": "Huurgeschillen"
+    },
+    "socialDisputes": {
+      "fr": "Conflits sociaux",
+      "nl": "Sociale geschillen"
+    },
+    "familyDisputes": {
+      "fr": "Litige relatif à la famille",
+      "nl": "Familiale geschillen"
+    },
+    "maritalDisputes": {
+      "fr": "Conflits matrimon.",
+      "nl": "Matrimoniale gesch."
+    },
+    "fiscalDisputes": {
+      "fr": "Conflits fiscaux",
+      "nl": "Fiscale geschillen"
+    },
+    "medicalDisputes": {
+      "fr": "Conflits médicaux",
+      "nl": "Medische geschillen"
+    },
+    "legalAssistanceInCaseOfFire": {
+      "fr": "PJ incendie",
+      "nl": "RB brand"
+    },
+    "veterinaryExpenses": {
+      "fr": "Frais vétérinaires",
+      "nl": "Dierenartskosten"
+    },
+    "nonAppearanceOfCast": {
+      "fr": "Non-apparition/Cast",
+      "nl": "Non-appearance/Cast"
+    },
+    "decontaminationOfSoils": {
+      "fr": "Décontamination des sols",
+      "nl": "Decontaminatie terreinen"
+    },
+    "companyLawConflicts": {
+      "fr": "Conflits portant sur le droit des sociétés",
+      "nl": "Conflicten in vennootschapsrecht"
+    },
+    "contractualConflicts": {
+      "fr": "Conflits contractuels",
+      "nl": "Contractuele conflicten"
+    },
+    "fraudulentUseOfPaymentMethods": {
+      "fr": "Utilisation frauduleuse de moyens de paiement",
+      "nl": "Frauduleus gebruik van betaalmethoden"
+    },
+    "identityTheft": {
+      "fr": "Usurpation d'identité",
+      "nl": "Identiteitsdiefstal"
+    },
+    "neighborNuisance": {
+      "fr": "Conflits troubles voisinage",
+      "nl": "Buurtonrustconflicten"
+    },
+    "educationalInstitutionLitigation": {
+      "fr": "Litige avec un établissement d'enseignement",
+      "nl": "Geschillen met een onderwijsinstelling"
+    },
+    "cybercrime": {
+      "fr": "Conflits portants les droits ICT (Cybercriminalité)",
+      "nl": "Conflicten over ICT-rechten (cybercriminaliteit)"
+    },
+    "priorInventory": {
+      "fr": "Etat des lieux préalable",
+      "nl": "Voorafgaande inventaris"
+    },
+    "disciplinaryDefense": {
+      "fr": "Défense disciplinaire",
+      "nl": "Disciplinaire verdediging"
+    },
+    "insuranceContractConflicts": {
+      "fr": "Conflits sur les contrats d'assurance",
+      "nl": "Conflicten over verzekeringscontracten"
+    },
+    "criminalDeposit": {
+      "fr": "Caution pénale",
+      "nl": "Strafrechtelijke aanbetaling"
+    },
+    "contractualConflictsInConstruction": {
+      "fr": "Conflits contractuels construction",
+      "nl": "Contractuele conflicten in de bouw"
+    },
+    "conflictsToJusInReAliena": {
+      "fr": "Conflits portant le droit réel conventionnel",
+      "nl": "Conflicten met betrekking tot conventioneel zakelijk recht"
+    },
+    "conflictsToJusInRePropria": {
+      "fr": "Conflits portant le droit réel complet",
+      "nl": "Conflicten met betrekking tot het volledige zakelijke recht"
+    },
+    "laborLawConflicts": {
+      "fr": "Conflits portant le droit du travail",
+      "nl": "Conflicten met betrekking tot arbeidsrecht"
+    },
+    "adoptionPaternityNameChange": {
+      "fr": "Adoption, paternité, changement de nom",
+      "nl": "Adoptie, vaderschap, naamswijziging"
+    },
+    "intellectualRightsConflicts": {
+      "fr": "Conflits portant les droits intellectuels",
+      "nl": "Conflicten met betrekking tot intellectuele rechten"
+    }
+  }
+}

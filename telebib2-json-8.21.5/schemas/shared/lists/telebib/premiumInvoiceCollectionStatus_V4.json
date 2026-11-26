@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCollectionStatus_V4.json",
+  "title": "PremiumInvoiceCollectionStatus",
+  "description": "Telebib2 code list 'PremiumInvoiceCollectionStatus' — version 4.",
+  "type": "string",
+  "enum": [ "firstPremiumRequest", "firstReminder", "secondReminder", "sendingNoticeOfDefault", "preLitigation", "litigationIntroduced", "terminationLetter", "debtCollectionCompany", "lawyer", "bailiff", "paidAfterLitigation", "noUnsettledAccounts" ],
+  "x-enum-labels": {
+    "firstPremiumRequest": {
+      "fr": "Première demande de prime",
+      "nl": "Eerste premieaanvraag"
+    },
+    "firstReminder": {
+      "fr": "Premier rappel",
+      "nl": "Eerste herinnering"
+    },
+    "secondReminder": {
+      "fr": "Deuxième rappel",
+      "nl": "Tweede herinnering"
+    },
+    "sendingNoticeOfDefault": {
+      "fr": "Envoi de la mise en demeure",
+      "nl": "Verzending van de ingebrekestelling"
+    },
+    "preLitigation": {
+      "fr": "Précontentieux",
+      "nl": "Voorgeschil"
+    },
+    "litigationIntroduced": {
+      "fr": "Mise en contentieux",
+      "nl": "Geschilbegin"
+    },
+    "terminationLetter": {
+      "fr": "Lettre de résiliation",
+      "nl": "Opzegbrief"
+    },
+    "debtCollectionCompany": {
+      "fr": "Société de recouvrement",
+      "nl": "Incassobureau"
+    },
+    "lawyer": {
+      "fr": "Avocat",
+      "nl": "Advocaat"
+    },
+    "bailiff": {
+      "fr": "Huissier",
+      "nl": "Deurwaarder"
+    },
+    "paidAfterLitigation": {
+      "fr": "Payé - mais après contentieux",
+      "nl": "Betaald - maar laattijdig"
+    },
+    "noUnsettledAccounts": {
+      "fr": "Pas d'impayés",
+      "nl": "Geen onbetaalden"
+    }
+  }
+}

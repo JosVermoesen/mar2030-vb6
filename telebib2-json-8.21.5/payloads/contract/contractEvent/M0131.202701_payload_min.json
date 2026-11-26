@@ -1,0 +1,67 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0131",
+        "exchangeUnitBusinessContentDescriptionVersion": 10,
+        "domain": "motor",
+        "policyType": "individualLife_branch21",
+        "mainRenewalDateInMonthDay": "06-15",
+        "inceptionDate": "2026-06-15",
+        "policyStatus": "valid",
+        "paymentPeriodicity": "yearly",
+        "instalmentCollectionMethod": "intermediary",
+        "cashPremiumInvoiceCollectionMethod": "intermediary",
+        "generalConditionsClause": [
+          {
+            "generalConditionsReference": {
+              "referenceContent": "GC-AUTO-2026-001"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "100123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "intermediaryPolicyReference": {
+            "referenceContent": "INT-POL-2026-456"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dupont",
+            "firstName": [ "Jean" ]
+          },
+          "officialAddress": {
+            "streetName": "Avenue Louise",
+            "houseNumber": "120",
+            "postalCode": "1050",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        },
+        "riskObjects": [
+          { "objectQualifier": "tractorVehicle", "enginePowerInKw": "85.00", "propulsionUnits": [ { "enginePowerInKw": "85.00" } ] }
+        ]
+      }
+    }
+  ]
+}

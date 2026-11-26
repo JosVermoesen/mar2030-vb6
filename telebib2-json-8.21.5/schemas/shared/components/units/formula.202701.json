@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json",
+  "title": "Formula",
+  "description": "Formula associated with a guarantee. Carries a formula type qualifier and optional formula details (code list identifier, responsible agency, and free-text formula name).",
+  "description_i18n": {
+    "fr": "Formule associée à une garantie. Porte un qualificateur de type de formule et des détails optionnels de formule (identifiant de liste de codes, agence responsable et nom libre de la formule).",
+    "nl": "Formule gekoppeld aan een garantie. Draagt een formule-type-kwalificator en optionele formutedetails (codelijstidentificator, verantwoordelijke instantie en vrije tekstnaam van de formule)."
+  },
+  "type": "object",
+  "properties": {
+    "formulaQualifier": {
+      "description": "Formula type qualifier.",
+      "description_i18n": {
+        "fr": "Qualificateur de type de formule.",
+        "nl": "Formule-type-kwalificator."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4
+    },
+    "formulaDetail": {
+      "description": "Optional formula detail: the code list identifier, the responsible agency, and the free-text formula name.",
+      "description_i18n": {
+        "fr": "Détail optionnel de la formule: l'identifiant de la liste de codes, l'agence responsable et le nom libre de la formule.",
+        "nl": "Optioneel formutedetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstnaam van de formule."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    }
+  },
+  "additionalProperties": false
+}

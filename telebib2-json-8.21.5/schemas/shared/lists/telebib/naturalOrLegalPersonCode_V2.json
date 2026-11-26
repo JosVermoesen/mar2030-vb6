@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json",
+  "title": "NaturalOrLegalPersonCode",
+  "description": "Telebib2 code list 'NaturalOrLegalPersonCode' — version 2.",
+  "type": "string",
+  "enum": [ "naturalPerson", "legalPerson", "groupOfNaturalAndOrLegalPersons" ],
+  "x-enum-labels": {
+    "naturalPerson": {
+      "fr": "Personne physique",
+      "nl": "Natuurlijk persoon"
+    },
+    "legalPerson": {
+      "fr": "Personne morale",
+      "nl": "Rechtspersoon"
+    },
+    "groupOfNaturalAndOrLegalPersons": {
+      "fr": "Groupement de personnes physiques et/ou morales",
+      "nl": "Groepering van natuurlijke en/of rechtspersonen"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M0108-EXCH-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0108",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "isInformationalContractForRiskCoverageManagement": {
+          "processingIndicatorValueCoded": true
+        },
+        "documentNature": {
+          "processingIndicatorValueCoded": "intermediationChangeNotification",
+          "processingIndicatorDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "lastCommissionDate": "2026-04-15",
+        "policyReference": {
+          "referenceContent": "POL-2026-0108",
+          "statusCoded": "permanent"
+        },
+        "endorsementReference": {
+          "referenceContent": "AVN-2026-0108-007",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+          "statusCoded": "permanent"
+        },
+        "cancellationOrigin": {
+          "attributeValueCoded": "company",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "numberOfEnclosedDocuments": "1.00",
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0403199702",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          }
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-108", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0456789123",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "BRK-POL-0108",
+            "statusCoded": "permanent"
+          },
+          "relatedCorrespondent": {
+            "partyIdentification": [
+              { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+            ],
+            "seatSubsidiaryIdentifier": {
+              "seatSubsidiaryIdentifier": "X",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X"
+            },
+            "officialName": {
+              "lastName": "Martin",
+              "firstName": [ "Sophie" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "+32 2 555 11 22",
+            "faxNumber": "X",
+            "emailAddress": "s.martin@broker.example"
+          }
+        }
+      }
+    }
+  ]
+}

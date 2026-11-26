@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceType_V2.json",
+  "title": "PremiumInvoiceType",
+  "description": "Telebib2 code list 'PremiumInvoiceType' — version 2.",
+  "type": "string",
+  "enum": [ "term", "cash", "returnDischargeNote", "compensation", "expenses", "commission", "settlementPayable", "settlementCashable" ],
+  "x-enum-labels": {
+    "term": {
+      "fr": "Terme",
+      "nl": "Termijn"
+    },
+    "cash": {
+      "fr": "Comptant",
+      "nl": "Contant"
+    },
+    "returnDischargeNote": {
+      "fr": "Remboursement",
+      "nl": "Teruggavekwijting"
+    },
+    "compensation": {
+      "fr": "Indemnité",
+      "nl": "Vergoeding"
+    },
+    "expenses": {
+      "fr": "Frais",
+      "nl": "Kosten"
+    },
+    "commission": {
+      "fr": "Commission",
+      "nl": "Commissieloon"
+    },
+    "settlementPayable": {
+      "fr": "Décompte à payer",
+      "nl": "Afrekening te betalen"
+    },
+    "settlementCashable": {
+      "fr": "Décompte à rembourser",
+      "nl": "Afrekening terug te betalen"
+    }
+  }
+}

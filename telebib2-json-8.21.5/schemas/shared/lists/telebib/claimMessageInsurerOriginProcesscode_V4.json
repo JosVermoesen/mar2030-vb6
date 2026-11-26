@@ -1,0 +1,394 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/claimMessageInsurerOriginProcesscode_V4.json",
+  "title": "ClaimMessageInsurerOriginProcesscode",
+  "description": "Telebib2 code list 'ClaimMessageInsurerOriginProcesscode' — version 4.",
+  "type": "string",
+  "enum": [ "freeTextEtc", "whatAreYourSettlementIntentionsQuestionmark", "weAskForRepairSpecifications", "weAskForAMedicalCertificate", "weAskForOtherDamageAndProof", "weAskForACopyOfTheAssessmentReport", "weSendADocument", "weSendRepairSpecifications", "weSendMedicalCertificate", "weSendOtherDamagesOfCustomer", "weSendCopyOfTheAssessmentReport", "priceOfferAskedForFromCustomer", "agreementWithDamageQuotationQuestionmark", "requestInteractionExpected", "versionOfTheCustomerQuestionmark", "nameAddressStatementOfIndependentWitnessesQuestionmark", "versionOfOurCustomer", "copyOfWitnessStatements", "counterPartyVersionYourCommentsQuestionmark", "fileInResearch", "weInterrogateWitnesses", "agreementOnRepairPriceEtc", "expertSuggestedAmountOfEtc", "askInformationFromInsured", "expectCopyCase", "pleaseSendUsYourCopy", "weSendYouTheCopyMentionned", "weReturnYouYourCopy", "pleaseReturnCopy", "justificationLossOfUseQuestionmark", "pleaseSendTheRepairInvoice", "weSendThisDocument", "weReturnYouThisDocument", "doReturnTheRepairInvoice", "disputeCourtSettled", "inAnnexYouWillFindReceipt", "togetherWithAWaiver", "signAndPaymentModalitiesPlease", "signAndSendToCompanyOfCounterparty", "caseMayBeConsideredClosed", "elaborateOnInsuredAndAccident", "findAnyContractOfThisCase", "insuredStatedNoAccidentYet", "contactSuspectedInsured", "weCreditYourAccountWithEtc", "pleaseGiveConsequenceToMessageFromEtc", "designatedAssessorEtc", "thisExpertIsInChargeOfArrangements", "liabilityOfTheClientIsConcerned", "weReturnYouTheDocumentMentionned", "amountPaidInMaterialDamageEtc", "whichAreTheInsurerAndTheGuaranteesPresentQuestionmark", "pendingMinutesResult", "judicialInquestStillOngoing", "judicialInquestWithoutConsequences", "weWillCompensateYourCustomer", "reasonsOfLiabilityOfOurCustomerQuestionmark", "herewithDocumentOrCopy", "ourCustomerSufferedNoDamage", "caseWasAdjournedToEtc", "caseWasHeldUnderConsideration", "insuredSeemsLiable", "customerNotLiableBecause", "contactCounterParty", "givenTheConflictingVersions", "disputeLiabilityOfTheInsured", "giveAReceiptToTheBenefitOfTheCounterparty", "signedReceiptRequested", "sendingFileToForeignRepresentative", "counterpartyCompanyAgreesOnOffer", "counterpartyCompanySetsUpInvestigation", "counterpartyCompanyTakesDecisionSoon", "counterpartyCompanyExaminesCase", "counterpartyCompanyNoAmicableSettlement", "counterpartyCompanyDidSettleTheCase", "counterpartyCompanySettlesTheCase", "caseAppearsOnEtc", "driverVehicleMustBePresent", "presenceAtSessionNotRequired", "weSendProJustitiaReturned", "lawyerDefendsOnOurCostEtc", "lawyerAllowsClaimsForDamageEtc", "jobInsuredQuestionmarkLiableForVatQuestionmark", "vatRegistrationNumberQuestionmark", "vatDeductibleInWholeOrInPartQuestionmark", "percentagePartlyDeductibleQuestionmark", "appearanceAsChargedOfYourCustomerEtc", "appearanceAsChargedOfOurCustomerEtc", "amicableSettlementDamageYourKlientEtc", "amicableSettlementDamageOurKlientEtc", "receiptAmountToDepositOnOurAccountEtc", "dischargeNoteToBePaidToInsuredEtc", "herewithComplaintRenunciationSigned", "handledWithYourClientForTheSumOfEtc", "messageApplyProportionalityRule", "noticeOfChangeOfAdministrator" ],
+  "x-enum-labels": {
+    "freeTextEtc": {
+      "fr": "TEXTE LIBRE ...",
+      "nl": "VRIJE TEKST ..."
+    },
+    "whatAreYourSettlementIntentionsQuestionmark": {
+      "fr": "Intentions de rêglement de cette affaire ?",
+      "nl": "Welke zijn uw regelingsinzichten?"
+    },
+    "weAskForRepairSpecifications": {
+      "fr": "Demandons devis détaillé des réparations",
+      "nl": "Wij vragen herstellingsbestek"
+    },
+    "weAskForAMedicalCertificate": {
+      "fr": "Demandons un certificat médical",
+      "nl": "Wij vragen geneesk. getuigschrift"
+    },
+    "weAskForOtherDamageAndProof": {
+      "fr": "Demandons details autres dommages",
+      "nl": "Wij vragen andere schade + bewijs"
+    },
+    "weAskForACopyOfTheAssessmentReport": {
+      "fr": "Demandons copie P.V. d'expertise",
+      "nl": "Wij vragen copie expertiseverslag"
+    },
+    "weSendADocument": {
+      "fr": "Envoyons document",
+      "nl": "Wij zenden U een document"
+    },
+    "weSendRepairSpecifications": {
+      "fr": "Envoyons un devis",
+      "nl": "Wij zenden U een bestek"
+    },
+    "weSendMedicalCertificate": {
+      "fr": "Envoyons un certificat medical",
+      "nl": "Wij zenden U geneesk. getuigschrift"
+    },
+    "weSendOtherDamagesOfCustomer": {
+      "fr": "Envoyons détails autres dommages",
+      "nl": "Wij zenden U andere schade klient"
+    },
+    "weSendCopyOfTheAssessmentReport": {
+      "fr": "Envoyons copie P.V. d'expertise",
+      "nl": "Wij zenden U copie exp. verslag"
+    },
+    "priceOfferAskedForFromCustomer": {
+      "fr": "Dem. votre client envoyer devis",
+      "nl": "Bestek werd gevraagd aan klient"
+    },
+    "agreementWithDamageQuotationQuestionmark": {
+      "fr": "D'accord sur le devis ?",
+      "nl": "Akkoord met bestek?"
+    },
+    "requestInteractionExpected": {
+      "fr": "DEMANDE : interaction demandée",
+      "nl": "AANVRAAG : interactie vereist"
+    },
+    "versionOfTheCustomerQuestionmark": {
+      "fr": "Version de votre client ?",
+      "nl": "Versie van klient?"
+    },
+    "nameAddressStatementOfIndependentWitnessesQuestionmark": {
+      "fr": "Nom,adresse,explications témoins",
+      "nl": "Naam, adres, relaas van onafhankelijke getuigen?"
+    },
+    "versionOfOurCustomer": {
+      "fr": "Adressons version de notre client",
+      "nl": "Versie van onze klient"
+    },
+    "copyOfWitnessStatements": {
+      "fr": "Adressons copie des temoignages",
+      "nl": "Copie van getuigenverklaringen"
+    },
+    "counterPartyVersionYourCommentsQuestionmark": {
+      "fr": "Adressons version de l'adversaire",
+      "nl": "Versie tegenp. - Uw opmerkingen ?"
+    },
+    "fileInResearch": {
+      "fr": "Le dossier est à l'enquête",
+      "nl": "Dossier in onderzoek"
+    },
+    "weInterrogateWitnesses": {
+      "fr": "Nous interrogeons les témoins",
+      "nl": "Wij ondervragen getuigen"
+    },
+    "agreementOnRepairPriceEtc": {
+      "fr": "Accord de principe du coût des réparations ...",
+      "nl": "Akkoord herstellingsprijs ..."
+    },
+    "expertSuggestedAmountOfEtc": {
+      "fr": "Notre expert en a fixé le montant ...",
+      "nl": "Expert stelde bedrag vast op ..."
+    },
+    "askInformationFromInsured": {
+      "fr": "Demandons précisions à notre assure",
+      "nl": "Vragen inlicht. aan verzekerde"
+    },
+    "expectCopyCase": {
+      "fr": "Attendons copie dossier repressif",
+      "nl": "Verwachten copie strafdossier"
+    },
+    "pleaseSendUsYourCopy": {
+      "fr": "Veuillez nous transm. votre copie",
+      "nl": "Gelieve ons uw copie te sturen"
+    },
+    "weSendYouTheCopyMentionned": {
+      "fr": "Transmettons copie communication",
+      "nl": "Wij sturen U de vermelde copie"
+    },
+    "weReturnYouYourCopy": {
+      "fr": "Nous vous restituons votre copie",
+      "nl": "Wij sturen U uw copie terug"
+    },
+    "pleaseReturnCopy": {
+      "fr": "Veuillez nous restituer la copie",
+      "nl": "Gelieve copie terug te sturen"
+    },
+    "justificationLossOfUseQuestionmark": {
+      "fr": "Justific. indemn. de chômage ?",
+      "nl": "Rechtvaardiging gebruiksderving?"
+    },
+    "pleaseSendTheRepairInvoice": {
+      "fr": "Attendons facture des réparations",
+      "nl": "Gelieve herstell.faktuur te zenden"
+    },
+    "weSendThisDocument": {
+      "fr": "Nous vous transmettons ce document",
+      "nl": "Wij zenden U dit document"
+    },
+    "weReturnYouThisDocument": {
+      "fr": "Nous vous restituons ce document",
+      "nl": "Wij sturen U dit document terug"
+    },
+    "doReturnTheRepairInvoice": {
+      "fr": "Veuillez restituer ce document",
+      "nl": "Wil U herstell.-fakt. terugsturen"
+    },
+    "disputeCourtSettled": {
+      "fr": "Préférons laisser trancher le Tribunal",
+      "nl": "Rechtbank beslecht geschil"
+    },
+    "inAnnexYouWillFindReceipt": {
+      "fr": "Vous trouverez en annexe une quittance",
+      "nl": "In bijlage zal U kwitantie vinden"
+    },
+    "togetherWithAWaiver": {
+      "fr": "Accompagnée d'un désistement",
+      "nl": "Tesamen met een afstandsverklaring"
+    },
+    "signAndPaymentModalitiesPlease": {
+      "fr": "Signature + modalités de paiement",
+      "nl": "Ondertekenen + bet.modaliteit aub"
+    },
+    "signAndSendToCompanyOfCounterparty": {
+      "fr": "Signature + envoi à cie d'ass. Adverse",
+      "nl": "Ondertek. + versturen mij tegenp."
+    },
+    "caseMayBeConsideredClosed": {
+      "fr": "Affaire considérée comme terminée",
+      "nl": "Zaak mag als afgehandeld beschouwd"
+    },
+    "elaborateOnInsuredAndAccident": {
+      "fr": "Réf, nom, adresse de l'assuré",
+      "nl": "Detailleer verzekerde en ongeval"
+    },
+    "findAnyContractOfThisCase": {
+      "fr": "Pas de trace de contrat de l'affaire",
+      "nl": "Vinden geen kontrakt van deze zaak"
+    },
+    "insuredStatedNoAccidentYet": {
+      "fr": "Notre assuré n'a pas encore déclaré l'accident",
+      "nl": "Verz. verklaarde nog geen ongeval"
+    },
+    "contactSuspectedInsured": {
+      "fr": "Prenons contact avec l'assuré présumé",
+      "nl": "Kontakteren vermoedel. verzekerde"
+    },
+    "weCreditYourAccountWithEtc": {
+      "fr": "Nous créditons votre compte de ...",
+      "nl": "Wij crediteren uw rekening met ..."
+    },
+    "pleaseGiveConsequenceToMessageFromEtc": {
+      "fr": "Rappelons derniere communication du ...",
+      "nl": "Geef aub gevolg aan bericht van ..."
+    },
+    "designatedAssessorEtc": {
+      "fr": "Nous avons ordonné l'expertise à ...",
+      "nl": "Aangeduide expert ..."
+    },
+    "thisExpertIsInChargeOfArrangements": {
+      "fr": "Cet expert est chargé du règlement",
+      "nl": "Deze expert is belast met regeling"
+    },
+    "liabilityOfTheClientIsConcerned": {
+      "fr": "Resp. de votre client est engagée",
+      "nl": "Aansprakelijkheid klient betrokken"
+    },
+    "weReturnYouTheDocumentMentionned": {
+      "fr": "Retournons document communiqué",
+      "nl": "Wij sturen U vermeld document terug"
+    },
+    "amountPaidInMaterialDamageEtc": {
+      "fr": "Avons payé pour domm. Matériels ...",
+      "nl": "Betaald bedrag in stoff. schade ..."
+    },
+    "whichAreTheInsurerAndTheGuaranteesPresentQuestionmark": {
+      "fr": "Le nom de la cie d'assurances, et l'étendue des garanties ?",
+      "nl": "Welke zijn de verzekeraar en de aanwezige waarborgen?"
+    },
+    "pendingMinutesResult": {
+      "fr": "Attendons suite réservée au P.V.",
+      "nl": "In afwachting gevolg P.V."
+    },
+    "judicialInquestStillOngoing": {
+      "fr": "Information judic. toujours en cours",
+      "nl": "Gerecht. onderz. nog steeds bezig"
+    },
+    "judicialInquestWithoutConsequences": {
+      "fr": "Inform. judic. classée sans suite",
+      "nl": "Gerecht. onderz. zonder gevolg"
+    },
+    "weWillCompensateYourCustomer": {
+      "fr": "Avons l'intention d'indemniser votre client",
+      "nl": "Stellen uw klient schadeloos"
+    },
+    "reasonsOfLiabilityOfOurCustomerQuestionmark": {
+      "fr": "Raisons pourquoi notre client est responsable?",
+      "nl": "Redenen van aanspr. onze klient?"
+    },
+    "herewithDocumentOrCopy": {
+      "fr": "Ci-joint document ou copie du document",
+      "nl": "Hierbij document of copie"
+    },
+    "ourCustomerSufferedNoDamage": {
+      "fr": "Notre client n'a pas de dommages",
+      "nl": "Onze klient liep geen schade op"
+    },
+    "caseWasAdjournedToEtc": {
+      "fr": "Affaire remise a l'audience du ...",
+      "nl": "Zaak werd verdaagd tot ..."
+    },
+    "caseWasHeldUnderConsideration": {
+      "fr": "L'affaire a été tenue en délibré",
+      "nl": "Zaak werd in beraad gehouden"
+    },
+    "insuredSeemsLiable": {
+      "fr": "Votre responsabilité est engagée",
+      "nl": "Verz. lijkt aansprakelijk"
+    },
+    "customerNotLiableBecause": {
+      "fr": "Resp. notre client n'est pas engagée parceque ...",
+      "nl": "Klient is niet aansprakelijk omdat"
+    },
+    "contactCounterParty": {
+      "fr": "Prenons contact avec la partie adverse",
+      "nl": "Nemen kontakt op met tegenpartij"
+    },
+    "givenTheConflictingVersions": {
+      "fr": "Vu les versions contradictoires ...",
+      "nl": "Gezien de tegenstrijdige versies"
+    },
+    "disputeLiabilityOfTheInsured": {
+      "fr": "Contestons resp. de notre assuré",
+      "nl": "Betwisten aanspr. verzekerde"
+    },
+    "giveAReceiptToTheBenefitOfTheCounterparty": {
+      "fr": "Emettons quitt. indemn. pour tiers",
+      "nl": "Geven t.v.v tegenp. kwitantie uit"
+    },
+    "signedReceiptRequested": {
+      "fr": "Attendons retour quittance signée",
+      "nl": "Vragen ondertekende kwitantie"
+    },
+    "sendingFileToForeignRepresentative": {
+      "fr": "Envoi dossier au correspondant étranger",
+      "nl": "Verzending dossier naar buitenlandse vertegenwoordiger"
+    },
+    "counterpartyCompanyAgreesOnOffer": {
+      "fr": "Cie adv. est d'accord sur le devis ...",
+      "nl": "Mij tegenp. is akkoord met bestek ..."
+    },
+    "counterpartyCompanySetsUpInvestigation": {
+      "fr": "Cie adv. procède à une enquête",
+      "nl": "Mij tegenp. laat onderz. instellen"
+    },
+    "counterpartyCompanyTakesDecisionSoon": {
+      "fr": "Cie adv. décidera à bref délai",
+      "nl": "Mij tegenp. neemt eerlang beslissing"
+    },
+    "counterpartyCompanyExaminesCase": {
+      "fr": "Cie adv. examinera doss. Repressif",
+      "nl": "Mij tegenp. onderzoekt strafdossier"
+    },
+    "counterpartyCompanyNoAmicableSettlement": {
+      "fr": "Cie adv. refuse règlement à l'amiable",
+      "nl": "Mij tegenp. geen minn. schikking"
+    },
+    "counterpartyCompanyDidSettleTheCase": {
+      "fr": "Cie adv. a liquidé cette affaire",
+      "nl": "Mij tegenp. heeft zaak geregeld"
+    },
+    "counterpartyCompanySettlesTheCase": {
+      "fr": "Cie adv. réglera l'affaire",
+      "nl": "Mij tegenp. regelt de zaak"
+    },
+    "caseAppearsOnEtc": {
+      "fr": "Cette affaire est fixée en justice ...",
+      "nl": "Zaak komt voor op datum van ..."
+    },
+    "driverVehicleMustBePresent": {
+      "fr": "Le conducteur doit comparaître",
+      "nl": "Bestuurd. voertuig moet aanw. zijn"
+    },
+    "presenceAtSessionNotRequired": {
+      "fr": "La comparut. n'est pas obligatoire",
+      "nl": "Aanwezigheid op zitting niet verpl"
+    },
+    "weSendProJustitiaReturned": {
+      "fr": "Nous renvoyons le Pro Justicia",
+      "nl": "Wij zenden U Pro-justitia terug"
+    },
+    "lawyerDefendsOnOurCostEtc": {
+      "fr": "Avocat prendra defense à nos frais ...",
+      "nl": "Advokaat verdedigt op onze kosten ..."
+    },
+    "lawyerAllowsClaimsForDamageEtc": {
+      "fr": "Avocat reclamera dommage (*)",
+      "nl": "Advokaat stelt eis tot schade in ..."
+    },
+    "jobInsuredQuestionmarkLiableForVatQuestionmark": {
+      "fr": "Act. profess., assujet. T.V.A. ?",
+      "nl": "Beroep verzekerde? BTW-plichtig?"
+    },
+    "vatRegistrationNumberQuestionmark": {
+      "fr": "No. immatriculation T.V.A. ?",
+      "nl": "Registratienr. BTW?"
+    },
+    "vatDeductibleInWholeOrInPartQuestionmark": {
+      "fr": "Droit de déduire T.V.A. du bien ?",
+      "nl": "BTW geheel of gedeelt. aftrekbaar?"
+    },
+    "percentagePartlyDeductibleQuestionmark": {
+      "fr": "Si déduct. partielle, quel % ?",
+      "nl": "% gedeeltelijk aftrekbaar?"
+    },
+    "appearanceAsChargedOfYourCustomerEtc": {
+      "fr": "Prév. à charge de votre client ...",
+      "nl": "Voorkomst op/beschuld. uw klient ..."
+    },
+    "appearanceAsChargedOfOurCustomerEtc": {
+      "fr": "Prév. à charge de notre client ...",
+      "nl": "Voorkomst op/beschuld. onze klient ..."
+    },
+    "amicableSettlementDamageYourKlientEtc": {
+      "fr": "Etabl. décompte de votre client ...",
+      "nl": "Minnel. regeling/schade uw klient ..."
+    },
+    "amicableSettlementDamageOurKlientEtc": {
+      "fr": "Etabl. décompte de notre client ...",
+      "nl": "Minnel. regel./schade onze klient ..."
+    },
+    "receiptAmountToDepositOnOurAccountEtc": {
+      "fr": "Verser les fonds à notre compte",
+      "nl": "Bedrag kwitantie te storten op onze rekening ..."
+    },
+    "dischargeNoteToBePaidToInsuredEtc": {
+      "fr": "Verser les fonds à notre assure ...",
+      "nl": "Kwitantie te betalen aan verzekerde ..."
+    },
+    "herewithComplaintRenunciationSigned": {
+      "fr": "Désistement de plainte signé",
+      "nl": "Hierbij ondertekende klachtafstand"
+    },
+    "handledWithYourClientForTheSumOfEtc": {
+      "fr": "Aff. terminée pour la sommme de ...",
+      "nl": "Afhandeling met uw klient voor de som van  ..."
+    },
+    "messageApplyProportionalityRule": {
+      "fr": "Avis d'application de proportionnalité",
+      "nl": "Bericht van toepassing evenredigheidsregel"
+    },
+    "noticeOfChangeOfAdministrator": {
+      "fr": "Avis de transfert de gestionnaire",
+      "nl": "Bericht van wijziging van beheerder"
+    }
+  }
+}

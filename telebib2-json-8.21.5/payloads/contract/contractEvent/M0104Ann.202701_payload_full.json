@@ -1,0 +1,136 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M0104Ann-EXCH-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0104Ann",
+        "exchangeUnitBusinessContentDescriptionVersion": 9,
+        "domain": "noDomainSpecified",
+        "isInformationalContractForRiskCoverageManagement": false,
+        "isInfraAnnualTerminationApplicable": {
+          "processingIndicatorValueCoded": true,
+          "processingIndicatorDetail": {
+            "codeListIdentifier": "valueSpecificToTheCompany",
+            "codeListResponsibleAgencyCoded": "ASSU",
+            "value": "Infra-annual termination applicable"
+          }
+        },
+        "documentNature": "terminationWithinConvention",
+        "cancellationDate": "2026-03-31",
+        "policyReference": {
+          "referenceContent": "POL-2026-784512",
+          "statusCoded": "permanent"
+        },
+        "endorsementReference": {
+          "referenceContent": "AVT-2026-000045",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "550e8400-e29b-41d4-a716-446655440000",
+          "statusCoded": "permanent"
+        },
+        "cancellationReason": "replacedByAnotherPolicy",
+        "cancellationOrigin": "commonAgreement",
+        "acceptanceStatus": "acceptedIncludingChanges",
+        "numberOfEnclosedDocuments": 2,
+        "endorsementReason": "Annulation suite à remplacement par nouveau contrat plus avantageux pour le preneur.",
+        "premiumInvoiceCancellation": [
+          {
+            "isCancelledPremiumInvoiceToBeReturned": false,
+            "cancelledPremiumInvoiceNumber": {
+              "referenceContent": "QUI-2026-001234"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma", "codeListResponsibleAgencyCoded": "FSMA" },
+            { "partyIdentifier": "INS-78451", "codeListIdentifier": "valueSpecificToTheCompany", "codeListResponsibleAgencyCoded": "ASSU" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "BRU-001",
+            "codeListIdentifier": "valueSpecificToTheCompany",
+            "codeListResponsibleAgencyCoded": "ASSU"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0403199702",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2018456789",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "549300ABCDEF12345678",
+            "statusCoded": "permanent"
+          }
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-998877", "codeListIdentifier": "valueSpecificToTheCompany", "codeListResponsibleAgencyCoded": "ASSU" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "ANT-002",
+            "codeListIdentifier": "valueSpecificToTheBroker",
+            "codeListResponsibleAgencyCoded": "BRK"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0456789123",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2098765432",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "529900XYZAB98765432",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "BRK-POL-2026-44521",
+            "statusCoded": "permanent"
+          },
+          "relatedCorrespondent": {
+            "partyIdentification": [
+              { "partyIdentifier": "CORR-12345", "codeListIdentifier": "valueSpecificToTheBroker", "codeListResponsibleAgencyCoded": "BRK" }
+            ],
+            "seatSubsidiaryIdentifier": {
+              "seatSubsidiaryIdentifier": "GHE-003",
+              "codeListIdentifier": "valueSpecificToTheBroker",
+              "codeListResponsibleAgencyCoded": "BRK"
+            },
+            "officialName": {
+              "lastName": "Janssens",
+              "firstName": [ "Marie", "Claire" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "+32 9 123 45 67",
+            "faxNumber": "+32 9 123 45 68",
+            "emailAddress": "marie.janssens@broker.example.be"
+          }
+        }
+      }
+    }
+  ]
+}

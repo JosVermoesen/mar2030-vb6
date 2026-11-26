@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/rdrScaleCode_V1.json",
+  "title": "RdrScaleCode",
+  "description": "Telebib2 code list 'RdrScaleCode' — version 1. Collision-configuration codes of the RDR direct-settlement liability scale, used to assess responsibility between vehicles X and Y.",
+  "type": "string",
+  "oneOf": [
+    { "const": "10", "title": "Same direction: Y drives from behind into X" },
+    { "const": "12", "title": "Same direction: X and Y change lanes" },
+    { "const": "13", "title": "Same direction: Y changes lane and cuts off X" },
+    { "const": "20", "title": "Opp. direction - Y only exceeded the axis of the roadway" },
+    { "const": "21", "title": "Opp. direction - X and Y exceeded the axis of the roadway" },
+    { "const": "22", "title": "Opp. direction - Y ignores C1 plate (one-way-road)" },
+    { "const": "23", "title": "Opp. direction - X and Y exceed the axis, Y cuts off X" },
+    { "const": "24", "title": "Opp. direction - X turns right, Y turns left, into same road" },
+    { "const": "30", "title": "Priority obligation: Y must cede to X (coming from right)" },
+    { "const": "31", "title": "Priority obligation: Y enters the road without any warning" },
+    { "const": "32", "title": "Priority obligation: Y ignored traffic lights" },
+    { "const": "33", "title": "Priority obligation: X had priority - Y sight hindered" },
+    { "const": "34", "title": "Priority obligation: Y priority, not yet on crossing (31/32)" },
+    { "const": "40", "title": "Vehicle at rest: X stood still or parked" },
+    { "const": "50", "title": "Movements: only Y conducted a movement (maneuver)" },
+    { "const": "51", "title": "Movements: X and Y performed movements (manoeuvres)" },
+    { "const": "52", "title": "Spec. case: opens a door of vehicle Y" },
+    { "const": "59", "title": "Spec. case: fall of objects of veh. Y, hit by X" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudeShortTermDownturnTolerance_V1.json",
+  "title": "RiskAttitudeShortTermDownturnTolerance",
+  "description": "Telebib2 code list 'RiskAttitudeShortTermDownturnTolerance' — version 1.",
+  "type": "string",
+  "enum": [ "buyingOpportunity", "keepButMonitor", "iLimitMyLosses", "iAmGettingRidOfEverything" ],
+  "x-enum-labels": {
+    "buyingOpportunity": {
+      "fr": "Opportunité d'achat",
+      "nl": "Opportuniteit tot aankopen"
+    },
+    "keepButMonitor": {
+      "fr": "Conserver mais suivre de près",
+      "nl": "Behouden maar kort opvolgen"
+    },
+    "iLimitMyLosses": {
+      "fr": "Je limite mes pertes",
+      "nl": "Ik beperk mijn verlies"
+    },
+    "iAmGettingRidOfEverything": {
+      "fr": "Je me débarasse de tout",
+      "nl": "Ik doe alles weg"
+    }
+  }
+}

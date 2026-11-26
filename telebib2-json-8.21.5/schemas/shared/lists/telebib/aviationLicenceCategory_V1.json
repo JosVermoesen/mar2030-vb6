@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/aviationLicenceCategory_V1.json",
+  "title": "AviationLicenceCategory",
+  "description": "Telebib2 code list 'AviationLicenceCategory' — version 1.",
+  "type": "string",
+  "enum": [ "lapl", "rpasClass1", "rpasClass2", "ppla", "pplh", "nightRating", "instrumentRating" ],
+  "x-enum-labels": {
+    "lapl": {
+      "fr": "LAPL",
+      "nl": "LAPL"
+    },
+    "rpasClass1": {
+      "fr": "RPAS - Classe 1",
+      "nl": "RPAS - Klasse 1"
+    },
+    "rpasClass2": {
+      "fr": "RPAS - Classe 2",
+      "nl": "RPAS - Klasse 2"
+    },
+    "ppla": {
+      "fr": "PPLA",
+      "nl": "PPLA"
+    },
+    "pplh": {
+      "fr": "PPLH",
+      "nl": "PPLH"
+    },
+    "nightRating": {
+      "fr": "Night rating",
+      "nl": "Night rating"
+    },
+    "instrumentRating": {
+      "fr": "Instrument rating",
+      "nl": "Instrument rating"
+    }
+  }
+}

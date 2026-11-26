@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod00x.201701.json",
+  "title": "PerRod00x",
+  "description": "Vehicle-specific risk object data (00x range) that extends perRodGen when the objectQualifier identifies a motorised vehicle, trailer, vessel, fleet, non-motorised vehicle or aircraft. Carries the make/model/type name, registration plate, chassis number, VIN unifier and chassis check digit.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux objets de risque véhicule (plage 00x) qui étendent perRodGen lorsque le qualifiant objectQualifier identifie un véhicule à moteur, une remorque, un navire, une flotte, un véhicule non-motorisé ou un aéronef. Porte la marque/modèle/type, la plaque d'immatriculation, le numéro de châssis, le VIN unifié et le digit de contrôle.",
+    "nl": "Voertuig-specifieke risico-objectgegevens (00x-bereik) die perRodGen uitbreiden wanneer de objectQualifier een motorvoertuig, aanhangwagen, vaartuig, vloot, niet-gemotoriseerd voertuig of luchtvaartuig identificeert. Bevat de fabrikant/model/type, het kenteken, het chassisnummer, de VIN-unifier en het controlecijfer."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. One of the vehicle-family qualifiers for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. L'un des qualificateurs de la famille véhicule pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Eén van de voertuig-familie kwalificatoren voor dit fragment."
+      },
+      "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft" ]
+    },
+    "numberPlate": {
+      "description": "Vehicle registration plate reference.",
+      "description_i18n": {
+        "fr": "Numéro de la plaque d'immatriculation du véhicule.",
+        "nl": "Nummerplaat van het voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "chassisNumber": {
+      "description": "Vehicle chassis number reference.",
+      "description_i18n": {
+        "fr": "Numéro de châssis du véhicule.",
+        "nl": "Chassisnummer van het voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "vinUnifier": {
+      "description": "VIN unifier reference for the vehicle.",
+      "description_i18n": {
+        "fr": "Identifiant unificateur VIN du véhicule.",
+        "nl": "VIN-unifier-referentie van het voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "chassisNumberCheckDigit": {
+      "description": "Check digit of the chassis number. For a vehicle: box R4 of the license plate application form.",
+      "description_i18n": {
+        "fr": "Chiffre de contrôle du numéro de châssis. Pour un véhicule: la case R4 du formulaire de demande de plaque.",
+        "nl": "Controlecijfer van het chassisnummer. Voor een voertuig: vak R4 van het aanvraagformulier voor een nummerplaat."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "makeName": {
+      "description": "Vehicle make (brand name).",
+      "description_i18n": {
+        "fr": "Marque du véhicule.",
+        "nl": "Merk van het voertuig."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "modelName": {
+      "description": "Vehicle model name.",
+      "description_i18n": {
+        "fr": "Nom du modèle du véhicule.",
+        "nl": "Modelnaam van het voertuig."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "typeName": {
+      "description": "Vehicle type or variant designation.",
+      "description_i18n": {
+        "fr": "Désignation du type ou de la variante du véhicule.",
+        "nl": "Type- of variantaanduiding van het voertuig."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "guarantees": {
+      "description": "Guarantees applicable to this risk-object block (capped at 1 for the vehicle range).",
+      "description_i18n": {
+        "fr": "Garanties applicables à ce bloc objet de risque (limité à 1 pour la plage véhicule).",
+        "nl": "Dekkingen van toepassing op dit risico-objectblok (beperkt tot 1 voor het voertuigbereik)."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json"
+      },
+      "minItems": 1
+    }
+  }
+}

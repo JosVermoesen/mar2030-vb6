@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/policyDigitalPreference_V2.json",
+  "title": "PolicyDigitalPreference",
+  "description": "Telebib2 code list 'PolicyDigitalPreference' — version 2.",
+  "type": "string",
+  "enum": [ "none", "brokerZone", "insurerZone", "doccle", "email" ],
+  "x-enum-labels": {
+    "none": {
+      "fr": "Acune - courrier postal",
+      "nl": "Geen - per postbrief"
+    },
+    "brokerZone": {
+      "fr": "Espace digital courtier",
+      "nl": "Digitale zone makelaar"
+    },
+    "insurerZone": {
+      "fr": "Espace digital assureur",
+      "nl": "Digitale zone verzekeraar"
+    },
+    "doccle": {
+      "fr": "Doccle - Zone générique",
+      "nl": "Doccle - Gobale zone"
+    },
+    "email": {
+      "fr": "E-mail",
+      "nl": "E-mail"
+    }
+  }
+}

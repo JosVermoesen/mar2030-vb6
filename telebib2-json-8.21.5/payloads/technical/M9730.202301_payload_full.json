@@ -1,0 +1,71 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "ACME CORP.",
+  "senderUserAddress": "123456"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "ASSUREUR"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "technicalObject_ExchangeUnit",
+   "exchangeUnitActionCoded": "technicalObjectEnclosedDocument",
+   "exchangeUnitTypeVersionNumber": "6",
+   "exchangeUnitIssuingFormat": "json",
+   "senderExchangeUnitIdentifier": "M9730-2026-001",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M9730",
+    "exchangeUnitBusinessContentDescriptionVersion": 6,
+    "domain": "noDomainSpecified",
+    "referencedMessageGuid": {
+     "referenceContent": "MSG-2026-0098765",
+     "statusCoded": "new"
+    },
+    "documents": {
+     "documentQualifier": "invoice",
+     "documentIdentifier": "POL-CERT",
+     "documentDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "telbib",
+      "value": "Certificat de police"
+     },
+     "statusCoded": "new",
+     "isMultimediaFilePresent": {
+       "processingIndicatorValueCoded": true
+     },
+     "digitalSignatureRequirement": {
+      "processingIndicatorValueCoded": "signedAndArchived",
+      "processingIndicatorDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "digitalSignatureType": {
+      "processingIndicatorValueCoded": "signedElectronicallyLevel2",
+      "processingIndicatorDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "urlExpiryDate": "2026-12-31",
+     "documentNumber": {
+      "referenceContent": "DOC-2026-00042",
+      "statusCoded": "new"
+     },
+     "documentUrl": "https://docs.example.org/retrieve/DOC-2026-00042",
+     "riskObjectReference": "ROD-INSTANCE-0001",
+     "multimediaDatafile": {
+      "multimediafileType": "pdfDatafile",
+      "multimediafileName": "certificat-police.pdf",
+      "mIMElikeContentTransferEncoding": "001",
+      "datastringLength": 12,
+      "datastring": "JVBERi0xLjQK"
+     }
+    }
+   }
+  }
+ ]
+}

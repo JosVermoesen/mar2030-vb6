@@ -1,0 +1,76 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0210",
+    "exchangeUnitBusinessContentDescriptionVersion": 16,
+    "domain": "noDomainSpecified",
+    "policyType": "trafficAndPassengers",
+    "claimReference": {
+     "referenceContent": "CLM-2027-10245"
+    },
+    "policyReference": {
+     "referenceContent": "POL-446721"
+    },
+    "managedBy": "company",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0404483367",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "045123A",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "intermediaryClaimReference": {
+      "referenceContent": "BRK-CLM-7781"
+     }
+    },
+    "mainPolicyHolder": {
+     "officialName": {
+      "lastName": "Lefebvre"
+     }
+    },
+    "event": {
+     "riskObjects": [
+      {
+       "objectQualifier": "contents",
+       "guarantees": [
+        {
+         "guaranteeType": "mortgageLoan"
+        }
+       ]
+      }
+     ]
+    },
+    "claimants": [
+     {
+      "relationshipToPolicyHolder": "fatherMother",
+      "damages": [
+       {
+        "lossQualifier": "lossGeneric"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

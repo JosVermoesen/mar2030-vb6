@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/brbOperation_V3.json",
+  "title": "BrbOperation",
+  "description": "Telebib2 code list 'BrbOperation' — version 3.",
+  "type": "string",
+  "enum": [ "aModificationHasBeenMade", "individualLifeNoAutomaticIndexation", "companyCollectsPresentPremiumNotification", "companyCollectsPresentAndNextPremiumNot", "collectionByCompanyAddressUnknown", "collectionByCompanyRefund" ],
+  "x-enum-labels": {
+    "aModificationHasBeenMade": {
+      "fr": "Une modification est apportée",
+      "nl": "Wijziging wordt aangebracht"
+    },
+    "individualLifeNoAutomaticIndexation": {
+      "fr": "Vie individuelle: refus indexation automatique",
+      "nl": "Individueel leven: weigering autom. indexering"
+    },
+    "companyCollectsPresentPremiumNotification": {
+      "fr": "Encaissement Compagnie de la présente quittance",
+      "nl": "Inning maatschappij van onderhavige kwijting"
+    },
+    "companyCollectsPresentAndNextPremiumNot": {
+      "fr": "Encaissement Compagnie de la présente quittance + suivantes",
+      "nl": "Inning maatschappij van onderhavige en toekomstige kwijting"
+    },
+    "collectionByCompanyAddressUnknown": {
+      "fr": "Encaissement par la compagnie, 'adresse inconnue'",
+      "nl": "Inning door de maatschappij, 'adres onbekend'"
+    },
+    "collectionByCompanyRefund": {
+      "fr": "Encaissement par la compagnie, 'refund'",
+      "nl": "Inning door de maatschappij, 'refund'"
+    }
+  }
+}

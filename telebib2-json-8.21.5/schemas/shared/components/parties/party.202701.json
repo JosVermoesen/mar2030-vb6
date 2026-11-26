@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json",
+  "title": "Party",
+  "description": "Complete party combining partyCommon with the appropriate type-specific extension, discriminated by naturalOrLegalPersonCode (naturalPerson → partyPhysicalPerson, legalPerson → partyLegalEntity, groupOfNaturalAndOrLegalPersons → partyGroup). If naturalOrLegalPersonCode is absent or has another value, falls back to partyCommon only — no extension applied.",
+  "description_i18n": {
+    "fr": "Partie complète combinant partyCommon avec l'extension spécifique au type, discriminée par naturalOrLegalPersonCode.",
+    "nl": "Volledige partij die partyCommon combineert met de typespecifieke extensie, gediscrimineerd door naturalOrLegalPersonCode."
+  },
+  "type": "object",
+  "allOf": [
+    { "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyCommon.202701.json" },
+    {
+      "if": {
+        "properties": {
+          "naturalOrLegalPersonCode": {
+            "const": "naturalPerson"
+          }
+        },
+        "required": [ "naturalOrLegalPersonCode" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyPhysicalPerson.202701.json",
+        "$comment": "Type-intrinsic (MIG PTY003PP=2062) : une personne physique a un prénom (NME X035 M).",
+        "properties": {
+          "officialName": {
+            "required": [ "firstName" ]
+          }
+        }
+      },
+      "else": {
+        "if": {
+          "properties": {
+            "naturalOrLegalPersonCode": {
+              "const": "legalPerson"
+            }
+          },
+          "required": [ "naturalOrLegalPersonCode" ]
+        },
+        "then": {
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyLegalEntity.202701.json",
+          "$comment": "Type-intrinsic (MIG PTY003PM=2032) : une personne morale a un n° d'entreprise (RFF+075 M).",
+          "required": [ "kboBceNumber" ]
+        },
+        "else": {
+          "if": {
+            "properties": {
+              "naturalOrLegalPersonCode": {
+                "const": "groupOfNaturalAndOrLegalPersons"
+              }
+            },
+            "required": [ "naturalOrLegalPersonCode" ]
+          },
+          "then": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyGroup.202701.json"
+          },
+          "else": {}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json",
+  "title": "riskObjectIdentificationDetail",
+  "description": "One risk object identification entry. Carries an object identifier qualified by a code list that specifies the identification scheme, an optional responsible agency, and an optional object name. An array of these entries represents the repeated identifications within a risk object.",
+  "description_i18n": {
+    "fr": "Une entrée d'identification d'objet de risque. Porte un identifiant d'objet qualifié par une liste de codes précisant le schéma d'identification, une agence responsable optionnelle et un nom d'objet optionnel.",
+    "nl": "Één risicoobject-identificatie-vermelding. Draagt een object-identificator gekwalificeerd door een codelijst die het identificatieschema specificeert, een optionele verantwoordelijke instantie en een optionele objectnaam."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [ "objectIdentifier", "codeListIdentifier" ],
+  "properties": {
+    "objectIdentifier": {
+      "description": "Identifier value within the specified scheme, e.g. licence plate, VIN, policy number.",
+      "description_i18n": {
+        "fr": "Valeur de l'identifiant dans le schéma spécifié, p.ex. plaque d'immatriculation, VIN, numéro de police.",
+        "nl": "Identificatorwaarde binnen het opgegeven schema, bijv. nummerplaat, VIN, polisnummer."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Identifies the identification scheme for this risk object entry.",
+      "description_i18n": {
+        "fr": "Identifie le schéma d'identification pour cette entrée d'objet de risque.",
+        "nl": "Identificeert het identificatieschema voor deze risicoobjectvermelding."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by codeListIdentifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par codeListIdentifier.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar codeListIdentifier verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "objectName": {
+      "description": "Free-text name of the risk object.",
+      "description_i18n": {
+        "fr": "Nom libre de l'objet de risque.",
+        "nl": "Vrije tekstnaam van het risicoobject."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    }
+  }
+}

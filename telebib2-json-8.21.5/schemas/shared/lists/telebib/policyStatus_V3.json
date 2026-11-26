@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/policyStatus_V3.json",
+  "title": "PolicyStatus",
+  "description": "Telebib2 code list 'PolicyStatus' — version 3.",
+  "type": "string",
+  "enum": [ "valid", "terminated", "cancelled", "suspended", "validFrom1stPaymentOnwards", "validUntil" ],
+  "x-enum-labels": {
+    "valid": {
+      "fr": "En cours",
+      "nl": "Lopend"
+    },
+    "terminated": {
+      "fr": "Résiliée",
+      "nl": "Opgezegd"
+    },
+    "cancelled": {
+      "fr": "Annulée",
+      "nl": "Vernietigd"
+    },
+    "suspended": {
+      "fr": "Suspendue",
+      "nl": "Geschorst"
+    },
+    "validFrom1stPaymentOnwards": {
+      "fr": "En cours, dès 1er paiement",
+      "nl": "Lopend, vanaf 1ste betaling"
+    },
+    "validUntil": {
+      "fr": "En cours jusqu'au",
+      "nl": "Lopend tot"
+    }
+  }
+}

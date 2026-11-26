@@ -1,0 +1,30 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M9103",
+        "exchangeUnitBusinessContentDescriptionVersion": 10,
+        "domain": "noDomainSpecified",
+        "officialName": {
+          "lastName": "Dupont"
+        },
+        "officialAddress": {
+          "streetName": "Rue de la Loi",
+          "postalCode": "1000",
+          "countryCode": "B"
+        }
+      }
+    }
+  ]
+}

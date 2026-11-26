@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee3xx.202401.json",
+  "title": "Guarantee3xx",
+  "description": "Fire and property guarantee specific data. Applied when the guarantee code falls in the 3xx range (fire, storm, theft, water damage, glass breakage, loss of profits, etc.).",
+  "description_i18n": {
+    "fr": "Données spécifiques aux garanties incendie et dommages. Appliqué lorsque le code de garantie appartient à la plage 3xx (incendie, tempête, vol, dégâts des eaux, bris de glace, pertes d'exploitation, etc.).",
+    "nl": "Brand- en eigendomsgarantie-specifieke gegevens. Toegepast wanneer de garantiecode in het 3xx-bereik valt (brand, storm, diefstal, waterschade, glasbreuk, bedrijfsonderbreking, enz.)."
+  },
+  "type": "object",
+  "properties": {
+    "compensationDuration": {
+      "description": "Duration of the compensation period.",
+      "description_i18n": {
+        "fr": "Durée de la période d'indemnisation.",
+        "nl": "Duur van de vergoedingsperiode."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "insuredValueType": {
+      "description": "Code identifying the type of insured value basis.",
+      "description_i18n": {
+        "fr": "Code identifiant la base de la valeur assurée.",
+        "nl": "Code die de basis van de verzekerde waarde identificeert."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/insuredValueType_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "contentsTheftCoverageType": {
+      "description": "Code identifying the type of value covered for theft.",
+      "description_i18n": {
+        "fr": "Code identifiant le type de valeur couverte pour le vol.",
+        "nl": "Code die het type verzekerde waarde voor diefstal identificeert."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/contentsTheftCoverageType_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "businessInterruptionBenefitType": {
+      "description": "Code for the payment type applicable to economic damage.",
+      "description_i18n": {
+        "fr": "Code du type de paiement applicable aux dommages économiques.",
+        "nl": "Code voor het betalingstype van toepassing op economische schade."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/businessInterruptionBenefitType_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "recourseWaiverConsequence": {
+      "description": "Code identifying the consequence of the cession of recourse.",
+      "description_i18n": {
+        "fr": "Code identifiant la conséquence de la cession de recours.",
+        "nl": "Code die de gevolgen van de cessie van verhaal identificeert."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/recourseWaiverConsequence_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "isGeneralContractualDeductibleApplied": {
+      "description": "Indicates whether the legal franchise deductible is applied.",
+      "description_i18n": {
+        "fr": "Indique si la franchise légale est appliquée.",
+        "nl": "Geeft aan of de wettelijke franchise wordt toegepast."
+      },
+      "type": "boolean"
+    },
+    "hasWaiverOfRecourse": {
+      "description": "Indicates whether the right of appeal has been dropped.",
+      "description_i18n": {
+        "fr": "Indique si le droit de recours a été abandonné.",
+        "nl": "Geeft aan of het recht van verhaal is opgegeven."
+      },
+      "type": "boolean"
+    },
+    "firstRiskAmount": {
+      "description": "First risk amount covered by this guarantee.",
+      "description_i18n": {
+        "fr": "Montant en premier risque couvert par cette garantie.",
+        "nl": "Eerste-risicobedrag gedekt door deze garantie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "temporaryDisabilityDailyBenefit": {
+      "description": "Capital for daily allowance in case of business interruption.",
+      "description_i18n": {
+        "fr": "Capital pour indemnité journalière en cas d'interruption d'activité.",
+        "nl": "Kapitaal voor dagvergoeding bij bedrijfsonderbreking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "numberOfTimesLegalDeductibleApplied": {
+      "description": "Number of times the legal deductible is applied.",
+      "description_i18n": {
+        "fr": "Nombre de fois que la franchise légale est appliquée.",
+        "nl": "Aantal keren dat de wettelijke franchise wordt toegepast."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "insuredValuePercentage": {
+      "description": "Insured value expressed as a percentage of the total value.",
+      "description_i18n": {
+        "fr": "Valeur assurée exprimée en pourcentage de la valeur totale.",
+        "nl": "Verzekerde waarde uitgedrukt als percentage van de totale waarde."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "claimContributionPercentage": {
+      "description": "Percentage of the claim covered by the insurer.",
+      "description_i18n": {
+        "fr": "Pourcentage du sinistre pris en charge par l'assureur.",
+        "nl": "Percentage van de schade gedekt door de verzekeraar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfPolicyPackageCode_V2.json",
+  "title": "TypeOfPolicyPackageCode",
+  "description": "Telebib2 code list 'TypeOfPolicyPackageCode' — version 2.",
+  "type": "string",
+  "enum": [ "notPartOfPackage", "specialPackages", "totalPackage", "youthPackage" ],
+  "x-enum-labels": {
+    "notPartOfPackage": {
+      "fr": "Hors paquet",
+      "nl": "Buiten pakket"
+    },
+    "specialPackages": {
+      "fr": "Paquet particuliers",
+      "nl": "Pakket particulieren"
+    },
+    "totalPackage": {
+      "fr": "Paquet total",
+      "nl": "Totaalpakket"
+    },
+    "youthPackage": {
+      "fr": "Paquet jeunes",
+      "nl": "Jongerenpakket"
+    }
+  }
+}

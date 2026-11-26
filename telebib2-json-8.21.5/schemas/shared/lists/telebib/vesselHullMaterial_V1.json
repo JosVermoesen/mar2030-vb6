@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselHullMaterial_V1.json",
+  "title": "VesselHullMaterial",
+  "description": "Telebib2 code list 'VesselHullMaterial' — version 1.",
+  "type": "string",
+  "enum": [ "aluminium", "ferroCement", "wood", "composite", "rubber", "steel", "polymer_plastic" ],
+  "x-enum-labels": {
+    "aluminium": {
+      "fr": "Aluminium",
+      "nl": "Aluminium"
+    },
+    "ferroCement": {
+      "fr": "Ferrociment",
+      "nl": "Ferrocement"
+    },
+    "wood": {
+      "fr": "Bois",
+      "nl": "Hout"
+    },
+    "composite": {
+      "fr": "Composite",
+      "nl": "Komposiet"
+    },
+    "rubber": {
+      "fr": "Caoutchouc",
+      "nl": "Rubber"
+    },
+    "steel": {
+      "fr": "Acier",
+      "nl": "Staal"
+    },
+    "polymer_plastic": {
+      "fr": "Polymère (plastique)",
+      "nl": "Polymeer (plastiek)"
+    }
+  }
+}

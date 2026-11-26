@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/constructionType_V2.json",
+  "title": "ConstructionType",
+  "description": "Telebib2 code list 'ConstructionType' — version 2.",
+  "type": "string",
+  "enum": [ "heavyMaterials", "combusitbleLevelSeparations", "fireproofLevelSeparations", "compartmentalizedConstruction", "semiLightMaterials", "lightMaterials", "notIdentified", "woodenConstruction", "inflatableStructure", "tent", "constructionOutOfSyntheticMaterial" ],
+  "x-enum-labels": {
+    "heavyMaterials": {
+      "fr": "Matériaux durs",
+      "nl": "Harde materialen"
+    },
+    "combusitbleLevelSeparations": {
+      "fr": "Séparateurs de niveau combustibles",
+      "nl": "Met brandbare niveauscheidingen"
+    },
+    "fireproofLevelSeparations": {
+      "fr": "Séparateurs de niveau incombustibles",
+      "nl": "Met onbrandbare niveauscheidingen"
+    },
+    "compartmentalizedConstruction": {
+      "fr": "Bâtiment compartimenté",
+      "nl": "Gecompartimenteerd gebouw"
+    },
+    "semiLightMaterials": {
+      "fr": "Matériaux semi-légers",
+      "nl": "Half-lichte materialen"
+    },
+    "lightMaterials": {
+      "fr": "Matériaux légers",
+      "nl": "Lichte materialen"
+    },
+    "notIdentified": {
+      "fr": "Non déterminé",
+      "nl": "Onbepaald"
+    },
+    "woodenConstruction": {
+      "fr": "Construction en bois",
+      "nl": "Houten constructie"
+    },
+    "inflatableStructure": {
+      "fr": "Structure gonflable",
+      "nl": "Opblaasbare structuur"
+    },
+    "tent": {
+      "fr": "Tente",
+      "nl": "Tent"
+    },
+    "constructionOutOfSyntheticMaterial": {
+      "fr": "Construction en matière synthétique",
+      "nl": "Kunststofconstructie"
+    }
+  }
+}

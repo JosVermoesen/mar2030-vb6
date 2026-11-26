@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/tenYearCertificateType_V1.json",
+  "title": "TenYearCertificateType",
+  "description": "Telebib2 code list 'TenYearCertificateType' — version 1.",
+  "type": "string",
+  "enum": [ "globalCertificate", "architectCertificate", "certificateOther" ],
+  "x-enum-labels": {
+    "globalCertificate": {
+      "fr": "Attestation globale",
+      "nl": "Globaal certificaat"
+    },
+    "architectCertificate": {
+      "fr": "Attestation architecte",
+      "nl": "Architect-certificaat"
+    },
+    "certificateOther": {
+      "fr": "Attestation autre",
+      "nl": "Certificaat - andere"
+    }
+  }
+}

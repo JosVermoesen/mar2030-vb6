@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/droneUsageCategory_V1.json",
+  "title": "DroneUsageCategory",
+  "description": "Telebib2 code list 'DroneUsageCategory' — version 1.",
+  "type": "string",
+  "enum": [ "class1aIncreasedRisk", "class1bModerateRisk", "class2", "modelAviation", "privateUsage" ],
+  "x-enum-labels": {
+    "class1aIncreasedRisk": {
+      "fr": "Classe 1A - Risque accru",
+      "nl": "Klasse 1A - Verhoogd risico"
+    },
+    "class1bModerateRisk": {
+      "fr": "Classe 1B - Risque modéré",
+      "nl": "Klasse 1B - Matig risico"
+    },
+    "class2": {
+      "fr": "Classe 2",
+      "nl": "Klasse 2"
+    },
+    "modelAviation": {
+      "fr": "Aéromodelisme",
+      "nl": "Modelluchtvaart"
+    },
+    "privateUsage": {
+      "fr": "Usage privé",
+      "nl": "Privégebruik"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json",
+  "title": "IndexedAmount",
+  "description": "Monetary amount with optional indexation details and index base reference. Used wherever an transport-layer MOA segment carries index information alongside the amount.",
+  "description_i18n": {
+    "fr": "Montant monétaire avec détails d'indexation optionnels et référence de base d'index. Utilisé partout où un segment MOA transport-layer porte des informations d'indexation en plus du montant.",
+    "nl": "Geldbedrag met optionele indexatiedetails en indexbasisreferentie. Gebruikt waar een transport-layer MOA-segment indexinformatie draagt naast het bedrag."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "amount": {
+      "description": "Monetary amount (2 decimal places, EUR).",
+      "description_i18n": {
+        "fr": "Montant monétaire (2 décimales, EUR).",
+        "nl": "Geldbedrag (2 decimalen, EUR)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "indexTypeCoded": {
+      "description": "Type of index applied to the amount.",
+      "description_i18n": {
+        "fr": "Type d'index appliqué au montant.",
+        "nl": "Type index toegepast op het bedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/indexTypeCoded_V1.json"
+    },
+    "indexAppliedValue": {
+      "description": "Value of the index applied to the amount.",
+      "description_i18n": {
+        "fr": "Valeur de l'index appliqué au montant.",
+        "nl": "Waarde van de index toegepast op het bedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    },
+    "indexBaseValue": {
+      "description": "Base value used as the reference for index calculation.",
+      "description_i18n": {
+        "fr": "Valeur de base utilisée comme référence pour le calcul de l'index.",
+        "nl": "Basiswaarde gebruikt als referentie voor de indexberekening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    }
+  },
+  "required": [ "amount" ]
+}

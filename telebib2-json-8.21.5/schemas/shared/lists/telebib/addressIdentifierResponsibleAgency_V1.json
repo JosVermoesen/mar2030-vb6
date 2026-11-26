@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/addressIdentifierResponsibleAgency_V1.json",
+  "title": "AddressIdentifierResponsibleAgency",
+  "description": "Telebib2 code list 'AddressIdentifierResponsibleAgency' — version 1.",
+  "type": "string",
+  "enum": [ "dedale", "sopres", "bpost", "google", "graydonBelgium" ],
+  "x-enum-labels": {
+    "dedale": {
+      "fr": "Dedale",
+      "nl": "Dedale"
+    },
+    "sopres": {
+      "fr": "Sopres",
+      "nl": "Sopres"
+    },
+    "bpost": {
+      "fr": "bpost",
+      "nl": "bpost"
+    },
+    "google": {
+      "fr": "Google",
+      "nl": "Google"
+    },
+    "graydonBelgium": {
+      "fr": "Graydon Belgium",
+      "nl": "Graydon Belgium"
+    }
+  }
+}

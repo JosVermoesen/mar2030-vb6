@@ -1,0 +1,513 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/eventDetail.202701.json",
+  "title": "EventDetail",
+  "description": "Detail of an insured event. Represents the central claim event block, containing identification, addresses, datetime, circumstance codes, boolean indicators, free texts, and related party and risk object information.",
+  "description_i18n": {
+    "fr": "Détail d'un événement assuré. Représente le bloc central de l'événement sinistre, contenant l'identification, les adresses, la date/heure, les codes de circonstances, les indicateurs booléens, les textes libres et les informations sur les parties et objets de risque associés.",
+    "nl": "Detail van een verzekerde gebeurtenis. Vertegenwoordigt het centrale blok van de schadagebeurtenis, met identificatie, adressen, datum/tijd, omstandigheidscodes, booleaanse indicatoren, vrije teksten en gerelateerde partij- en risicoobjectinformatie."
+  },
+  "type": "object",
+  "properties": {
+    "eventIdentifier": {
+      "description": "Event identifier, e.g. claim number assigned by the system.",
+      "description_i18n": {
+        "fr": "Identifiant de l'événement, p.ex. numéro de sinistre attribué par le système.",
+        "nl": "Gebeurtenisidentificator, bijv. schadegeval nummer toegewezen door het systeem."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Code list identifier qualifying the event identifier.",
+      "description_i18n": {
+        "fr": "Identifiant de liste de codes qualifiant l'identifiant d'événement.",
+        "nl": "Codelijst-identificator die de gebeurtenisidentificator kwalificeert."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by codeListIdentifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par codeListIdentifier.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar codeListIdentifier verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "eventName": {
+      "description": "Free-text name or description of the event.",
+      "description_i18n": {
+        "fr": "Nom ou description libre de l'événement.",
+        "nl": "Vrije tekstnaam of omschrijving van de gebeurtenis."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "eventAddress": {
+      "description": "Address where the event occurred.",
+      "description_i18n": {
+        "fr": "Adresse où l'événement s'est produit.",
+        "nl": "Adres waar de gebeurtenis plaatsvond."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "policeReportAddress": {
+      "description": "Address of the police station where the report was filed.",
+      "description_i18n": {
+        "fr": "Adresse du commissariat où le procès-verbal a été déposé.",
+        "nl": "Adres van het politiebureau waar het proces-verbaal werd ingediend."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "eventDateTime": {
+      "description": "Date and time of the event.",
+      "description_i18n": {
+        "fr": "Date et heure de l'événement.",
+        "nl": "Datum en tijdstip van de gebeurtenis."
+      },
+      "type": "string",
+      "format": "date-time"
+    },
+    "intermediaryClaimReference": {
+      "description": "Intermediary's own claim reference.",
+      "description_i18n": {
+        "fr": "Référence sinistre propre à l'intermédiaire.",
+        "nl": "Eigen schadeverwijzing van de tussenpersoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "circumstancesOfAccident": {
+      "description": "Claim circumstances codes. Multiple values are permitted.",
+      "description_i18n": {
+        "fr": "Codes de circonstances du sinistre. Plusieurs valeurs sont autorisées.",
+        "nl": "Codes voor de omstandigheden van het schadegeval. Meerdere waarden zijn toegestaan."
+      },
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/circumstancesOfAccident_V5.json"
+      }
+    },
+    "relationshipPolicyHolderToCauser": {
+      "description": "Relationship between the policyholder and the party causing the accident.",
+      "description_i18n": {
+        "fr": "Lien entre le preneur d'assurance et la partie responsable de l'accident.",
+        "nl": "Relatie tussen de verzekeringnemer en de partij die het ongeval veroorzaakte."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipPolicyHolderToCauser_V1.json"
+    },
+    "sectorAgreement": {
+      "description": "Sectoral agreement code applicable to the event.",
+      "description_i18n": {
+        "fr": "Code d'accord sectoriel applicable à l'événement.",
+        "nl": "Sectorale overeenkomstcode van toepassing op de gebeurtenis."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sectorAgreement_V4.json"
+    },
+    "hasPoliceReport": {
+      "description": "Indicates whether a police report was made.",
+      "description_i18n": {
+        "fr": "Indique si un procès-verbal de police a été établi.",
+        "nl": "Geeft aan of er een politierapport is opgemaakt."
+      },
+      "type": "boolean"
+    },
+    "hasWitnesses": {
+      "description": "Indicates whether there are witnesses to the event.",
+      "description_i18n": {
+        "fr": "Indique s'il y a des témoins de l'événement.",
+        "nl": "Geeft aan of er getuigen zijn van de gebeurtenis."
+      },
+      "type": "boolean"
+    },
+    "hasFatalitiesOrInjuries": {
+      "description": "Indicates whether there are fatalities or injuries.",
+      "description_i18n": {
+        "fr": "Indique s'il y a des décès ou des blessés.",
+        "nl": "Geeft aan of er dodelijke slachtoffers of gewonden zijn."
+      },
+      "type": "boolean"
+    },
+    "statementMentionsInjured": {
+      "description": "Indicates whether the statement mentions injured persons.",
+      "description_i18n": {
+        "fr": "Indique si la déclaration mentionne des blessés.",
+        "nl": "Geeft aan of de aangifte gewonde personen vermeldt."
+      },
+      "type": "boolean"
+    },
+    "hasMaterialDamage": {
+      "description": "Indicates whether there is material damage.",
+      "description_i18n": {
+        "fr": "Indique s'il y a des dommages matériels.",
+        "nl": "Geeft aan of er materiële schade is."
+      },
+      "type": "boolean"
+    },
+    "hasOtherMaterialDamageOtherThanVehicleDamage": {
+      "description": "Indicates whether there is material damage other than vehicle damage.",
+      "description_i18n": {
+        "fr": "Indique s'il y a des dommages matériels autres que les dommages au véhicule.",
+        "nl": "Geeft aan of er materiële schade is anders dan voertuigschade."
+      },
+      "type": "boolean"
+    },
+    "hasNonMaterialDamage": {
+      "description": "Indicates whether there is non-material damage.",
+      "description_i18n": {
+        "fr": "Indique s'il y a des dommages immatériels.",
+        "nl": "Geeft aan of er immateriële schade is."
+      },
+      "type": "boolean"
+    },
+    "isSectorAgreementApplied": {
+      "description": "Indicates whether a sectoral agreement applies to this event.",
+      "description_i18n": {
+        "fr": "Indique si un accord sectoriel s'applique à cet événement.",
+        "nl": "Geeft aan of een sectorale overeenkomst van toepassing is op deze gebeurtenis."
+      },
+      "type": "boolean"
+    },
+    "isInsuredCoveredInLiability": {
+      "description": "Indicates whether the insured has civil liability cover.",
+      "description_i18n": {
+        "fr": "Indique si l'assuré dispose d'une garantie responsabilité civile.",
+        "nl": "Geeft aan of de verzekerde burgerlijke aansprakelijkheidsdekking heeft."
+      },
+      "type": "boolean"
+    },
+    "isRdrAgreementSignedByInsurer": {
+      "description": "Indicates whether the insurer has signed the RDR agreement.",
+      "description_i18n": {
+        "fr": "Indique si l'assureur a signé la convention RDR.",
+        "nl": "Geeft aan of de verzekeraar de RDR-overeenkomst heeft ondertekend."
+      },
+      "type": "boolean"
+    },
+    "hasAccidentOccurredInBelgium": {
+      "description": "Indicates whether the accident occurred in Belgium.",
+      "description_i18n": {
+        "fr": "Indique si l'accident s'est produit en Belgique.",
+        "nl": "Geeft aan of het ongeval in België heeft plaatsgevonden."
+      },
+      "type": "boolean"
+    },
+    "areVehiclesSubjectToCompulsoryInsurance": {
+      "description": "Indicates whether the vehicles involved are subject to compulsory insurance.",
+      "description_i18n": {
+        "fr": "Indique si les véhicules impliqués sont soumis à l'assurance obligatoire.",
+        "nl": "Geeft aan of de betrokken voertuigen onderworpen zijn aan verplichte verzekering."
+      },
+      "type": "boolean"
+    },
+    "meetsRdrCriteria": {
+      "description": "Indicates whether the event meets the RDR criteria.",
+      "description_i18n": {
+        "fr": "Indique si l'événement satisfait aux critères RDR.",
+        "nl": "Geeft aan of de gebeurtenis voldoet aan de RDR-criteria."
+      },
+      "type": "boolean"
+    },
+    "description": {
+      "description": "Free-text description of the event.",
+      "description_i18n": {
+        "fr": "Description libre de l'événement.",
+        "nl": "Vrije tekstomschrijving van de gebeurtenis."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "placeOfEventDescription": {
+      "description": "Free-text description of the place of the event.",
+      "description_i18n": {
+        "fr": "Description libre du lieu de l'événement.",
+        "nl": "Vrije tekstomschrijving van de plaats van de gebeurtenis."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "circumstancesDescription": {
+      "description": "Free-text description of the circumstances of the event.",
+      "description_i18n": {
+        "fr": "Description libre des circonstances de l'événement.",
+        "nl": "Vrije tekstomschrijving van de omstandigheden van de gebeurtenis."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "partyOther": {
+      "description": "Other party related to the event.",
+      "description_i18n": {
+        "fr": "Autre partie liée à l'événement.",
+        "nl": "Andere partij gerelateerd aan de gebeurtenis."
+      },
+      "$ref": "#/$defs/PartyOther"
+    },
+    "riskObject": {
+      "description": "Risk object involved in the event.",
+      "description_i18n": {
+        "fr": "Objet de risque impliqué dans l'événement.",
+        "nl": "Risicoobject betrokken bij de gebeurtenis."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObject.202701.json"
+    },
+    "thirdParty": {
+      "description": "Opposite party in the event.",
+      "description_i18n": {
+        "fr": "Partie adverse dans l'événement.",
+        "nl": "Tegenpartij in de gebeurtenis."
+      },
+      "$ref": "#/$defs/PartyOppositeParty"
+    },
+    "interveningAuthority": {
+      "description": "Intervening authority in the event.",
+      "description_i18n": {
+        "fr": "Autorité intervenante dans l'événement.",
+        "nl": "Tussenkomende autoriteit bij de gebeurtenis."
+      },
+      "$ref": "#/$defs/PartyInterveningAuthority"
+    },
+    "witness": {
+      "description": "Witness to the event.",
+      "description_i18n": {
+        "fr": "Témoin de l'événement.",
+        "nl": "Getuige van de gebeurtenis."
+      },
+      "$ref": "#/$defs/PartyWitness"
+    },
+    "naturalDisasterReference": {
+      "description": "Insurer's event reference.",
+      "description_i18n": {
+        "fr": "Référence de l'événement côté assureur.",
+        "nl": "Gebeurtenisreferentie van de verzekeraar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    }
+  },
+  "$defs": {
+    "PartyOppositeParty": {
+      "description": "Opposite party in the event context.",
+      "description_i18n": {
+        "fr": "Partie adverse dans le contexte de l'événement.",
+        "nl": "Tegenpartij in de context van de gebeurtenis."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json" },
+        {
+          "type": "object",
+          "required": [ "officialName" ],
+          "properties": {
+            "relatedCurrentInsurer": {
+              "description": "Current insurer of the opposite party.",
+              "description_i18n": {
+                "fr": "Assureur actuel de la partie adverse.",
+                "nl": "Huidige verzekeraar van de tegenpartij."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+            },
+            "dateOfBirth": {
+              "description": "Date of birth of the opposite party.",
+              "description_i18n": {
+                "fr": "Date de naissance de la partie adverse.",
+                "nl": "Geboortedatum van de tegenpartij."
+              },
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "mainOccupation": {
+              "description": "Primary occupation of the opposite party.",
+              "description_i18n": {
+                "fr": "Profession principale de la partie adverse.",
+                "nl": "Hoofdberoep van de tegenpartij."
+              },
+              "allOf": [
+                { "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json" },
+                {
+                  "properties": {
+                    "jobQualifier": {
+                      "const": "primaryOccupation"
+                    }
+                  }
+                }
+              ]
+            },
+            "sex": {
+              "description": "Gender code of the opposite party.",
+              "description_i18n": {
+                "fr": "Code de genre de la partie adverse.",
+                "nl": "Geslachtscode van de tegenpartij."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+            },
+            "hasBreathTestPerformed": {
+              "description": "Indicates whether a breath test was administered to the opposite party.",
+              "description_i18n": {
+                "fr": "Indique si un test d'haleine a été effectué sur la partie adverse.",
+                "nl": "Geeft aan of een ademtest is afgenomen bij de tegenpartij."
+              },
+              "type": "boolean"
+            },
+            "claimVatRecoverabilityPercentage": {
+              "description": "VAT recoverability percentage applicable to the opposite party in the claim context.",
+              "description_i18n": {
+                "fr": "Pourcentage de récupérabilité de la TVA applicable à la partie adverse dans le contexte du sinistre.",
+                "nl": "Percentage BTW-recuperabiliteit van toepassing op de tegenpartij in de schaadecontext."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "PartyInterveningAuthority": {
+      "description": "Intervening authority in the event context, e.g. police or court.",
+      "description_i18n": {
+        "fr": "Autorité intervenante dans le contexte de l'événement, p.ex. police ou tribunal.",
+        "nl": "Tussenkomende autoriteit in de context van de gebeurtenis, bijv. politie of rechtbank."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json" },
+        {
+          "type": "object",
+          "required": [ "officialName", "authorityType" ],
+          "properties": {
+            "documentIssueDate": {
+              "description": "Date the document was issued by the intervening authority.",
+              "description_i18n": {
+                "fr": "Date d'émission du document par l'autorité intervenante.",
+                "nl": "Datum waarop het document werd uitgegeven door de tussenkomende autoriteit."
+              },
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "documentNumber": {
+              "description": "Document reference issued by the intervening authority.",
+              "description_i18n": {
+                "fr": "Référence du document émis par l'autorité intervenante.",
+                "nl": "Documentreferentie uitgegeven door de tussenkomende autoriteit."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+            },
+            "authorityType": {
+              "description": "Type of intervening authority.",
+              "description_i18n": {
+                "fr": "Type d'autorité intervenante.",
+                "nl": "Type tussenkomende autoriteit."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/authorityType_V3.json"
+            },
+            "district": {
+              "description": "District or area of the intervening authority.",
+              "description_i18n": {
+                "fr": "District ou zone de l'autorité intervenante.",
+                "nl": "District of gebied van de tussenkomende autoriteit."
+              },
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 350
+            },
+            "policeReport": {
+              "description": "Document or report type code issued by the intervening authority.",
+              "description_i18n": {
+                "fr": "Code de type de document ou rapport émis par l'autorité intervenante.",
+                "nl": "Code van het document- of rapporttype uitgegeven door de tussenkomende autoriteit."
+              },
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 35
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "PartyWitness": {
+      "description": "Witness in the event context.",
+      "description_i18n": {
+        "fr": "Témoin dans le contexte de l'événement.",
+        "nl": "Getuige in de context van de gebeurtenis."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json" },
+        {
+          "type": "object",
+          "required": [ "officialName" ],
+          "properties": {
+            "dateOfBirth": {
+              "description": "Date of birth of the witness.",
+              "description_i18n": {
+                "fr": "Date de naissance du témoin.",
+                "nl": "Geboortedatum van de getuige."
+              },
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "mainOccupation": {
+              "description": "Primary occupation of the witness.",
+              "description_i18n": {
+                "fr": "Profession principale du témoin.",
+                "nl": "Hoofdberoep van de getuige."
+              },
+              "allOf": [
+                { "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json" },
+                {
+                  "properties": {
+                    "jobQualifier": {
+                      "const": "primaryOccupation"
+                    }
+                  }
+                }
+              ]
+            },
+            "sex": {
+              "description": "Gender code of the witness.",
+              "description_i18n": {
+                "fr": "Code de genre du témoin.",
+                "nl": "Geslachtscode van de getuige."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+            },
+            "witnessType": {
+              "description": "Type of witness.",
+              "description_i18n": {
+                "fr": "Type de témoin.",
+                "nl": "Type getuige."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/witnessType_V1.json"
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "PartyOther": {
+      "description": "Other party in the event context.",
+      "description_i18n": {
+        "fr": "Autre partie dans le contexte de l'événement.",
+        "nl": "Andere partij in de context van de gebeurtenis."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json" },
+        {
+          "type": "object",
+          "required": [ "officialName" ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

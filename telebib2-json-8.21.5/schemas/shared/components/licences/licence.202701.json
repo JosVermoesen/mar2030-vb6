@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/licences/licence.202701.json",
+  "title": "Licence",
+  "description": "A licence document (driver, nautical, aeronautical). Extends document with licence-specific sub-segment properties: issue date, validity end date, document number and issuing country. Common base for driverLicence, nauticalLicence and aeronauticalLicence.",
+  "description_i18n": {
+    "fr": "Un document de permis (conducteur, nautique, aéronautique). Étend document avec les propriétés de sous-segments spécifiques au permis: date de délivrance, date de fin de validité, numéro de document et pays d'émission. Base commune pour driverLicence, nauticalLicence et aeronauticalLicence.",
+    "nl": "Een vergunningsdocument (rijbewijs, nautisch, aeronautisch). Breidt document uit met vergunningsspecifieke sub-segmenteigenschappen: uitgiftedatum, vervaldatum, documentnummer en uitgevend land. Gemeenschappelijke basis voor driverLicence, nauticalLicence en aeronauticalLicence."
+  },
+  "allOf": [
+    { "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json" },
+    {
+      "type": "object",
+      "properties": {
+        "documentIssueDate": {
+          "description": "Date on which the licence document was issued.",
+          "description_i18n": {
+            "fr": "Date à laquelle le document de permis a été délivré.",
+            "nl": "Datum waarop het vergunningsdocument werd afgegeven."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "validityEndDate": {
+          "description": "Expiry date of the licence document.",
+          "description_i18n": {
+            "fr": "Date d'expiration du document de permis.",
+            "nl": "Vervaldatum van het vergunningsdocument."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "documentNumber": {
+          "description": "Reference number of the licence document.",
+          "description_i18n": {
+            "fr": "Numéro de référence du document de permis.",
+            "nl": "Referentienummer van het vergunningsdocument."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "countryCode": {
+          "description": "Country of the authority that issued the licence document.",
+          "description_i18n": {
+            "fr": "Pays de l'autorité qui a délivré le document de permis.",
+            "nl": "Land van de autoriteit die het vergunningsdocument heeft afgegeven."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/official/countryCode_V5.json"
+        }
+      }
+    }
+  ]
+}

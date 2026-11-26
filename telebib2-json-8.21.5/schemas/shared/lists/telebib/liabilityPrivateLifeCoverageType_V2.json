@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityPrivateLifeCoverageType_V2.json",
+  "title": "LiabilityPrivateLifeCoverageType",
+  "description": "Telebib2 code list 'LiabilityPrivateLifeCoverageType' — version 2.",
+  "type": "string",
+  "enum": [ "minimumRoyalDecreeOf19840112Normal", "minimumRoyalDecreeOf19840112Single", "minimumRoyalDecreeOf19840112SeniorCitizen", "minimumRoyalDecreeOf19840112SingleSeniorCitizen", "minimumRoyalDecreeOf19840112", "plusClExtensionNormal", "plusClExtensionSingle", "plusClExtensionSeniorCitizen", "plusClExtensionSingleSeniorCitizen", "clExtension", "plusLegalProtectionNormal", "plusLegalProtectionSingle", "plusLegalProtectionSeniorCitizen", "plusLegalProtectionSingleSeniorCitizen", "legalProtection", "plusClExtensionPlusLegalProtectionNormal", "plusClExtensionPlusLegalProtectionSingle", "clExtensionPlusLegalProtectionSeniorCitizen", "plusClExtensionPlusLegalProtectionSingleSeniorCitizen", "clExtensionPlusLegalProtection_lp", "plusClExtensionPlusLpPlusSurrenderThresholdNormal", "plusClExtensionPlusLpPlusSurrenderThresholdSingle", "plusClExtensionPlusLpPlusSurrenderThresholdSeniorCitizen", "plusClExtensionPlusLpSurrenderThresholdSingleSeniorCit", "clExtensionPlusLpPlusSurrenderThreshold", "normal", "single", "seniorCitizen", "singleSeniorCitizen" ],
+  "x-enum-labels": {
+    "minimumRoyalDecreeOf19840112Normal": {
+      "fr": "Minimum (AR du 12/01/84)-normale",
+      "nl": "Minimum (KB van 12/01/84)-normaal"
+    },
+    "minimumRoyalDecreeOf19840112Single": {
+      "fr": "Minimum (AR du 12/01/84)-isolé",
+      "nl": "Minimum (KB van 12/01/84)-alleenstaand"
+    },
+    "minimumRoyalDecreeOf19840112SeniorCitizen": {
+      "fr": "Minimum (AR du 12/01/84)-troisième âge",
+      "nl": "Minimum (KB van 12/01/84)-derde leeftijd"
+    },
+    "minimumRoyalDecreeOf19840112SingleSeniorCitizen": {
+      "fr": "Minimum (AR du 12/01/84)-isolé du troisième âge",
+      "nl": "Minimum (KB van 12/01/84)-alleenstaande derde leeftijd"
+    },
+    "minimumRoyalDecreeOf19840112": {
+      "fr": "Minimum (AR du 12/01/84)",
+      "nl": "Minimum (KB van 12/01/84)"
+    },
+    "plusClExtensionNormal": {
+      "fr": "+ Extension R.C.-normale",
+      "nl": "+ Uitbreiding B.A.-normaal"
+    },
+    "plusClExtensionSingle": {
+      "fr": "+ Extension R.C.-isolé",
+      "nl": "+ Uitbreiding B.A.-alleenstaand"
+    },
+    "plusClExtensionSeniorCitizen": {
+      "fr": "+ Extension R.C.-troisième âge",
+      "nl": "+ Uitbreiding B.A.-derde leeftijd"
+    },
+    "plusClExtensionSingleSeniorCitizen": {
+      "fr": "+ Extension R.C.-isolé du troisième âge",
+      "nl": "+ Uitbreiding B.A.-alleenstande derde leeftijd"
+    },
+    "clExtension": {
+      "fr": "+ Extension R.C.",
+      "nl": "+ Uitbreiding B.A."
+    },
+    "plusLegalProtectionNormal": {
+      "fr": "+ Protection Juridique-normale",
+      "nl": "+ Rechtsbijstand-normaal"
+    },
+    "plusLegalProtectionSingle": {
+      "fr": "+ Protection Juridique-isolé",
+      "nl": "+ Rechtsbijstand-alleenstaand"
+    },
+    "plusLegalProtectionSeniorCitizen": {
+      "fr": "+ Protection Juridique-troisième âge",
+      "nl": "+ Rechtsbijstand-derde leeftijd"
+    },
+    "plusLegalProtectionSingleSeniorCitizen": {
+      "fr": "+ Protection Juridique-isolé du troisième âge",
+      "nl": "+ Rechtsbijstand-alleenstande derde leeftijd"
+    },
+    "legalProtection": {
+      "fr": "+ Protection Juridique",
+      "nl": "+ Rechtsbijstand"
+    },
+    "plusClExtensionPlusLegalProtectionNormal": {
+      "fr": "+ Extension R.C. + Protection Juridique-normale",
+      "nl": "+ BA-uitbreiding + Rechtsbijstand-normaal"
+    },
+    "plusClExtensionPlusLegalProtectionSingle": {
+      "fr": "+ Extension R.C. + Protection Juridique-isolé",
+      "nl": "+ BA-uitbreiding + Rechtsbijstand-alleenstaand"
+    },
+    "clExtensionPlusLegalProtectionSeniorCitizen": {
+      "fr": "+ Extension R.C. + Protection Juridique-troisième âge",
+      "nl": "+ BA-uitbreiding + Rechtsbijstand-derde leeftijd"
+    },
+    "plusClExtensionPlusLegalProtectionSingleSeniorCitizen": {
+      "fr": "+ Extension R.C. + Protection Juridique-isolé du troisième â",
+      "nl": "+ BA-uitbreiding + Rechtsbijstand-alleenstaande derde leeft"
+    },
+    "clExtensionPlusLegalProtection_lp": {
+      "fr": "+ Extension R.C. + Protection Juridique",
+      "nl": "+ BA-uitbreiding + Rechtsbijstand"
+    },
+    "plusClExtensionPlusLpPlusSurrenderThresholdNormal": {
+      "fr": "+ Extension RC + PJ + rachat du seuil-normale",
+      "nl": "+ uitbr BA + RB + afkoop van de drempel-normaal"
+    },
+    "plusClExtensionPlusLpPlusSurrenderThresholdSingle": {
+      "fr": "+ Extension RC + PJ + rachat du seuil-isolé",
+      "nl": "+ uitbr BA + RB + afkoop van de drempel-alleenstaand"
+    },
+    "plusClExtensionPlusLpPlusSurrenderThresholdSeniorCitizen": {
+      "fr": "+ Extension RC + PJ + rachat du seuil-troisième âge",
+      "nl": "+ uitbr BA + RB + afkoop van de drempel-derde leeftijd"
+    },
+    "plusClExtensionPlusLpSurrenderThresholdSingleSeniorCit": {
+      "fr": "+ Extension RC + PJ + rachat du seuil-isolé du troisième âge",
+      "nl": "+ uitbr BA + RB + afkoop van de drempel-alleenstaande 3de lt"
+    },
+    "clExtensionPlusLpPlusSurrenderThreshold": {
+      "fr": "+ Extension RC + PJ + rachat du seuil",
+      "nl": "+ uitbr BA + RB + afkoop van de drempel"
+    },
+    "normal": {
+      "fr": "Normale",
+      "nl": "Normaal"
+    },
+    "single": {
+      "fr": "Isolé",
+      "nl": "Alleenstaand"
+    },
+    "seniorCitizen": {
+      "fr": "Troisième âge",
+      "nl": "Derde leeftijd"
+    },
+    "singleSeniorCitizen": {
+      "fr": "Isolé du troisième âge",
+      "nl": "Alleenstaande derde leeftijd"
+    }
+  }
+}

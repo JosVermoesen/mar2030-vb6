@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/movementInCommercialProgramme_V2.json",
+  "title": "MovementInCommercialProgramme",
+  "description": "Telebib2 code list 'MovementInCommercialProgramme' — version 2.",
+  "type": "string",
+  "enum": [ "new", "change", "removal", "finalStatus" ],
+  "x-enum-labels": {
+    "new": {
+      "fr": "Nouveau",
+      "nl": "Nieuw"
+    },
+    "change": {
+      "fr": "Modification",
+      "nl": "Wijziging"
+    },
+    "removal": {
+      "fr": "Suppression",
+      "nl": "Verwijdering"
+    },
+    "finalStatus": {
+      "fr": "Statut final",
+      "nl": "Eind-status"
+    }
+  }
+}

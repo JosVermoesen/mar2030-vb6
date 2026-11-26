@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/socialStatus_V6.json",
+  "title": "SocialStatus",
+  "description": "Telebib2 code list 'SocialStatus' — version 6.",
+  "type": "string",
+  "enum": [ "officer", "worker", "employee", "retired", "miner", "serviceman", "student", "liberalProfession", "jobSeeker", "sailor", "selfEmployed", "noProfession", "boatman", "disabledPersoon", "invalidSoldier", "immigrant", "politicalRefugee", "diplomat", "overseasSocialSecurityOffice", "professionalAthlete", "selfEmployedHelper", "peopleInService", "artist", "religious", "seasonalWorker", "occasionalWorker", "volunteer", "flyingStaff", "contributingPartner", "activeAssociate", "companyRepresentative", "wageEarner" ],
+  "x-enum-labels": {
+    "officer": {
+      "fr": "Fonctionnaire",
+      "nl": "Ambtenaar"
+    },
+    "worker": {
+      "fr": "Ouvrier",
+      "nl": "Arbeider"
+    },
+    "employee": {
+      "fr": "Employé",
+      "nl": "Bediende"
+    },
+    "retired": {
+      "fr": "Pensionné",
+      "nl": "Gepensioneerde"
+    },
+    "miner": {
+      "fr": "Mineur",
+      "nl": "Mijnwerker"
+    },
+    "serviceman": {
+      "fr": "Militaire",
+      "nl": "Militair"
+    },
+    "student": {
+      "fr": "Etudiant",
+      "nl": "Student"
+    },
+    "liberalProfession": {
+      "fr": "Profession libérale",
+      "nl": "Vrij beroep"
+    },
+    "jobSeeker": {
+      "fr": "Demandeur d'emploi",
+      "nl": "Werkzoekend"
+    },
+    "sailor": {
+      "fr": "Marin de mer",
+      "nl": "Zeeman"
+    },
+    "selfEmployed": {
+      "fr": "Travailleur indépendant",
+      "nl": "Zelfstandig werker"
+    },
+    "noProfession": {
+      "fr": "Sans profession",
+      "nl": "Zonder beroep"
+    },
+    "boatman": {
+      "fr": "Batelier",
+      "nl": "Binnenschipper"
+    },
+    "disabledPersoon": {
+      "fr": "Invalide",
+      "nl": "Invalide"
+    },
+    "invalidSoldier": {
+      "fr": "Invalide de guerre",
+      "nl": "Oorlogsinvalide"
+    },
+    "immigrant": {
+      "fr": "Immigré",
+      "nl": "Gastarbeider"
+    },
+    "politicalRefugee": {
+      "fr": "Réfugié politique",
+      "nl": "Politiek vluchteling"
+    },
+    "diplomat": {
+      "fr": "Diplomate",
+      "nl": "Diplomaat"
+    },
+    "overseasSocialSecurityOffice": {
+      "fr": "OSSOM",
+      "nl": "Dienst Overzeese Sociale Zekerheid"
+    },
+    "professionalAthlete": {
+      "fr": "Sportif professionnel",
+      "nl": "Profsporter"
+    },
+    "selfEmployedHelper": {
+      "fr": "Aidant indépendant",
+      "nl": "Zelfstandig helper"
+    },
+    "peopleInService": {
+      "fr": "Employé de maison",
+      "nl": "Dienstbode"
+    },
+    "artist": {
+      "fr": "Artiste",
+      "nl": "Artiest - Kunstenaar"
+    },
+    "religious": {
+      "fr": "Religieux",
+      "nl": "Bedienaar van eredienst"
+    },
+    "seasonalWorker": {
+      "fr": "Saisonnier",
+      "nl": "Seizoenarbeider"
+    },
+    "occasionalWorker": {
+      "fr": "Travailleur occasionnel",
+      "nl": "Gelegenheidsarbeider"
+    },
+    "volunteer": {
+      "fr": "Bénévole",
+      "nl": "Vrijwilliger"
+    },
+    "flyingStaff": {
+      "fr": "Personnel volant",
+      "nl": "Vliegend personeel"
+    },
+    "contributingPartner": {
+      "fr": "Conjoint(e) aidant(e)",
+      "nl": "Medewerkende echtgeno(o)t(e)"
+    },
+    "activeAssociate": {
+      "fr": "Associé actif",
+      "nl": "Werkende vennoot"
+    },
+    "companyRepresentative": {
+      "fr": "Mandataire de société",
+      "nl": "Mandataris van vennootschap"
+    },
+    "wageEarner": {
+      "fr": "Salarié",
+      "nl": "Loontrekkende"
+    }
+  }
+}

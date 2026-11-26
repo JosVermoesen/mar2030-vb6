@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/veridassProcessingCode_V1.json",
+  "title": "VeridassProcessingCode",
+  "description": "Telebib2 code list 'VeridassProcessingCode' — version 1.",
+  "type": "string",
+  "enum": [ "ongoingContract", "contractUnderTermination", "contractSuspended", "newBusiness", "reinstatement", "changeToVehicleData", "correctionLicensePlatechassisNumber", "updateSectionPolicyholder", "terminatedContract", "contractSuspension", "contractCancellation", "totalized" ],
+  "x-enum-labels": {
+    "ongoingContract": {
+      "fr": "Contrat en cours",
+      "nl": "Lopend contract"
+    },
+    "contractUnderTermination": {
+      "fr": "Contrat en cours de résiliation",
+      "nl": "Contract in opzeg"
+    },
+    "contractSuspended": {
+      "fr": "Contrat suspendu",
+      "nl": "Contract geschorst"
+    },
+    "newBusiness": {
+      "fr": "Nouvelle affaire",
+      "nl": "Nieuwe zaak"
+    },
+    "reinstatement": {
+      "fr": "Remise en viqueur",
+      "nl": "Wederinvoegestelling"
+    },
+    "changeToVehicleData": {
+      "fr": "Modification données véhicule",
+      "nl": "Wijziging gegevens voertuig"
+    },
+    "correctionLicensePlatechassisNumber": {
+      "fr": "Correction plaque/chassis",
+      "nl": "Verbetering nummerplaat/chassisnummer"
+    },
+    "updateSectionPolicyholder": {
+      "fr": "Mise à jour rubrique preneur",
+      "nl": "Bijwerking rubriek verzekeringsnemer"
+    },
+    "terminatedContract": {
+      "fr": "Contrat résilié",
+      "nl": "Opgezegd contract"
+    },
+    "contractSuspension": {
+      "fr": "Suspension contrat",
+      "nl": "Schorsing contract"
+    },
+    "contractCancellation": {
+      "fr": "Annulation contrat",
+      "nl": "Schrapping contract"
+    },
+    "totalized": {
+      "fr": "Totalisation",
+      "nl": "Totalisering"
+    }
+  }
+}

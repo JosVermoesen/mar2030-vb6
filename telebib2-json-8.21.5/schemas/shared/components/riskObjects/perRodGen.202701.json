@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRodGen.202701.json",
+  "title": "PerRodGen",
+  "description": "Common risk-object data carried by a period/risk-object block in a premium notification or related accounting message. Exposes the objectQualifier discriminator slot used by the conditional allOf chain to merge in the appropriate range-specific extension (perRod00x for vehicles, perRod01x for buildings/contents, perRod030 for individual persons, perRod04x for groups of persons, perRod05x for groups carrying out an activity, perRod060 for families).",
+  "description_i18n": {
+    "fr": "Données communes d'objet de risque portées par un bloc période / objet de risque dans une notification de prime ou un message comptable. Expose le discriminant objectQualifier utilisé par la chaîne conditionnelle allOf pour composer l'extension spécifique de plage (perRod00x pour les véhicules, perRod01x pour bâtiment/contenu, perRod030 pour personne physique, perRod04x pour groupe de personnes, perRod05x pour groupe exerçant une activité, perRod060 pour famille).",
+    "nl": "Gemeenschappelijke risico-object gegevens gedragen door een periode-/risico-objectblok in een premiekennisgeving of gerelateerd boekhoudbericht. Stelt de discriminator objectQualifier ter beschikking gebruikt door de conditionele allOf-keten om de juiste range-specifieke uitbreiding samen te voegen (perRod00x voor voertuigen, perRod01x voor gebouwen/inhoud, perRod030 voor natuurlijk persoon, perRod04x voor groep personen, perRod05x voor groep die een activiteit uitoefent, perRod060 voor gezin)."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Discriminator selecting which typed risk-object payload is carried. Callers narrow this slot via if/then chains to bind it to one of the dedicated risk-object components (per-line buildings, vehicles, contents, persons, animals, general objects).",
+      "description_i18n": {
+        "fr": "Discriminant indiquant le type de payload d'objet de risque transporte. Les composants appelants restreignent cette valeur via des chaines if/then vers l'un des composants dedies (batiments, vehicules, contenu, personnes, animaux, objets generaux).",
+        "nl": "Discriminator die aanduidt welk getypeerde risico-object payload wordt gedragen. Aanroepende componenten beperken deze waarde via if/then-ketens naar een van de specifieke risico-objectcomponenten (gebouwen, voertuigen, inboedel, personen, dieren, algemene objecten)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json"
+    },
+    "guarantees": {
+      "description": "Guarantees applicable to this risk-object block.",
+      "description_i18n": {
+        "fr": "Garanties applicables à ce bloc objet de risque.",
+        "nl": "Dekkingen van toepassing op dit risico-objectblok."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "enum": [ "tractorVehicle", "trailer" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod00x.201701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod01x.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "const": "personIndividual"
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod030.200801.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "enum": [ "groupOfPersonsFamily", "groupOfPersonsWorkers", "groupOfPersonsOfficeWorkers", "groupOfPersonsPrivateOrPublicInstitutions" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod04x.200801.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "enum": [ "personCarryingOutAnActivity", "businessEngagedInSomeActivity" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod05x.200801.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "objectQualifier": {
+            "const": "familyPrivate"
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod060.200801.json"
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

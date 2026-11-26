@@ -1,0 +1,403 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod002.202501.json",
+ "title": "RiskObjectROD002",
+ "description": "ROD002 — Trailer risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'trailer'.",
+ "description_i18n": {
+  "fr": "ROD002 — Fragment d'objet de risque remorque. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'trailer'.",
+  "nl": "ROD002 — Risicoobjectfragment aanhangwagen. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'trailer'."
+ },
+ "type": "object",
+ "properties": {
+  "objectQualifier": {
+   "description": "Risk object type discriminant. Fixed to 'trailer' for this fragment.",
+   "description_i18n": {
+    "fr": "Discriminant du type d'objet de risque. Fixé à 'trailer' pour ce fragment.",
+    "nl": "Discriminant van het risicoobjecttype. Vast op 'trailer' voor dit fragment."
+   },
+   "const": "trailer"
+  },
+  "makeName": {
+   "description": "Vehicle make (brand name).",
+   "description_i18n": {
+    "fr": "Marque du véhicule.",
+    "nl": "Merk van het voertuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "modelName": {
+   "description": "Vehicle model name.",
+   "description_i18n": {
+    "fr": "Nom du modèle du véhicule.",
+    "nl": "Modelnaam van het voertuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "typeName": {
+   "description": "Vehicle type or variant designation.",
+   "description_i18n": {
+    "fr": "Désignation du type ou de la variante du véhicule.",
+    "nl": "Type- of variantaanduiding van het voertuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "valuationDate": {
+   "description": "Date on which the trailer was valued.",
+   "description_i18n": {
+    "fr": "Date à laquelle la remorque a été évaluée.",
+    "nl": "Datum waarop de aanhangwagen werd gewaardeerd."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "adrUnNumbers": {
+   "description": "ADR UN numbers identifying the dangerous goods transported.",
+   "description_i18n": {
+    "fr": "Numéros UN ADR identifiant les marchandises dangereuses transportées.",
+    "nl": "ADR UN-nummers die de vervoerde gevaarlijke goederen identificeren."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+   }
+  },
+  "subobjectAccessories": {
+   "description": "Subsidiary risk object carrying the accessories value for this trailer.",
+   "description_i18n": {
+    "fr": "Sous-objet de risque portant la valeur des accessoires de cette remorque.",
+    "nl": "Subrisicoobject dat de accessoireswaarde van deze aanhangwagen draagt."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "accessoriesValueExcludingVat": {
+     "description": "Value of accessories without VAT.",
+     "description_i18n": {
+      "fr": "Valeur des accessoires hors TVA.",
+      "nl": "Waarde van accessoires exclusief btw."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    }
+   }
+  },
+  "firstRegistrationDate": {
+   "description": "Date of first use or first registration of the trailer.",
+   "description_i18n": {
+    "fr": "Date de première mise en circulation ou première immatriculation de la remorque.",
+    "nl": "Datum van eerste ingebruikneming of eerste inschrijving van de aanhangwagen."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "constructionYear": {
+   "description": "Production or construction year of the trailer.",
+   "description_i18n": {
+    "fr": "Année de fabrication ou de construction de la remorque.",
+    "nl": "Productie- of bouwjaar van de aanhangwagen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/year"
+  },
+  "lastRegistrationDate": {
+   "description": "Date of registration of the trailer.",
+   "description_i18n": {
+    "fr": "Date d'immatriculation de la remorque.",
+    "nl": "Datum van inschrijving van de aanhangwagen."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "numberPlateDeregistrationDate": {
+   "description": "Date on which the registration plate was cancelled.",
+   "description_i18n": {
+    "fr": "Date à laquelle la plaque d'immatriculation a été radiée.",
+    "nl": "Datum waarop het kenteken werd geschrapt."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "numberPlate": {
+   "description": "Trailer registration plate number.",
+   "description_i18n": {
+    "fr": "Numéro de plaque d'immatriculation de la remorque.",
+    "nl": "Kentekenplaatsnummer van de aanhangwagen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "chassisNumber": {
+   "description": "Trailer chassis (VIN) number.",
+   "description_i18n": {
+    "fr": "Numéro de châssis (VIN) de la remorque.",
+    "nl": "Chassisnummer (VIN) van de aanhangwagen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "vinUnifier": {
+   "description": "VIN unifier cross-reference code.",
+   "description_i18n": {
+    "fr": "Code de référence croisée unificateur VIN.",
+    "nl": "VIN-unifier kruisverwijzingscode."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "chassisNumberCheckDigit": {
+   "description": "Check digit computed from the chassis number.",
+   "description_i18n": {
+    "fr": "Chiffre de contrôle calculé à partir du numéro de châssis.",
+    "nl": "Controlecijfer berekend op basis van het chassisnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "pvaPvgNumber": {
+   "description": "PVA/PVG (approval report) reference number.",
+   "description_i18n": {
+    "fr": "Numéro de référence PVA/PVG (procès-verbal d'agréation).",
+    "nl": "Referentienummer PVA/PVG (proces-verbaal van goedkeuring)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "europeanConformityCertificate": {
+   "description": "Number of the European conformity certificate.",
+   "description_i18n": {
+    "fr": "Numéro du certificat de conformité européen.",
+    "nl": "Nummer van het Europees conformiteitscertificaat."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "divMakeModelCode": {
+   "description": "DIV (Vehicle Registration Office) code for make and model.",
+   "description_i18n": {
+    "fr": "Code DIV (Direction pour l'Immatriculation des Véhicules) pour la marque et le modèle.",
+    "nl": "DIV-code (Dienst Inschrijving Voertuigen) voor merk en model."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "wvtaCodeNumber": {
+   "description": "Whole Vehicle Type Approval (WVTA) code number.",
+   "description_i18n": {
+    "fr": "Numéro de code de réception par type (WVTA).",
+    "nl": "Codenummer van de gehele voertuigtypegoedkeuring (WVTA)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "wvtaCodeVariant": {
+   "description": "WVTA variant code.",
+   "description_i18n": {
+    "fr": "Code de variante WVTA.",
+    "nl": "WVTA-variantcode."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "wvtaCodeVersion": {
+   "description": "WVTA version code.",
+   "description_i18n": {
+    "fr": "Code de version WVTA.",
+    "nl": "WVTA-versiecode."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "divVehicleTypeCode": {
+   "description": "Type of trailer per DIV classification.",
+   "description_i18n": {
+    "fr": "Type de remorque selon la classification DIV.",
+    "nl": "Type aanhangwagen volgens de DIV-classificatie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divVehicleTypeCode_V7.json"
+  },
+  "specialNumberPlateCode": {
+   "description": "Type of special number plate.",
+   "description_i18n": {
+    "fr": "Type de plaque d'immatriculation spéciale.",
+    "nl": "Type speciale kentekenplaat."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/official/specialNumberPlateCode_V4.json"
+  },
+  "numberPlateFormat": {
+   "description": "Format of the number plate.",
+   "description_i18n": {
+    "fr": "Format de la plaque d'immatriculation.",
+    "nl": "Formaat van de kentekenplaat."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/numberPlateFormat_V3.json"
+  },
+  "adrClassesCode": {
+   "description": "ADR class or classes of dangerous goods transported.",
+   "description_i18n": {
+    "fr": "Classe ou classes ADR des marchandises dangereuses transportées.",
+    "nl": "ADR-klasse of -klassen van de vervoerde gevaarlijke goederen."
+   },
+   "type": "array",
+   "items": {
+    "allOf": [
+     {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+     },
+     {
+      "properties": {
+       "attributeValueCoded": {
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/official/adrClassesCode_V1.json"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "isDivReferencesCompliant": {
+   "description": "Indicates that the DIV identifiers are unchanged since the last transmission.",
+   "description_i18n": {
+    "fr": "Indique que les identifiants DIV sont inchangés depuis la dernière transmission.",
+    "nl": "Geeft aan dat de DIV-identificatoren ongewijzigd zijn sinds de laatste transmissie."
+   },
+   "type": "boolean"
+  },
+  "isRegistrationTaxCovered": {
+   "description": "Indicates whether the vehicle registration tax (BIV/TMC) is covered by the insurer.",
+   "description_i18n": {
+    "fr": "Indique si la taxe de mise en circulation (BIV/TMC) est prise en charge par l'assureur.",
+    "nl": "Geeft aan of de belasting op de inverkeerstelling (BIV/TMC) door de verzekeraar wordt gedekt."
+   },
+   "type": "boolean"
+  },
+  "isInternationalTransport": {
+   "description": "Indicates whether the trailer is used for international transport.",
+   "description_i18n": {
+    "fr": "Indique si la remorque est utilisée pour des transports internationaux.",
+    "nl": "Geeft aan of de aanhangwagen wordt gebruikt voor internationaal vervoer."
+   },
+   "type": "boolean"
+  },
+  "isAdrTransport": {
+   "description": "Indicates whether the trailer is used to transport ADR dangerous goods.",
+   "description_i18n": {
+    "fr": "Indique si la remorque est utilisée pour le transport de marchandises dangereuses ADR.",
+    "nl": "Geeft aan of de aanhangwagen wordt gebruikt voor het vervoer van ADR-gevaarlijke goederen."
+   },
+   "type": "boolean"
+  },
+  "vehicleRegistrationTax": {
+   "description": "Tax on putting the trailer into circulation (BIV/TMC).",
+   "description_i18n": {
+    "fr": "Taxe de mise en circulation de la remorque (BIV/TMC).",
+    "nl": "Belasting op de inverkeerstelling van de aanhangwagen (BIV/TMC)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+  },
+  "listPriceIncludingVat": {
+   "description": "Catalogue list price of the trailer VAT inclusive.",
+   "description_i18n": {
+    "fr": "Prix catalogue de la remorque TVA incluse.",
+    "nl": "Catalogusprijs van de aanhangwagen inclusief btw."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+  },
+  "listPriceExcludingVat": {
+   "description": "Catalogue list price of the trailer VAT exclusive.",
+   "description_i18n": {
+    "fr": "Prix catalogue de la remorque hors TVA.",
+    "nl": "Catalogusprijs van de aanhangwagen exclusief btw."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+  },
+  "valuationAmount": {
+   "description": "Agreed valuation amount for the trailer.",
+   "description_i18n": {
+    "fr": "Montant d'évaluation convenu pour la remorque.",
+    "nl": "Overeengekomen waarderingsbedrag voor de aanhangwagen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+  },
+  "maximumAuthorisedWeightInKg": {
+   "description": "Maximum authorised gross weight of the trailer in kilograms.",
+   "description_i18n": {
+    "fr": "Masse maximale autorisée de la remorque en kilogrammes.",
+    "nl": "Maximaal toegelaten massa van de aanhangwagen in kilogram."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "tareInKg": {
+   "description": "Unladen (tare) weight of the trailer in kilograms.",
+   "description_i18n": {
+    "fr": "Poids à vide (tare) de la remorque en kilogrammes.",
+    "nl": "Ledig gewicht (tarra) van de aanhangwagen in kilogram."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "vatRecoverabilityPercentage": {
+   "description": "VAT exemption or recoverability rate applicable to the trailer.",
+   "description_i18n": {
+    "fr": "Taux d'exemption ou de récupérabilité de TVA applicable à la remorque.",
+    "nl": "BTW-vrijstellings- of recuperabiliteitspercentage van toepassing op de aanhangwagen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+  },
+  "europeanVehicleName": {
+   "description": "European commercial name of the trailer.",
+   "description_i18n": {
+    "fr": "Dénomination commerciale européenne de la remorque.",
+    "nl": "Europese commerciële naam van de aanhangwagen."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 350
+  },
+  "insuranceCertificate": {
+   "description": "Insurance certificate (green card) associated with this trailer. Combines the document identifier and status with the recipient processing code, vehicle category and issuance flag.",
+   "description_i18n": {
+    "fr": "Certificat d'assurance (carte verte) associé à cette remorque. Combine l'identifiant de document et le statut avec le code de traitement du destinataire, la catégorie de véhicule et l'indicateur d'émission.",
+    "nl": "Verzekeringsattest (groene kaart) gekoppeld aan deze aanhangwagen. Combineert de documentidentificator en status met de verwerkingscode van de ontvanger, de voertuigcategorie en de uitgifteindicator."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "properties": {
+      "vehicleCategoryCode": {
+       "description": "Vehicle category code per EC Directive, as printed on the green card.",
+       "description_i18n": {
+        "fr": "Code de catégorie de véhicule selon la directive CE, tel qu'imprimé sur la carte verte.",
+        "nl": "Voertuigcategoriecode conform de EG-richtlijn, zoals vermeld op de groene kaart."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/official/vehicleCategoryCode_V2.json"
+      },
+      "isInsuranceCertificateIssuedByInsurer": {
+       "description": "Indicates whether the insurance certificate is issued by the insurer.",
+       "description_i18n": {
+        "fr": "Indique si le certificat d'assurance est émis par l'assureur.",
+        "nl": "Geeft aan of het verzekeringsattest door de verzekeraar wordt uitgegeven."
+       },
+       "type": "boolean"
+      },
+      "recipientOfInsuranceCertificate": {
+       "description": "Processing code identifying the recipient of the green card.",
+       "description_i18n": {
+        "fr": "Code de traitement identifiant le destinataire de la carte verte.",
+        "nl": "Verwerkingscode die de ontvanger van de groene kaart identificeert."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfInsuranceCertificate_V1.json"
+      },
+      "documentQualifier": {
+       "const": "greenCard",
+       "description": "Document type fixed to 'greenCard' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « greenCard » (Carte d'assurance automobile (carte verte)) pour cet usage.",
+        "nl": "Documenttype vast op 'greenCard' (Verzekeringsbewijs rijtuig (groene kaart)) op deze gebruikssite."
+       }
+      }
+     },
+     "type": "object"
+    }
+   ],
+   "unevaluatedProperties": false
+  }
+ }
+}

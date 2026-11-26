@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/taxStatus_V3.json",
+  "title": "TaxStatus",
+  "description": "Telebib2 code list 'TaxStatus' — version 3.",
+  "type": "string",
+  "enum": [ "wageAndSalaryEarner", "unemployed", "earlyPensioner", "retired", "personOfPrivateMeans", "foreignerInBelgium", "exempt", "contributingPartner", "independentProvider_orMandateHolder", "activeAssociate", "selfEmployedWithProfits_commercialActivity", "selfEmployedWithIncome_professional", "farmer", "companyTaxes", "legalPersonTaxes", "nonResidentTaxes", "nonResident_individual", "nonResident_company", "foreignCountries", "crossBorderWorker_franceOnly" ],
+  "x-enum-labels": {
+    "wageAndSalaryEarner": {
+      "fr": "Salarié",
+      "nl": "Loon- en weddetrekkende"
+    },
+    "unemployed": {
+      "fr": "Chômeur",
+      "nl": "Werkloze"
+    },
+    "earlyPensioner": {
+      "fr": "Prépensionné",
+      "nl": "Bruggepensioneerd"
+    },
+    "retired": {
+      "fr": "Pensionné",
+      "nl": "Gepensioneerd"
+    },
+    "personOfPrivateMeans": {
+      "fr": "Rentier",
+      "nl": "Rentenier"
+    },
+    "foreignerInBelgium": {
+      "fr": "Etranger en Belgique",
+      "nl": "Buitenlander in België"
+    },
+    "exempt": {
+      "fr": "Exempt",
+      "nl": "Vrijgesteld"
+    },
+    "contributingPartner": {
+      "fr": "Conjoint aidant",
+      "nl": "Medewerkende echtgeno(o)t(e)"
+    },
+    "independentProvider_orMandateHolder": {
+      "fr": "Mandataire (ou organe) indépendant",
+      "nl": "Zelfstandig orgaan (of mandaathouder)"
+    },
+    "activeAssociate": {
+      "fr": "Associé actif",
+      "nl": "Werkend vennoot"
+    },
+    "selfEmployedWithProfits_commercialActivity": {
+      "fr": "Indépendant avec bénéfices (activité commerciale)",
+      "nl": "Zelfstandige met winsten (handelsactiviteit)"
+    },
+    "selfEmployedWithIncome_professional": {
+      "fr": "Indépendant avec profits (profession libérale)",
+      "nl": "Zelfstandige met baten (vrij beroep)"
+    },
+    "farmer": {
+      "fr": "Fermier",
+      "nl": "Landbouwer"
+    },
+    "companyTaxes": {
+      "fr": "Impôt des sociétés",
+      "nl": "Vennootschapsbelasting"
+    },
+    "legalPersonTaxes": {
+      "fr": "Impôts des personne morales",
+      "nl": "Rechtspersonenbelasting"
+    },
+    "nonResidentTaxes": {
+      "fr": "Impôt des non-résidents",
+      "nl": "Belasting niet inwoners"
+    },
+    "nonResident_individual": {
+      "fr": "Non-résidents (particulier)",
+      "nl": "Niet-rijksinwoners (particulier)"
+    },
+    "nonResident_company": {
+      "fr": "Non-résidents (société)",
+      "nl": "Niet-rijksinwoners (vennootschap)"
+    },
+    "foreignCountries": {
+      "fr": "Pays étrangers",
+      "nl": "Vreemde staten"
+    },
+    "crossBorderWorker_franceOnly": {
+      "fr": "Frontalier (France exclusivement)",
+      "nl": "Grensarbeid(st)er (uitsluitend Frankrijk)"
+    }
+  }
+}

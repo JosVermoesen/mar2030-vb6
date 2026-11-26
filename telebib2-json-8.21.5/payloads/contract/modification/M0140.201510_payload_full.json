@@ -1,0 +1,211 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0140-EXCH-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0140",
+    "exchangeUnitBusinessContentDescriptionVersion": 3,
+    "domain": "noDomainSpecified",
+    "veridassProcessingCode": "newBusiness",
+    "lastUpdateDate": "2026-04-15T14:30:00",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0405765668",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "SEAT-BRU-01",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "CUST-9876543",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dupont",
+      "firstName": [
+       "Jean",
+       "Pierre"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "communicationLanguage": {
+      "attributeValueCoded": "french",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     }
+    },
+    "motorisedVehicle": {
+     "objectQualifier": "tractorVehicle",
+     "makeName": "Volkswagen",
+     "modelName": "Golf",
+     "typeName": "Golf 8 GTI",
+     "numberPlate": [
+      {
+       "referenceContent": "1-ABC-123",
+       "statusCoded": "permanent"
+      },
+      {
+       "referenceContent": "1-XYZ-987",
+       "statusCoded": "old"
+      },
+      {
+       "referenceContent": "2-DEF-456",
+       "statusCoded": "new"
+      }
+     ],
+     "chassisNumber": [
+      {
+       "referenceContent": "WVWZZZ1KZAW123456",
+       "statusCoded": "permanent"
+      },
+      {
+       "referenceContent": "WVWZZZ1KZAW000000",
+       "statusCoded": "old"
+      },
+      {
+       "referenceContent": "WVWZZZ1KZAW999999",
+       "statusCoded": "new"
+      }
+     ],
+     "vinUnifier": [
+      {
+       "referenceContent": "VIN-UNIF-001",
+       "statusCoded": "permanent"
+      },
+      {
+       "referenceContent": "VIN-UNIF-OLD",
+       "statusCoded": "old"
+      },
+      {
+       "referenceContent": "VIN-UNIF-NEW",
+       "statusCoded": "new"
+      }
+     ],
+     "chassisNumberCheckDigit": [
+      {
+       "referenceContent": "7",
+       "statusCoded": "permanent"
+      },
+      {
+       "referenceContent": "3",
+       "statusCoded": "old"
+      },
+      {
+       "referenceContent": "9",
+       "statusCoded": "new"
+      }
+     ],
+     "pvaPvgNumber": {
+      "referenceContent": "PVA-2022-12345",
+      "statusCoded": "permanent"
+     },
+     "europeanConformityCertificate": {
+      "referenceContent": "EC-COC-9876",
+      "statusCoded": "permanent"
+     },
+     "divMakeModelCode": {
+      "referenceContent": "DIV-VW-GOLF",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeNumber": {
+      "referenceContent": "e1*2007/46*1234",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeVariant": {
+      "referenceContent": "AUV",
+      "statusCoded": "permanent"
+     },
+     "wvtaCodeVersion": {
+      "referenceContent": "01",
+      "statusCoded": "permanent"
+     },
+     "vehicleCategoryCode": {
+      "attributeValueCoded": "A",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "divVehicleTypeCode": {
+      "attributeValueCoded": "AA",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "isPartOfFleet": false,
+     "engineCapacityInCC": "1984.00",
+     "enginePowerInKw": "180.00",
+     "vehicleDescription": "Volkswagen Golf 8 GTI - 5 doors - red",
+     "wvtaCodeNumberFreeText": "X",
+     "motorThirdPartyLiabilityGuarantee": {
+      "guaranteeType": "cLMotor",
+      "guaranteeQualifierDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      },
+      "periodStartDate": "2026-01-01",
+      "periodEndDate": "2026-12-31"
+     }
+    },
+    "policyReference": {
+     "referenceContent": "POL-2026-987654",
+     "statusCoded": "permanent"
+    }
+   }
+  }
+ ]
+}

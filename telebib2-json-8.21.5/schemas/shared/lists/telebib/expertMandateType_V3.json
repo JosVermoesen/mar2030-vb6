@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertMandateType_V3.json",
+  "title": "ExpertMandateType",
+  "description": "Telebib2 code list 'ExpertMandateType' — version 3.",
+  "type": "string",
+  "enum": [ "guarantee", "eo", "kfk_directSettlement", "mdagrv", "mdactv", "brokenGlass", "vandalism", "partialCascoAgreedValue", "partialCascoFactualValue", "fire", "fireAgreedValue", "fireActualValue", "leakageDetection", "theft", "partialTheftAgreedValue", "partialTheftFactualValue", "totalTheftAgrv", "totalTheftActv", "totalTheftAgrvAndFoundBackDamaged", "totalTheftActvAndFoundBackDamaged", "thirdPartyLiability", "commonLaw", "clOperation", "clHousing", "legalAssistance" ],
+  "x-enum-labels": {
+    "guarantee": {
+      "fr": "Garantie",
+      "nl": "Waarborg"
+    },
+    "eo": {
+      "fr": "CE",
+      "nl": "EO"
+    },
+    "kfk_directSettlement": {
+      "fr": "RDR",
+      "nl": "RDR"
+    },
+    "mdagrv": {
+      "fr": "DMVA",
+      "nl": "SSAW"
+    },
+    "mdactv": {
+      "fr": "DMVR",
+      "nl": "SSWW"
+    },
+    "brokenGlass": {
+      "fr": "Bris de glace",
+      "nl": "Glasbraak"
+    },
+    "vandalism": {
+      "fr": "Vandalisme",
+      "nl": "Vandalisme"
+    },
+    "partialCascoAgreedValue": {
+      "fr": "Casco partielle VA",
+      "nl": "Gedeeltelijk CASCO AW"
+    },
+    "partialCascoFactualValue": {
+      "fr": "Casco partielle VR",
+      "nl": "Gedeeltelijk CASCO WW"
+    },
+    "fire": {
+      "fr": "Incendie",
+      "nl": "Brand"
+    },
+    "fireAgreedValue": {
+      "fr": "Incendie VA",
+      "nl": "Brand AW"
+    },
+    "fireActualValue": {
+      "fr": "Incendie VR",
+      "nl": "Brand WW"
+    },
+    "leakageDetection": {
+      "fr": "Détection de fuites",
+      "nl": "Lekdetectie"
+    },
+    "theft": {
+      "fr": "Vol",
+      "nl": "Diefstal"
+    },
+    "partialTheftAgreedValue": {
+      "fr": "Vol partiel VA",
+      "nl": "Gedeelt.diefstal AW"
+    },
+    "partialTheftFactualValue": {
+      "fr": "Vol partiel VR",
+      "nl": "Gedeelt.diefstal WW"
+    },
+    "totalTheftAgrv": {
+      "fr": "Vol total VA",
+      "nl": "Totale diefstal AW"
+    },
+    "totalTheftActv": {
+      "fr": "Vol total VR",
+      "nl": "Totale diefstal WW"
+    },
+    "totalTheftAgrvAndFoundBackDamaged": {
+      "fr": "Vol total VA + retrouvé avec dégat",
+      "nl": "Totale diefstal AW + teruggev.met schade"
+    },
+    "totalTheftActvAndFoundBackDamaged": {
+      "fr": "Vol total VR + retrouvé avec dégats",
+      "nl": "Totale diefstal WW + teruggev.met schade"
+    },
+    "thirdPartyLiability": {
+      "fr": "RC tiers",
+      "nl": "BA derden"
+    },
+    "commonLaw": {
+      "fr": "DC",
+      "nl": "Gemeen recht"
+    },
+    "clOperation": {
+      "fr": "RC exploitation",
+      "nl": "BA uitbating"
+    },
+    "clHousing": {
+      "fr": "RC habitation",
+      "nl": "BA bewoning"
+    },
+    "legalAssistance": {
+      "fr": "Protection Juridique",
+      "nl": "Rechtsbijstand"
+    }
+  }
+}

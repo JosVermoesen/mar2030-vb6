@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/informationGatheringMethod_V1.json",
+  "title": "InformationGatheringMethod",
+  "description": "Telebib2 code list 'InformationGatheringMethod' — version 1.",
+  "type": "string",
+  "enum": [ "notOnMyOwnInitiative", "iReadTheFinancialPages", "iAmActivelyLookingForInformation", "itIsMyJob" ],
+  "x-enum-labels": {
+    "notOnMyOwnInitiative": {
+      "fr": "Je ne recherche pas moi-même",
+      "nl": "Ik ga niet zelf op zoek"
+    },
+    "iReadTheFinancialPages": {
+      "fr": "Je lis les pages fiancières",
+      "nl": "Ik lees de financiële bladzijden"
+    },
+    "iAmActivelyLookingForInformation": {
+      "fr": "Je recherche activement les informations",
+      "nl": "Ik zoek actief informatie op"
+    },
+    "itIsMyJob": {
+      "fr": "C'est mon activité professionnelle",
+      "nl": "Het is mijn beroep"
+    }
+  }
+}

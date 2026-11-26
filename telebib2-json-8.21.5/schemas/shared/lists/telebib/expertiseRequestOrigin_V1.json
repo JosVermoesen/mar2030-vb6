@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseRequestOrigin_V1.json",
+  "title": "ExpertiseRequestOrigin",
+  "description": "Telebib2 code list 'ExpertiseRequestOrigin' — version 1.",
+  "type": "string",
+  "enum": [ "company", "expert", "intermediary", "repairer" ],
+  "x-enum-labels": {
+    "company": {
+      "fr": "Compagnie",
+      "nl": "Maatschappij"
+    },
+    "expert": {
+      "fr": "Expert",
+      "nl": "Expert"
+    },
+    "intermediary": {
+      "fr": "Producteur",
+      "nl": "Producent"
+    },
+    "repairer": {
+      "fr": "Réparateur",
+      "nl": "Hersteller"
+    }
+  }
+}

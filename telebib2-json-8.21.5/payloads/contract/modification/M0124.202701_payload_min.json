@@ -1,0 +1,56 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0124",
+        "exchangeUnitBusinessContentDescriptionVersion": 18,
+        "domain": "noDomainSpecified",
+        "communicationType": {
+          "processingIndicatorValueCoded": "situationPostChanges"
+        },
+        "policyReference": {
+          "referenceContent": "POL-2026-001234"
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-987654", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "mainPolicyHolder": {
+          "partyIdentification": [
+            { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue" }
+          ],
+          "officialName": {
+            "lastName": "Janssens",
+            "firstName": [ "Luc" ]
+          },
+          "officialAddress": {
+            "streetName": "Rue de la Loi",
+            "houseNumber": "16",
+            "postalCode": "1000",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleColour_V1.json",
+  "title": "VehicleColour",
+  "description": "Telebib2 code list 'VehicleColour' — version 1.",
+  "type": "string",
+  "enum": [ "black", "green", "white", "grey", "yellow", "beige", "red", "brown", "blue", "orange", "bordeaux", "other" ],
+  "x-enum-labels": {
+    "black": {
+      "fr": "Noir",
+      "nl": "Zwart"
+    },
+    "green": {
+      "fr": "Vert",
+      "nl": "Groen"
+    },
+    "white": {
+      "fr": "Blanc",
+      "nl": "Wit"
+    },
+    "grey": {
+      "fr": "Gris",
+      "nl": "Grijs"
+    },
+    "yellow": {
+      "fr": "Jaune",
+      "nl": "Geel"
+    },
+    "beige": {
+      "fr": "Beige",
+      "nl": "Beige"
+    },
+    "red": {
+      "fr": "Rouge",
+      "nl": "Rood"
+    },
+    "brown": {
+      "fr": "Brun",
+      "nl": "Bruin"
+    },
+    "blue": {
+      "fr": "Bleu",
+      "nl": "Blauw"
+    },
+    "orange": {
+      "fr": "Orange",
+      "nl": "Oranje"
+    },
+    "bordeaux": {
+      "fr": "Bordeaux",
+      "nl": "Bordeaux"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

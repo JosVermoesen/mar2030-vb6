@@ -1,0 +1,112 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ASSUREUR NV",
+    "senderUserAddress": "044049"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "COURTIER SPRL"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationExpectedCommissionAnnulment",
+      "exchangeUnitTypeVersionNumber": "6",
+      "senderExchangeUnitIdentifier": "M0307-2026-001",
+      "exchangeUnitIssueDateTime": "2026-01-20T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "INS-BACKOFFICE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0307",
+        "exchangeUnitBusinessContentDescriptionVersion": 4,
+        "domain": "noDomainSpecified",
+        "periodStartDate": "2026-01-01",
+        "companyPremiumInvoiceNumber": {
+          "referenceContent": "AVC-2026-0731",
+          "statusCoded": "permanent"
+        },
+        "policyReference": {
+          "referenceContent": "POL-554433-00",
+          "statusCoded": "permanent"
+        },
+        "currencyCode": "euro",
+        "premiumInvoiceCancellationReason": "redemption",
+        "totalToBePaid": "1452.50",
+        "commission": "145.25",
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "067890B", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "BRK-77002", "codeListIdentifier": "valueSpecificToTheCompany" },
+            { "partyIdentifier": "GBO-55003", "codeListIdentifier": "exchangeCardIdGboServices" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "SIEGE-02",
+            "codeListIdentifier": "valueSpecificToTheCompany",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0234567891",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2234567891",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "549300BROKER12345678",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "INT-POL-7788",
+            "statusCoded": "permanent"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Lambert",
+            "firstName": [ "Marie", "Louise" ],
+            "nameExtension": "X",
+            "title": "mister",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "titleName": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0876543219",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2876543219",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "549300HOLDER987654321",
+            "statusCoded": "permanent"
+          }
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "INS-0044", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "INS-SIEGE",
+            "codeListIdentifier": "valueSpecificToTheCompany",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0404494849",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2404494849",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "549300INSURER1234567",
+            "statusCoded": "permanent"
+          }
+        }
+      }
+    }
+  ]
+}

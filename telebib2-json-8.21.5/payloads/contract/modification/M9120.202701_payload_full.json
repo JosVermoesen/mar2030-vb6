@@ -1,0 +1,164 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M9120-EXCH-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M9120",
+    "exchangeUnitBusinessContentDescriptionVersion": 5,
+    "domain": "noDomainSpecified",
+    "officialName": {
+     "lastName": "Dupont",
+     "firstName": [
+      "Marie",
+      "Claire"
+     ],
+     "nameExtension": "X",
+     "title": "mister",
+     "codeListIdentifier": "telebibCmpValue",
+     "codeListResponsibleAgencyCoded": "X",
+     "titleName": "X"
+    },
+    "officialAddress": {
+     "streetName": "Rue de la Loi",
+     "houseNumber": "16",
+     "boxNumber": "X",
+     "busBoiteIndicator": "bus",
+     "addressExtension": "X",
+     "addressIdentifier": "X",
+     "addressIdentifierResponsibleAgency": "dedale",
+     "postalCode": "1000",
+     "cityName": "Bruxelles",
+     "countryCode": "B",
+     "countryName": "X"
+    },
+    "emailAddress": "marie.dupont@example.be",
+    "billingEmailAddress": "billing.dupont@example.be",
+    "mobilePhoneNumber": "+32475123456",
+    "dateOfBirth": "1985-06-15",
+    "kboBceNumber": {
+     "referenceContent": "0123456789",
+     "statusCoded": "permanent"
+    },
+    "establishmentUnitNumber": {
+     "referenceContent": "2123456789",
+     "statusCoded": "permanent"
+    },
+    "legalEntityIdentifierReference": {
+     "referenceContent": "529900T8BM49AURSDO55",
+     "statusCoded": "permanent"
+    },
+    "commercialProgram": {
+     "documentQualifier": "commercialProgram",
+     "documentIdentifier": "CMP-2026-001",
+     "documentDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     },
+     "statusCoded": "permanent",
+     "movementInCommercialProgramme": {
+      "processingIndicatorValueCoded": "change",
+      "processingIndicatorDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "commercialProgramProduct": {
+      "productCode": "AUTO",
+      "productIdentifier": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "Comprehensive Motor Programme"
+      }
+     },
+     "documentIssueDate": "2026-01-15",
+     "lastUpdateDate": "2026-04-20",
+     "managementActionScheduledDate": "2026-05-01",
+     "reference": {
+      "referenceContent": "CMP-REF-001",
+      "statusCoded": "permanent"
+     },
+     "policyReference": {
+      "referenceContent": "POL-2026-9981",
+      "statusCoded": "permanent"
+     },
+     "segmentationCriterion": [
+      {
+       "attributeValueCoded": "PREMIUM"
+      }
+     ],
+     "communicationText": "Programme commercial reconduit pour 2026.",
+     "commercialProgramUrl": "https://example.be/cmp/2026/001",
+     "technicalActionUrl": "https://example.be/cmp/2026/001/action"
+    },
+    "relatedCurrentInsurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "12345",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "INS-987",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "SEAT-001",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0405000000",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "2200000000",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "549300LEIINSURER0001",
+      "statusCoded": "permanent"
+     },
+     "policyReference": {
+      "referenceContent": "POL-INS-2024-001",
+      "statusCoded": "permanent"
+     },
+     "policyGroupingReference": {
+      "referenceContent": "GRP-100",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "INT-POL-001",
+      "statusCoded": "permanent"
+     },
+     "partyIdentificationNumberAtInsurer": {
+      "referenceContent": "INS-PARTY-001",
+      "statusCoded": "permanent"
+     },
+     "fileReference": {
+      "referenceContent": "FILE-2026-001",
+      "statusCoded": "permanent"
+     }
+    }
+   }
+  }
+ ]
+}

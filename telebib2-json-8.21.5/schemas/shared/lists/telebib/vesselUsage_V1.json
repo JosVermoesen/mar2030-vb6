@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselUsage_V1.json",
+  "title": "VesselUsage",
+  "description": "Telebib2 code list 'VesselUsage' — version 1.",
+  "type": "string",
+  "enum": [ "pleasure", "inlandNavigation", "seagoing" ],
+  "x-enum-labels": {
+    "pleasure": {
+      "fr": "Plaisance",
+      "nl": "Pleziervaart"
+    },
+    "inlandNavigation": {
+      "fr": "Navigation intérieure",
+      "nl": "Binnenvaart"
+    },
+    "seagoing": {
+      "fr": "Voie maritime",
+      "nl": "Zeevaart"
+    }
+  }
+}

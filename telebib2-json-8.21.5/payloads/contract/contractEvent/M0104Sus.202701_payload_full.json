@@ -1,0 +1,156 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M0104Sus-EXCH-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0104Sus",
+        "exchangeUnitBusinessContentDescriptionVersion": 8,
+        "domain": "noDomainSpecified",
+        "documentNature": "freeTextMessage",
+        "isInfraAnnualTerminationApplicable": {
+          "processingIndicatorValueCoded": false,
+          "processingIndicatorDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "suspensionDate": "2026-03-15",
+        "policyReference": {
+          "referenceContent": "POL-2026-0042",
+          "statusCoded": "permanent"
+        },
+        "endorsementReference": {
+          "referenceContent": "AVN-2026-0042-001",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "550e8400-e29b-41d4-a716-446655440000",
+          "statusCoded": "permanent"
+        },
+        "suspensionReason": {
+          "attributeValueCoded": "nonPaymentOfPremium",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "cancellationOrigin": {
+          "attributeValueCoded": "company",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "acceptanceStatus": {
+          "attributeValueCoded": "accepted",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "numberOfEnclosedDocuments": 2,
+        "premiumInvoiceCancellation": [
+          {
+            "isCancelledPremiumInvoiceToBeReturned": {
+              "processingIndicatorValueCoded": true
+            },
+            "cancelledPremiumInvoiceNumber": {
+              "referenceContent": "QUITT-2026-0042-007"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0403199702",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          }
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-007", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0456789123",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "BRK-POL-9988",
+            "statusCoded": "permanent"
+          },
+          "relatedCorrespondent": {
+            "partyIdentification": [
+              { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+            ],
+            "seatSubsidiaryIdentifier": {
+              "seatSubsidiaryIdentifier": "X",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X"
+            },
+            "officialName": {
+              "lastName": "Dupont",
+              "firstName": [ "Jean" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "+32 2 123 45 67",
+            "faxNumber": "X",
+            "emailAddress": "j.dupont@broker.example"
+          }
+        }
+      }
+    }
+  ]
+}

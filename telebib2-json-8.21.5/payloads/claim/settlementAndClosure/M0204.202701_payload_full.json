@@ -1,0 +1,981 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0204-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0204",
+    "exchangeUnitBusinessContentDescriptionVersion": 16,
+    "domain": "noDomainSpecified",
+    "policyType": "individualLife_branch21",
+    "product": {
+     "productCode": "X",
+     "productIdentifier": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "fileOpeningOrReopeningDate": "2026-01-15",
+    "fileClosureDate": "2026-03-20",
+    "eventDateTime": "2026-01-10",
+    "claimReference": {
+     "referenceContent": "CLM-2026-00457",
+     "statusCoded": "permanent"
+    },
+    "policyReference": {
+     "referenceContent": "POL-778812",
+     "statusCoded": "permanent"
+    },
+    "endorsementReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "otherInsurerPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "messageGuid": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "managedBy": "company",
+    "fileStatus": "ongoing",
+    "liabilityOrProbableLiability": "bothAreResponsible",
+    "numberOfEnclosedDocuments": 3,
+    "technicalActionUrl": "X",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0404483367",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0404483367",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "fileTrackingURL": "X",
+     "relatedCorrespondent": {
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     }
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "012345A",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "intermediaryClaimReference": {
+      "referenceContent": "BRK-CLM-991",
+      "statusCoded": "permanent"
+     },
+     "relatedCorrespondent": {
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "PH-55781",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dubois",
+      "firstName": [
+       "Marie",
+       "Claire"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "relatedDeclarant": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officialAddress": {
+       "streetName": "X",
+       "houseNumber": "X",
+       "boxNumber": "X",
+       "busBoiteIndicator": "bus",
+       "addressExtension": "X",
+       "addressIdentifier": "X",
+       "addressIdentifierResponsibleAgency": "dedale",
+       "postalCode": "X",
+       "cityName": "X",
+       "countryCode": "GS",
+       "countryName": "X"
+      },
+      "claimFileReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "kboBceNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "establishmentUnitNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "legalEntityIdentifierReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "privatePhoneNumber": "X",
+      "officePhoneNumber": "X",
+      "mobilePhoneNumber": "X",
+      "emailAddress": "X",
+      "communicationLanguage": "french",
+      "relationshipToPolicyHolder": "fatherMother"
+     }
+    },
+    "claimsHandler": {
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "X",
+      "firstName": [
+       "X"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "claimFileReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "officePhoneNumber": "X",
+     "fileTrackingURL": "X",
+     "relatedCorrespondent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     }
+    },
+    "repairInKindServiceProvider": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "X",
+      "firstName": [
+       "X"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "claimFileReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "officePhoneNumber": "X",
+     "fileTrackingURL": "X",
+     "relatedCorrespondent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     }
+    },
+    "event": {
+     "eventDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     },
+     "eventName": "Water damage",
+     "eventAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "policeReportAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "eventDateTime": "2026-01-10",
+     "naturalDisasterReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "circumstancesOfAccident": [
+      {
+       "attributeValueCoded": "death",
+       "attributeDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      }
+     ],
+     "sectorAgreement": {
+      "attributeValueCoded": "vehicleCollision",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "hasPoliceReport": true,
+     "hasWitnesses": true,
+     "hasFatalitiesOrInjuries": false,
+     "statementMentionsInjured": true,
+     "hasMaterialDamage": true,
+     "hasOtherMaterialDamageOtherThanVehicleDamage": true,
+     "hasNonMaterialDamage": true,
+     "isSectorAgreementApplied": true,
+     "isInsuredCoveredInLiability": true,
+     "isRdrAgreementSignedByInsurer": true,
+     "hasAccidentOccurredInBelgium": true,
+     "areVehiclesSubjectToCompulsoryInsurance": true,
+     "meetsRdrCriteria": true,
+     "description": "Burst pipe in the kitchen causing water damage to the contents.",
+     "placeOfEventDescription": "X",
+     "circumstancesDescription": "X",
+     "thirdParty": [
+      {
+       "seatSubsidiaryIdentifier": {
+        "seatSubsidiaryIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       },
+       "officialName": {
+        "lastName": "X",
+        "firstName": [
+         "X"
+        ],
+        "nameExtension": "X",
+        "title": "mister",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "titleName": "X"
+       },
+       "officialAddress": {
+        "streetName": "X",
+        "houseNumber": "X",
+        "boxNumber": "X",
+        "busBoiteIndicator": "bus",
+        "addressExtension": "X",
+        "addressIdentifier": "X",
+        "addressIdentifierResponsibleAgency": "dedale",
+        "postalCode": "X",
+        "cityName": "X",
+        "countryCode": "GS",
+        "countryName": "X"
+       },
+       "dateOfBirth": "2026-01-15",
+       "bic": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "iban": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "vatNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "kboBceNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "establishmentUnitNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "legalEntityIdentifierReference": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "privatePhoneNumber": "X",
+       "faxNumber": "X",
+       "emailAddress": "X",
+       "mainOccupation": {
+        "jobQualifier": "primaryOccupation",
+        "jobIdentifier": "X",
+        "jobDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        },
+        "jobCategoryCoded": "houseStaff",
+        "percentage": "-10.0"
+       },
+       "communicationLanguage": {
+        "attributeValueCoded": "french",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "sex": {
+        "attributeValueCoded": "unknown",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "hasBreathTestPerformed": true,
+       "claimVatRecoverabilityPercentage": "-10.0",
+       "relatedCurrentInsurer": {
+        "seatSubsidiaryIdentifier": {
+         "seatSubsidiaryIdentifier": "X",
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X"
+        },
+        "officialName": {
+         "lastName": "X",
+         "firstName": [
+          "X"
+         ],
+         "nameExtension": "X",
+         "title": "mister",
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "titleName": "X"
+        },
+        "kboBceNumber": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "establishmentUnitNumber": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "legalEntityIdentifierReference": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "policyReference": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "claimReference": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "fileTrackingURL": "X"
+       }
+      }
+     ],
+     "interveningAuthority": {
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "authorityType": {
+       "attributeValueCoded": "localPolice",
+       "attributeDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      },
+      "district": "X",
+      "policeReport": {
+       "documentQualifier": "report",
+       "documentIdentifier": "X",
+       "documentDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       },
+       "statusCoded": "permanent",
+       "documentIssueDate": "2026-01-15",
+       "documentNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       }
+      }
+     },
+     "witness": [
+      {
+       "seatSubsidiaryIdentifier": {
+        "seatSubsidiaryIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       },
+       "officialName": {
+        "lastName": "X",
+        "firstName": [
+         "X"
+        ],
+        "nameExtension": "X",
+        "title": "mister",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "titleName": "X"
+       },
+       "officialAddress": {
+        "streetName": "X",
+        "houseNumber": "X",
+        "boxNumber": "X",
+        "busBoiteIndicator": "bus",
+        "addressExtension": "X",
+        "addressIdentifier": "X",
+        "addressIdentifierResponsibleAgency": "dedale",
+        "postalCode": "X",
+        "cityName": "X",
+        "countryCode": "GS",
+        "countryName": "X"
+       },
+       "dateOfBirth": "2026-01-15",
+       "privatePhoneNumber": "X",
+       "mainOccupation": {
+        "jobQualifier": "primaryOccupation",
+        "jobIdentifier": "X",
+        "jobDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        },
+        "jobCategoryCoded": "houseStaff",
+        "percentage": "-10.0"
+       },
+       "communicationLanguage": {
+        "attributeValueCoded": "french",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "sex": {
+        "attributeValueCoded": "unknown",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "witnessType": {
+        "attributeValueCoded": "direct",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       }
+      }
+     ],
+     "parties": [
+      {
+       "partyIdentification": [
+        {
+         "partyIdentifier": "X",
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X"
+        }
+       ],
+       "seatSubsidiaryIdentifier": {
+        "seatSubsidiaryIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       },
+       "officialName": {
+        "lastName": "X",
+        "firstName": [
+         "X"
+        ],
+        "nameExtension": "X",
+        "title": "mister",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "titleName": "X"
+       },
+       "officialAddress": {
+        "streetName": "X",
+        "houseNumber": "X",
+        "boxNumber": "X",
+        "busBoiteIndicator": "bus",
+        "addressExtension": "X",
+        "addressIdentifier": "X",
+        "addressIdentifierResponsibleAgency": "dedale",
+        "postalCode": "X",
+        "cityName": "X",
+        "countryCode": "GS",
+        "countryName": "X"
+       },
+       "previousAddress": {
+        "streetName": "X",
+        "houseNumber": "X",
+        "boxNumber": "X",
+        "busBoiteIndicator": "bus",
+        "addressExtension": "X",
+        "addressIdentifier": "X",
+        "addressIdentifierResponsibleAgency": "dedale",
+        "postalCode": "X",
+        "cityName": "X",
+        "countryCode": "GS",
+        "countryName": "X"
+       },
+       "postalAddress": {
+        "streetName": "X",
+        "houseNumber": "X",
+        "boxNumber": "X",
+        "busBoiteIndicator": "bus",
+        "addressExtension": "X",
+        "addressIdentifier": "X",
+        "addressIdentifierResponsibleAgency": "dedale",
+        "postalCode": "X",
+        "cityName": "X",
+        "countryCode": "GS",
+        "countryName": "X"
+       },
+       "billingAddress": {
+        "streetName": "X",
+        "houseNumber": "X",
+        "boxNumber": "X",
+        "busBoiteIndicator": "bus",
+        "addressExtension": "X",
+        "addressIdentifier": "X",
+        "addressIdentifierResponsibleAgency": "dedale",
+        "postalCode": "X",
+        "cityName": "X",
+        "countryCode": "GS",
+        "countryName": "X"
+       },
+       "relocationDate": "2026-01-15",
+       "bankAccountNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "iban": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "bic": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "legalEntityIdentifierReference": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "fileReference": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "kboBceNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "establishmentUnitNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "vatNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "inamiRizivNumber": {
+        "referenceContent": "X",
+        "statusCoded": "permanent"
+       },
+       "privatePhoneNumber": "X",
+       "officePhoneNumber": "X",
+       "mobilePhoneNumber": "X",
+       "faxNumber": "X",
+       "emailAddress": "X",
+       "billingEmailAddress": "X",
+       "naturalOrLegalPersonCode": "naturalPerson",
+       "communicationLanguage": "french",
+       "nationality": [
+        "austrian"
+       ],
+       "legalFormCode": "privateIndividual",
+       "socialStatus": "officer",
+       "taxStatus": "wageAndSalaryEarner",
+       "supplementaryTaxStatus": "withStatutoryHealthAndDisabilityAllowance",
+       "naceBel2025Code": [
+        {
+         "attributeValueCoded": "01.110",
+         "attributeDetail": {
+          "codeListIdentifier": "telebibCmpValue",
+          "codeListResponsibleAgencyCoded": "X",
+          "value": "X"
+         }
+        }
+       ],
+       "financialProfiling": {
+        "attributeValueCoded": "defensive",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       },
+       "isOfficialAddressAuthentic": true,
+       "isPeppolEInvoiceReceiver": true,
+       "isPeppolContractingAuthority": true,
+       "foreignLegalForm": "X",
+       "hasOngoingInvestigations": true,
+       "isInsuranceRefusedCancelledOrContinuedUnderConditions": {
+        "value": true,
+        "difficultyType": "refused"
+       },
+       "relatedBankruptcyTrustee": {
+        "officialName": {
+         "lastName": "X",
+         "firstName": [
+          "X"
+         ],
+         "nameExtension": "X",
+         "title": "mister",
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "titleName": "X"
+        },
+        "officialAddress": {
+         "streetName": "X",
+         "houseNumber": "X",
+         "boxNumber": "X",
+         "busBoiteIndicator": "bus",
+         "addressExtension": "X",
+         "addressIdentifier": "X",
+         "addressIdentifierResponsibleAgency": "dedale",
+         "postalCode": "X",
+         "cityName": "X",
+         "countryCode": "GS",
+         "countryName": "X"
+        },
+        "kboBceNumber": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "establishmentUnitNumber": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "legalEntityIdentifierReference": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "fileReference": {
+         "referenceContent": "X",
+         "statusCoded": "permanent"
+        },
+        "officePhoneNumber": "X",
+        "faxNumber": "X",
+        "emailAddress": "X"
+       }
+      }
+     ],
+     "riskObjects": [
+      {
+       "objectQualifier": "contents",
+       "guarantees": [
+        {
+         "guaranteeType": "additionalCovers",
+         "formula": {
+          "formulaQualifier": "TST"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "claimants": [
+     {
+      "officialName": {
+       "lastName": "Dubois",
+       "firstName": [
+        "Marie"
+       ]
+      },
+      "relationshipToPolicyHolder": "policyholder",
+      "dateOfBirth": "1978-04-22",
+      "claimAmount": "4500.00",
+      "totalPaidToInsured": "4200.50",
+      "damages": [
+       {
+        "lossQualifier": "lossGeneric",
+        "damagedObjects": [
+         {
+          "objectQualifier": "contents"
+         }
+        ],
+        "riskObjects": [
+         {
+          "objectQualifier": "contents",
+          "guarantees": [
+           {
+            "guaranteeType": "additionalCovers",
+            "benefitAmount": {
+             "amount": "4200.50"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

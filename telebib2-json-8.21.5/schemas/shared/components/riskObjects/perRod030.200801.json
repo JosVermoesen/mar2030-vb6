@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod030.200801.json",
+  "title": "PerRod030",
+  "description": "Individual-person specific risk object data (030) that extends perRodGen when the objectQualifier identifies a natural person insured as an individual. Carries the official name.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux objets de risque personne individuelle (030) qui étendent perRodGen lorsque le qualifiant objectQualifier identifie une personne physique assurée à titre individuel. Porte le nom officiel.",
+    "nl": "Persoon-individu-specifieke risico-objectgegevens (030) die perRodGen uitbreiden wanneer de objectQualifier een als individu verzekerd natuurlijk persoon identificeert. Bevat de officiële naam."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Discriminator identifying this risk object as an individual person.",
+      "description_i18n": {
+        "fr": "Discriminant identifiant cet objet de risque comme une personne physique.",
+        "nl": "Onderscheidende waarde die dit risico-object identificeert als een natuurlijke persoon."
+      },
+      "const": "personIndividual"
+    },
+    "officialName": {
+      "description": "Official name of the insured person (last name, first name, name extension).",
+      "description_i18n": {
+        "fr": "Nom officiel de la personne assurée (nom, prénom, extension de nom).",
+        "nl": "Officiële naam van de verzekerde persoon (familienaam, voornaam, naamuitbreiding)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "guarantees": {
+      "description": "Guarantees applicable to this risk-object block.",
+      "description_i18n": {
+        "fr": "Garanties applicables à ce bloc objet de risque.",
+        "nl": "Dekkingen van toepassing op dit risico-objectblok."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json"
+      }
+    }
+  }
+}

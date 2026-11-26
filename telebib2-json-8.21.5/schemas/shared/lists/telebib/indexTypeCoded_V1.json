@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/indexTypeCoded_V1.json",
+  "title": "IndexTypeCoded",
+  "description": "Telebib2 code list 'IndexTypeCoded' — version 1.",
+  "type": "string",
+  "enum": [ "none", "belgianAssociationOfExperts", "consumerBase1996", "equipment", "merchandise", "contractualIndex", "healthBase1996", "healthBase1988", "consumerBase1988", "consumerBase1981", "consumerBase2004", "consumerBase2013", "healthBase2004", "healthBase2013", "singleRoom0To19YearBase2015", "singleRoom20To34YearBase2015", "singleRoom35To49YearBase2015", "singleRoom50To64YearBase2015", "singleRoom65plusYearBase2015", "singleRoomGloballyBase2015", "multipleBedroom0To19YearBase2015", "multipleBedroom20To34YearBase2015", "multipleBedroom35To49YearBase2015", "multipleBedroom50To64YearBase2015", "multipleBedroom65plusYearBase2015", "multipleBedroomGloballyBase2015", "ambulatoryExpenses0To19YearBase2015", "ambulatoryExpenses20To34YearBase2015", "ambulatoryExpenses35To49YearBase2015", "ambulatoryExpenses50To64YearBase2015", "ambulatoryExpenses65plusYearBase2015", "ambulatoryExpensesGloballyBase2015", "dentalCosts0To19YearBase2015", "dentalCosts20To34YearBase2015", "dentalCosts35To49YearBase2015", "dentalCosts50To64YearBase2015", "dentalCosts65plusYearBase2015", "dentalCostsGloballyBase2015", "consumerBase2025", "healthBase2025" ],
+  "x-enum-labels": {
+    "none": {
+      "fr": "Aucun",
+      "nl": "Geen"
+    },
+    "belgianAssociationOfExperts": {
+      "fr": "ABEX",
+      "nl": "ABEX"
+    },
+    "consumerBase1996": {
+      "fr": "Consommateurs (base 1996)",
+      "nl": "Verbruikers (basis 1996)"
+    },
+    "equipment": {
+      "fr": "Matériel",
+      "nl": "Materieel"
+    },
+    "merchandise": {
+      "fr": "Marchandises",
+      "nl": "Koopwaar"
+    },
+    "contractualIndex": {
+      "fr": "Contractuel",
+      "nl": "Contractuele"
+    },
+    "healthBase1996": {
+      "fr": "Santé (base 1996)",
+      "nl": "Gezondheid (basis 1996)"
+    },
+    "healthBase1988": {
+      "fr": "Santé (base 1988)",
+      "nl": "Gezondheid (basis 1988)"
+    },
+    "consumerBase1988": {
+      "fr": "Consommateurs (base 1988)",
+      "nl": "Verbruikers (basis 1988)"
+    },
+    "consumerBase1981": {
+      "fr": "Consommateurs (base 1981)",
+      "nl": "Verbruikers (basis 1981)"
+    },
+    "consumerBase2004": {
+      "fr": "Consommateurs (base 2004)",
+      "nl": "Verbruikers (basis 2004)"
+    },
+    "consumerBase2013": {
+      "fr": "Consommateurs (base 2013)",
+      "nl": "Verbruikers (basis 2013)"
+    },
+    "healthBase2004": {
+      "fr": "Santé (base 2004)",
+      "nl": "Gezondheid (basis 2004)"
+    },
+    "healthBase2013": {
+      "fr": "Santé (base 2013)",
+      "nl": "Gezondheid (basis 2013)"
+    },
+    "singleRoom0To19YearBase2015": {
+      "fr": "Chambre particulière 0-19 ans base 2015",
+      "nl": "Eenpersoonskamer 0-19 jaar basis 2015"
+    },
+    "singleRoom20To34YearBase2015": {
+      "fr": "Chambre particulière 20-34 ans base 2015",
+      "nl": "Eenpersoonskamer 20-34 jaar basis 2015"
+    },
+    "singleRoom35To49YearBase2015": {
+      "fr": "Chambre particulière 35-49 ans base 2015",
+      "nl": "Eenpersoonskamer 35-49 jaar basis 2015"
+    },
+    "singleRoom50To64YearBase2015": {
+      "fr": "Chambre particulière 50-64 ans base 2015",
+      "nl": "Eenpersoonskamer 50-64 jaar basis 2015"
+    },
+    "singleRoom65plusYearBase2015": {
+      "fr": "Chambre particulière 65plus ans base 2008",
+      "nl": "Eenpersoonskamer 65plus jaar basis 2008"
+    },
+    "singleRoomGloballyBase2015": {
+      "fr": "Chambre particulière global base 2015",
+      "nl": "Eenpersoonskamer globaal basis 2015"
+    },
+    "multipleBedroom0To19YearBase2015": {
+      "fr": "Chambre commune 0-19 ans base 2015",
+      "nl": "Meerpersoonskamer 0-19 jaar basis 2015"
+    },
+    "multipleBedroom20To34YearBase2015": {
+      "fr": "Chambre commune 20-34 ans base 2015",
+      "nl": "Meerpersoonskamer 20-34 jaar basis 2015"
+    },
+    "multipleBedroom35To49YearBase2015": {
+      "fr": "Chambre commune 35-49 ans base 2015",
+      "nl": "Meerpersoonskamer 35-49 jaar basis 2015"
+    },
+    "multipleBedroom50To64YearBase2015": {
+      "fr": "Chambre commune 50-64 ans base 2015",
+      "nl": "Meerpersoonskamer 50-64 jaar basis 2015"
+    },
+    "multipleBedroom65plusYearBase2015": {
+      "fr": "Chambre commune 65plus ans base 2015",
+      "nl": "Meerpersoonskamer 65plus jaar basis 2015"
+    },
+    "multipleBedroomGloballyBase2015": {
+      "fr": "Chambre commune global base 2015",
+      "nl": "Meerpersoonskamer globaal basis 2015"
+    },
+    "ambulatoryExpenses0To19YearBase2015": {
+      "fr": "Soins ambulatoires 0-19 ans base 2015",
+      "nl": "Ambulante kosten 0-19 jaar basis 2015"
+    },
+    "ambulatoryExpenses20To34YearBase2015": {
+      "fr": "Soins ambulatoires 20-34 ans base 2015",
+      "nl": "Ambulante kosten 20-34 jaar basis 2015"
+    },
+    "ambulatoryExpenses35To49YearBase2015": {
+      "fr": "Soins ambulatoires 35-49 ans base 2015",
+      "nl": "Ambulante kosten 35-49 jaar basis 2015"
+    },
+    "ambulatoryExpenses50To64YearBase2015": {
+      "fr": "Soins ambulatoires 50-64 ans base 2015",
+      "nl": "Ambulante kosten 50-64 jaar basis 2015"
+    },
+    "ambulatoryExpenses65plusYearBase2015": {
+      "fr": "Soins ambulatoires 65plus ans base 2015",
+      "nl": "Ambulante kosten 65plus jaar basis 2015"
+    },
+    "ambulatoryExpensesGloballyBase2015": {
+      "fr": "Soins ambulatoires global base 2015",
+      "nl": "Ambulante kosten globaal basis 2015"
+    },
+    "dentalCosts0To19YearBase2015": {
+      "fr": "Soins dentaires 0-19 ans base 2015",
+      "nl": "Tandverzorging 0-19 jaar basis 2015"
+    },
+    "dentalCosts20To34YearBase2015": {
+      "fr": "Soins dentaires 20-34 ans base 2015",
+      "nl": "Tandverzorging 20-34 jaar basis 2015"
+    },
+    "dentalCosts35To49YearBase2015": {
+      "fr": "Soins dentaires 35-49 ans base 2015",
+      "nl": "Tandverzorging 35-49 jaar basis 2015"
+    },
+    "dentalCosts50To64YearBase2015": {
+      "fr": "Soins dentaires 50-64 ans base 2015",
+      "nl": "Tandverzorging 50-64 jaar basis 2015"
+    },
+    "dentalCosts65plusYearBase2015": {
+      "fr": "Soins dentaires 65plus ans base 2015",
+      "nl": "Tandverzorging 65plus jaar basis 2015"
+    },
+    "dentalCostsGloballyBase2015": {
+      "fr": "Soins dentaires global base 2015",
+      "nl": "Tandverzorging globaal basis 2015"
+    },
+    "consumerBase2025": {
+      "fr": "Consommateurs (base 2025)",
+      "nl": "Verbruikers (basis 2025)"
+    },
+    "healthBase2025": {
+      "fr": "Santé (base 2025)",
+      "nl": "Gezondheid (basis 2025)"
+    }
+  }
+}

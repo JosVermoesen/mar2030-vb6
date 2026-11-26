@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDam002.202501.json",
+  "title": "DptDam002",
+  "description": "Bodily (physical injury) loss/damage extension of dptDamGen. The damaged person is described through the generic damagedObjects of the base (objectQualifier = personIndividual).",
+  "description_i18n": {
+    "fr": "Extension dommage corporel (atteinte physique) de dptDamGen. La personne sinistree est decrite via les damagedObjects generiques de la base (objectQualifier = personIndividual).",
+    "nl": "Lichamelijke-schade-uitbreiding (lichamelijk letsel) van dptDamGen. De gewonde persoon wordt beschreven via de generieke damagedObjects van de basis (objectQualifier = personIndividual)."
+  },
+  "type": "object",
+  "properties": {
+    "lossQualifier": {
+      "description": "Discriminator identifying this loss entry as a bodily/physical injury loss.",
+      "description_i18n": {
+        "fr": "Discriminant identifiant cette entrée de perte comme un dommage corporel/physique.",
+        "nl": "Onderscheidende waarde die deze verliesvermelding identificeert als lichamelijke/fysieke schade."
+      },
+      "const": "lossPhysical"
+    }
+  }
+}

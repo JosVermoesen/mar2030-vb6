@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingUse_V3.json",
+  "title": "BuildingUse",
+  "description": "Telebib2 code list 'BuildingUse' — version 3.",
+  "type": "string",
+  "enum": [ "private", "professional", "privateAndProfessional", "liberalProfession", "business", "garage", "warehouseNotForCommercialPurposes" ],
+  "x-enum-labels": {
+    "private": {
+      "fr": "Privé",
+      "nl": "Privaat"
+    },
+    "professional": {
+      "fr": "Professionnel",
+      "nl": "Beroep"
+    },
+    "privateAndProfessional": {
+      "fr": "Privé + professionnel",
+      "nl": "Privaat + beroep"
+    },
+    "liberalProfession": {
+      "fr": "Profession libérale",
+      "nl": "Vrij beroep"
+    },
+    "business": {
+      "fr": "Commerce",
+      "nl": "Handel"
+    },
+    "garage": {
+      "fr": "Garage",
+      "nl": "Garage"
+    },
+    "warehouseNotForCommercialPurposes": {
+      "fr": "Magasin - sans fin commercial",
+      "nl": "Magazijn - geen handelsdoeleinden"
+    }
+  }
+}

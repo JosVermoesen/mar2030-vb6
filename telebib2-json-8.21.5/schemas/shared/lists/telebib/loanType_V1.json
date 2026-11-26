@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/loanType_V1.json",
+  "title": "LoanType",
+  "description": "Telebib2 code list 'LoanType' — version 1.",
+  "type": "string",
+  "enum": [ "mortgageLoan", "personalLoan", "advanceOnLifePolicy", "other" ],
+  "x-enum-labels": {
+    "mortgageLoan": {
+      "fr": "Prêt hypothécaire",
+      "nl": "Hypothecaire lening"
+    },
+    "personalLoan": {
+      "fr": "Prêt personnel",
+      "nl": "Persoonlijke lening"
+    },
+    "advanceOnLifePolicy": {
+      "fr": "Avance sur police vie",
+      "nl": "Voorschot op polis leven"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

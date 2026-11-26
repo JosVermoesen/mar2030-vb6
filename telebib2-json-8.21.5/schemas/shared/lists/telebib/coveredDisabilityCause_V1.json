@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityCause_V1.json",
+  "title": "CoveredDisabilityCause",
+  "description": "Telebib2 code list 'CoveredDisabilityCause' — version 1.",
+  "type": "string",
+  "enum": [ "sicknessAndAccidents", "sicknessAndPrivateAccidents", "sicknessOnly" ],
+  "x-enum-labels": {
+    "sicknessAndAccidents": {
+      "fr": "Maladie et accidents",
+      "nl": "Ziekte en ongevallen"
+    },
+    "sicknessAndPrivateAccidents": {
+      "fr": "Maladie et accidents privés",
+      "nl": "Ziekte en privé ongevallen"
+    },
+    "sicknessOnly": {
+      "fr": "Maladie uniquement",
+      "nl": "Enkel ziekte"
+    }
+  }
+}

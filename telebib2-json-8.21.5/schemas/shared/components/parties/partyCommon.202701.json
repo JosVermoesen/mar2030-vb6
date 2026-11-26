@@ -1,0 +1,472 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/parties/partyCommon.202701.json",
+  "title": "PartyCommon",
+  "description": "Common properties shared by all party types (physical person, legal entity, group). Base component for party extensions in MIG schemas.",
+  "description_i18n": {
+    "fr": "Propriétés communes à tous les types de parties (personne physique, personne morale, groupe). Composant de base pour les extensions de partie dans les schémas MIG.",
+    "nl": "Gemeenschappelijke eigenschappen voor alle partijtypen (natuurlijk persoon, rechtspersoon, groep). Basiscomponent voor partij-extensies in MIG-schema's."
+  },
+  "type": "object",
+  "properties": {
+    "partyIdentification": {
+      "description": "Party identification entries. Each entry carries a party identifier qualified by a code list that specifies the identification scheme. The number of entries and the expected scheme values are constrained by the calling MIG schema.",
+      "description_i18n": {
+        "fr": "Entrées d'identification de partie. Chaque entrée porte un identifiant de partie qualifié par une liste de codes précisant le schéma d'identification. Le nombre d'entrées et les valeurs attendues sont contraints par le schéma MIG appelant.",
+        "nl": "Partij-identificatie-vermeldingen. Elke vermelding draagt een partij-identificator gekwalificeerd door een codelijst die het identificatieschema specificeert. Het aantal vermeldingen en de verwachte waarden worden beperkt door het aanroepende MIG-schema."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+      },
+      "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+      "description": "Seat or subsidiary identifier. Identifies the specific establishment or subsidiary of the party.",
+      "description_i18n": {
+        "fr": "Identifiant de siège ou de filiale. Identifie l'établissement ou la filiale spécifique de la partie.",
+        "nl": "Zetel- of filiaal-identificator. Identificeert de specifieke vestiging of dochteronderneming van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+      "description": "Official name of the party.",
+      "description_i18n": {
+        "fr": "Nom officiel de la partie.",
+        "nl": "Officiële naam van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official address of the party.",
+      "description_i18n": {
+        "fr": "Adresse officielle de la partie.",
+        "nl": "Officieel adres van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+      "required": [ "streetName", "houseNumber", "postalCode", "cityName", "countryCode" ]
+    },
+    "previousAddress": {
+      "description": "Previous address of the party.",
+      "description_i18n": {
+        "fr": "Adresse précédente de la partie.",
+        "nl": "Vorig adres van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "postalAddress": {
+      "description": "Postal or correspondence address of the party.",
+      "description_i18n": {
+        "fr": "Adresse postale ou de correspondance de la partie.",
+        "nl": "Post- of correspondentieadres van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "billingAddress": {
+      "description": "Billing address of the party.",
+      "description_i18n": {
+        "fr": "Adresse de facturation de la partie.",
+        "nl": "Facturatieadres van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "relocationDate": {
+      "description": "Date of relocation or address change.",
+      "description_i18n": {
+        "fr": "Date de déménagement ou de changement d'adresse.",
+        "nl": "Datum van verhuis of adreswijziging."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "bankAccountNumber": {
+      "description": "Bank account reference of the party.",
+      "description_i18n": {
+        "fr": "Référence de compte bancaire de la partie.",
+        "nl": "Bankrekeningreferentie van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "iban": {
+      "description": "IBAN reference of the party.",
+      "description_i18n": {
+        "fr": "Référence IBAN de la partie.",
+        "nl": "IBAN-referentie van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "bic": {
+      "description": "BIC (Bank Identifier Code) reference of the party.",
+      "description_i18n": {
+        "fr": "Référence BIC (Bank Identifier Code) de la partie.",
+        "nl": "BIC (Bank Identifier Code) referentie van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "legalEntityIdentifierReference": {
+      "description": "Legal Entity Identifier (LEI) reference of the party.",
+      "description_i18n": {
+        "fr": "Référence Legal Entity Identifier (LEI) de la partie.",
+        "nl": "Legal Entity Identifier (LEI) referentie van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "fileReference": {
+      "description": "File reference number of the party.",
+      "description_i18n": {
+        "fr": "Numéro de référence de dossier de la partie.",
+        "nl": "Dossiernummer van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "kboBceNumber": {
+      "description": "Enterprise or company number reference (BCE/KBO). Mandatory for legal entities.",
+      "description_i18n": {
+        "fr": "Référence du numéro d'entreprise (BCE/KBO). Obligatoire pour les personnes morales.",
+        "nl": "Ondernemings- of bedrijfsnummerreferentie (KBO/BCE). Verplicht voor rechtspersonen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+      "description": "Establishment unit number reference of the party.",
+      "description_i18n": {
+        "fr": "Référence du numéro d'unité d'établissement de la partie.",
+        "nl": "Vestigingseenheidsnummerreferentie van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "vatNumber": {
+      "description": "VAT reference number of the party.",
+      "description_i18n": {
+        "fr": "Numéro de référence TVA de la partie.",
+        "nl": "BTW-referentienummer van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "inamiRizivNumber": {
+      "description": "INAMI/RIZIV healthcare provider reference of the party.",
+      "description_i18n": {
+        "fr": "Référence INAMI/RIZIV du prestataire de soins de santé.",
+        "nl": "INAMI/RIZIV-referentie van de zorgverlener."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "privatePhoneNumber": {
+      "description": "Private telephone number of the party.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone privé de la partie.",
+        "nl": "Privételefoonnummer van de partij."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "officePhoneNumber": {
+      "description": "Office telephone number of the party.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone de bureau de la partie.",
+        "nl": "Kantoortelefoonnummer van de partij."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "mobilePhoneNumber": {
+      "description": "Mobile telephone number of the party.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone mobile de la partie.",
+        "nl": "Mobiel telefoonnummer van de partij."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "faxNumber": {
+      "description": "Fax number of the party.",
+      "description_i18n": {
+        "fr": "Numéro de fax de la partie.",
+        "nl": "Faxnummer van de partij."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "emailAddress": {
+      "description": "Email address of the party.",
+      "description_i18n": {
+        "fr": "Adresse e-mail de la partie.",
+        "nl": "E-mailadres van de partij."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "billingEmailAddress": {
+      "description": "Billing email address of the party.",
+      "description_i18n": {
+        "fr": "Adresse e-mail de facturation de la partie.",
+        "nl": "Facturatie-e-mailadres van de partij."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "naturalOrLegalPersonCode": {
+      "description": "Type of party: natural person, legal entity, or group.",
+      "description_i18n": {
+        "fr": "Type de partie: personne physique, personne morale ou groupe.",
+        "nl": "Type partij: natuurlijk persoon, rechtspersoon of groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json"
+    },
+    "communicationLanguage": {
+      "description": "Preferred communication language of the party.",
+      "description_i18n": {
+        "fr": "Langue de communication préférée de la partie.",
+        "nl": "Voorkeurstaal voor communicatie van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "nationality": {
+      "description": "Nationality code(s) of the party. Multiple values are permitted for natural persons.",
+      "description_i18n": {
+        "fr": "Code(s) de nationalité de la partie. Plusieurs valeurs sont autorisées pour les personnes physiques.",
+        "nl": "Nationaliteitscode(s) van de partij. Meerdere waarden zijn toegestaan voor natuurlijke personen."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+      }
+    },
+    "legalFormCode": {
+      "description": "Legal form code of the party.",
+      "description_i18n": {
+        "fr": "Code de forme juridique de la partie.",
+        "nl": "Rechtsvormcode van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/legalFormCode_V15.json"
+    },
+    "socialStatus": {
+      "description": "Social status code of the party.",
+      "description_i18n": {
+        "fr": "Code de statut social de la partie.",
+        "nl": "Sociale-statuscode van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/socialStatus_V6.json"
+    },
+    "taxStatus": {
+      "description": "Fiscal status code of the party.",
+      "description_i18n": {
+        "fr": "Code de statut fiscal de la partie.",
+        "nl": "Fiscale-statuscode van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/taxStatus_V3.json"
+    },
+    "supplementaryTaxStatus": {
+      "description": "Complementary fiscal status code of the party.",
+      "description_i18n": {
+        "fr": "Code de statut fiscal complémentaire de la partie.",
+        "nl": "Aanvullende fiscale-statuscode van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/supplementaryTaxStatus_V2.json"
+    },
+    "naceBel2025Code": {
+      "description": "NACEBEL 2025 business activity codes of the party. Up to 5 codes can be specified.",
+      "description_i18n": {
+        "fr": "Codes d'activité économique NACEBEL 2025 de la partie. Jusqu'à 5 codes possibles.",
+        "nl": "NACEBEL 2025 bedrijfsactiviteitscodes van de partij. Tot 5 codes mogelijk."
+      },
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "allOf": [
+          { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+          {
+            "properties": {
+              "attributeValueCoded": {
+                "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "financialProfiling": {
+      "description": "Financial profiling code of the party.",
+      "description_i18n": {
+        "fr": "Code de profilage financier de la partie.",
+        "nl": "Financiële-profielcode van de partij."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/financialProfiling_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "isOfficialAddressAuthentic": {
+      "description": "Indicates whether the official address has been authenticated.",
+      "description_i18n": {
+        "fr": "Indique si l'adresse officielle a été authentifiée.",
+        "nl": "Geeft aan of het officiële adres is geverifieerd."
+      },
+      "type": "boolean"
+    },
+    "isPeppolEInvoiceReceiver": {
+      "description": "Indicates whether the party is a PEPPOL e-invoice receiver.",
+      "description_i18n": {
+        "fr": "Indique si la partie est destinataire de factures électroniques PEPPOL.",
+        "nl": "Geeft aan of de partij een PEPPOL e-factuunontvanger is."
+      },
+      "type": "boolean"
+    },
+    "isPeppolContractingAuthority": {
+      "description": "Indicates whether the party is a PEPPOL contracting authority.",
+      "description_i18n": {
+        "fr": "Indique si la partie est une autorité contractante PEPPOL.",
+        "nl": "Geeft aan of de partij een PEPPOL aanbestedende overheid is."
+      },
+      "type": "boolean"
+    },
+    "foreignLegalForm": {
+      "description": "Legal form in free text for foreign entities.",
+      "description_i18n": {
+        "fr": "Forme juridique en texte libre pour les entités étrangères.",
+        "nl": "Rechtsvorm in vrije tekst voor buitenlandse entiteiten."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "hasOngoingInvestigations": {
+      "description": "Indicates that an investigation is pending for this party.",
+      "description_i18n": {
+        "fr": "Indique qu'une enquête est en cours pour cette partie.",
+        "nl": "Geeft aan dat er een lopend onderzoek is voor deze partij."
+      },
+      "type": "boolean"
+    },
+    "isInsuranceRefusedCancelledOrContinuedUnderConditions": {
+      "description": "Declaration whether insurance has been refused, cancelled, or continued under special conditions for this party. Carries the boolean answer and the typed response describing the kind of difficulty.",
+      "description_i18n": {
+        "fr": "Déclaration indiquant si l'assurance a été refusée, résiliée ou poursuivie sous conditions particulières. Porte la réponse booléenne et la réponse typée décrivant le type de difficulté.",
+        "nl": "Verklaring of de verzekering voor deze partij is geweigerd, beëindigd of voortgezet onder bijzondere voorwaarden. Bevat het booleaanse antwoord en het getypeerde antwoord dat het soort moeilijkheid beschrijft."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "description": "Boolean answer to the declaration.",
+          "description_i18n": {
+            "fr": "Réponse booléenne à la déclaration.",
+            "nl": "Booleaans antwoord op de verklaring."
+          },
+          "type": "boolean"
+        },
+        "difficultyType": {
+          "description": "Type of insurance difficulty (refused, terminated, extra conditions).",
+          "description_i18n": {
+            "fr": "Type de difficulté d'assurance (refus, résiliation, conditions particulières).",
+            "nl": "Soort verzekeringsmoeilijkheid (geweigerd, beëindigd, bijzondere voorwaarden)."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/difficultyType_V1.json"
+        }
+      }
+    },
+    "relatedBankruptcyTrustee": {
+      "description": "Bankruptcy trustee acting on behalf of this party. Carries identification, name, address, references and contacts of the trustee.",
+      "description_i18n": {
+        "fr": "Curateur de faillite agissant pour le compte de cette partie. Porte l'identification, le nom, l'adresse, les références et les contacts du curateur.",
+        "nl": "Curator van de partij. Draagt de identificatie, naam, het adres, de referenties en de contactgegevens van de curator."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "officialName": {
+          "description": "Official name of the trustee.",
+          "description_i18n": {
+            "fr": "Nom officiel du curateur.",
+            "nl": "Officiële naam van de curator."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the trustee.",
+          "description_i18n": {
+            "fr": "Adresse officielle du curateur.",
+            "nl": "Officieel adres van de curator."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "KBO/BCE company number of the trustee.",
+          "description_i18n": {
+            "fr": "Numéro KBO/BCE du curateur.",
+            "nl": "KBO/BCE-nummer van de curator."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the trustee.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement du curateur.",
+            "nl": "Vestigingseenheidsnummer van de curator."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal Entity Identifier (LEI) of the trustee.",
+          "description_i18n": {
+            "fr": "Identifiant d'entité légale (LEI) du curateur.",
+            "nl": "Legal Entity Identifier (LEI) van de curator."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "fileReference": {
+          "description": "File reference for the trustee dossier.",
+          "description_i18n": {
+            "fr": "Référence du dossier du curateur.",
+            "nl": "Dossierreferentie van de curator."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "officePhoneNumber": {
+          "description": "Office telephone number of the trustee.",
+          "description_i18n": {
+            "fr": "Numéro de téléphone de bureau du curateur.",
+            "nl": "Kantoortelefoonnummer van de curator."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "faxNumber": {
+          "description": "Fax number of the trustee.",
+          "description_i18n": {
+            "fr": "Numéro de fax du curateur.",
+            "nl": "Faxnummer van de curator."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "emailAddress": {
+          "description": "Email address of the trustee.",
+          "description_i18n": {
+            "fr": "Adresse e-mail du curateur.",
+            "nl": "E-mailadres van de curator."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        }
+      }
+    }
+  },
+  "required": [ "naturalOrLegalPersonCode", "officialName", "officialAddress", "communicationLanguage" ]
+}

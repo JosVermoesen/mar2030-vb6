@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageRank_V1.json",
+  "title": "MortgageRank",
+  "description": "Telebib2 code list 'MortgageRank' — version 1.",
+  "type": "string",
+  "enum": [ "firstGrade", "secondGrade", "thirdGradeOrMore" ],
+  "x-enum-labels": {
+    "firstGrade": {
+      "fr": "Premier rang",
+      "nl": "Eerste rang"
+    },
+    "secondGrade": {
+      "fr": "Deuxième rang",
+      "nl": "Tweede rang"
+    },
+    "thirdGradeOrMore": {
+      "fr": "Troisième rang ou plus",
+      "nl": "Derde rang of meer"
+    }
+  }
+}

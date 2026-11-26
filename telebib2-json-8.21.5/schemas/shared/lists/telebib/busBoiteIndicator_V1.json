@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/busBoiteIndicator_V1.json",
+  "title": "BusBoiteIndicator",
+  "description": "Telebib2 code list 'BusBoiteIndicator' — version 1.",
+  "type": "string",
+  "enum": [ "bus", "boîte", "box", "briefkasten" ],
+  "x-enum-labels": {
+    "bus": {
+      "fr": "Bus",
+      "nl": "Bus"
+    },
+    "boîte": {
+      "fr": "Boîte",
+      "nl": "Boîte"
+    },
+    "box": {
+      "fr": "Box",
+      "nl": "Box"
+    },
+    "briefkasten": {
+      "fr": "Briefkasten",
+      "nl": "Briefkasten"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInUnderlyingAssetsBonds_V1.json",
+ "title": "InvestmentsInUnderlyingAssetsBonds",
+ "description": "Telebib2 code list 'InvestmentsInUnderlyingAssetsBonds' — version 1.",
+ "type": "string",
+ "enum": [
+  "notFor5Years",
+  "occasionally",
+  "regularly"
+ ],
+ "x-enum-labels": {
+  "notFor5Years": {
+   "fr": "Pas depuis 5 ans",
+   "nl": "Niet sinds 5 jaar"
+  },
+  "occasionally": {
+   "fr": "Occasionnellement",
+   "nl": "Occasioneel"
+  },
+  "regularly": {
+   "fr": "Régulièrement",
+   "nl": "Regelmatig"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/eventRiskObject.202701.json",
+  "title": "EventRiskObject",
+  "description": "Claim-family risk object. Selects exactly one typed variant by objectQualifier: vehicles/mobile objects (evtRod001), buildings and contents (evtRod01x), otherwise the generic fallback (evtRodGen).",
+  "description_i18n": {
+    "fr": "Objet de risque (famille sinistre). Sélectionne une seule variante typée selon objectQualifier : véhicules/objets mobiles (evtRod001), bâtiments et contenu (evtRod01x), sinon le fallback générique (evtRodGen).",
+    "nl": "Risico-object (schadefamilie). Selecteert precies één getypeerde variant op basis van objectQualifier: voertuigen/mobiele objecten (evtRod001), gebouwen en inhoud (evtRod01x), anders de generieke fallback (evtRodGen)."
+  },
+  "type": "object",
+  "required": [ "objectQualifier" ],
+  "if": {
+    "properties": {
+      "objectQualifier": {
+        "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft" ]
+      }
+    }
+  },
+  "then": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRod001.202701.json"
+  },
+  "else": {
+    "if": {
+      "properties": {
+        "objectQualifier": {
+          "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments" ]
+        }
+      }
+    },
+    "then": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRod01x.202701.json"
+    },
+    "else": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRodGen.202701.json"
+    }
+  },
+  "unevaluatedProperties": false
+}

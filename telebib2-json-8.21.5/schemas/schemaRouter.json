@@ -1,0 +1,1417 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/schemaRouter.json",
+  "title": "SchemaRouter",
+  "description": "Routing pivot — dispatches each content object to the correct MIG schema based on exchangeUnitBusinessContentDescription and exchangeUnitBusinessContentDescriptionVersion. This file is intentionally mutable (RULE 20 exception, ADR-003): update it whenever a new MIG version is deployed.",
+  "type": "object",
+  "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ],
+  "anyOf": [
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0101"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0103"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Ann"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 9
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Mod"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Rem"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Res"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 9
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Rex"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Sus"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 8
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104Tft"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0104TftR"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 19
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0108"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0109"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 17
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0114"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0118"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 23
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0119"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 21
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0121"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 19
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0122"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 19
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0123"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 19
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0124"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 18
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0105"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 7
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0125"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 11
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0126"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0131"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 10
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0140"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 3
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0147"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 7
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0202"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0304"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0303"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 4
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0302"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0307"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 4
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0306"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0308"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0410"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 15
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0603"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 3
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0701"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M9101"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 3
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M9103"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 10
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M9120"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 5
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M9130"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 1
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0421"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 1
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0151"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 3
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0213"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 2
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0203"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 10
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0204"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0205"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0206"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0207"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 7
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0210"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0211"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 16
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0214"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 8
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0215"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M0216"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 5
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "M9730"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 6
+        }
+      }
+    },
+    {
+      "properties": {
+        "exchangeUnitBusinessContentDescription": {
+          "const": "ECLAFILN"
+        },
+        "exchangeUnitBusinessContentDescriptionVersion": {
+          "const": 4
+        }
+      },
+      "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+    }
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0101"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/returnOnDemand/M0101.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0103"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0103.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Ann"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 9
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Ann.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Mod"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Mod.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Rem"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Rem.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Res"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 9
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Res.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Rex"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Rex.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Sus"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 8
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Sus.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104Tft"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Tft.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0104TftR"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 19
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0104TftR.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0108"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvolution/M0108.202101.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0109"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 17
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0109.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0114"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/portfolioStatement/M0114.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0118"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 23
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0118.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0119"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 21
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0119.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0121"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 19
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvolution/M0121.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0122"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 19
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvolution/M0122.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0123"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 19
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0123.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0124"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 18
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0124.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0105"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 7
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0105.202301.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0125"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 11
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0125.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0126"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0126.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0131"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 10
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0131.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0140"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 3
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0140.201510.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0147"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 7
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/contractEvent/M0147.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0202"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/administrativeOpening/M0202.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0304"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0304.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0303"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 4
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/receiptReturn/M0303.202601.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0302"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/receiptReturn/M0302.202601.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0307"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 4
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/receiptReturn/M0307.202601.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0306"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/currentAccountStatement/M0306.202601.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0308"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0308.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0410"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 15
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M0410.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0603"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 3
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0603.201901.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0701"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/financial-exchange/currentAccountStatement/M0701.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M9101"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 3
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/intermediary/M9101.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M9103"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 10
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M9103.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M9120"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 5
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M9120.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M9130"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 1
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contract/modification/M9130.201901.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0421"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 1
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/community/M0421.200601.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0151"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 3
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/community/M0151.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0213"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 2
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/community/M0213.202201.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0203"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 10
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0203.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0204"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/settlementAndClosure/M0204.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0205"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/administrativeOpening/M0205.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0206"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/settlementAndClosure/M0206.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0207"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 7
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0207.202401.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0210"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/expertise/M0210.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0211"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 16
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/expertise/M0211.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0214"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 8
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0214.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0215"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0215.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M0216"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 5
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0216.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "M9730"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 6
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/technical/M9730.202301.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchangeUnitBusinessContentDescription": {
+            "const": "ECLAFILN"
+          },
+          "exchangeUnitBusinessContentDescriptionVersion": {
+            "const": 4
+          }
+        },
+        "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion" ]
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/contextual-exchange/claim/EvCDonClaim.202701.json"
+      }
+    }
+  ]
+}

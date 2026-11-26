@@ -1,0 +1,3640 @@
+{
+  "catalogVersion": "0.0.1",
+  "generatedAt": "2026-09-16T14:23:06Z",
+  "generator": "ingest_registry.php 1.4.0",
+  "registry": "https://json.telebib2.org",
+  "schemas": [
+    {
+      "id": "https://json.telebib2.org/schemas/claim/administrativeOpening/M0202.202701.json",
+      "path": "schemas/claim/administrativeOpening/M0202.202701.json",
+      "mig": "M0202",
+      "release": "202701",
+      "title": "M0202 — Claim administrative opening",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-5ba1faa7e2333a4ef5612adadb269cba2a0082f86216a74f4bf791b50a59a1f6",
+      "bytes": 112434
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/administrativeOpening/M0205.202701.json",
+      "path": "schemas/claim/administrativeOpening/M0205.202701.json",
+      "mig": "M0205",
+      "release": "202701",
+      "title": "M0205 — Claim declaration to the insurer",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-2adf336048cb939cbf1669f9b1810469f287b5a861b9278a9898b6baad8ea57c",
+      "bytes": 119232
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/expertise/M0210.202701.json",
+      "path": "schemas/claim/expertise/M0210.202701.json",
+      "mig": "M0210",
+      "release": "202701",
+      "title": "M0210 — Expert appointment claim message",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-f12582d7ca855ee531640357be113b7033990a380c6fb3aa72b4cce634c8ad41",
+      "bytes": 115122
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/expertise/M0211.202701.json",
+      "path": "schemas/claim/expertise/M0211.202701.json",
+      "mig": "M0211",
+      "release": "202701",
+      "title": "M0211 — Expertise reception claim message",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-78aef09522da3477a7c018dfc314918fe5f70c8da06077a98465372b63e63b7a",
+      "bytes": 116300
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0203.202701.json",
+      "path": "schemas/claim/messagesAndFollowUp/M0203.202701.json",
+      "mig": "M0203",
+      "release": "202701",
+      "title": "M0203 — Claim message originating from the broker (producer)",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-d7c38380d148345f67893b3196c9c5c81a9513a7f5375c13ad8eda8420cc7ee7",
+      "bytes": 70189
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0207.202401.json",
+      "path": "schemas/claim/messagesAndFollowUp/M0207.202401.json",
+      "mig": "M0207",
+      "release": "202401",
+      "title": "M0207 — Insurer-to-broker claim message",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-69be1b00510d4915b5fb0873543ec48be93a0ae3771631e02737997e14d9be00",
+      "bytes": 32176
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0214.202701.json",
+      "path": "schemas/claim/messagesAndFollowUp/M0214.202701.json",
+      "mig": "M0214",
+      "release": "202701",
+      "title": "M0214 — Claim file agenda message from the insurer",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-7d2b044189e4f50cfd54e80964e721ea07391d770dee933cecb08122c4b5123f",
+      "bytes": 52405
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0215.202701.json",
+      "path": "schemas/claim/messagesAndFollowUp/M0215.202701.json",
+      "mig": "M0215",
+      "release": "202701",
+      "title": "M0215 — VAT questionnaire claim message",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-2791d4e7f68c1db79572c89caa5ea58b926cdd531c5eff038e1213a1197169e4",
+      "bytes": 40559
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/messagesAndFollowUp/M0216.202701.json",
+      "path": "schemas/claim/messagesAndFollowUp/M0216.202701.json",
+      "mig": "M0216",
+      "release": "202701",
+      "title": "M0216 — Traffic-accident claim declaration",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-db8dc5104aace4db3f28518f03a56f2e00a4e2bec166877e5fe8e694ca3869ad",
+      "bytes": 112906
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/settlementAndClosure/M0204.202701.json",
+      "path": "schemas/claim/settlementAndClosure/M0204.202701.json",
+      "mig": "M0204",
+      "release": "202701",
+      "title": "M0204 — Claim settlement message from the insurer",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-b0c23974186ed8924e28d3d11cea0ef5e2094e65a213c849d388f27a2202c153",
+      "bytes": 113873
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/claim/settlementAndClosure/M0206.202701.json",
+      "path": "schemas/claim/settlementAndClosure/M0206.202701.json",
+      "mig": "M0206",
+      "release": "202701",
+      "title": "M0206 — Claim file closure message from the insurer",
+      "domain": "claim",
+      "state": "active",
+      "hash": "sha256-9f412d489d818163498313394d39389d9c329e300b1ea9490d34435e54e551b9",
+      "bytes": 116854
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/community/M0151.202701.json",
+      "path": "schemas/community/M0151.202701.json",
+      "mig": "M0151",
+      "release": "202701",
+      "title": "M0151 — Claims attestation, contract-data part",
+      "domain": "community",
+      "state": "active",
+      "hash": "sha256-c9c8b2739b0faf1c83dab00cb6e3f78b956ff8b2b5e22422a767a52a3a5fee23",
+      "bytes": 17536
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/community/M0213.202201.json",
+      "path": "schemas/community/M0213.202201.json",
+      "mig": "M0213",
+      "release": "202201",
+      "title": "M0213 — Claims attestation, claims-data part",
+      "domain": "community",
+      "state": "active",
+      "hash": "sha256-3e34aa05084efc25a221a2db8e4a8823be212d98584290d6f7f218a6c859d307",
+      "bytes": 12213
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/community/M0421.200601.json",
+      "path": "schemas/community/M0421.200601.json",
+      "mig": "M0421",
+      "release": "200601",
+      "title": "M0421 — Claims-attestation request (inter-company)",
+      "domain": "community",
+      "state": "active",
+      "hash": "sha256-8ad93a83debb41009ff3cb8b913db9f4e2279055b7d0e8049a05fca3520f294f",
+      "bytes": 17335
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/compatibility.json",
+      "path": "schemas/compatibility.json",
+      "title": "Telebib2 Schema Compatibility Registry",
+      "domain": "infrastructure",
+      "hash": "sha256-be9c20e4da8a0e28dbadb676e5695d272778c41002264377a5c314a239b62cfd",
+      "bytes": 13222
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contextual-exchange/claim/EvCDonClaim.202701.json",
+      "path": "schemas/contextual-exchange/claim/EvCDonClaim.202701.json",
+      "release": "202701",
+      "title": "EvCDonClaim",
+      "domain": "contextual-exchange",
+      "hash": "sha256-71424028a0d4ab82c2e36ccca367f4cbce44b53aab6b954e54939d57b6809886",
+      "bytes": 99810
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0103.202701.json",
+      "path": "schemas/contract/contractEvent/M0103.202701.json",
+      "mig": "M0103",
+      "release": "202701",
+      "title": "M0103 — Contrat, nouvelle affaire",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-39076555cc05dc0c7256dabfc0d8ab08a8fc139ac74e7df9078b690af514e354",
+      "bytes": 75042
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Ann.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Ann.202701.json",
+      "mig": "M0104Ann",
+      "release": "202701",
+      "title": "M0104Ann — Avenant d'annulation",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-9c5dbf352b8f208011841a8a70206b38d068be6a5b59d6e0e5c64c35055fbb45",
+      "bytes": 28344
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Mod.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Mod.202701.json",
+      "mig": "M0104Mod",
+      "release": "202701",
+      "title": "M0104Mod — Modification d'avenant - Données contrat",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-058f4001a14733e682b19fe740923a209d4eea62dc09ae079eceb459f1414be7",
+      "bytes": 77488
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Rem.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Rem.202701.json",
+      "mig": "M0104Rem",
+      "release": "202701",
+      "title": "M0104Rem — Avenant de remise en vigueur",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-35e9efa2a23ee4d6af63dca66ce7953665887566491130c568f82a0666d6968a",
+      "bytes": 71684
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Res.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Res.202701.json",
+      "mig": "M0104Res",
+      "release": "202701",
+      "title": "M0104Res — Avenant de résiliation",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-7982e7c3ee7731a7b2ac8dba2e1b649ea48ca47caced275be27890c9a4ef1c83",
+      "bytes": 27328
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Rex.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Rex.202701.json",
+      "mig": "M0104Rex",
+      "release": "202701",
+      "title": "M0104Rex — Avenant de reconduction explicite — Données contrat (M0104Rex)",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-ec6ba8beb98d35382c1051f5c972905c62266204bf64ec9747ab9cd508914eda",
+      "bytes": 72680
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Sus.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Sus.202701.json",
+      "mig": "M0104Sus",
+      "release": "202701",
+      "title": "M0104Sus — Avenant de suspension",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-809ae28045bdfe26d6020a9891aa146842c0721ff6a31366f20f080ab9df89aa",
+      "bytes": 31374
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Tft.202701.json",
+      "path": "schemas/contract/contractEvent/M0104Tft.202701.json",
+      "mig": "M0104Tft",
+      "release": "202701",
+      "title": "M0104Tft — Avenant de transfert de preneur — Données contrat (M0104Tft)",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-a21ef86c8ae0486cb9cccaba092a71903c4feace38663770981126739ec5b5e5",
+      "bytes": 71849
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104TftR.202701.json",
+      "path": "schemas/contract/contractEvent/M0104TftR.202701.json",
+      "mig": "M0104TftR",
+      "release": "202701",
+      "title": "M0104TftR — Avenant de transfert des réserves — Données contrat (M0104TftR)",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-1ebb2bc91628a5a907f7a3c6e8d7e79b1fec91ed3643a6bfb102f51869ecf807",
+      "bytes": 71541
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0109.202701.json",
+      "path": "schemas/contract/contractEvent/M0109.202701.json",
+      "mig": "M0109",
+      "release": "202701",
+      "title": "M0109 — Contrat, tarification",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-0f8f94fb7ba2b102a8328e89e9746a4ca2c68cbb0a0a7d5cfc131ba7284fcd79",
+      "bytes": 60768
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0118.202701.json",
+      "path": "schemas/contract/contractEvent/M0118.202701.json",
+      "mig": "M0118",
+      "release": "202701",
+      "title": "M0118 — Insurance Project / Quotation [202701]",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-9b7f8001cd59e071eb64627c79b52229ed49eba41facdc4f438e23fc2ec27c27",
+      "bytes": 67291
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0119.202701.json",
+      "path": "schemas/contract/contractEvent/M0119.202701.json",
+      "mig": "M0119",
+      "release": "202701",
+      "title": "M0119 — Contrat, nouvelle affaire recommencée",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-7b3c1ea24cb3393953eb6a38fcdaf6285484fe1e25317d9aa362adaef01f7fe5",
+      "bytes": 72306
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0131.202701.json",
+      "path": "schemas/contract/contractEvent/M0131.202701.json",
+      "mig": "M0131",
+      "release": "202701",
+      "title": "M0131 — Special case where the Bureau de Tarification informs the Insurer",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-6ecebf73ffb8e83168a1f97e64220365150582f07baa11ef7883ad9a7112e53e",
+      "bytes": 49928
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvent/M0147.202701.json",
+      "path": "schemas/contract/contractEvent/M0147.202701.json",
+      "mig": "M0147",
+      "release": "202701",
+      "title": "M0147 — La DIV émet un message de retour après immatriculation (New situation)",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-d75f27e9efa77b6099f6b9debc731284b857fdfaf114c3c1dd49ddb83b43ebf2",
+      "bytes": 52010
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvolution/M0108.202101.json",
+      "path": "schemas/contract/contractEvolution/M0108.202101.json",
+      "mig": "M0108",
+      "release": "202101",
+      "title": "M0108 — Avis au producteur dépossédé",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-b43053fe31c1f0f4a623c3b5c3f5857cc659ec5aa845bd63e3b1b8d062b4dc3e",
+      "bytes": 27501
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvolution/M0121.202701.json",
+      "path": "schemas/contract/contractEvolution/M0121.202701.json",
+      "mig": "M0121",
+      "release": "202701",
+      "title": "M0121 — Relevé de compte au 31.12 ou en date anniversaire - Préréquation - PB - Adaptations tarif et/ou conditions...",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-02844b6cc8b960462cc44b1c4acbe7b5a29733136f14b26c94e2ea2cbc157e71",
+      "bytes": 82509
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/contractEvolution/M0122.202701.json",
+      "path": "schemas/contract/contractEvolution/M0122.202701.json",
+      "mig": "M0122",
+      "release": "202701",
+      "title": "M0122 — Contrat - versement Universal Life",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-ccae356fc9c4deb9a9f3aa182dac320f9b88075e5da41a2082dc8d7e4392ee74",
+      "bytes": 55660
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/intermediary/M9101.202701.json",
+      "path": "schemas/contract/intermediary/M9101.202701.json",
+      "mig": "M9101",
+      "release": "202701",
+      "title": "M9101 — Description d'un courtier opérationnel, envoi",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-b36ff35cef0cd207bd21a0c93766b4b702c15b3d88014c4a42ebf4795a2e06a8",
+      "bytes": 10364
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0105.202301.json",
+      "path": "schemas/contract/modification/M0105.202301.json",
+      "mig": "M0105",
+      "release": "202301",
+      "title": "M0105 — Contrat, modification administrative",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-d8525ff4bae70703a4d1ac4cbd77ad50cdeec39d7869f31e47aa5c414241544c",
+      "bytes": 27669
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0123.202701.json",
+      "path": "schemas/contract/modification/M0123.202701.json",
+      "mig": "M0123",
+      "release": "202701",
+      "title": "M0123 — Message Production / Productie Bericht",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-5a8ed5f4ab4cedec02e0971c95ec0bd54b5c80cc81fe134f199b57b9466da74c",
+      "bytes": 79531
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0124.202701.json",
+      "path": "schemas/contract/modification/M0124.202701.json",
+      "mig": "M0124",
+      "release": "202701",
+      "title": "M0124 — Contrat, message production origine assureur",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-9a38309b9d4112f5b68eb110709ebc99a443df33079d1d3660350eacd90c0a67",
+      "bytes": 60965
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0125.202701.json",
+      "path": "schemas/contract/modification/M0125.202701.json",
+      "mig": "M0125",
+      "release": "202701",
+      "title": "M0125 — Message Production origine courtier - hors contrat",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-2d7f5dbfaf4401549139160431cf8587028d1eb8f61184cd7858aedf12abe1bb",
+      "bytes": 26963
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0126.202701.json",
+      "path": "schemas/contract/modification/M0126.202701.json",
+      "mig": "M0126",
+      "release": "202701",
+      "title": "M0126 — M0126_202701",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-70f96b94922ed9c989621fe23a68f2c98f7ebf48668ce8ae0d8e1711e8916921",
+      "bytes": 37092
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0140.201510.json",
+      "path": "schemas/contract/modification/M0140.201510.json",
+      "mig": "M0140",
+      "release": "201510",
+      "title": "M0140 — Green Card Transmission to BMGF / Veridass [201510]",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-48d7af8b9716c77cef7d8708d722d86d976b138bf704a3e6b54dfc348c05c799",
+      "bytes": 34141
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M0410.202701.json",
+      "path": "schemas/contract/modification/M0410.202701.json",
+      "mig": "M0410",
+      "release": "202701",
+      "title": "M0410 — Demande de modification des renseignements du client",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-a98d5f27cb29db34366e03d0421493c33595894de158749c98c06e5cbb558e91",
+      "bytes": 36312
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M9103.202701.json",
+      "path": "schemas/contract/modification/M9103.202701.json",
+      "mig": "M9103",
+      "release": "202701",
+      "title": "M9103 — M9103_202701",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-61ed2891568a4aeb7d4f21673c6ab8085e8d27215c1ce422c85f8436c97af2e2",
+      "bytes": 33685
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M9120.202701.json",
+      "path": "schemas/contract/modification/M9120.202701.json",
+      "mig": "M9120",
+      "release": "202701",
+      "title": "M9120 — M9120_202701",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-bee6eef1adb99b47eda447f5e1ba6279f6366eaca4396f7ad3d7bd2606ef2e37",
+      "bytes": 24259
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/modification/M9130.201901.json",
+      "path": "schemas/contract/modification/M9130.201901.json",
+      "mig": "M9130",
+      "release": "201901",
+      "title": "M9130 — Portfolio Renumbering Operation [201901]",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-18e9d2821a5d47ce912ee106c3c135bf1017f5845f3dc52be09a71c0940ecb16",
+      "bytes": 20187
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/portfolioStatement/M0114.202701.json",
+      "path": "schemas/contract/portfolioStatement/M0114.202701.json",
+      "mig": "M0114",
+      "release": "202701",
+      "title": "M0114 — Contrat, image de police (relevé de portefeuille)",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-04021014759176bf82b3fe655398135ce11e8ee8c83c27220a07e94a62226047",
+      "bytes": 56241
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/contract/returnOnDemand/M0101.202701.json",
+      "path": "schemas/contract/returnOnDemand/M0101.202701.json",
+      "mig": "M0101",
+      "release": "202701",
+      "title": "M0101 — Contrat, consultation",
+      "domain": "contract",
+      "state": "active",
+      "hash": "sha256-585e4eb136d2bc7c1b757c265e1629104e040dbec8990020cd5c79515c1cf867",
+      "bytes": 54985
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/currentAccountStatement/M0306.202601.json",
+      "path": "schemas/financial-exchange/currentAccountStatement/M0306.202601.json",
+      "mig": "M0306",
+      "release": "202601",
+      "title": "M0306 — Receipt payment-delay notice (unpaid receipts list)",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-119d3c45798e490ff0a5c5d181f9fde77dc21c32eb131aed841af09a699a9a6a",
+      "bytes": 24912
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/currentAccountStatement/M0701.202701.json",
+      "path": "schemas/financial-exchange/currentAccountStatement/M0701.202701.json",
+      "mig": "M0701",
+      "release": "202701",
+      "title": "M0701 — Extrait de compte",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-0a1d53ede631440ab53eddf815d370ad499c6f35be9e976f7b869f490ac75901",
+      "bytes": 27113
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0304.202701.json",
+      "path": "schemas/financial-exchange/receipt/M0304.202701.json",
+      "mig": "M0304",
+      "release": "202701",
+      "title": "M0304 — Premium notification / receipt of type 2",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-0cd7e519d2d4e8cd6b3a9a2248379979e72c0bf2b4e29569dc2b16a28ae0ff46",
+      "bytes": 54870
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0308.202701.json",
+      "path": "schemas/financial-exchange/receipt/M0308.202701.json",
+      "mig": "M0308",
+      "release": "202701",
+      "title": "M0308 — Premium notification / receipt of type 2 (discharge note)",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-651c6ab43af416068978fe95973642ff368b869a00352c4e828a9d6a8999eeec",
+      "bytes": 58042
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/receipt/M0603.201901.json",
+      "path": "schemas/financial-exchange/receipt/M0603.201901.json",
+      "mig": "M0603",
+      "release": "201901",
+      "title": "M0603 — Premium-notification file control totals",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-ea58e67a6f419ea8e0cafc1574373c46588273cac9219f900c9b503d4a6a3b42",
+      "bytes": 19692
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/receiptReturn/M0302.202601.json",
+      "path": "schemas/financial-exchange/receiptReturn/M0302.202601.json",
+      "mig": "M0302",
+      "release": "202601",
+      "title": "M0302 — Receipt return slip (BRB)",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-ce6950b7ffb562731458ff3796a714bafd0e5abcea943c1f5b75d0bff1e1019a",
+      "bytes": 20687
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/receiptReturn/M0303.202601.json",
+      "path": "schemas/financial-exchange/receiptReturn/M0303.202601.json",
+      "mig": "M0303",
+      "release": "202601",
+      "title": "M0303 — Receipt return request (DRQ)",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-874f474947574bea5b91f87c889e4c8b8441d6a7e136f0ccacc3c1a2a733fbb2",
+      "bytes": 19825
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/financial-exchange/receiptReturn/M0307.202601.json",
+      "path": "schemas/financial-exchange/receiptReturn/M0307.202601.json",
+      "mig": "M0307",
+      "release": "202601",
+      "title": "M0307 — Pending commission credit cancellation",
+      "domain": "financial-exchange",
+      "state": "active",
+      "hash": "sha256-4be8670d3803673dcfe8150a501ee294cefed9efba56a2f75792b0bbb0a418d3",
+      "bytes": 21448
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/messageEnvelope.202701.json",
+      "path": "schemas/messageEnvelope.202701.json",
+      "release": "202701",
+      "title": "messageEnvelope",
+      "domain": "infrastructure",
+      "hash": "sha256-f2ded10186f5aa3dd16fcdac773e608674ef23f40a971dfda1b201fb20795f2a",
+      "bytes": 5747
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/schemaRouter.json",
+      "path": "schemas/schemaRouter.json",
+      "title": "SchemaRouter",
+      "domain": "infrastructure",
+      "hash": "sha256-db0716c5a461a9fd032dfcbc251b33386c6bbfba69b713190325339c72d5b5ce",
+      "bytes": 39660
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseGeneral.202701.json",
+      "path": "schemas/shared/components/clauses/clauseGeneral.202701.json",
+      "release": "202701",
+      "title": "ClauseGeneral",
+      "domain": "shared",
+      "hash": "sha256-19bf7d978ea5e078d8aa4f6ef83a2c72fbee2911c46e66e3ac227bee93d876e7",
+      "bytes": 3349
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseIPIDIsKIDInNonLife.202701.json",
+      "path": "schemas/shared/components/clauses/clauseIPIDIsKIDInNonLife.202701.json",
+      "release": "202701",
+      "title": "ClauseIPIDIsKIDInNonLife",
+      "domain": "shared",
+      "hash": "sha256-53ff2131eb4b5e40d3d14f608f8612a226c663325b42c32962cda5eb9def0400",
+      "bytes": 2509
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseKIDInLifeInvestment.202701.json",
+      "path": "schemas/shared/components/clauses/clauseKIDInLifeInvestment.202701.json",
+      "release": "202701",
+      "title": "ClauseKIDInLifeInvestment",
+      "domain": "shared",
+      "hash": "sha256-3dfc96c2868f12d61bd61b4730a33a75eeb588e93d420d3f810865881a92dd81",
+      "bytes": 2571
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseLiteral.202701.json",
+      "path": "schemas/shared/components/clauses/clauseLiteral.202701.json",
+      "release": "202701",
+      "title": "ClauseLiteral",
+      "domain": "shared",
+      "hash": "sha256-4ab675cbf5a530b7e8c78d2e714fff5315e1302ead75f865077f1a5e62da3709",
+      "bytes": 3212
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseSpecial.202701.json",
+      "path": "schemas/shared/components/clauses/clauseSpecial.202701.json",
+      "release": "202701",
+      "title": "ClauseSpecial",
+      "domain": "shared",
+      "hash": "sha256-8c8051e22f16aed2bd911dd8ff456bd9f328a1e9909fb3d0fd0111073db92a63",
+      "bytes": 3089
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDam001.202701.json",
+      "path": "schemas/shared/components/damages/dptDam001.202701.json",
+      "release": "202701",
+      "title": "DptDam001",
+      "domain": "shared",
+      "hash": "sha256-d7fdf1f24f15b2e4085d1c6a8d08ff62e88f18c62f01f42fc27821eadacd7b83",
+      "bytes": 21459
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDam002.202501.json",
+      "path": "schemas/shared/components/damages/dptDam002.202501.json",
+      "release": "202501",
+      "title": "DptDam002",
+      "domain": "shared",
+      "hash": "sha256-34193096d14f42b0dd2d03860feabed4de9ed08e49f3e4f5797814282fef5822",
+      "bytes": 1252
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDam003.202501.json",
+      "path": "schemas/shared/components/damages/dptDam003.202501.json",
+      "release": "202501",
+      "title": "DptDam003",
+      "domain": "shared",
+      "hash": "sha256-a1a116c7fc6d4cdccbb14d130a099664726ca85e636122d2906f2b7b258ac9ed",
+      "bytes": 1206
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod001.202701.json",
+      "path": "schemas/shared/components/damages/dptDamDod001.202701.json",
+      "release": "202701",
+      "title": "DptDamDod001",
+      "domain": "shared",
+      "hash": "sha256-72ef64f5d3f32c663c7e0bed0216609858764b5aa336dce67e50d6a90f8f37a9",
+      "bytes": 8814
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod01x.201501.json",
+      "path": "schemas/shared/components/damages/dptDamDod01x.201501.json",
+      "release": "201501",
+      "title": "DptDamDod01x",
+      "domain": "shared",
+      "hash": "sha256-cb2ce723cccac1ed487f77d93aa3456acc44da63eff2c333062aa71a8d2aae50",
+      "bytes": 2421
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod030.202701.json",
+      "path": "schemas/shared/components/damages/dptDamDod030.202701.json",
+      "release": "202701",
+      "title": "DptDamDod030",
+      "domain": "shared",
+      "hash": "sha256-845289f75c219da4951ace1d79b34098a44538bbe5410680bac5617bb4502e7f",
+      "bytes": 17225
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDodGen.202701.json",
+      "path": "schemas/shared/components/damages/dptDamDodGen.202701.json",
+      "release": "202701",
+      "title": "DptDamDodGen",
+      "domain": "shared",
+      "hash": "sha256-b2e32ed59ca9453b76107fc656a3c6fb4fda2a550e4b33b63aefa7b451c29c8d",
+      "bytes": 16197
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamGen.202701.json",
+      "path": "schemas/shared/components/damages/dptDamGen.202701.json",
+      "release": "202701",
+      "title": "DptDamGen",
+      "domain": "shared",
+      "hash": "sha256-60619cfdc07f4c0ee9e2de8b2a4e2b972f6692169136de2524f386b444b51a65",
+      "bytes": 31703
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/cover.202701.json",
+      "path": "schemas/shared/components/guarantees/cover.202701.json",
+      "release": "202701",
+      "title": "Cover",
+      "domain": "shared",
+      "hash": "sha256-dd6dc7c6a1fa5269035d70154ddafa5907c1705778d5e14204c7ebcd3a4a1036",
+      "bytes": 1449
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/coverIdentificationDetail.202701.json",
+      "path": "schemas/shared/components/guarantees/coverIdentificationDetail.202701.json",
+      "release": "202701",
+      "title": "CoverIdentificationDetail",
+      "domain": "shared",
+      "hash": "sha256-a4bcb7b4b795086ee65ef826360515154137fecab0f75194e876035d0774e123",
+      "bytes": 1885
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/deductible.202701.json",
+      "path": "schemas/shared/components/guarantees/deductible.202701.json",
+      "release": "202701",
+      "title": "Deductible",
+      "domain": "shared",
+      "hash": "sha256-c331684c56227f8393403fe1948a98fd47ed460a9fa9693340fe40798f8c2291",
+      "bytes": 12097
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/fund.202701.json",
+      "path": "schemas/shared/components/guarantees/fund.202701.json",
+      "release": "202701",
+      "title": "Fund",
+      "domain": "shared",
+      "hash": "sha256-263b34abbe300372ff626eb05424bb7b9d8c173bbdb56c921ade4a31f0ccd1b6",
+      "bytes": 15730
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee.202701.json",
+      "path": "schemas/shared/components/guarantees/guarantee.202701.json",
+      "release": "202701",
+      "title": "Guarantee",
+      "domain": "shared",
+      "hash": "sha256-636ab21799ac5634c64d796bed7804281a1e92ba4da245f54aa96dadbba7b235",
+      "bytes": 21444
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee1xx.202701.json",
+      "path": "schemas/shared/components/guarantees/guarantee1xx.202701.json",
+      "release": "202701",
+      "title": "Guarantee1xx",
+      "domain": "shared",
+      "hash": "sha256-0d22c2b6929e06cc14912f7d94522b5c2908006c8dcefba0ae8a13477cc0ce32",
+      "bytes": 41324
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee2xx.202401.json",
+      "path": "schemas/shared/components/guarantees/guarantee2xx.202401.json",
+      "release": "202401",
+      "title": "Guarantee2xx",
+      "domain": "shared",
+      "hash": "sha256-8ee471a56d97a2c4f6d284db9457a7bd6d5f318ad759eea3711b169f3102357f",
+      "bytes": 7726
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee3xx.202401.json",
+      "path": "schemas/shared/components/guarantees/guarantee3xx.202401.json",
+      "release": "202401",
+      "title": "Guarantee3xx",
+      "domain": "shared",
+      "hash": "sha256-c5562f378a203cfa2e52142ba3499935e6181de8f63d54ffb88845c3a507a866",
+      "bytes": 6542
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee5xx.202501.json",
+      "path": "schemas/shared/components/guarantees/guarantee5xx.202501.json",
+      "release": "202501",
+      "title": "Guarantee5xx",
+      "domain": "shared",
+      "hash": "sha256-53e2dbd56ed32e75bcdab6bf760efdb41b82b9fda24ee61be47dd2c745474fca",
+      "bytes": 7525
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee6xx.201501.json",
+      "path": "schemas/shared/components/guarantees/guarantee6xx.201501.json",
+      "release": "201501",
+      "title": "Guarantee6xx",
+      "domain": "shared",
+      "hash": "sha256-5a38ab5302448178186e9167ace50ba85b0ce3fd9809b786ecf2e452d004f864",
+      "bytes": 2078
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json",
+      "path": "schemas/shared/components/guarantees/perRodIcdGen.202301.json",
+      "release": "202301",
+      "title": "PerRodIcdGen",
+      "domain": "shared",
+      "hash": "sha256-2c380db39f5d7eab17d3cc187d38e93c6ba258c382e18aadce840aa32bbd21d0",
+      "bytes": 11328
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIsdGen.202301.json",
+      "path": "schemas/shared/components/guarantees/perRodIsdGen.202301.json",
+      "release": "202301",
+      "title": "PerRodIsdGen",
+      "domain": "shared",
+      "hash": "sha256-cabc9eaf6c90675fdc0cb85284833f068d57ca0b1788a1ddeb9d88feb953c123",
+      "bytes": 10644
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIxD1xx.202301.json",
+      "path": "schemas/shared/components/guarantees/perRodIxD1xx.202301.json",
+      "release": "202301",
+      "title": "PerRodIxD1xx",
+      "domain": "shared",
+      "hash": "sha256-a0bad5f85c7756bf8bed5847e20e9b0576ca38b84836a4d99513398815e46311",
+      "bytes": 6307
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIxD5xx.202201.json",
+      "path": "schemas/shared/components/guarantees/perRodIxD5xx.202201.json",
+      "release": "202201",
+      "title": "PerRodIxD5xx",
+      "domain": "shared",
+      "hash": "sha256-e581974adba1f4563cf757fbd7ce854416e825a61caf455d096feb496e55ab5c",
+      "bytes": 2116
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/guarantees/subGuarantee.202701.json",
+      "path": "schemas/shared/components/guarantees/subGuarantee.202701.json",
+      "release": "202701",
+      "title": "SubGuarantee",
+      "domain": "shared",
+      "hash": "sha256-42a5d97f94245c8330205341a2661a977b0e4e8f3ab8ccc231da9241fab130f9",
+      "bytes": 20530
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/licences/aeronauticalLicence.202701.json",
+      "path": "schemas/shared/components/licences/aeronauticalLicence.202701.json",
+      "release": "202701",
+      "title": "AeronauticalLicence",
+      "domain": "shared",
+      "hash": "sha256-7d0dbfec952b93952cf4282f7e3231e23a96a17310cf9c9e1b727668fe4b31b6",
+      "bytes": 3338
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/licences/driverLicence.202701.json",
+      "path": "schemas/shared/components/licences/driverLicence.202701.json",
+      "release": "202701",
+      "title": "DriverLicence",
+      "domain": "shared",
+      "hash": "sha256-8fa50b10a0c57905f1c78550deda64df9dc57b070def430430aeb820e42b99ce",
+      "bytes": 3053
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/licences/licence.202701.json",
+      "path": "schemas/shared/components/licences/licence.202701.json",
+      "release": "202701",
+      "title": "Licence",
+      "domain": "shared",
+      "hash": "sha256-6332536950553d49a535c1c5705330fe8722bc2004ba183c1f9387ac6348e7a4",
+      "bytes": 2881
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/licences/nauticalLicence.202701.json",
+      "path": "schemas/shared/components/licences/nauticalLicence.202701.json",
+      "release": "202701",
+      "title": "NauticalLicence",
+      "domain": "shared",
+      "hash": "sha256-d74b44870bc2ef3be40e47fb2e46a8e40606097f1449d6a3bdd4bd584f66307d",
+      "bytes": 3245
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/messageDataBlock.202701.json",
+      "path": "schemas/shared/components/messageDataBlock.202701.json",
+      "release": "202701",
+      "title": "messageDataBlock",
+      "domain": "shared",
+      "hash": "sha256-251a0769f509916748a2bbba2db6a593bcc00535c61a1c3f244f20c6cb61a487",
+      "bytes": 7105
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json",
+      "path": "schemas/shared/components/parties/party.202701.json",
+      "release": "202701",
+      "title": "Party",
+      "domain": "shared",
+      "hash": "sha256-3b58f84240edf0d719b5a432db20236fe6a355d8cb59f5e4ad262f8d0457dd2f",
+      "bytes": 2534
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/partyCommon.202701.json",
+      "path": "schemas/shared/components/parties/partyCommon.202701.json",
+      "release": "202701",
+      "title": "PartyCommon",
+      "domain": "shared",
+      "hash": "sha256-c1cfa6169bea485a187a76fa7ab2c9466ee87ab9324835bb6ef445cd9616db7e",
+      "bytes": 20859
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/partyGroup.202701.json",
+      "path": "schemas/shared/components/parties/partyGroup.202701.json",
+      "release": "202701",
+      "title": "PartyGroup",
+      "domain": "shared",
+      "hash": "sha256-5194106894e109547d52e939dd75b0357e169984b632b892853863465d8a84f3",
+      "bytes": 11649
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json",
+      "path": "schemas/shared/components/parties/partyIdentificationDetail.202701.json",
+      "release": "202701",
+      "title": "partyIdentificationDetail",
+      "domain": "shared",
+      "hash": "sha256-07b4858605fa1d9c408fb18bdc3432078a25937e29dd03b0ee3fcaa94cf7b719",
+      "bytes": 3170
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/partyLegalEntity.202701.json",
+      "path": "schemas/shared/components/parties/partyLegalEntity.202701.json",
+      "release": "202701",
+      "title": "PartyLegalEntity",
+      "domain": "shared",
+      "hash": "sha256-4dc1e3531a3e7f87ae0ddb8d814522f1078fcfbee29443dbf972d5cdac921dc4",
+      "bytes": 902
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/partyPhysicalPerson.202701.json",
+      "path": "schemas/shared/components/parties/partyPhysicalPerson.202701.json",
+      "release": "202701",
+      "title": "PartyPhysicalPerson",
+      "domain": "shared",
+      "hash": "sha256-4e1d1cda76a5bc20a8302510c35a1169aca98c09f554106ffaf4cd0873483d11",
+      "bytes": 41101
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json",
+      "path": "schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json",
+      "release": "202701",
+      "title": "SeatSubsidiaryIdentificationDetail",
+      "domain": "shared",
+      "hash": "sha256-4bfcf68a08125d5d3eb3f084aa93604f30d901f6ad586bebd3d9371fe2b6d207",
+      "bytes": 2198
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/eventRiskObject.202701.json",
+      "path": "schemas/shared/components/riskObjects/eventRiskObject.202701.json",
+      "release": "202701",
+      "title": "EventRiskObject",
+      "domain": "shared",
+      "hash": "sha256-ddd91f62fa1627ae4351353de81ce49c88035303316c2809a963c6098151ddbd",
+      "bytes": 1788
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRod001.202701.json",
+      "path": "schemas/shared/components/riskObjects/evtRod001.202701.json",
+      "release": "202701",
+      "title": "EvtRod001",
+      "domain": "shared",
+      "hash": "sha256-34b22814fe7c7976a9b12529b6506607f52ae30a08c2ba71984cdbe45a87defc",
+      "bytes": 15214
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRod01x.202701.json",
+      "path": "schemas/shared/components/riskObjects/evtRod01x.202701.json",
+      "release": "202701",
+      "title": "EvtRod01x",
+      "domain": "shared",
+      "hash": "sha256-5b0046e895a8e4ed32d73987997f06f05f20cffdb4e49d98e2f96c12bc5b6958",
+      "bytes": 15668
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRodGen.202701.json",
+      "path": "schemas/shared/components/riskObjects/evtRodGen.202701.json",
+      "release": "202701",
+      "title": "EvtRodGen",
+      "domain": "shared",
+      "hash": "sha256-c67e30460d8260be1d04d4f32ecfa4e060ccc019cad227d4e3f24439f5f28760",
+      "bytes": 6641
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod00x.201701.json",
+      "path": "schemas/shared/components/riskObjects/perRod00x.201701.json",
+      "release": "201701",
+      "title": "PerRod00x",
+      "domain": "shared",
+      "hash": "sha256-cb4987c51101a360c68b2a67a29a3fa433437c17345ff778650f1c9903f40880",
+      "bytes": 4752
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod01x.202701.json",
+      "path": "schemas/shared/components/riskObjects/perRod01x.202701.json",
+      "release": "202701",
+      "title": "PerRod01x",
+      "domain": "shared",
+      "hash": "sha256-000ae9c67ad5e9c3915bbb04b3d787651f7cd96bcdc96fb08a0747db41ef6334",
+      "bytes": 2911
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod030.200801.json",
+      "path": "schemas/shared/components/riskObjects/perRod030.200801.json",
+      "release": "200801",
+      "title": "PerRod030",
+      "domain": "shared",
+      "hash": "sha256-fd5c034b68a33044e6d9f13d80dbdb945b8ad4039eef55136225bd740290a998",
+      "bytes": 2176
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod04x.200801.json",
+      "path": "schemas/shared/components/riskObjects/perRod04x.200801.json",
+      "release": "200801",
+      "title": "PerRod04x",
+      "domain": "shared",
+      "hash": "sha256-1fa4065c5aacf6c1f7668548aabc8de2607a4910aaa106b379af7b81704cbcfc",
+      "bytes": 2895
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod05x.200801.json",
+      "path": "schemas/shared/components/riskObjects/perRod05x.200801.json",
+      "release": "200801",
+      "title": "PerRod05x",
+      "domain": "shared",
+      "hash": "sha256-1b78b26a2ce3c894b88556d690daa0e00f0271521d5f1ce05c5c7e9bf6f784c3",
+      "bytes": 2883
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod060.200801.json",
+      "path": "schemas/shared/components/riskObjects/perRod060.200801.json",
+      "release": "200801",
+      "title": "PerRod060",
+      "domain": "shared",
+      "hash": "sha256-7b70d751d44f2bf0844ab04a92d18040b852b674f76eb5f82e40a419cc53fc97",
+      "bytes": 2005
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRodGen.202701.json",
+      "path": "schemas/shared/components/riskObjects/perRodGen.202701.json",
+      "release": "202701",
+      "title": "PerRodGen",
+      "domain": "shared",
+      "hash": "sha256-5f4830250af9175d531932fceb88c1114baee4224111f131d52bef68ccf98a18",
+      "bytes": 5154
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObject.202701.json",
+      "path": "schemas/shared/components/riskObjects/riskObject.202701.json",
+      "release": "202701",
+      "title": "RiskObject",
+      "domain": "shared",
+      "hash": "sha256-08b659be8086db86db1cbf53f18f39705152f880b0040600ddda80c598de63b1",
+      "bytes": 9673
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json",
+      "path": "schemas/shared/components/riskObjects/riskObjectCommon.202701.json",
+      "release": "202701",
+      "title": "RiskObjectCommon",
+      "domain": "shared",
+      "hash": "sha256-6c0494fdb0a5d2d63e4f99fe9b2abd3c3bd21737a1936e89db5c80527e06f8d6",
+      "bytes": 10110
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json",
+      "path": "schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json",
+      "release": "202701",
+      "title": "riskObjectIdentificationDetail",
+      "domain": "shared",
+      "hash": "sha256-4cf75f1b8fa706781ba503f6e75bbfebe45f8974872c0f37da339b2a49352581",
+      "bytes": 2808
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod001.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod001.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD001",
+      "domain": "shared",
+      "hash": "sha256-715ace883dce8882cc8a38b929502b134c946bea0afbee75924c27653115e866",
+      "bytes": 49493
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod002.202501.json",
+      "path": "schemas/shared/components/riskObjects/rod002.202501.json",
+      "release": "202501",
+      "title": "RiskObjectROD002",
+      "domain": "shared",
+      "hash": "sha256-03a5ae5cb3dc86f0d0f63873cb141af316e22477a5f95c7b0567dece9c1463b7",
+      "bytes": 16734
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod003.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod003.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD003",
+      "domain": "shared",
+      "hash": "sha256-1e952424d14d8f83a7c7024ea2cbf161e636f676558d4f23738e6cc4707c56dd",
+      "bytes": 14103
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod004.202001.json",
+      "path": "schemas/shared/components/riskObjects/rod004.202001.json",
+      "release": "202001",
+      "title": "RiskObjectROD004",
+      "domain": "shared",
+      "hash": "sha256-2e374a971768f2058de772f0446aa159d5553b7ff5fa47d092b958551a32fe4f",
+      "bytes": 1961
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod006.202001.json",
+      "path": "schemas/shared/components/riskObjects/rod006.202001.json",
+      "release": "202001",
+      "title": "RiskObjectROD006",
+      "domain": "shared",
+      "hash": "sha256-820ffe531d63ae938317a52de31c2f5ef82a17d36ad40ca1ed16e854cec5c4e6",
+      "bytes": 3409
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod009.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod009.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD009",
+      "domain": "shared",
+      "hash": "sha256-565b34a27905ff3a705d4d3ddc18cb3d936bbb5a2c86870339346378f84d6a4c",
+      "bytes": 23858
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod01x.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod01x.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD01x",
+      "domain": "shared",
+      "hash": "sha256-0950f6daba3c136531de40170828a56a472cc01962007e5ac88efb4137ce21d9",
+      "bytes": 34688
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod020.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod020.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD020",
+      "domain": "shared",
+      "hash": "sha256-83199994fb1005b4a50e93c693daa77e8b56517fecc104616658ab9b927f0655",
+      "bytes": 2896
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod030.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod030.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD030",
+      "domain": "shared",
+      "hash": "sha256-a1b46c880c362ba9d98de9bc0a0c423e1871babbb40c75f3f2d7a4de36654795",
+      "bytes": 8803
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod04x.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod04x.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD04x",
+      "domain": "shared",
+      "hash": "sha256-06d391d465a6619056f52195cb1249b82652b652fede42a1dc21066b7514f837",
+      "bytes": 18175
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod05x.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod05x.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD05x",
+      "domain": "shared",
+      "hash": "sha256-83ae5dfc524b6804e40be58a0a8386cb10235b6d1a54e2dc03565fc7a04b9b6f",
+      "bytes": 21639
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod060.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod060.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD060",
+      "domain": "shared",
+      "hash": "sha256-6fa6e3e2d3ace03847bf0ebb36f8c6ad307e00a7f812a4a6d270085a2ef6b6a3",
+      "bytes": 3268
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod070.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod070.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD070",
+      "domain": "shared",
+      "hash": "sha256-a88996ace2de2db480d59dc58a541f60410d499a62d1e5d69475bb440f4a42ae",
+      "bytes": 12953
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod090.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod090.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD090",
+      "domain": "shared",
+      "hash": "sha256-cc501a79c00e9b12d5a1612c9da858c85529ebe34923d9656fd8ec944ae414a2",
+      "bytes": 6793
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod110.202001.json",
+      "path": "schemas/shared/components/riskObjects/rod110.202001.json",
+      "release": "202001",
+      "title": "RiskObjectROD110",
+      "domain": "shared",
+      "hash": "sha256-591b150572aaf60f68179ca9f806575fc93fda2c8ac041167d95719ea93c7afa",
+      "bytes": 3597
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod120.202701.json",
+      "path": "schemas/shared/components/riskObjects/rod120.202701.json",
+      "release": "202701",
+      "title": "RiskObjectROD120",
+      "domain": "shared",
+      "hash": "sha256-4b51bbe6a8ed868d715b9275d2c51a9c575d3f2f926382302d759bc561bba5a7",
+      "bytes": 4214
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod149.201401.json",
+      "path": "schemas/shared/components/riskObjects/rod149.201401.json",
+      "release": "201401",
+      "title": "RiskObjectROD149",
+      "domain": "shared",
+      "hash": "sha256-98f913d5c80ea12e3256e74ce746af2ee2822abae2ff97d607a3338debe9c909",
+      "bytes": 12897
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+      "path": "schemas/shared/components/units/address.202701.json",
+      "release": "202701",
+      "title": "Address",
+      "domain": "shared",
+      "hash": "sha256-d131227afe006813b1815718ab46329aa73e437fe673c08e3e95984c197a3d6b",
+      "bytes": 4453
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json",
+      "path": "schemas/shared/components/units/attribute.202701.json",
+      "release": "202701",
+      "title": "Attribute",
+      "domain": "shared",
+      "hash": "sha256-ef0a401ed8c0ec5bb40f06ca79564aecded11e2695c789c61f9777117dcdcea7",
+      "bytes": 1714
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/currAccountLine.202701.json",
+      "path": "schemas/shared/components/units/currAccountLine.202701.json",
+      "release": "202701",
+      "title": "CurrAccountLine",
+      "domain": "shared",
+      "hash": "sha256-4533d59f97dfebd1a9ee39b4be588c749234027ce881c8c984326e19e575d0ec",
+      "bytes": 3938
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json",
+      "path": "schemas/shared/components/units/document.202701.json",
+      "release": "202701",
+      "title": "Document",
+      "domain": "shared",
+      "hash": "sha256-0e0f285754f662e150e20e5f0cb3be4d18f3d16a4575681762f9d85ee263259e",
+      "bytes": 2692
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/eventDetail.202701.json",
+      "path": "schemas/shared/components/units/eventDetail.202701.json",
+      "release": "202701",
+      "title": "EventDetail",
+      "domain": "shared",
+      "hash": "sha256-5712eff74debf9b8bb87c969650186da0e9589f2b50adc5168f4853cd65af91e",
+      "bytes": 21560
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json",
+      "path": "schemas/shared/components/units/formula.202701.json",
+      "release": "202701",
+      "title": "Formula",
+      "domain": "shared",
+      "hash": "sha256-9601ce23586220373e1a03a7c5b61d833fe3d42c9fa2cb6fdfc4ac6011790d62",
+      "bytes": 1734
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json",
+      "path": "schemas/shared/components/units/indexedAmount.202701.json",
+      "release": "202701",
+      "title": "IndexedAmount",
+      "domain": "shared",
+      "hash": "sha256-4747c17f11920c97e05953b7914fc3d722dfc524c6e99d6b1520b3bbbd86cf76",
+      "bytes": 2315
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/multiMediaDatafile.202701.json",
+      "path": "schemas/shared/components/units/multiMediaDatafile.202701.json",
+      "release": "202701",
+      "title": "MultiMediaDatafile",
+      "domain": "shared",
+      "hash": "sha256-5a9eb2649be8b687509bf7e73c9b30ae149519460b29e4e509c823e397125c88",
+      "bytes": 3877
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+      "path": "schemas/shared/components/units/name.202701.json",
+      "release": "202701",
+      "title": "Name",
+      "domain": "shared",
+      "hash": "sha256-6bb61facbf89f748ceceb81aac5c93951366496c9dd21cdacb5aa3009d3355ac",
+      "bytes": 3094
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json",
+      "path": "schemas/shared/components/units/processingIndicator.202701.json",
+      "release": "202701",
+      "title": "ProcessingIndicator",
+      "domain": "shared",
+      "hash": "sha256-a34895f709745c76346232e4e8c3b811b1390e0d0834e2a8c56c57e065b1f8bf",
+      "bytes": 2401
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json",
+      "path": "schemas/shared/components/units/product.202701.json",
+      "release": "202701",
+      "title": "Product",
+      "domain": "shared",
+      "hash": "sha256-1280cc69c36b90e9e5ade6665c2b406c242aab2107c489ced4cddcb957f8496e",
+      "bytes": 1628
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json",
+      "path": "schemas/shared/components/units/profession.202701.json",
+      "release": "202701",
+      "title": "Profession",
+      "domain": "shared",
+      "hash": "sha256-67324cd258f4110e13b4ce115999974683880d8e71dbd4b3fe89e1ba6baba1eb",
+      "bytes": 3512
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json",
+      "path": "schemas/shared/components/units/qualifiedValue.202701.json",
+      "release": "202701",
+      "title": "QualifiedValue",
+      "domain": "shared",
+      "hash": "sha256-483cd9ef34d3fefbf609cc37245e8e1b2a212c6b9718aedf5f0be1f832a30430",
+      "bytes": 2530
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "path": "schemas/shared/components/units/reference.202701.json",
+      "release": "202701",
+      "title": "reference",
+      "domain": "shared",
+      "hash": "sha256-77dbd6517a164cd642b040bfe7735be4c08087a2ba26a4fd5931f11bc1eccaf5",
+      "bytes": 1161
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json",
+      "path": "schemas/shared/components/units/response.202701.json",
+      "release": "202701",
+      "title": "Response",
+      "domain": "shared",
+      "hash": "sha256-36f6a5b61ebe242dfb88a82ffecf8cc5089852ee27aa61cc6684952bc5e5f8a1",
+      "bytes": 2434
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/components/units/subscriptionIndex.202701.json",
+      "path": "schemas/shared/components/units/subscriptionIndex.202701.json",
+      "release": "202701",
+      "title": "SubscriptionIndex",
+      "domain": "shared",
+      "hash": "sha256-48f3f80b76626e926df54006f174bdca7aa898f85a167ea4606b98ef1ec7e610",
+      "bytes": 1597
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/adrClassesCode_V1.json",
+      "path": "schemas/shared/lists/official/adrClassesCode_V1.json",
+      "title": "AdrClassesCode",
+      "domain": "shared",
+      "hash": "sha256-c367366f4df83ae023bab948b6b25708f8df1436f2c41fa6185fb8a85322fd5d",
+      "bytes": 1312
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/countryCode_V5.json",
+      "path": "schemas/shared/lists/official/countryCode_V5.json",
+      "title": "countryCode",
+      "domain": "shared",
+      "hash": "sha256-c090dc757a769a4240c890968422f032f103f7f93c502770f04fb11ebe552c0c",
+      "bytes": 11977
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/divCommercialPlateCategory_V1.json",
+      "path": "schemas/shared/lists/official/divCommercialPlateCategory_V1.json",
+      "title": "DivCommercialPlateCategory",
+      "domain": "shared",
+      "hash": "sha256-f53b959d421fb5a4a1f6468e0641f9a4dc65a244cae4cac3d94bd91ab22c452a",
+      "bytes": 498
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/divVehicleTypeCode_V7.json",
+      "path": "schemas/shared/lists/official/divVehicleTypeCode_V7.json",
+      "title": "DivVehicleTypeCode",
+      "domain": "shared",
+      "hash": "sha256-c0f61bd876971b46a67840990d8db274aaaf8d5e0cd5b33cd2889a57b2435cf3",
+      "bytes": 3411
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/fsmaBranchCode_V1.json",
+      "path": "schemas/shared/lists/official/fsmaBranchCode_V1.json",
+      "title": "FsmaBranchCode",
+      "domain": "shared",
+      "hash": "sha256-dac8c378a3b62b931527ec312ec13d07295d7eb99552f43f721d82bab8dfdd9e",
+      "bytes": 1969
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/fuelCode_V8.json",
+      "path": "schemas/shared/lists/official/fuelCode_V8.json",
+      "title": "FuelCode",
+      "domain": "shared",
+      "hash": "sha256-9408cc30a2bd819bb30bfcb18fd8224b120aff1f3c73bb4c14ef6a05402561cf",
+      "bytes": 1650
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/jointCommitteeCode_V1.json",
+      "path": "schemas/shared/lists/official/jointCommitteeCode_V1.json",
+      "title": "JointCommitteeCode",
+      "domain": "shared",
+      "hash": "sha256-ed16e0c8cab08e41753eb32b25898a5abe75e862fc7340962b4895b2c425ac42",
+      "bytes": 22365
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/localPoliceZoneCode_V1.json",
+      "path": "schemas/shared/lists/official/localPoliceZoneCode_V1.json",
+      "title": "LocalPoliceZoneCode",
+      "domain": "shared",
+      "hash": "sha256-17e7859684e5e0ce3e9b674f422251d536c84e157d6856465938ee54568559d3",
+      "bytes": 10940
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/mortgageReferenceIndexCode_V1.json",
+      "path": "schemas/shared/lists/official/mortgageReferenceIndexCode_V1.json",
+      "title": "MortgageReferenceIndexCode",
+      "domain": "shared",
+      "hash": "sha256-1ae0fff074fbbccd99cff3e37bc9612f4e65f8a9bdccbeb0f7f90eec0077cb6e",
+      "bytes": 991
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json",
+      "path": "schemas/shared/lists/official/naceBel2025Code_V1.json",
+      "title": "naceBel2025Code",
+      "domain": "shared",
+      "hash": "sha256-481d899b556a441a05cdd4abda4fe6769a6fa1f6da6828f339f594b84848408d",
+      "bytes": 167777
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/rdrScaleCode_V1.json",
+      "path": "schemas/shared/lists/official/rdrScaleCode_V1.json",
+      "title": "RdrScaleCode",
+      "domain": "shared",
+      "hash": "sha256-b0869ccbc778db1340f08728d3000576a5a23ebb4eb871ddf17d30e6138c68d9",
+      "bytes": 1965
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/riskLabelCode_V2.json",
+      "path": "schemas/shared/lists/official/riskLabelCode_V2.json",
+      "title": "RiskLabelCode",
+      "domain": "shared",
+      "hash": "sha256-e4baa4d42286c2d7e23de15344fbe4a8a2fc49f3f452af968503c63015dbdd69",
+      "bytes": 688
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/specialNumberPlateCode_V4.json",
+      "path": "schemas/shared/lists/official/specialNumberPlateCode_V4.json",
+      "title": "SpecialNumberPlateCode",
+      "domain": "shared",
+      "hash": "sha256-a087af46b4f5f20e126bfba68a76a6e8e5068562257694fc8491f8fd0416195e",
+      "bytes": 1549
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/official/vehicleCategoryCode_V2.json",
+      "path": "schemas/shared/lists/official/vehicleCategoryCode_V2.json",
+      "title": "VehicleCategoryCode",
+      "domain": "shared",
+      "hash": "sha256-2094d6c152cef861d63aa9c71a427f0f102dd5ac8876a28cc4fdc7b25747c699",
+      "bytes": 733
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/acceptanceStatus_V2.json",
+      "path": "schemas/shared/lists/telebib/acceptanceStatus_V2.json",
+      "title": "AcceptanceStatus",
+      "domain": "shared",
+      "hash": "sha256-3ab82be99c85788d7d15e4ddc5b0909806d0a4f7e1a5898e64138858b4f5438d",
+      "bytes": 1518
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/acceptingBeneficiaryType_V1.json",
+      "path": "schemas/shared/lists/telebib/acceptingBeneficiaryType_V1.json",
+      "title": "AcceptingBeneficiaryType",
+      "domain": "shared",
+      "hash": "sha256-ef2c4b8483ad0164723ed8b6a4b7c3dcbe58376beeb3e8854d83d4858d1b3747",
+      "bytes": 521
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/accidentCauserType_V1.json",
+      "path": "schemas/shared/lists/telebib/accidentCauserType_V1.json",
+      "title": "AccidentCauserType",
+      "domain": "shared",
+      "hash": "sha256-8261c444b7d86f8171f9d38fc09566d65825b26810c064ff4d652c8362b799c4",
+      "bytes": 708
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/actionQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/actionQualifier_V1.json",
+      "title": "ActionQualifier",
+      "domain": "shared",
+      "hash": "sha256-87a2b5bef271309af880e3b44c07913d8523fc1e8fe6d8c3d5f537bcbb858642",
+      "bytes": 1740
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/addressIdentifierResponsibleAgency_V1.json",
+      "path": "schemas/shared/lists/telebib/addressIdentifierResponsibleAgency_V1.json",
+      "title": "AddressIdentifierResponsibleAgency",
+      "domain": "shared",
+      "hash": "sha256-1027178e7659654d6571db17e100cd16e7e46d4ece41ae84d63b8bda5186209e",
+      "bytes": 783
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/adjacencyType_V5.json",
+      "path": "schemas/shared/lists/telebib/adjacencyType_V5.json",
+      "title": "AdjacencyType",
+      "domain": "shared",
+      "hash": "sha256-b02f7eaf4c3d2125c361d7f3d65f37ad72aaf26a48c70cc8b912614967f9169e",
+      "bytes": 757
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/advanceOrBalancePayoutType_V2.json",
+      "path": "schemas/shared/lists/telebib/advanceOrBalancePayoutType_V2.json",
+      "title": "AdvanceOrBalancePayoutType",
+      "domain": "shared",
+      "hash": "sha256-08ae84d6613910df1099cbc028949af9ae5a07a5351e583f4fc56654b1b3ff88",
+      "bytes": 831
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/advancedDriverAssistanceSystems_V4.json",
+      "path": "schemas/shared/lists/telebib/advancedDriverAssistanceSystems_V4.json",
+      "title": "AdvancedDriverAssistanceSystems",
+      "domain": "shared",
+      "hash": "sha256-374a0da99508b9aaaf128fadf9f2f13a8b39bdf036426839fb8c1197e2e90657",
+      "bytes": 2135
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/aircraftType_V1.json",
+      "path": "schemas/shared/lists/telebib/aircraftType_V1.json",
+      "title": "AircraftType",
+      "domain": "shared",
+      "hash": "sha256-449b7c01557d1a68db39d59d74b0827190a38f0ad583901ab4ed746d555fbd74",
+      "bytes": 988
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/animalType_V2.json",
+      "path": "schemas/shared/lists/telebib/animalType_V2.json",
+      "title": "AnimalType",
+      "domain": "shared",
+      "hash": "sha256-23463af969fb9fdd08052699fc594e49b978fbe8c1acb4756e56b7322530d57d",
+      "bytes": 662
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/applicationReturnCode_V1.json",
+      "path": "schemas/shared/lists/telebib/applicationReturnCode_V1.json",
+      "title": "ApplicationReturnCode",
+      "domain": "shared",
+      "hash": "sha256-7d8cc0e2bfee35d24902810fd5bd888d36814c061be3e23d1a1be9778e00def9",
+      "bytes": 1182
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusClass_V3.json",
+      "path": "schemas/shared/lists/telebib/appliedBonusMalusClass_V3.json",
+      "title": "AppliedBonusMalusClass",
+      "domain": "shared",
+      "hash": "sha256-7cbe5a7d147a72717729288020af06392075b3eceddb3c3b781a231bfe1e36e3",
+      "bytes": 737
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusGrade_V2.json",
+      "path": "schemas/shared/lists/telebib/appliedBonusMalusGrade_V2.json",
+      "title": "AppliedBonusMalusGrade",
+      "domain": "shared",
+      "hash": "sha256-98b83576ae877d95e9465a47e1affbaa1eb997c3f950d46b08562dd2a09ebb79",
+      "bytes": 7155
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/appointmentType_V2.json",
+      "path": "schemas/shared/lists/telebib/appointmentType_V2.json",
+      "title": "AppointmentType",
+      "domain": "shared",
+      "hash": "sha256-195d05ac8b777a0e9493245397bf337c76a840f7f61520981fd1ea57b425c6f6",
+      "bytes": 776
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/authorityType_V3.json",
+      "path": "schemas/shared/lists/telebib/authorityType_V3.json",
+      "title": "AuthorityType",
+      "domain": "shared",
+      "hash": "sha256-e397e79613406131b389e35c90c1c31b4b8f1528f3fdae0f0b3719016df84e18",
+      "bytes": 857
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/aviationLicenceCategory_V1.json",
+      "path": "schemas/shared/lists/telebib/aviationLicenceCategory_V1.json",
+      "title": "AviationLicenceCategory",
+      "domain": "shared",
+      "hash": "sha256-8d1e034d425b1148de8e6e7ebf0e409aa89acdee9997e29a7107d5d159d2c8e9",
+      "bytes": 964
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/beneficiaryRank_V2.json",
+      "path": "schemas/shared/lists/telebib/beneficiaryRank_V2.json",
+      "title": "BeneficiaryRank",
+      "domain": "shared",
+      "hash": "sha256-7c0bef7aed3cd50fd535ef9b6e0f5453fe5e7c44f567badf2bfdf5eb42926f9e",
+      "bytes": 814
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/beneficiaryType_V1.json",
+      "path": "schemas/shared/lists/telebib/beneficiaryType_V1.json",
+      "title": "BeneficiaryType",
+      "domain": "shared",
+      "hash": "sha256-338949a4a0314ae6656ec988fd8c3cfa2d5c13656b0619f2670cd9822d5c6216",
+      "bytes": 999
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/benefitFiscalRegime_V3.json",
+      "path": "schemas/shared/lists/telebib/benefitFiscalRegime_V3.json",
+      "title": "BenefitFiscalRegime",
+      "domain": "shared",
+      "hash": "sha256-d5bcdda3d321fa42ad9a31de507d8cdff22ff7029a0a41709142702b071e447f",
+      "bytes": 1863
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/billingRecipient_V1.json",
+      "path": "schemas/shared/lists/telebib/billingRecipient_V1.json",
+      "title": "BillingRecipient",
+      "domain": "shared",
+      "hash": "sha256-0a994df10d21f6062dbb86b0b874714b6a7ee45c8851cdefa074ae6532058362",
+      "bytes": 851
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/blueCollarRiskClass_V1.json",
+      "path": "schemas/shared/lists/telebib/blueCollarRiskClass_V1.json",
+      "title": "BlueCollarRiskClass",
+      "domain": "shared",
+      "hash": "sha256-49af25c619f42f9ddd5eb26fd53ea7e2b2efa9a5778dd6c796109c47f44b0fa7",
+      "bytes": 1086
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/brbOperation_V3.json",
+      "path": "schemas/shared/lists/telebib/brbOperation_V3.json",
+      "title": "BrbOperation",
+      "domain": "shared",
+      "hash": "sha256-59da1ff0d7c4148a0c5bce2ae566c424b5588baf96bc8d7cc25f02a9a4be42aa",
+      "bytes": 1543
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingNature_V1.json",
+      "path": "schemas/shared/lists/telebib/buildingNature_V1.json",
+      "title": "BuildingNature",
+      "domain": "shared",
+      "hash": "sha256-f11e7eb881991d0c499a38580a7556a2d8cab11577b8b44249a54788e6e9760e",
+      "bytes": 4051
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingPurpose_V1.json",
+      "path": "schemas/shared/lists/telebib/buildingPurpose_V1.json",
+      "title": "BuildingPurpose",
+      "domain": "shared",
+      "hash": "sha256-d0b20186a53359845e1e02ac36844ba36ac1e4dd9f6d7bc4cdff7e6faec48b80",
+      "bytes": 3072
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingUse_V3.json",
+      "path": "schemas/shared/lists/telebib/buildingUse_V3.json",
+      "title": "BuildingUse",
+      "domain": "shared",
+      "hash": "sha256-193feb24b0a77f647bb8284b21eea33d246b29261f689b83cc5b7391cda38d20",
+      "bytes": 1067
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/busBoiteIndicator_V1.json",
+      "path": "schemas/shared/lists/telebib/busBoiteIndicator_V1.json",
+      "title": "BusBoiteIndicator",
+      "domain": "shared",
+      "hash": "sha256-a697c195c1b9db503dda845316c74e42bde7d71716aaefc90a345b1eb9fc9e1a",
+      "bytes": 622
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/businessInterruptionBenefitType_V2.json",
+      "path": "schemas/shared/lists/telebib/businessInterruptionBenefitType_V2.json",
+      "title": "BusinessInterruptionBenefitType",
+      "domain": "shared",
+      "hash": "sha256-771139cbfbb24002319cea5d18b90aa76ea475e9d0c217aab75442c80017c6a9",
+      "bytes": 753
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/cancellationOrigin_V2.json",
+      "path": "schemas/shared/lists/telebib/cancellationOrigin_V2.json",
+      "title": "CancellationOrigin",
+      "domain": "shared",
+      "hash": "sha256-11dec133740ed9dd69a5f0fc0dd57693ff470673c5bba3aecd76b1416d57a8fc",
+      "bytes": 804
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/cancellationReason_V4.json",
+      "path": "schemas/shared/lists/telebib/cancellationReason_V4.json",
+      "title": "CancellationReason",
+      "domain": "shared",
+      "hash": "sha256-dac1fcacc593196f477e31892bcb77ee5db2915995f2855991f0595cfd394316",
+      "bytes": 930
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/cashPremiumInvoiceCollectionMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/cashPremiumInvoiceCollectionMethod_V1.json",
+      "title": "CashPremiumInvoiceCollectionMethod",
+      "domain": "shared",
+      "hash": "sha256-1b2d9d4ac2606a43b390a415e16f7d02bbd339e0bde7cfa5d2e8b585ab8ce69b",
+      "bytes": 555
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/changeScheduleType_V3.json",
+      "path": "schemas/shared/lists/telebib/changeScheduleType_V3.json",
+      "title": "ChangeScheduleType",
+      "domain": "shared",
+      "hash": "sha256-8abf5f523805d9f4cdba36440be59c2fed15e322a789722adea6d3d697a7e6f1",
+      "bytes": 1971
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/changeType_V11.json",
+      "path": "schemas/shared/lists/telebib/changeType_V11.json",
+      "title": "ChangeType",
+      "domain": "shared",
+      "hash": "sha256-48f1d66ae0e46c3b0359babf0fcc96d6636d19e130bc5c6dd838191c6c00283e",
+      "bytes": 3298
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/circumstancesOfAccident_V5.json",
+      "path": "schemas/shared/lists/telebib/circumstancesOfAccident_V5.json",
+      "title": "CircumstancesOfAccident",
+      "domain": "shared",
+      "hash": "sha256-20b643c9cd2ce1971b5ed2a5dd75340c3de494083ec761c40bcd3e3584d359a3",
+      "bytes": 32513
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/claimMessageInsurerOriginProcesscode_V4.json",
+      "path": "schemas/shared/lists/telebib/claimMessageInsurerOriginProcesscode_V4.json",
+      "title": "ClaimMessageInsurerOriginProcesscode",
+      "domain": "shared",
+      "hash": "sha256-23e598a5caf9408cc42701860183f482cdd224ca4adc9109c562b6ef73a8128f",
+      "bytes": 17266
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/claimType_V8.json",
+      "path": "schemas/shared/lists/telebib/claimType_V8.json",
+      "title": "ClaimType",
+      "domain": "shared",
+      "hash": "sha256-c7f0cab038e8002743df976de00030b37ef9cea23b045607fe1789b9888993e3",
+      "bytes": 20931
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/clientFacingCollectionMethod_V3.json",
+      "path": "schemas/shared/lists/telebib/clientFacingCollectionMethod_V3.json",
+      "title": "ClientFacingCollectionMethod",
+      "domain": "shared",
+      "hash": "sha256-e75b99ee272d1df6ad60c4963f4f86790d5a3eada1ef1d5ca7e3ef2c9260c202",
+      "bytes": 2383
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json",
+      "path": "schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json",
+      "title": "CoInsuranceCompanyType",
+      "domain": "shared",
+      "hash": "sha256-69f9149b2093e08a041cbd12b1cdcb8c58464df1c91bb0b00634de6a350e51a4",
+      "bytes": 704
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json",
+      "path": "schemas/shared/lists/telebib/codeListIdentifier_V1.json",
+      "title": "CodeListIdentifier",
+      "domain": "shared",
+      "hash": "sha256-fc470d822ea6f07464ff522e5966b62fedf8cf74802324d60bc73e48d637ad26",
+      "bytes": 2086
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json",
+      "path": "schemas/shared/lists/telebib/communicationLanguage_V3.json",
+      "title": "CommunicationLanguage",
+      "domain": "shared",
+      "hash": "sha256-254127401c0d89070ceba3d2790ecc9d05d58d3417895d480844a9e5445c01d4",
+      "bytes": 652
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationType_V1.json",
+      "path": "schemas/shared/lists/telebib/communicationType_V1.json",
+      "title": "CommunicationType",
+      "domain": "shared",
+      "hash": "sha256-fda48348eade194de9cbfb82515ce34fb5347105913bf3540bce37bdf86a3878",
+      "bytes": 583
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/connexityReason_V3.json",
+      "path": "schemas/shared/lists/telebib/connexityReason_V3.json",
+      "title": "ConnexityReason",
+      "domain": "shared",
+      "hash": "sha256-5aca07d0cc47a3506df7d51ea4378a06d515fbdbe0316c830ec0d9f874c3e23a",
+      "bytes": 1374
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/constructionType_V2.json",
+      "path": "schemas/shared/lists/telebib/constructionType_V2.json",
+      "title": "ConstructionType",
+      "domain": "shared",
+      "hash": "sha256-229eb3df793483bf11f016c93832bef99942b858c30cf425d8f32a7ca6e233a1",
+      "bytes": 1785
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/contentsTheftCoverageType_V3.json",
+      "path": "schemas/shared/lists/telebib/contentsTheftCoverageType_V3.json",
+      "title": "ContentsTheftCoverageType",
+      "domain": "shared",
+      "hash": "sha256-83b984ee74f6e45cc0f4466454b126f8978c61dc41db9a3b691ad07066b62a86",
+      "bytes": 812
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/conventionType_V2.json",
+      "path": "schemas/shared/lists/telebib/conventionType_V2.json",
+      "title": "ConventionType",
+      "domain": "shared",
+      "hash": "sha256-b48e17513156e78484a8b81c8e059acd453a90144073c50012238c9a645e9b3d",
+      "bytes": 793
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/counterPartyRole_V1.json",
+      "path": "schemas/shared/lists/telebib/counterPartyRole_V1.json",
+      "title": "CounterPartyRole",
+      "domain": "shared",
+      "hash": "sha256-7540f4fb021a006e3852dc6b414dba1d72232a5a03130ec88569b79fca377153",
+      "bytes": 1476
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/coverQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/coverQualifier_V1.json",
+      "title": "CoverQualifier",
+      "domain": "shared",
+      "hash": "sha256-c22e54c90934450e86124a016972b44ebfe10990ecc2d7918c087dd8310054ed",
+      "bytes": 25610
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityCause_V1.json",
+      "path": "schemas/shared/lists/telebib/coveredDisabilityCause_V1.json",
+      "title": "CoveredDisabilityCause",
+      "domain": "shared",
+      "hash": "sha256-fb6eb362856d6d78d7d573cf892815e92d16d2a31e233f95d1ce05b17faf3c83",
+      "bytes": 736
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityType_V1.json",
+      "path": "schemas/shared/lists/telebib/coveredDisabilityType_V1.json",
+      "title": "CoveredDisabilityType",
+      "domain": "shared",
+      "hash": "sha256-91b58ade59309dcfc0d9ba8d79e02cada2b73169c0c16adbe6a1877b3420b4fb",
+      "bytes": 921
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/creditorType_V1.json",
+      "path": "schemas/shared/lists/telebib/creditorType_V1.json",
+      "title": "CreditorType",
+      "domain": "shared",
+      "hash": "sha256-59357fb52259229ed74dba48759dd3ec755d2aaa5986d09192fe29423b3cc3f5",
+      "bytes": 522
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/currencyCode_V3.json",
+      "path": "schemas/shared/lists/telebib/currencyCode_V3.json",
+      "title": "CurrencyCode",
+      "domain": "shared",
+      "hash": "sha256-6b14406be738a8424ad6976ab83562b610acf60611f9e0601b102976d523598f",
+      "bytes": 2315
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/damageObjectDefinedIn_V1.json",
+      "path": "schemas/shared/lists/telebib/damageObjectDefinedIn_V1.json",
+      "title": "DamageObjectDefinedIn",
+      "domain": "shared",
+      "hash": "sha256-4c00bbe1496b77476ed4c06865b1f7fbff349657dcb9b46ae7700881e20c8be6",
+      "bytes": 816
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/deductibleQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/deductibleQualifier_V1.json",
+      "title": "DeductibleQualifier",
+      "domain": "shared",
+      "hash": "sha256-333145c50be72b7c9e773652ab64a5daef2aa8c01013e7b8a9eca140fe8b26eb",
+      "bytes": 2021
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/difficultyType_V1.json",
+      "path": "schemas/shared/lists/telebib/difficultyType_V1.json",
+      "title": "DifficultyType",
+      "domain": "shared",
+      "hash": "sha256-02ebb21e3750513abd977329f2c9e69abd7b3141bfdf8f52fc155a0c8d410908",
+      "bytes": 616
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/digitalSignatureRequirement_V3.json",
+      "path": "schemas/shared/lists/telebib/digitalSignatureRequirement_V3.json",
+      "title": "DigitalSignatureRequirement",
+      "domain": "shared",
+      "hash": "sha256-a92179bc3461bca8315b088421ca169cb883a18a2eeebdc19a4c7f3f776bea9d",
+      "bytes": 1535
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/digitalSignatureType_V3.json",
+      "path": "schemas/shared/lists/telebib/digitalSignatureType_V3.json",
+      "title": "DigitalSignatureType",
+      "domain": "shared",
+      "hash": "sha256-426fc8e0192e1014de23fe0782e6fbe97541d7746c6c43a5cd59157720ecad9d",
+      "bytes": 767
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/disabilityEvolutionType_V1.json",
+      "path": "schemas/shared/lists/telebib/disabilityEvolutionType_V1.json",
+      "title": "DisabilityEvolutionType",
+      "domain": "shared",
+      "hash": "sha256-43cd67b4669c5cbb1732f882f8b3ff0d7cf3f717f823be14dcf94a9eb4d15dd3",
+      "bytes": 806
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/distributionChannelType_V1.json",
+      "path": "schemas/shared/lists/telebib/distributionChannelType_V1.json",
+      "title": "DistributionChannelType",
+      "domain": "shared",
+      "hash": "sha256-138f595509eb264bb8ce1e0172f10ab927375a05176831afa2cbedbb432d9147",
+      "bytes": 1222
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/documentNature_V7.json",
+      "path": "schemas/shared/lists/telebib/documentNature_V7.json",
+      "title": "DocumentNature",
+      "domain": "shared",
+      "hash": "sha256-dbef005f4c93c3b5ab96b9f10c4660605e65d553f2cbbc4fcafacf0597e23818",
+      "bytes": 2203
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/documentQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/documentQualifier_V1.json",
+      "title": "DocumentQualifier",
+      "domain": "shared",
+      "hash": "sha256-12111fee52f5bc63b63c3343915c61019cabac9735dbdb19795fa772d6749ff3",
+      "bytes": 19134
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/documentRecipient_V4.json",
+      "path": "schemas/shared/lists/telebib/documentRecipient_V4.json",
+      "title": "DocumentRecipient",
+      "domain": "shared",
+      "hash": "sha256-b8fea4596bdb9438842b03e3ec3222daa268bdd177d33f06ae602b735c80b462",
+      "bytes": 2558
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json",
+      "path": "schemas/shared/lists/telebib/domainCode_V2.json",
+      "title": "DomainCode",
+      "domain": "shared",
+      "hash": "sha256-93a5934c2fcddb9933e34626d23bd0d3e8a8e3feb6ccdaa373d1bad0a02c609e",
+      "bytes": 2371
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/driverType_V1.json",
+      "path": "schemas/shared/lists/telebib/driverType_V1.json",
+      "title": "DriverType",
+      "domain": "shared",
+      "hash": "sha256-c1212977038472cb0d2173a2784fcf5499a42ac521191f1f6637cfdacbd93225",
+      "bytes": 475
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/driverVehicleRelationship_V1.json",
+      "path": "schemas/shared/lists/telebib/driverVehicleRelationship_V1.json",
+      "title": "DriverVehicleRelationship",
+      "domain": "shared",
+      "hash": "sha256-d5efb8e3e54ba2a65f498b5c15a725621bda5ff99b3d350a460ce07628c0559d",
+      "bytes": 792
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/drivingLicenceCategory_V5.json",
+      "path": "schemas/shared/lists/telebib/drivingLicenceCategory_V5.json",
+      "title": "DrivingLicenceCategory",
+      "domain": "shared",
+      "hash": "sha256-eea50007700df07562fcd33de3df8f19d3bd456a2d94716762d99ccfcdab05e2",
+      "bytes": 2778
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/droneClassLabel_V1.json",
+      "path": "schemas/shared/lists/telebib/droneClassLabel_V1.json",
+      "title": "DroneClassLabel",
+      "domain": "shared",
+      "hash": "sha256-1cb278dd4ed3ba96dc1e09ddd24262dbd17b42fb04fb5de5b3cafe40807ec91e",
+      "bytes": 948
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/droneFlightExecutionCategory_V1.json",
+      "path": "schemas/shared/lists/telebib/droneFlightExecutionCategory_V1.json",
+      "title": "DroneFlightExecutionCategory",
+      "domain": "shared",
+      "hash": "sha256-81e1f9c0ff030e1dc49a76a97a7f281cab7a2d7fdead98df047d1a24c5aec64c",
+      "bytes": 595
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/droneUsageCategory_V1.json",
+      "path": "schemas/shared/lists/telebib/droneUsageCategory_V1.json",
+      "title": "DroneUsageCategory",
+      "domain": "shared",
+      "hash": "sha256-303f9ae0f805a118e529ad26a4f9935d631d522ea33282946276d4e708e81543",
+      "bytes": 897
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/durationUnit_V1.json",
+      "path": "schemas/shared/lists/telebib/durationUnit_V1.json",
+      "title": "DurationUnit",
+      "domain": "shared",
+      "hash": "sha256-d6276217fb4f4445fa64089604c7b6504a14933306ea24e7a693118b49434036",
+      "bytes": 1920
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/dwellingTypeDetail_V4.json",
+      "path": "schemas/shared/lists/telebib/dwellingTypeDetail_V4.json",
+      "title": "DwellingTypeDetail",
+      "domain": "shared",
+      "hash": "sha256-35e8a91244f659eee8b4f286b90699cc615435722bd4d6a4fb2b069b8b014766",
+      "bytes": 2194
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/dwellingType_V7.json",
+      "path": "schemas/shared/lists/telebib/dwellingType_V7.json",
+      "title": "DwellingType",
+      "domain": "shared",
+      "hash": "sha256-e5e3df8b63d986ca97b3b22e230cd15fe64adc75d25fa614c245a758eef58082",
+      "bytes": 722
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/enginePlacement_V1.json",
+      "path": "schemas/shared/lists/telebib/enginePlacement_V1.json",
+      "title": "EnginePlacement",
+      "domain": "shared",
+      "hash": "sha256-6635f39d02d4de2c26a39bda4c00a91029973d84476205d05b4fcf5007d8d677",
+      "bytes": 912
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/exchangeUnitActionCoded_V1.json",
+      "path": "schemas/shared/lists/telebib/exchangeUnitActionCoded_V1.json",
+      "title": "ExchangeUnitActionCoded",
+      "domain": "shared",
+      "hash": "sha256-18c53b12dbf09cb5dbabf8699c546ecd88371bf4dbf4c2966f9913d043794a1e",
+      "bytes": 42562
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/exchangeUnitType_V1.json",
+      "path": "schemas/shared/lists/telebib/exchangeUnitType_V1.json",
+      "title": "ExchangeUnitType",
+      "domain": "shared",
+      "hash": "sha256-2d93f56c92c9bdccb652b49735c1a9223a2dfbd31778edce55ac11909d493c5e",
+      "bytes": 2732
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertAppointmentType_V1.json",
+      "path": "schemas/shared/lists/telebib/expertAppointmentType_V1.json",
+      "title": "ExpertAppointmentType",
+      "domain": "shared",
+      "hash": "sha256-64a54a635a7147df835c01f8ab05ff299dd9d06a2e6133589e49b43a635155de",
+      "bytes": 506
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertMandateType_V3.json",
+      "path": "schemas/shared/lists/telebib/expertMandateType_V3.json",
+      "title": "ExpertMandateType",
+      "domain": "shared",
+      "hash": "sha256-64706ce761a124b8fec2bfac5034a4420ded2cee3e6f15db80b958c5faaa7933",
+      "bytes": 3010
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertType_V2.json",
+      "path": "schemas/shared/lists/telebib/expertType_V2.json",
+      "title": "ExpertType",
+      "domain": "shared",
+      "hash": "sha256-74770072c5395c42570b95da3ed21c2240b0981932df879c586f6c98592bf409",
+      "bytes": 873
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseForm_V1.json",
+      "path": "schemas/shared/lists/telebib/expertiseForm_V1.json",
+      "title": "ExpertiseForm",
+      "domain": "shared",
+      "hash": "sha256-b030fff1891f7f58a9fe4524f71d2a8c6fd1f57bb86fc78a6b27445e08123c7b",
+      "bytes": 577
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseRequestOrigin_V1.json",
+      "path": "schemas/shared/lists/telebib/expertiseRequestOrigin_V1.json",
+      "title": "ExpertiseRequestOrigin",
+      "domain": "shared",
+      "hash": "sha256-2d2f9b73f74edb5be308f9be16d28a56be934ce6f4fab1a23ab93ea3d78dfbb5",
+      "bytes": 684
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseTrigger_V1.json",
+      "path": "schemas/shared/lists/telebib/expertiseTrigger_V1.json",
+      "title": "ExpertiseTrigger",
+      "domain": "shared",
+      "hash": "sha256-14847b8d655e190818ad315029c5c81fed4198e53fa504881ddc3eaa644aea58",
+      "bytes": 534
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseType_V2.json",
+      "path": "schemas/shared/lists/telebib/expertiseType_V2.json",
+      "title": "ExpertiseType",
+      "domain": "shared",
+      "hash": "sha256-7fbef03ae4f415969326a3f62d77df9373458c459182df1c021b46b2342f2030",
+      "bytes": 2025
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/familyType_V1.json",
+      "path": "schemas/shared/lists/telebib/familyType_V1.json",
+      "title": "FamilyType",
+      "domain": "shared",
+      "hash": "sha256-5111f1b1696db0ba24fedfe34d3abedf74fc0353c201ccb1a3124c516ca06066",
+      "bytes": 812
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/fileStatus_V3.json",
+      "path": "schemas/shared/lists/telebib/fileStatus_V3.json",
+      "title": "FileStatus",
+      "domain": "shared",
+      "hash": "sha256-f49f9443b73983ece26181c83ee1d7b00ebba5f9d1891f4ddef6c99c6648e5b5",
+      "bytes": 1096
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialKnowledgeBySelfStudy_V1.json",
+      "path": "schemas/shared/lists/telebib/financialKnowledgeBySelfStudy_V1.json",
+      "title": "FinancialKnowledgeBySelfStudy",
+      "domain": "shared",
+      "hash": "sha256-6fc3d02bb3b2211fcd76e5afdc8da83caf6118691daf325945c739854ce85edc",
+      "bytes": 673
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialKnowledgeProfessionally_V1.json",
+      "path": "schemas/shared/lists/telebib/financialKnowledgeProfessionally_V1.json",
+      "title": "FinancialKnowledgeProfessionally",
+      "domain": "shared",
+      "hash": "sha256-f8c69d669dc7c6a1aeee7a279c458709951a4b436f756b55da3411109eee3858",
+      "bytes": 682
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialProfiling_V1.json",
+      "path": "schemas/shared/lists/telebib/financialProfiling_V1.json",
+      "title": "FinancialProfiling",
+      "domain": "shared",
+      "hash": "sha256-f7281e8f6b0ea750beceb68aec9449ebd9ca0d66c90716c13f198a916f0d847a",
+      "bytes": 666
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationImmovableProperty_V1.json",
+      "path": "schemas/shared/lists/telebib/financialSituationImmovableProperty_V1.json",
+      "title": "FinancialSituationImmovableProperty",
+      "domain": "shared",
+      "hash": "sha256-66daefc0cccb06659476a672a75696456614f7a0d3a73d81bc575d0bb846c106",
+      "bytes": 931
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationMonthlyExpenses_V1.json",
+      "path": "schemas/shared/lists/telebib/financialSituationMonthlyExpenses_V1.json",
+      "title": "FinancialSituationMonthlyExpenses",
+      "domain": "shared",
+      "hash": "sha256-49285dd15d8560342a4ce0d10068d2ac756ed551c7b13309e3fa58b720b8fc68",
+      "bytes": 870
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationMonthlySavings_V1.json",
+      "path": "schemas/shared/lists/telebib/financialSituationMonthlySavings_V1.json",
+      "title": "FinancialSituationMonthlySavings",
+      "domain": "shared",
+      "hash": "sha256-603339638c42e682afcb3c20d0c7eb557943264353c3180220de37d8abf4c2d6",
+      "bytes": 855
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationMovableProperty_V1.json",
+      "path": "schemas/shared/lists/telebib/financialSituationMovableProperty_V1.json",
+      "title": "FinancialSituationMovableProperty",
+      "domain": "shared",
+      "hash": "sha256-4d8f1594198148bff04c4083e6dfdd38ef9fd64265afdcdac194d72e1075de7a",
+      "bytes": 1068
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationNetMonthlyIncome_V1.json",
+      "path": "schemas/shared/lists/telebib/financialSituationNetMonthlyIncome_V1.json",
+      "title": "FinancialSituationNetMonthlyIncome",
+      "domain": "shared",
+      "hash": "sha256-6a1c87e236fc49675a1b52db866909f4bce338ea17d83100fff46fd56cff4b93",
+      "bytes": 885
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationOneYearOutlook_V1.json",
+      "path": "schemas/shared/lists/telebib/financialSituationOneYearOutlook_V1.json",
+      "title": "FinancialSituationOneYearOutlook",
+      "domain": "shared",
+      "hash": "sha256-2590b337f7567b493ef080c0b761de908c898db9e220cf1e03209a1470590421",
+      "bytes": 641
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/firstContactPoint_V1.json",
+      "path": "schemas/shared/lists/telebib/firstContactPoint_V1.json",
+      "title": "FirstContactPoint",
+      "domain": "shared",
+      "hash": "sha256-bb198c0415df9a489232f006c664e58c12d08b1e3a81965d0a45e9565d55ddc5",
+      "bytes": 1778
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/fleetType_V1.json",
+      "path": "schemas/shared/lists/telebib/fleetType_V1.json",
+      "title": "FleetType",
+      "domain": "shared",
+      "hash": "sha256-23bf3e8233954f19bf2298fe5038cf3169d4346a0405d947709fbdcc6ad6ac60",
+      "bytes": 845
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/fsmaRegisteredActivity_V1.json",
+      "path": "schemas/shared/lists/telebib/fsmaRegisteredActivity_V1.json",
+      "title": "FsmaRegisteredActivity",
+      "domain": "shared",
+      "hash": "sha256-8666e2b84ee40496f3765a73229e1ca1286b8c4e632376f88306a03909072c61",
+      "bytes": 1601
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/fundSwitchReason_V1.json",
+      "path": "schemas/shared/lists/telebib/fundSwitchReason_V1.json",
+      "title": "FundSwitchReason",
+      "domain": "shared",
+      "hash": "sha256-a6a0255dca3a7381f185553397a6df7db87994937ce72f77ccd3e4d5bdf58c4c",
+      "bytes": 1199
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/furnitureCapitalUnit_V2.json",
+      "path": "schemas/shared/lists/telebib/furnitureCapitalUnit_V2.json",
+      "title": "FurnitureCapitalUnit",
+      "domain": "shared",
+      "hash": "sha256-717d9700e7420d863a1ff7739ec921576e3cc740ee73de800e1f3ba67aebfe75",
+      "bytes": 755
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/geographicalCoordinateSystem_V1.json",
+      "path": "schemas/shared/lists/telebib/geographicalCoordinateSystem_V1.json",
+      "title": "GeographicalCoordinateSystem",
+      "domain": "shared",
+      "hash": "sha256-235ca72a530c6a1e964640dd2c23a374b46c9158714907e5e06e496135e8f7ac",
+      "bytes": 497
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/glazingType_V1.json",
+      "path": "schemas/shared/lists/telebib/glazingType_V1.json",
+      "title": "GlazingType",
+      "domain": "shared",
+      "hash": "sha256-cc474d331e783b1c3f8c4abeeec8f5eafbd262b5490d5b8b4a7c6f9f373cc934",
+      "bytes": 938
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/goodsIntendedUsageType_V1.json",
+      "path": "schemas/shared/lists/telebib/goodsIntendedUsageType_V1.json",
+      "title": "GoodsIntendedUsageType",
+      "domain": "shared",
+      "hash": "sha256-0cb1393de3e6547fc672228f1e46a6f1603e9cc70587699d581840ddd3191b5a",
+      "bytes": 644
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/groupType_V1.json",
+      "path": "schemas/shared/lists/telebib/groupType_V1.json",
+      "title": "GroupType",
+      "domain": "shared",
+      "hash": "sha256-d8ce96f7f2b271ac720e65103e36abe4fdd05a4706ef96e5033cbc0fe8a273e7",
+      "bytes": 1070
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json",
+      "path": "schemas/shared/lists/telebib/guaranteeType_V1.json",
+      "title": "GuaranteeType",
+      "domain": "shared",
+      "hash": "sha256-9a5a4eb9bd9c6eb54e7489b8da1c8e3f30123278a2d8d1d62f14a04154e52f54",
+      "bytes": 27241
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteedReturnType_V1.json",
+      "path": "schemas/shared/lists/telebib/guaranteedReturnType_V1.json",
+      "title": "GuaranteedReturnType",
+      "domain": "shared",
+      "hash": "sha256-06ccb31b91c3cc02d1e6fdfbc0e1a04180d3dc49ab95e47ee5f7ce16b5b5d469",
+      "bytes": 569
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/indexTypeCoded_V1.json",
+      "path": "schemas/shared/lists/telebib/indexTypeCoded_V1.json",
+      "title": "IndexTypeCoded",
+      "domain": "shared",
+      "hash": "sha256-3649dc693c1bfd8f042beafb68285f40b565c333fb3bd55c8d9b816eed50cab5",
+      "bytes": 6700
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/informationGatheringMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/informationGatheringMethod_V1.json",
+      "title": "InformationGatheringMethod",
+      "domain": "shared",
+      "hash": "sha256-1cebcbae6634d64c6009829fd2974d42153653a935201f7290f465e79d72962a",
+      "bytes": 957
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/informexDeductibleType_V1.json",
+      "path": "schemas/shared/lists/telebib/informexDeductibleType_V1.json",
+      "title": "InformexDeductibleType",
+      "domain": "shared",
+      "hash": "sha256-e73add350ea3b8ba51bac9d9248939711c53b70341a068b5489ef5591387f614",
+      "bytes": 691
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/instalmentCollectionMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/instalmentCollectionMethod_V1.json",
+      "title": "InstalmentCollectionMethod",
+      "domain": "shared",
+      "hash": "sha256-e894744661ef6075ba8c03ffc1c051be1ad28dc6874a870ac69af949f56c7495",
+      "bytes": 628
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/insuredValueType_V2.json",
+      "path": "schemas/shared/lists/telebib/insuredValueType_V2.json",
+      "title": "InsuredValueType",
+      "domain": "shared",
+      "hash": "sha256-39599664742b42c50c8ac245cbe664493dad33ed6004d295d47a3a7524aaf8f6",
+      "bytes": 1143
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/interimPremiumInvoiceCollectionMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/interimPremiumInvoiceCollectionMethod_V1.json",
+      "title": "InterimPremiumInvoiceCollectionMethod",
+      "domain": "shared",
+      "hash": "sha256-470185724a6eaa263bd520265d6f37ee8171a4df72d861ddd9622178ea5ba8cc",
+      "bytes": 564
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/intrusionMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/intrusionMethod_V1.json",
+      "title": "IntrusionMethod",
+      "domain": "shared",
+      "hash": "sha256-535e9d8419ab094af0d530ba79568f70016e4545c6db2bc63daef8f32edfeafe",
+      "bytes": 695
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentOrigin_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentOrigin_V1.json",
+      "title": "InvestmentOrigin",
+      "domain": "shared",
+      "hash": "sha256-41c02c6ca5edb08bd5082adc030eb04f567cccbf8ee43bae796d0d16c043b77b",
+      "bytes": 548
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInCapitalisationWithGuaranteedReturn_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInCapitalisationWithGuaranteedReturn_V1.json",
+      "title": "InvestmentsInCapitalisationWithGuaranteedReturn",
+      "domain": "shared",
+      "hash": "sha256-db4a8e5e1cb4d8ff1e69136418d753f7b545f73944ad0695528341bec6aed983",
+      "bytes": 688
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInLifeWithCapitalProtection_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInLifeWithCapitalProtection_V1.json",
+      "title": "InvestmentsInLifeWithCapitalProtection",
+      "domain": "shared",
+      "hash": "sha256-767a4f6e2922bf00f4b3eb23174b1983d7c4021fe870ae9051cb25d509ec88b4",
+      "bytes": 661
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInLifeWithGuaranteedReturn_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInLifeWithGuaranteedReturn_V1.json",
+      "title": "InvestmentsInLifeWithGuaranteedReturn",
+      "domain": "shared",
+      "hash": "sha256-e19cbc136e5df6bc291e524196293e7197400428a1e006a2b51131d3c0e46596",
+      "bytes": 658
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInLifeWithPartiallyGuaranteedReturn_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInLifeWithPartiallyGuaranteedReturn_V1.json",
+      "title": "InvestmentsInLifeWithPartiallyGuaranteedReturn",
+      "domain": "shared",
+      "hash": "sha256-050a98b9ccd8c1d20078e1d6dc618922d5c25d4b6ac6c918671f568cb83042cf",
+      "bytes": 685
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInLifeWithoutGuaranteedReturn_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInLifeWithoutGuaranteedReturn_V1.json",
+      "title": "InvestmentsInLifeWithoutGuaranteedReturn",
+      "domain": "shared",
+      "hash": "sha256-e69532a68e43ae646fa94343231f0a38ab104faf74a46aa814a9462f8851f8f2",
+      "bytes": 667
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInOtherFinancialProducts_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInOtherFinancialProducts_V1.json",
+      "title": "InvestmentsInOtherFinancialProducts",
+      "domain": "shared",
+      "hash": "sha256-49f5e60bfc0d8ccda7b4bad47a1352a50294775e10269f49555c365f2441fa01",
+      "bytes": 652
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInUnderlyingAssetsBonds_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInUnderlyingAssetsBonds_V1.json",
+      "title": "InvestmentsInUnderlyingAssetsBonds",
+      "domain": "shared",
+      "hash": "sha256-e6eb3713a420d62cff2162b0a5b783c3c1e740d3ed1b27027c11a133a145cf97",
+      "bytes": 649
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInUnderlyingAssetsOther_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInUnderlyingAssetsOther_V1.json",
+      "title": "InvestmentsInUnderlyingAssetsOther",
+      "domain": "shared",
+      "hash": "sha256-232dd4f01e0dcea27c8b7e6f2f21f16c7f76d0c2b6135144f3b400c8c37cb531",
+      "bytes": 649
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentsInUnderlyingAssetsShares_V1.json",
+      "path": "schemas/shared/lists/telebib/investmentsInUnderlyingAssetsShares_V1.json",
+      "title": "InvestmentsInUnderlyingAssetsShares",
+      "domain": "shared",
+      "hash": "sha256-388c147edf92760230d81cc2ef53a7236706424b9a13ee21fc514aa97e7e19aa",
+      "bytes": 652
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/isPremiumInvoiceWithConditionsImpact_V2.json",
+      "path": "schemas/shared/lists/telebib/isPremiumInvoiceWithConditionsImpact_V2.json",
+      "title": "IsPremiumInvoiceWithConditionsImpact",
+      "domain": "shared",
+      "hash": "sha256-7e4c4d9a285fd54d81d588308d8ca44318a1300d6fa18d2df6a858f976c240c1",
+      "bytes": 969
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/isVehicleImmobilised_V1.json",
+      "path": "schemas/shared/lists/telebib/isVehicleImmobilised_V1.json",
+      "title": "IsVehicleImmobilised",
+      "domain": "shared",
+      "hash": "sha256-8cd30a9bcc8ade88ea3c4e3673214fca01558a2b77d0be940e295404d75aa19d",
+      "bytes": 585
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/jobCategoryCoded_V1.json",
+      "path": "schemas/shared/lists/telebib/jobCategoryCoded_V1.json",
+      "title": "JobCategoryCoded",
+      "domain": "shared",
+      "hash": "sha256-7095437439352b10e7eeb163287842f04c60d2305174cc1c8d23ccae754a5db8",
+      "bytes": 1072
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/jobQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/jobQualifier_V1.json",
+      "title": "JobQualifier",
+      "domain": "shared",
+      "hash": "sha256-78844e36f6fe474503ac0b43d4b83f48904e1cd9f4b70891ad18aa5bd5c08153",
+      "bytes": 660
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/legalFormCode_V15.json",
+      "path": "schemas/shared/lists/telebib/legalFormCode_V15.json",
+      "title": "LegalFormCode",
+      "domain": "shared",
+      "hash": "sha256-ef979cfe4b0c88c967e4b71e24ac67329e2a2f5b4000cfaf543c59393a616e39",
+      "bytes": 18719
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityOrProbableLiability_V2.json",
+      "path": "schemas/shared/lists/telebib/liabilityOrProbableLiability_V2.json",
+      "title": "LiabilityOrProbableLiability",
+      "domain": "shared",
+      "hash": "sha256-30199c2ad9dc93fde35f45f463ae80f1e7529e8bf08f045f08409c91e70df5d3",
+      "bytes": 1572
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityPrivateLifeCoverageType_V2.json",
+      "path": "schemas/shared/lists/telebib/liabilityPrivateLifeCoverageType_V2.json",
+      "title": "LiabilityPrivateLifeCoverageType",
+      "domain": "shared",
+      "hash": "sha256-379df4d2662d8f1551ee74e7712133e948086d1ecd5f6901c456818faacbb5eb",
+      "bytes": 5797
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/lifeGuaranteeType_V1.json",
+      "path": "schemas/shared/lists/telebib/lifeGuaranteeType_V1.json",
+      "title": "LifeGuaranteeType",
+      "domain": "shared",
+      "hash": "sha256-b2415d42cc69557ca537c7cc86642af8f2c11098873ef0b2eee42b3c98d3ef0a",
+      "bytes": 746
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/lifePremiumTaxTreatment_V8.json",
+      "path": "schemas/shared/lists/telebib/lifePremiumTaxTreatment_V8.json",
+      "title": "LifePremiumTaxTreatment",
+      "domain": "shared",
+      "hash": "sha256-0578d134b11cb72deb5f07e8e2130cd142acbd942616a39a58be9fa7c9e9759a",
+      "bytes": 2491
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/loanRevisionType_V1.json",
+      "path": "schemas/shared/lists/telebib/loanRevisionType_V1.json",
+      "title": "LoanRevisionType",
+      "domain": "shared",
+      "hash": "sha256-112c8ecb69e9f1f651071e5c46d3fe774b6a752da4c4ec42be554778ceeda778",
+      "bytes": 553
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/loanType_V1.json",
+      "path": "schemas/shared/lists/telebib/loanType_V1.json",
+      "title": "LoanType",
+      "domain": "shared",
+      "hash": "sha256-6b9825fba836be06256569ffea0fd0799de76f3533f234dd0d349a40c551d32c",
+      "bytes": 727
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/lossQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/lossQualifier_V1.json",
+      "title": "LossQualifier",
+      "domain": "shared",
+      "hash": "sha256-99d72ea5372ab1fea6b6a3f78cfa445c688a9999411a575af470f3c12d5b9dac",
+      "bytes": 863
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mainSavingsObjective_V1.json",
+      "path": "schemas/shared/lists/telebib/mainSavingsObjective_V1.json",
+      "title": "MainSavingsObjective",
+      "domain": "shared",
+      "hash": "sha256-6aaf9ab762be847e0602659205fd399ad82be8c22dd2b3021636b86e7eaa577e",
+      "bytes": 1241
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/managedBy_V2.json",
+      "path": "schemas/shared/lists/telebib/managedBy_V2.json",
+      "title": "ManagedBy",
+      "domain": "shared",
+      "hash": "sha256-13c0333387c6a4ca0a80c958f021e7214174f8adef66e64546aefecc3a569d79",
+      "bytes": 608
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/maritalStatus_V5.json",
+      "path": "schemas/shared/lists/telebib/maritalStatus_V5.json",
+      "title": "MaritalStatus",
+      "domain": "shared",
+      "hash": "sha256-b4d550d8b52d002ce4c396cddebcb78642e316b9344b0397782eecc25e8f2c4f",
+      "bytes": 1409
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageDeedType_V1.json",
+      "path": "schemas/shared/lists/telebib/mortgageDeedType_V1.json",
+      "title": "MortgageDeedType",
+      "domain": "shared",
+      "hash": "sha256-3e62c78207cbbeaa6d8c4d47ac2a0848fea35b367056bd7fb9904f2041ea63ae",
+      "bytes": 582
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageRank_V1.json",
+      "path": "schemas/shared/lists/telebib/mortgageRank_V1.json",
+      "title": "MortgageRank",
+      "domain": "shared",
+      "hash": "sha256-2189e5c91637e732325b1e8617a7f42b60140b9fd2e13c1dba8d48c449b447d8",
+      "bytes": 626
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageReferenceIndexPeriodicity_V1.json",
+      "path": "schemas/shared/lists/telebib/mortgageReferenceIndexPeriodicity_V1.json",
+      "title": "MortgageReferenceIndexPeriodicity",
+      "domain": "shared",
+      "hash": "sha256-67ed396f8c1d3739509ab3ad6ac95099a8c7de888209863b60f4e87e300ed724",
+      "bytes": 719
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/motherTongueLanguage_V3.json",
+      "path": "schemas/shared/lists/telebib/motherTongueLanguage_V3.json",
+      "title": "MotherTongueLanguage",
+      "domain": "shared",
+      "hash": "sha256-294262ca7f9fc07898d86be22400b9266dc8fa06c3548323ff5d7910d98f9d47",
+      "bytes": 2196
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/movementCode_V1.json",
+      "path": "schemas/shared/lists/telebib/movementCode_V1.json",
+      "title": "MovementCode",
+      "domain": "shared",
+      "hash": "sha256-fc996d37230a286ecbd7c9bfafe7be44a0e896a300b062ef278fa06a2a077415",
+      "bytes": 681
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/movementDueToPerequation_V1.json",
+      "path": "schemas/shared/lists/telebib/movementDueToPerequation_V1.json",
+      "title": "MovementDueToPerequation",
+      "domain": "shared",
+      "hash": "sha256-cc6921749f0a8961ba94edc87ea7476bccf9bc2faa255a8e94376e37b4ef1d9a",
+      "bytes": 573
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/movementInCommercialProgramme_V2.json",
+      "path": "schemas/shared/lists/telebib/movementInCommercialProgramme_V2.json",
+      "title": "MovementInCommercialProgramme",
+      "domain": "shared",
+      "hash": "sha256-179af87820141338d9a0e3f479c24fdaf442c0397f39f81f50efaf76fce653e6",
+      "bytes": 699
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mpbCodeBrokerOrigin_V18.json",
+      "path": "schemas/shared/lists/telebib/mpbCodeBrokerOrigin_V18.json",
+      "title": "MpbCodeBrokerOrigin",
+      "domain": "shared",
+      "hash": "sha256-5cba90308a6fb29879c21c027c37ef240abe74c3b2359d01972919c865743994",
+      "bytes": 10389
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mpbCodeInsurerOrigin_V18.json",
+      "path": "schemas/shared/lists/telebib/mpbCodeInsurerOrigin_V18.json",
+      "title": "MpbCodeInsurerOrigin",
+      "domain": "shared",
+      "hash": "sha256-ba8bd74853e7fe19f7769d94abbc5e03f9c30ea03f9401a39493e96d76d9b20a",
+      "bytes": 4358
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/msbCodeBrokerOrigin_V6.json",
+      "path": "schemas/shared/lists/telebib/msbCodeBrokerOrigin_V6.json",
+      "title": "MsbCodeBrokerOrigin",
+      "domain": "shared",
+      "hash": "sha256-33f83de90a9054f3baa84ee1aa327f28a442ddc2f1fbef7cd96769f61de3b273",
+      "bytes": 10937
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/multimediafileTypeCode_V1.json",
+      "path": "schemas/shared/lists/telebib/multimediafileTypeCode_V1.json",
+      "title": "MultimediafileTypeCode",
+      "domain": "shared",
+      "hash": "sha256-0d09397313816835f6dfdf09fb4f0f2d6e6597370c6da7c9e87bea57155a0062",
+      "bytes": 1509
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/mutualityAffiliationType_V1.json",
+      "path": "schemas/shared/lists/telebib/mutualityAffiliationType_V1.json",
+      "title": "MutualityAffiliationType",
+      "domain": "shared",
+      "hash": "sha256-08fcd6254728965c61078130c8008e8759d01c13203a907c1f27163a0bc55bac",
+      "bytes": 601
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json",
+      "path": "schemas/shared/lists/telebib/nationality_V12.json",
+      "title": "Nationality",
+      "domain": "shared",
+      "hash": "sha256-f55e4fd4dfa109c54a2db64a62914c6a7e7eaea405f7166577d4363df037ed19",
+      "bytes": 24217
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json",
+      "path": "schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json",
+      "title": "NaturalOrLegalPersonCode",
+      "domain": "shared",
+      "hash": "sha256-763b40c399843a232b3451d3deb3bb8a1ec7a1041302d71422e898c6c31e7c88",
+      "bytes": 766
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfAccidentInLiability_V1.json",
+      "path": "schemas/shared/lists/telebib/natureOfAccidentInLiability_V1.json",
+      "title": "NatureOfAccidentInLiability",
+      "domain": "shared",
+      "hash": "sha256-1851433c44ef01fd290ad165ca42c8377319db597316bbeb2b51344f6e5a97fd",
+      "bytes": 684
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfWorksCarriedOut_V2.json",
+      "path": "schemas/shared/lists/telebib/natureOfWorksCarriedOut_V2.json",
+      "title": "NatureOfWorksCarriedOut",
+      "domain": "shared",
+      "hash": "sha256-19c8ce9c72be35ff04d8c0ad0ea58ad1bc71fb3f1f12ed67b2a28bb4a7df0366",
+      "bytes": 3481
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/nauticalLicenceCategory_V1.json",
+      "path": "schemas/shared/lists/telebib/nauticalLicenceCategory_V1.json",
+      "title": "NauticalLicenceCategory",
+      "domain": "shared",
+      "hash": "sha256-7a7eee3abd06a9ae4e6ffd6fc1c9a21de8c9226b24fe6453bef081b27c8bb0e8",
+      "bytes": 595
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/numberPlateFormat_V3.json",
+      "path": "schemas/shared/lists/telebib/numberPlateFormat_V3.json",
+      "title": "NumberPlateFormat",
+      "domain": "shared",
+      "hash": "sha256-4cc106ad93a2408082b4e1d986d3b33e8be55144601e0a6d0274eec0a4b11db2",
+      "bytes": 719
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/objectQualifier_V1.json",
+      "title": "ObjectQualifier",
+      "domain": "shared",
+      "hash": "sha256-ae6c5dcb49ad2a9eace4dad620a7aed42aee19eecfa61567d1c1075fcad3fb8b",
+      "bytes": 5255
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/objectivesHorizon_V1.json",
+      "path": "schemas/shared/lists/telebib/objectivesHorizon_V1.json",
+      "title": "ObjectivesHorizon",
+      "domain": "shared",
+      "hash": "sha256-22ed736532a276bbad86b722da9f2a14e475e5b848e880a653777ebfd3638681",
+      "bytes": 801
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/occupancyDegree_V4.json",
+      "path": "schemas/shared/lists/telebib/occupancyDegree_V4.json",
+      "title": "OccupancyDegree",
+      "domain": "shared",
+      "hash": "sha256-ba5f59139d5b530e16f6cb4923b4e63d740cf8bd3cb1de64290f8ebf3dbd0fa8",
+      "bytes": 683
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/outstandingBalanceType_V1.json",
+      "path": "schemas/shared/lists/telebib/outstandingBalanceType_V1.json",
+      "title": "OutstandingBalanceType",
+      "domain": "shared",
+      "hash": "sha256-bec74db89e1c58ed5f7bdcbe09e7fcba08dba833b52425e0f16362f14add131c",
+      "bytes": 644
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/ownershipType_V2.json",
+      "path": "schemas/shared/lists/telebib/ownershipType_V2.json",
+      "title": "OwnershipType",
+      "domain": "shared",
+      "hash": "sha256-52bf2ec6de9900305693088abb1b3850becbf105fe0119e226b35bbfd7a6aacd",
+      "bytes": 689
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/parkingSpace_V3.json",
+      "path": "schemas/shared/lists/telebib/parkingSpace_V3.json",
+      "title": "ParkingSpace",
+      "domain": "shared",
+      "hash": "sha256-ee58e903ac9ef562d8a7d0a35704b97581e2ef6af3d4dfd5710f243377f7e781",
+      "bytes": 1457
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/partyQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/partyQualifier_V1.json",
+      "title": "PartyQualifier",
+      "domain": "shared",
+      "hash": "sha256-5b375f966f3616bf42d60863b155afc375cbe13273e97d1dc6c7fca0f91a5335",
+      "bytes": 7186
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentIssuerType_V1.json",
+      "path": "schemas/shared/lists/telebib/paymentIssuerType_V1.json",
+      "title": "PaymentIssuerType",
+      "domain": "shared",
+      "hash": "sha256-b519fd0b57953f37f2a75969520e102ec3424f15aef1cb09e9fa57b87f6ae7c4",
+      "bytes": 1800
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentMethod_V3.json",
+      "path": "schemas/shared/lists/telebib/paymentMethod_V3.json",
+      "title": "PaymentMethod",
+      "domain": "shared",
+      "hash": "sha256-5a7bd1bd450827cb2ef076aabd410a7a7a35928022ff1fc98a75b12c0da74188",
+      "bytes": 565
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentNature_V2.json",
+      "path": "schemas/shared/lists/telebib/paymentNature_V2.json",
+      "title": "PaymentNature",
+      "domain": "shared",
+      "hash": "sha256-9e8f409e0dc9bbd208fa8375c9ea5da3156ead1a8d48b388ff629b44e80dacda",
+      "bytes": 825
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentPeriodicity_V5.json",
+      "path": "schemas/shared/lists/telebib/paymentPeriodicity_V5.json",
+      "title": "PaymentPeriodicity",
+      "domain": "shared",
+      "hash": "sha256-bad448d58cbf1c013026e9bcadd07a6048eaad52b612525bd476611a5a301533",
+      "bytes": 2043
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/pedalAssistance_V1.json",
+      "path": "schemas/shared/lists/telebib/pedalAssistance_V1.json",
+      "title": "PedalAssistance",
+      "domain": "shared",
+      "hash": "sha256-4c4659529e8bbdd5c3d9ef2930f3ead1d8444f32834b20dfa3a07a87a8d016e4",
+      "bytes": 730
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/periodQualifier_V1.json",
+      "path": "schemas/shared/lists/telebib/periodQualifier_V1.json",
+      "title": "PeriodQualifier",
+      "domain": "shared",
+      "hash": "sha256-5f615613a694cd6200a5047afb7d0bcb61c7922aa3af45441f3e760c4f84c424",
+      "bytes": 1582
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/permanentDisabilityCapitalPayoutType_V1.json",
+      "path": "schemas/shared/lists/telebib/permanentDisabilityCapitalPayoutType_V1.json",
+      "title": "PermanentDisabilityCapitalPayoutType",
+      "domain": "shared",
+      "hash": "sha256-5603c6c271102dcb96b398ff007be9405324a42273b211d8523e28319c4e9968",
+      "bytes": 588
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/personScope_V1.json",
+      "path": "schemas/shared/lists/telebib/personScope_V1.json",
+      "title": "PersonScope",
+      "domain": "shared",
+      "hash": "sha256-687cf76dc8eb777c68404dc422c52a2dc836b18e7d51d25e8acad66f4972e76f",
+      "bytes": 608
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/placementMandateStatus_V1.json",
+      "path": "schemas/shared/lists/telebib/placementMandateStatus_V1.json",
+      "title": "PlacementMandateStatus",
+      "domain": "shared",
+      "hash": "sha256-f9b3979f4bdc5ff04b1fe2a2802245d1ab6a28deee17a16ca633cc8a0958bb39",
+      "bytes": 1191
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/policyDigitalPreference_V2.json",
+      "path": "schemas/shared/lists/telebib/policyDigitalPreference_V2.json",
+      "title": "PolicyDigitalPreference",
+      "domain": "shared",
+      "hash": "sha256-745347fe9edaa2ea73c693eb16ef08e6db3e9cd1ae21d45cc91f8e12ea3fdf80",
+      "bytes": 865
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/policyStatus_V3.json",
+      "path": "schemas/shared/lists/telebib/policyStatus_V3.json",
+      "title": "PolicyStatus",
+      "domain": "shared",
+      "hash": "sha256-3a80490d9927cc74e5298d1e109bb9b00ae7b5549ff40da0b0a1e04fd97f0c0e",
+      "bytes": 906
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json",
+      "path": "schemas/shared/lists/telebib/policyType_V11.json",
+      "title": "PolicyType",
+      "domain": "shared",
+      "hash": "sha256-3f7b2b0e58c8143d62bb09b4ce2760899aa8bdb61186a5e82cd4049017eb8d76",
+      "bytes": 20056
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/prefabType_V1.json",
+      "path": "schemas/shared/lists/telebib/prefabType_V1.json",
+      "title": "PrefabType",
+      "domain": "shared",
+      "hash": "sha256-b1f508dd85b81c24440f7fe286f184ba44cea425565aabf27edead38e3002f6d",
+      "bytes": 527
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumCalculationMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/premiumCalculationMethod_V1.json",
+      "title": "PremiumCalculationMethod",
+      "domain": "shared",
+      "hash": "sha256-6836177828f89f5862afa96dc9fabb44708c7cb206cdd22faffb5b2d928812ca",
+      "bytes": 649
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCancellationReason_V1.json",
+      "path": "schemas/shared/lists/telebib/premiumInvoiceCancellationReason_V1.json",
+      "title": "PremiumInvoiceCancellationReason",
+      "domain": "shared",
+      "hash": "sha256-8bfee707a84f476d961a7a3db1d8463d4ad167fff6ebf56f08ddd37c770642bf",
+      "bytes": 818
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCollectionMethod_V1.json",
+      "path": "schemas/shared/lists/telebib/premiumInvoiceCollectionMethod_V1.json",
+      "title": "PremiumInvoiceCollectionMethod",
+      "domain": "shared",
+      "hash": "sha256-974c4633fa071be15a8d69ab73e29601206850f5b8ec1bd748a8c6856a9d53ca",
+      "bytes": 543
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCollectionStatus_V4.json",
+      "path": "schemas/shared/lists/telebib/premiumInvoiceCollectionStatus_V4.json",
+      "title": "PremiumInvoiceCollectionStatus",
+      "domain": "shared",
+      "hash": "sha256-22eab1a2759e5f37a81bad926e83a25c930cea91d02635d0e01266b4fed083bf",
+      "bytes": 1786
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceType_V2.json",
+      "path": "schemas/shared/lists/telebib/premiumInvoiceType_V2.json",
+      "title": "PremiumInvoiceType",
+      "domain": "shared",
+      "hash": "sha256-57466b972944e126aed7781bc5859d4eea54d4bded2d2cdc9a3fa9f2f0a61c1d",
+      "bytes": 1125
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumPaymentOrigin_V2.json",
+      "path": "schemas/shared/lists/telebib/premiumPaymentOrigin_V2.json",
+      "title": "PremiumPaymentOrigin",
+      "domain": "shared",
+      "hash": "sha256-3a90bfddfbbde8833f8560c0cae910c0a6efbdec9372e6cd6c20fdc9b0b3da48",
+      "bytes": 1356
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/preventionMeasures_V1.json",
+      "path": "schemas/shared/lists/telebib/preventionMeasures_V1.json",
+      "title": "PreventionMeasures",
+      "domain": "shared",
+      "hash": "sha256-359118f9051388303e5396399386ce10c887ce4bcd076e283666ecdb6643f1bb",
+      "bytes": 409
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/previousBonusMalusClass_V3.json",
+      "path": "schemas/shared/lists/telebib/previousBonusMalusClass_V3.json",
+      "title": "PreviousBonusMalusClass",
+      "domain": "shared",
+      "hash": "sha256-f47864bd1ef71ab0aa30c1f55a45ee9cb10fa4e2259888515e1617383a258b64",
+      "bytes": 740
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/previousBonusMalusGrade_V2.json",
+      "path": "schemas/shared/lists/telebib/previousBonusMalusGrade_V2.json",
+      "title": "PreviousBonusMalusGrade",
+      "domain": "shared",
+      "hash": "sha256-504f759c3cb7b97fea27b192086248d74fcf66cfe78df514e42a1d3242f9fcd1",
+      "bytes": 7158
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/projectWithoutCoverAcceptanceStatus_V1.json",
+      "path": "schemas/shared/lists/telebib/projectWithoutCoverAcceptanceStatus_V1.json",
+      "title": "ProjectWithoutCoverAcceptanceStatus",
+      "domain": "shared",
+      "hash": "sha256-734704c0a0307cfb973e53bc92fd2269de9593ece3abcc92d19162ea2176ad5d",
+      "bytes": 1273
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/propulsionType_V2.json",
+      "path": "schemas/shared/lists/telebib/propulsionType_V2.json",
+      "title": "PropulsionType",
+      "domain": "shared",
+      "hash": "sha256-ccc2d4eb207770e19d7f28f44c421a624f84a09977371861034c4754b6b43379",
+      "bytes": 853
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/protectionAndTheftPreventionTypes_V4.json",
+      "path": "schemas/shared/lists/telebib/protectionAndTheftPreventionTypes_V4.json",
+      "title": "ProtectionAndTheftPreventionTypes",
+      "domain": "shared",
+      "hash": "sha256-e307a3f3c235cc301afa774c81909a2f63c84f1173ee483c284b13a8f8a427f5",
+      "bytes": 2355
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/receivedAccidentStatementVersion_V1.json",
+      "path": "schemas/shared/lists/telebib/receivedAccidentStatementVersion_V1.json",
+      "title": "ReceivedAccidentStatementVersion",
+      "domain": "shared",
+      "hash": "sha256-a9fb1d8b33f6edafd1029dc9fb6b02f119dc5d245e4e7bd7298bcbbd3db05bb3",
+      "bytes": 563
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfInsuranceCertificate_V1.json",
+      "path": "schemas/shared/lists/telebib/recipientOfInsuranceCertificate_V1.json",
+      "title": "RecipientOfInsuranceCertificate",
+      "domain": "shared",
+      "hash": "sha256-21cd8a5b09511dfcb1a4bcfb6614f7d93d65b2aea1be785861caddf222a17561",
+      "bytes": 1044
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfTheDocument_V1.json",
+      "path": "schemas/shared/lists/telebib/recipientOfTheDocument_V1.json",
+      "title": "RecipientOfTheDocument",
+      "domain": "shared",
+      "hash": "sha256-f7505d99f0b76135d301f068fc22a2ec53a66c7784183b7821705aa6fa0b9bda",
+      "bytes": 572
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfThePayment_V1.json",
+      "path": "schemas/shared/lists/telebib/recipientOfThePayment_V1.json",
+      "title": "RecipientOfThePayment",
+      "domain": "shared",
+      "hash": "sha256-884d101b4a37e5118cae91b8bbf20f3dae4113b2578a61a965ad220297cd0149",
+      "bytes": 1033
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientTypeCoded_V1.json",
+      "path": "schemas/shared/lists/telebib/recipientTypeCoded_V1.json",
+      "title": "RecipientTypeCoded",
+      "domain": "shared",
+      "hash": "sha256-ee67e17989218f757c013a1f7635cc35acae3579910a96ab362ac9152ec957d8",
+      "bytes": 3081
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/recourseWaiverConsequence_V1.json",
+      "path": "schemas/shared/lists/telebib/recourseWaiverConsequence_V1.json",
+      "title": "RecourseWaiverConsequence",
+      "domain": "shared",
+      "hash": "sha256-a0e1836679ef7399e4a11ef640ad336c3cac5f03526a887abf4f9e2a3da702f3",
+      "bytes": 558
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/reducedCapacityType_V2.json",
+      "path": "schemas/shared/lists/telebib/reducedCapacityType_V2.json",
+      "title": "ReducedCapacityType",
+      "domain": "shared",
+      "hash": "sha256-f245f67294ae19e2103bac125873cf87e3577ed0456bb9de85e6898a08dd75b8",
+      "bytes": 735
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/referenceBonusMalusClass_V3.json",
+      "path": "schemas/shared/lists/telebib/referenceBonusMalusClass_V3.json",
+      "title": "ReferenceBonusMalusClass",
+      "domain": "shared",
+      "hash": "sha256-d0c8c80a458ff71c6c50228cbb0b757c3b26bb45050e2daaa857834b0bd0e6f2",
+      "bytes": 743
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/referenceBonusMalusGrade_V2.json",
+      "path": "schemas/shared/lists/telebib/referenceBonusMalusGrade_V2.json",
+      "title": "ReferenceBonusMalusGrade",
+      "domain": "shared",
+      "hash": "sha256-34e5adfa20d189b63a8cc6dbd892a58d9a9506b0e3a3d1e55b3cdcb423393b8f",
+      "bytes": 7161
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipBetweenPolicyHolderAndRiskObject_V6.json",
+      "path": "schemas/shared/lists/telebib/relationshipBetweenPolicyHolderAndRiskObject_V6.json",
+      "title": "RelationshipBetweenPolicyHolderAndRiskObject",
+      "domain": "shared",
+      "hash": "sha256-7bc90e11362feed3a471507a85fda4b8757a80db3a0c625fc2080e73722f587e",
+      "bytes": 2780
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipPolicyHolderToCauser_V1.json",
+      "path": "schemas/shared/lists/telebib/relationshipPolicyHolderToCauser_V1.json",
+      "title": "RelationshipPolicyHolderToCauser",
+      "domain": "shared",
+      "hash": "sha256-a4043a512eac65ec2eced3c60f14b5fd0d472e691ea3ae5565e9a34002966ac2",
+      "bytes": 526
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToPolicyHolder_V4.json",
+      "path": "schemas/shared/lists/telebib/relationshipToPolicyHolder_V4.json",
+      "title": "RelationshipToPolicyHolder",
+      "domain": "shared",
+      "hash": "sha256-80c37e0e1d88fe197ef5e14ea89b6fc8f2557932bd31384e4640c490057481cb",
+      "bytes": 2962
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToThirdParty_V1.json",
+      "path": "schemas/shared/lists/telebib/relationshipToThirdParty_V1.json",
+      "title": "RelationshipToThirdParty",
+      "domain": "shared",
+      "hash": "sha256-8c5982d78c02247bc6e2e33bf747d6cc7299997e413a5e63ac81e20782c855ea",
+      "bytes": 592
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/renewalNoticeDigitalPreference_V3.json",
+      "path": "schemas/shared/lists/telebib/renewalNoticeDigitalPreference_V3.json",
+      "title": "RenewalNoticeDigitalPreference",
+      "domain": "shared",
+      "hash": "sha256-0c73e1e8afb68ef9c85af387c4962dd3efbc0c9ba0db89dd04f57038848c3d98",
+      "bytes": 1243
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/renovatedComponents_V1.json",
+      "path": "schemas/shared/lists/telebib/renovatedComponents_V1.json",
+      "title": "RenovatedComponents",
+      "domain": "shared",
+      "hash": "sha256-0e254ee8ad24cd4b4721a3b9d3b5dcd4db01d1a97c8a169c12f3b7aca9c10efb",
+      "bytes": 783
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/repairInKindServiceProviderAppointmentType_V1.json",
+      "path": "schemas/shared/lists/telebib/repairInKindServiceProviderAppointmentType_V1.json",
+      "title": "RepairInKindServiceProviderAppointmentType",
+      "domain": "shared",
+      "hash": "sha256-a91a6ec39d4f251e6909f5879048e1dfc96b47777139b92a040444673341a0c7",
+      "bytes": 668
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/repaymentType_V2.json",
+      "path": "schemas/shared/lists/telebib/repaymentType_V2.json",
+      "title": "RepaymentType",
+      "domain": "shared",
+      "hash": "sha256-4abf2693bda407ff3864522e05f4090ebff3ecdbe769470e40dc95518ec55c7f",
+      "bytes": 839
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/residenceType_V1.json",
+      "path": "schemas/shared/lists/telebib/residenceType_V1.json",
+      "title": "ResidenceType",
+      "domain": "shared",
+      "hash": "sha256-7023de60aaf4b5dc8c5873d93c9fb008f38a2f55bea6037b85cc70b79945e079",
+      "bytes": 675
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/returnRequestReason_V1.json",
+      "path": "schemas/shared/lists/telebib/returnRequestReason_V1.json",
+      "title": "ReturnRequestReason",
+      "domain": "shared",
+      "hash": "sha256-1ebf24651655c4f97852275ff096eafc4eb4d783c8a1e5e96d48676897a1dd86",
+      "bytes": 1208
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/riggingType_V1.json",
+      "path": "schemas/shared/lists/telebib/riggingType_V1.json",
+      "title": "RiggingType",
+      "domain": "shared",
+      "hash": "sha256-9eb68446bc2b0540a4eabb1c838f5db6d5a0245ba141bfef25680d06f81f10c6",
+      "bytes": 1227
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudeAlternativeAssets_V1.json",
+      "path": "schemas/shared/lists/telebib/riskAttitudeAlternativeAssets_V1.json",
+      "title": "RiskAttitudeAlternativeAssets",
+      "domain": "shared",
+      "hash": "sha256-50438c31f033814808a3bf2d3174e10b51ae5ba20ca3b6d0fbb67515eb60460c",
+      "bytes": 843
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudePreferences_V1.json",
+      "path": "schemas/shared/lists/telebib/riskAttitudePreferences_V1.json",
+      "title": "RiskAttitudePreferences",
+      "domain": "shared",
+      "hash": "sha256-016fe07d048893035749f1cc5977169595574ac25b3fd0fd8c13dcd48eb6f2ae",
+      "bytes": 897
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudeShortTermDownturnTolerance_V1.json",
+      "path": "schemas/shared/lists/telebib/riskAttitudeShortTermDownturnTolerance_V1.json",
+      "title": "RiskAttitudeShortTermDownturnTolerance",
+      "domain": "shared",
+      "hash": "sha256-70d1edb1b6e7b5b2a85fb7189dae9ca4f76d7513009d93869d2dcaa58f11c195",
+      "bytes": 918
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudeVolatilityTolerance_V1.json",
+      "path": "schemas/shared/lists/telebib/riskAttitudeVolatilityTolerance_V1.json",
+      "title": "RiskAttitudeVolatilityTolerance",
+      "domain": "shared",
+      "hash": "sha256-926608d7647d6e3d3a8f5742c6a97aea0437acf3aefef0990c1a12fcde08c9b3",
+      "bytes": 728
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/roleOfThePolicyHolderInTheClaim_V1.json",
+      "path": "schemas/shared/lists/telebib/roleOfThePolicyHolderInTheClaim_V1.json",
+      "title": "RoleOfThePolicyHolderInTheClaim",
+      "domain": "shared",
+      "hash": "sha256-6ec91903fd3d2fc13416c678f16d98c69d965e5b333e2687189c080c239890a2",
+      "bytes": 718
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/roofCoveringTypeDetail_V1.json",
+      "path": "schemas/shared/lists/telebib/roofCoveringTypeDetail_V1.json",
+      "title": "RoofCoveringTypeDetail",
+      "domain": "shared",
+      "hash": "sha256-6cb185cf9b4a5a93f10e1990ed68b5d036c1c6e07daee23ecd15369935a4ac6e",
+      "bytes": 1733
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/roofCoveringType_V3.json",
+      "path": "schemas/shared/lists/telebib/roofCoveringType_V3.json",
+      "title": "RoofCoveringType",
+      "domain": "shared",
+      "hash": "sha256-7b3b5a4a1f48e9dca00269945bdd244755b86e49cd046274684c68f12c3b3acc",
+      "bytes": 1093
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sanctions_V2.json",
+      "path": "schemas/shared/lists/telebib/sanctions_V2.json",
+      "title": "Sanctions",
+      "domain": "shared",
+      "hash": "sha256-2df8f78a1871a9b827729ee0ad0da13a7b81330e3e163c9347e1df2de4aeef25",
+      "bytes": 566
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasClaimFileStatusCode_V1.json",
+      "path": "schemas/shared/lists/telebib/sasClaimFileStatusCode_V1.json",
+      "title": "SasClaimFileStatusCode",
+      "domain": "shared",
+      "hash": "sha256-4ee51cb66d4e66ec0346f5c849c3bbedc84847fd082131899dfc616c808a1e5c",
+      "bytes": 518
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasDriverDataAvailabilityProcesscode_V1.json",
+      "path": "schemas/shared/lists/telebib/sasDriverDataAvailabilityProcesscode_V1.json",
+      "title": "SasDriverDataAvailabilityProcesscode",
+      "domain": "shared",
+      "hash": "sha256-01262500d829081d27d29e0424261d3c2e3a6d1afd8d05ae311fa52ee214d999",
+      "bytes": 701
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasDriverLiabilityCode_V1.json",
+      "path": "schemas/shared/lists/telebib/sasDriverLiabilityCode_V1.json",
+      "title": "SasDriverLiabilityCode",
+      "domain": "shared",
+      "hash": "sha256-cc45cf654ecd922f68df636912d75a56372ccff78ec067eb859e281eaffd7a3a",
+      "bytes": 718
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasInsuredVehicleUsageCode_V1.json",
+      "path": "schemas/shared/lists/telebib/sasInsuredVehicleUsageCode_V1.json",
+      "title": "SasInsuredVehicleUsageCode",
+      "domain": "shared",
+      "hash": "sha256-10c96c04ddcb0d9bc55de0f368a21c6becf7f5be3ef9013fe8f141ed492b2463",
+      "bytes": 656
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sectorAgreement_V4.json",
+      "path": "schemas/shared/lists/telebib/sectorAgreement_V4.json",
+      "title": "SectorAgreement",
+      "domain": "shared",
+      "hash": "sha256-0bea6f15b70af7927db73bd4e2c0a6a41c5444e7c9521acb80a100204c76fd96",
+      "bytes": 2357
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/segmentationCriterion_V1.json",
+      "path": "schemas/shared/lists/telebib/segmentationCriterion_V1.json",
+      "title": "SegmentationCriterion",
+      "domain": "shared",
+      "hash": "sha256-b9d288c1b0e8972a26e4345afb7c9eb681b720ebb658e46223afb31f1ed6ca57",
+      "bytes": 815
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/senderTypeCoded_V1.json",
+      "path": "schemas/shared/lists/telebib/senderTypeCoded_V1.json",
+      "title": "SenderTypeCoded",
+      "domain": "shared",
+      "hash": "sha256-be51c0c81c5d820336b643f96019ad1036473ea178ecdc00ca4983a2f93c67d7",
+      "bytes": 2982
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json",
+      "path": "schemas/shared/lists/telebib/sex_V2.json",
+      "title": "Sex",
+      "domain": "shared",
+      "hash": "sha256-b9a04543dd187cb7ffda04a40b5b8ede2a13eb137b38da260a89c9deac2ee537",
+      "bytes": 780
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/smokerType_V1.json",
+      "path": "schemas/shared/lists/telebib/smokerType_V1.json",
+      "title": "SmokerType",
+      "domain": "shared",
+      "hash": "sha256-9726f3226e9288edf9c8720464ba41a7954787cc5ba64d2295c19ad186073b39",
+      "bytes": 551
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/socialStatus_V6.json",
+      "path": "schemas/shared/lists/telebib/socialStatus_V6.json",
+      "title": "SocialStatus",
+      "domain": "shared",
+      "hash": "sha256-2cb7717dae2ede4089f25f47f9406f82f80b0d74112d73fd4b12cbb5ccbfb66e",
+      "bytes": 3631
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/sourceOfFunds_V2.json",
+      "path": "schemas/shared/lists/telebib/sourceOfFunds_V2.json",
+      "title": "SourceOfFunds",
+      "domain": "shared",
+      "hash": "sha256-b9eca064509778bcbe3d789e489ddf90052c19ceb8cfc55db76c18f30fa80aeb",
+      "bytes": 805
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/splittingCostsCommunicationCode_V1.json",
+      "path": "schemas/shared/lists/telebib/splittingCostsCommunicationCode_V1.json",
+      "title": "SplittingCostsCommunicationCode",
+      "domain": "shared",
+      "hash": "sha256-7924dfc903ac11253b70a4c65e6ca8c820796f4c6ad1a5c010029bcf8a2b5ca6",
+      "bytes": 573
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/standardBeneficiaryType_V3.json",
+      "path": "schemas/shared/lists/telebib/standardBeneficiaryType_V3.json",
+      "title": "StandardBeneficiaryType",
+      "domain": "shared",
+      "hash": "sha256-916ca65474ca531c1f4807547bd561fef5ddc443db798763369077c4b9151402",
+      "bytes": 3010
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/statementType_V1.json",
+      "path": "schemas/shared/lists/telebib/statementType_V1.json",
+      "title": "StatementType",
+      "domain": "shared",
+      "hash": "sha256-28a2ab7b63aa43f99cd88d953b20ae259666405c6e27a81d8e486a33b4a340f7",
+      "bytes": 571
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/statusCoded_V1.json",
+      "path": "schemas/shared/lists/telebib/statusCoded_V1.json",
+      "title": "StatusCoded",
+      "domain": "shared",
+      "hash": "sha256-a0d11620817238d1f87e0e8677fd45ec707c99a8fb893745da11c26b870f9fc8",
+      "bytes": 620
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/supplementaryTaxStatus_V2.json",
+      "path": "schemas/shared/lists/telebib/supplementaryTaxStatus_V2.json",
+      "title": "SupplementaryTaxStatus",
+      "domain": "shared",
+      "hash": "sha256-3f439ca23e51e9b9fe8da9c246b3502e855d2d348c1dbfa441fb0a1f1b5be479",
+      "bytes": 1730
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/suspensionReason_V3.json",
+      "path": "schemas/shared/lists/telebib/suspensionReason_V3.json",
+      "title": "SuspensionReason",
+      "domain": "shared",
+      "hash": "sha256-43ef5ef1c6621d0da8c4b0565431827279d858ad6561842826fc0d61394dea2a",
+      "bytes": 1057
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/taxDeductibilityType_V1.json",
+      "path": "schemas/shared/lists/telebib/taxDeductibilityType_V1.json",
+      "title": "TaxDeductibilityType",
+      "domain": "shared",
+      "hash": "sha256-9b920950c3277f8b87cd401197d3c3fd74119a568d39206fb3ea499ff7e4013b",
+      "bytes": 670
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/taxExemptionGrade_V1.json",
+      "path": "schemas/shared/lists/telebib/taxExemptionGrade_V1.json",
+      "title": "TaxExemptionGrade",
+      "domain": "shared",
+      "hash": "sha256-4719d3ee6dbbaa38069c374d3d8584e956100f592d8b6cdbbf6f0ddba0b36177",
+      "bytes": 546
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/taxStatus_V3.json",
+      "path": "schemas/shared/lists/telebib/taxStatus_V3.json",
+      "title": "TaxStatus",
+      "domain": "shared",
+      "hash": "sha256-0dc9676b5d9c46053ccb6e38d19605d582b57519f366b1f654b9072583ff2014",
+      "bytes": 2971
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/technicalInspectionOutcome_V1.json",
+      "path": "schemas/shared/lists/telebib/technicalInspectionOutcome_V1.json",
+      "title": "TechnicalInspectionOutcome",
+      "domain": "shared",
+      "hash": "sha256-f95912704f9c26b48637d50d5c2efc59420ab1e57bd8bde97e519fb3f06724ac",
+      "bytes": 653
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/temporaryAccommodationType_V1.json",
+      "path": "schemas/shared/lists/telebib/temporaryAccommodationType_V1.json",
+      "title": "TemporaryAccommodationType",
+      "domain": "shared",
+      "hash": "sha256-53b3ba931c7c421c35db6f0eeb232aad79bcd055d02a0f1f177f78bbad8c9f52",
+      "bytes": 739
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/tenYearCertificateType_V1.json",
+      "path": "schemas/shared/lists/telebib/tenYearCertificateType_V1.json",
+      "title": "TenYearCertificateType",
+      "domain": "shared",
+      "hash": "sha256-128f62dc8eebaefd22d321b5505533ad8aadcc6d89017c50343297b4bb143660",
+      "bytes": 717
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/terminationReason_V6.json",
+      "path": "schemas/shared/lists/telebib/terminationReason_V6.json",
+      "title": "TerminationReason",
+      "domain": "shared",
+      "hash": "sha256-20df4ae5c892c74f86388cc8a0b80d443d94a6f23a019bcf2ed9b1dbbb80c6c8",
+      "bytes": 2829
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/title_V1.json",
+      "path": "schemas/shared/lists/telebib/title_V1.json",
+      "title": "Title",
+      "domain": "shared",
+      "hash": "sha256-3b44d4d9fe94b42e95743242d82228efea878eb208d66be46534ea5fc9da217e",
+      "bytes": 5997
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/towBarPullCapacity_V2.json",
+      "path": "schemas/shared/lists/telebib/towBarPullCapacity_V2.json",
+      "title": "TowBarPullCapacity",
+      "domain": "shared",
+      "hash": "sha256-d16ea7cee17ccf4566049b68bc32ed93a333e2e2a70d8857a83f24f18bf13ca9",
+      "bytes": 800
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/transferReason_V1.json",
+      "path": "schemas/shared/lists/telebib/transferReason_V1.json",
+      "title": "TransferReason",
+      "domain": "shared",
+      "hash": "sha256-aacaedf9c5845501bbcbad067e181775cd55835d643e0a89c080e3b49e9d1706",
+      "bytes": 571
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/transmissionType_V2.json",
+      "path": "schemas/shared/lists/telebib/transmissionType_V2.json",
+      "title": "TransmissionType",
+      "domain": "shared",
+      "hash": "sha256-f2102c33c5978543e9805384ff9b76ee851e2ed45f8844f5ea29a0eb1176100c",
+      "bytes": 887
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/travelTransportType_V1.json",
+      "path": "schemas/shared/lists/telebib/travelTransportType_V1.json",
+      "title": "TravelTransportType",
+      "domain": "shared",
+      "hash": "sha256-ee914c44198527588cc7c2c21a847101a1dd297fa4a1761a418f174be80ad751",
+      "bytes": 1205
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfClienteleCode_V2.json",
+      "path": "schemas/shared/lists/telebib/typeOfClienteleCode_V2.json",
+      "title": "TypeOfClienteleCode",
+      "domain": "shared",
+      "hash": "sha256-3eea8be8ad54d0df4b7ff3e58bbf8368b78f0480414b78f66e79da71f511deba",
+      "bytes": 745
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfDocumentSentToInsurer_V1.json",
+      "path": "schemas/shared/lists/telebib/typeOfDocumentSentToInsurer_V1.json",
+      "title": "TypeOfDocumentSentToInsurer",
+      "domain": "shared",
+      "hash": "sha256-27f0b534d0dac53cf23d3350ea937ac2b31a36d93fefef3fd9c5fd62e070b2c4",
+      "bytes": 2653
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfPolicyPackageCode_V2.json",
+      "path": "schemas/shared/lists/telebib/typeOfPolicyPackageCode_V2.json",
+      "title": "TypeOfPolicyPackageCode",
+      "domain": "shared",
+      "hash": "sha256-5a016d0fe4fa3a0202723b39f8495249abd9ddf04187cb7143c976ac97aed203",
+      "bytes": 772
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfQuotationCode_V2.json",
+      "path": "schemas/shared/lists/telebib/typeOfQuotationCode_V2.json",
+      "title": "TypeOfQuotationCode",
+      "domain": "shared",
+      "hash": "sha256-a5b69ce28847d452d322cd24915dc5ce6ad5c2cf4121aa63987e73d258dd380b",
+      "bytes": 865
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/valuationSystem_V8.json",
+      "path": "schemas/shared/lists/telebib/valuationSystem_V8.json",
+      "title": "ValuationSystem",
+      "domain": "shared",
+      "hash": "sha256-49ede0f0cddf47a7f8004d2ea622db1ebb59d47a2a1ca49a3dc1e0441391c4aa",
+      "bytes": 3141
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleAdaptations_V1.json",
+      "path": "schemas/shared/lists/telebib/vehicleAdaptations_V1.json",
+      "title": "VehicleAdaptations",
+      "domain": "shared",
+      "hash": "sha256-a65d96843b9af52924da15f28884223fbd6c80c70bdf34059cf58b913ffa5f6c",
+      "bytes": 409
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleAntiTheftSystems_V13.json",
+      "path": "schemas/shared/lists/telebib/vehicleAntiTheftSystems_V13.json",
+      "title": "VehicleAntiTheftSystems",
+      "domain": "shared",
+      "hash": "sha256-7829666b1d58ca92434d8edc28f6e1ee9fcba26773d9cd85d7ffed44e9e14ce9",
+      "bytes": 1362
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleColour_V1.json",
+      "path": "schemas/shared/lists/telebib/vehicleColour_V1.json",
+      "title": "VehicleColour",
+      "domain": "shared",
+      "hash": "sha256-cc2f657afe84319af75be941c3815e514834bb68c5ffe9560281a597beb4565a",
+      "bytes": 1176
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleCompensationValueBasisType_V2.json",
+      "path": "schemas/shared/lists/telebib/vehicleCompensationValueBasisType_V2.json",
+      "title": "VehicleCompensationValueBasisType",
+      "domain": "shared",
+      "hash": "sha256-f93b31720ed901ef350b9f5b8824cbce782e518c5fc4fe8eeba43f2c6a86f995",
+      "bytes": 717
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleOnDeclaration_V1.json",
+      "path": "schemas/shared/lists/telebib/vehicleOnDeclaration_V1.json",
+      "title": "VehicleOnDeclaration",
+      "domain": "shared",
+      "hash": "sha256-fa6886f2d3729e4ed36844d67f281a6a92021f038ba9f4e73fc192a091fcf5a5",
+      "bytes": 509
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleUsageAtAccident_V1.json",
+      "path": "schemas/shared/lists/telebib/vehicleUsageAtAccident_V1.json",
+      "title": "VehicleUsageAtAccident",
+      "domain": "shared",
+      "hash": "sha256-210b7015be3f6f92d537bc3d99fc0436e58ad0db89bb0d3bb77845d95cf92946",
+      "bytes": 672
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleUse_V7.json",
+      "path": "schemas/shared/lists/telebib/vehicleUse_V7.json",
+      "title": "VehicleUse",
+      "domain": "shared",
+      "hash": "sha256-3e02820848dd30b07be23d7d5005bcdd0c9501cb9aefa0007436cc0b5b8e51d8",
+      "bytes": 5016
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleValueCalculationBasisType_V9.json",
+      "path": "schemas/shared/lists/telebib/vehicleValueCalculationBasisType_V9.json",
+      "title": "VehicleValueCalculationBasisType",
+      "domain": "shared",
+      "hash": "sha256-e0c12dd478ae14a26e94aa516f4d5734e5c0d5a38b7b242d33fdee9c33735b9e",
+      "bytes": 1159
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/veridassProcessingCode_V1.json",
+      "path": "schemas/shared/lists/telebib/veridassProcessingCode_V1.json",
+      "title": "VeridassProcessingCode",
+      "domain": "shared",
+      "hash": "sha256-7f43d92a18bc795fe90844ca41b4ca147508a092a8092ff67f3855c22ef99085",
+      "bytes": 1903
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselEngineFuelType_V1.json",
+      "path": "schemas/shared/lists/telebib/vesselEngineFuelType_V1.json",
+      "title": "VesselEngineFuelType",
+      "domain": "shared",
+      "hash": "sha256-c8ac2cf73ce2ddce9db87b8df81ea5a64bc20e978d2a58ac4343ad8cde5bc9bc",
+      "bytes": 781
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselHullMaterial_V1.json",
+      "path": "schemas/shared/lists/telebib/vesselHullMaterial_V1.json",
+      "title": "VesselHullMaterial",
+      "domain": "shared",
+      "hash": "sha256-7b735926babb210f9516516086d58a166d4b684df5dde1947061adf737f1dc60",
+      "bytes": 939
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselType_V2.json",
+      "path": "schemas/shared/lists/telebib/vesselType_V2.json",
+      "title": "VesselType",
+      "domain": "shared",
+      "hash": "sha256-db7f90d795a831f98f727a90df684d0d9a60f2b3035db53ce9f7817a12af8530",
+      "bytes": 2423
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselUsage_V1.json",
+      "path": "schemas/shared/lists/telebib/vesselUsage_V1.json",
+      "title": "VesselUsage",
+      "domain": "shared",
+      "hash": "sha256-81cc3e8c88f459a7d5b4ba2bcc46d1ae59437b5204c83cdbd49a8ae53e0b3709",
+      "bytes": 599
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/voluntaryInsuranceCertificateType_V1.json",
+      "path": "schemas/shared/lists/telebib/voluntaryInsuranceCertificateType_V1.json",
+      "title": "VoluntaryInsuranceCertificateType",
+      "domain": "shared",
+      "hash": "sha256-447974c26a5e09c02718f2db7ab008f4cc286799ed047198dc866d31af83f9b0",
+      "bytes": 678
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/waiverOfRecourseType_V5.json",
+      "path": "schemas/shared/lists/telebib/waiverOfRecourseType_V5.json",
+      "title": "WaiverOfRecourseType",
+      "domain": "shared",
+      "hash": "sha256-d4ae17711949f0659858152ffc3663a91a255d7d53777ec368ecaec1324873c3",
+      "bytes": 3238
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/waterDamageOrigin_V1.json",
+      "path": "schemas/shared/lists/telebib/waterDamageOrigin_V1.json",
+      "title": "WaterDamageOrigin",
+      "domain": "shared",
+      "hash": "sha256-a082d5f68d4f955807072597d1487da6b9e2988a13efd1bb64c85c774efe1998",
+      "bytes": 849
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/whiteCollarRiskClass_V1.json",
+      "path": "schemas/shared/lists/telebib/whiteCollarRiskClass_V1.json",
+      "title": "WhiteCollarRiskClass",
+      "domain": "shared",
+      "hash": "sha256-191e638415a12fbf2e8cf00a2309270d774cb60b9c3857a6f04b3124c99db550",
+      "bytes": 2537
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/lists/telebib/witnessType_V1.json",
+      "path": "schemas/shared/lists/telebib/witnessType_V1.json",
+      "title": "WitnessType",
+      "domain": "shared",
+      "hash": "sha256-b65f1ffb0ad7fed7df49b4000b78aaf5e2c22a89c3dcf5454cd7dd7e67234f46",
+      "bytes": 464
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json",
+      "path": "schemas/shared/primitives/primitiveTypes.json",
+      "title": "Telebib Primitive Types",
+      "domain": "shared",
+      "hash": "sha256-b9ef1c76c840597fbb96ff4adde9b6a179f8a729c2acf404583a7d20f15e0742",
+      "bytes": 11150
+    },
+    {
+      "id": "https://json.telebib2.org/schemas/technical/M9730.202301.json",
+      "path": "schemas/technical/M9730.202301.json",
+      "mig": "M9730",
+      "release": "202301",
+      "title": "M9730 — Technical object, attached document",
+      "domain": "technical",
+      "state": "active",
+      "hash": "sha256-8d293265de2a90738d3e1b791a7a68bb21812d76ad70f115255ab47cf8bb6315",
+      "bytes": 10295
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/currencyCode_V3.json",
+  "title": "CurrencyCode",
+  "description": "Telebib2 code list 'CurrencyCode' — version 3.",
+  "type": "string",
+  "enum": [ "australianDollar", "canadianDollar", "swissFranc", "danishCrown", "euro", "goldFranc", "poundSterling", "hongKongDollar", "japaneseYen", "norwegianCrown", "newZealandDollar", "saudiRiyal", "swedishCrown", "singaporeDollar", "calculationUnit1", "calculationUnit2", "usDollar", "southAfricanRand", "zaire" ],
+  "x-enum-labels": {
+    "australianDollar": {
+      "fr": "Dollar australien",
+      "nl": "Australische dollar"
+    },
+    "canadianDollar": {
+      "fr": "Dollar canadien",
+      "nl": "Canadese dollar"
+    },
+    "swissFranc": {
+      "fr": "Franc suisse",
+      "nl": "Zwitserse frank"
+    },
+    "danishCrown": {
+      "fr": "Couronne danoise",
+      "nl": "Deense kroon"
+    },
+    "euro": {
+      "fr": "Euro",
+      "nl": "Euro"
+    },
+    "goldFranc": {
+      "fr": "Franc or",
+      "nl": "Goudfrank"
+    },
+    "poundSterling": {
+      "fr": "Livre sterling",
+      "nl": "Brits pond sterling"
+    },
+    "hongKongDollar": {
+      "fr": "Dollar de hong kong",
+      "nl": "Hong kong dollar"
+    },
+    "japaneseYen": {
+      "fr": "Yen japonais",
+      "nl": "Japanse yen"
+    },
+    "norwegianCrown": {
+      "fr": "Couronne norvégienne",
+      "nl": "Noorse kroon"
+    },
+    "newZealandDollar": {
+      "fr": "Dollar néo-zélandais",
+      "nl": "New zealand dollar"
+    },
+    "saudiRiyal": {
+      "fr": "Ryal d'arabie saoudite",
+      "nl": "Saoudi-arabische ryal"
+    },
+    "swedishCrown": {
+      "fr": "Couronne suédoise",
+      "nl": "Zweedse kroon"
+    },
+    "singaporeDollar": {
+      "fr": "Dollar de Singapour",
+      "nl": "Singapore dollar"
+    },
+    "calculationUnit1": {
+      "fr": "Unité de calcul '1'",
+      "nl": "Rekeneenheid '1'"
+    },
+    "calculationUnit2": {
+      "fr": "Unité de calcul '2'",
+      "nl": "Rekeneenheid '2'"
+    },
+    "usDollar": {
+      "fr": "Dollar U.S.",
+      "nl": "U.S. dollar"
+    },
+    "southAfricanRand": {
+      "fr": "Rand sud-africain",
+      "nl": "Zuid-afrikaanse rand"
+    },
+    "zaire": {
+      "fr": "Zaire",
+      "nl": "Zaire"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudeVolatilityTolerance_V1.json",
+  "title": "RiskAttitudeVolatilityTolerance",
+  "description": "Telebib2 code list 'RiskAttitudeVolatilityTolerance' — version 1.",
+  "type": "string",
+  "enum": [ "noReaction", "moderate", "strongly", "veryStrongly" ],
+  "x-enum-labels": {
+    "noReaction": {
+      "fr": "Pas de réaction",
+      "nl": "Geen reactie"
+    },
+    "moderate": {
+      "fr": "Modéré",
+      "nl": "Matig"
+    },
+    "strongly": {
+      "fr": "Fortement",
+      "nl": "Sterk"
+    },
+    "veryStrongly": {
+      "fr": "Très fortement",
+      "nl": "Zeer sterk"
+    }
+  }
+}

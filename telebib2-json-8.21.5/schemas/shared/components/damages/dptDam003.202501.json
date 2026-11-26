@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDam003.202501.json",
+  "title": "DptDam003",
+  "description": "Financial, moral or unspecified loss/damage extension of dptDamGen. The lossQualifier narrows to the financial/moral/generic family.",
+  "description_i18n": {
+    "fr": "Extension dommage financier, moral ou non specifie de dptDamGen. Le lossQualifier est restreint a la famille financier/moral/generique.",
+    "nl": "Financiele, morele of niet-gespecificeerde schade-uitbreiding van dptDamGen. De lossQualifier wordt beperkt tot de familie financieel/moreel/generiek."
+  },
+  "type": "object",
+  "properties": {
+    "lossQualifier": {
+      "description": "Discriminator narrowing this loss entry to the financial, moral or unspecified family.",
+      "description_i18n": {
+        "fr": "Discriminant restreignant cette entree de perte a la famille financiere, morale ou non specifiee.",
+        "nl": "Onderscheidende waarde die deze verliesvermelding beperkt tot de financiele, morele of niet-gespecificeerde familie."
+      },
+      "enum": [ "lossFinancial", "lossMoral", "lossGeneric" ]
+    }
+  }
+}

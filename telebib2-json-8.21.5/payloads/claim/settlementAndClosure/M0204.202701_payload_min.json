@@ -1,0 +1,78 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0204",
+    "exchangeUnitBusinessContentDescriptionVersion": 16,
+    "domain": "noDomainSpecified",
+    "policyType": "individualLife_branch21",
+    "claimReference": {
+     "referenceContent": "CLM-2026-00457"
+    },
+    "policyReference": {
+     "referenceContent": "POL-778812"
+    },
+    "managedBy": "company",
+    "fileStatus": "ongoing",
+    "liabilityOrProbableLiability": "bothAreResponsible",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0404483367",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "012345A",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "intermediaryClaimReference": {
+      "referenceContent": "BRK-CLM-991"
+     }
+    },
+    "mainPolicyHolder": {
+     "officialName": {
+      "lastName": "Dubois"
+     }
+    },
+    "event": {
+     "riskObjects": [
+      {
+       "objectQualifier": "contents",
+       "guarantees": [
+        {
+         "guaranteeType": "mortgageLoan"
+        }
+       ]
+      }
+     ]
+    },
+    "claimants": [
+     {
+      "relationshipToPolicyHolder": "policyholder",
+      "damages": [
+       {
+        "lossQualifier": "lossGeneric"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

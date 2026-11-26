@@ -1,0 +1,68 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0147",
+    "exchangeUnitBusinessContentDescriptionVersion": 7,
+    "domain": "motor",
+    "inceptionDate": "2025-04-01",
+    "policyReference": {
+     "referenceContent": "POL-DIV-2025-0042"
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0456",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "BRK-887766",
+       "codeListIdentifier": "valueSpecificToTheBroker"
+      }
+     ]
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "PH-554433",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      },
+      {
+       "partyIdentifier": "BRK-PH-887766",
+       "codeListIdentifier": "valueSpecificToTheBroker"
+      }
+     ],
+     "officialName": {
+      "lastName": "Dupont"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "postalCode": "1000",
+      "cityName": "Bruxelles"
+     },
+     "legalFormCode": "privateIndividual"
+    }
+   }
+  }
+ ]
+}

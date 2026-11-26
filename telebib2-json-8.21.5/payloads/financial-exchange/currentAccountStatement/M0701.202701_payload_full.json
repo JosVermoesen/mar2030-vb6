@@ -1,0 +1,300 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ACME CORP.",
+    "senderUserAddress": "123456"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER A"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "currentAccountStatement_ExchangeUnit",
+      "exchangeUnitActionCoded": "currentAccount",
+      "exchangeUnitTypeVersionNumber": "1",
+      "exchangeUnitIssuingFormat": "json",
+      "senderExchangeUnitIdentifier": "M0701-2026-001",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0701",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "documentIssueDate": "2026-04-05",
+        "accountStatementClosingDate": "2026-03-31",
+        "paymentReference": {
+          "referenceContent": "999999999999",
+          "statusCoded": "permanent"
+        },
+        "sepaPaymentReference": {
+          "referenceContent": "RFnnaaaaaaaaaaaaaaaaaaaaa",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "3F2504E0-4F89-11D3-9A0C-0305E82C3301",
+          "statusCoded": "permanent"
+        },
+        "currencyCode": "euro",
+        "hasStructuredCommunication": true,
+        "openingDebitBalance": "0.00",
+        "openingCreditBalance": "2284.50",
+        "debitBalance": "7063.68",
+        "creditBalance": "1684.50",
+        "monthlyTotalCommission": "5379.18",
+        "yearToDateCommission": "12523.58",
+        "numberOfEnclosedDocuments": 1,
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "123456", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "XYZ", "codeListIdentifier": "valueSpecificToTheCompany" },
+            { "partyIdentifier": "789", "codeListIdentifier": "exchangeCardIdGboServices" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0412999444",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          }
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "654321", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "ABC", "codeListIdentifier": "valueSpecificToTheCompany" },
+            { "partyIdentifier": "321", "codeListIdentifier": "exchangeCardIdGboServices" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0344556677",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          }
+        },
+        "instalmentProducerCollectionAccountStatementLine": [
+          { "bookingDate": "2026-03-26", "debitAmount": "2742.04", "creditAmount": "180.97", "description": "Total terme - Totaal termijn" }
+        ],
+        "cashProducerCollectionAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "policyType": "financing",
+            "bookingDate": "2026-03-26",
+            "periodStartDate": "2026-03-03",
+            "policyReference": {
+              "referenceContent": "353664321"
+            },
+            "companyPremiumInvoiceNumber": {
+              "referenceContent": "218118453"
+            },
+            "debitAmount": "3000.12",
+            "creditAmount": "500.02",
+            "description": "Contant gelinkt met bijvoegsel 002 - Comptant lié à avenant 002",
+            "mainPolicyHolder": {
+              "naturalOrLegalPersonCode": "naturalPerson",
+              "officialName": {
+                "lastName": "Moulin",
+                "firstName": [ "Nadine" ]
+              },
+              "officialAddress": {
+                "streetName": "Rue de la Loi",
+                "houseNumber": "16",
+                "postalCode": "1000",
+                "cityName": "Bruxelles",
+                "countryCode": "B"
+              },
+              "communicationLanguage": "french"
+            }
+          }
+        ],
+        "premiumRefundByProducerAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "policyType": "financing",
+            "bookingDate": "2026-03-26",
+            "periodStartDate": "2026-03-01",
+            "policyReference": {
+              "referenceContent": "378918401"
+            },
+            "companyPremiumInvoiceNumber": {
+              "referenceContent": "984568124"
+            },
+            "creditAmount": "367.11",
+            "description": "Terugbetaling wegens contractwijziging",
+            "debitAmount": "0.00"
+          }
+        ],
+        "cancellationAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "arePremiumAndCommissionReversed": false,
+            "policyType": "financing",
+            "bookingDate": "2026-03-26",
+            "periodStartDate": "2026-03-01",
+            "policyReference": {
+              "referenceContent": "256333371"
+            },
+            "companyPremiumInvoiceNumber": {
+              "referenceContent": "118218453"
+            },
+            "debitAmount": "420.27",
+            "creditAmount": "53.27",
+            "description": "Annulation du 15 février - Annulatie van 15 februari",
+            "mainPolicyHolder": {
+              "naturalOrLegalPersonCode": "naturalPerson",
+              "officialName": {
+                "lastName": "Honnay",
+                "firstName": [ "Pascal" ]
+              },
+              "officialAddress": {
+                "streetName": "Rue de la Loi",
+                "houseNumber": "16",
+                "postalCode": "1000",
+                "cityName": "Bruxelles",
+                "countryCode": "B"
+              },
+              "communicationLanguage": "french"
+            }
+          }
+        ],
+        "premiumInvoiceReturnAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "arePremiumAndCommissionReversed": false,
+            "policyType": "financing",
+            "bookingDate": "2026-03-26",
+            "periodStartDate": "2026-03-02",
+            "policyReference": {
+              "referenceContent": "256333371"
+            },
+            "companyPremiumInvoiceNumber": {
+              "referenceContent": "118218454"
+            },
+            "debitAmount": "518.35",
+            "creditAmount": "27.16",
+            "description": "BRB van 3 februari - du 3 février",
+            "mainPolicyHolder": {
+              "naturalOrLegalPersonCode": "naturalPerson",
+              "officialName": {
+                "lastName": "Heureux",
+                "firstName": [ "Annemieke" ]
+              },
+              "officialAddress": {
+                "streetName": "Rue de la Loi",
+                "houseNumber": "16",
+                "postalCode": "1000",
+                "cityName": "Bruxelles",
+                "countryCode": "B"
+              },
+              "communicationLanguage": "french"
+            }
+          }
+        ],
+        "insurerCollectionCommissionAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "arePremiumAndCommissionReversed": false,
+            "policyType": "financing",
+            "bookingDate": "2026-03-26",
+            "periodStartDate": "2026-03-05",
+            "policyReference": {
+              "referenceContent": "215425001"
+            },
+            "companyPremiumInvoiceNumber": {
+              "referenceContent": "123459785"
+            },
+            "isCommissionLinkedToAPolicy": true,
+            "creditAmount": "29.47",
+            "description": "Surcom eerste kwartaal - premier trimestre",
+            "mainPolicyHolder": {
+              "naturalOrLegalPersonCode": "naturalPerson",
+              "officialName": {
+                "lastName": "Vankerkhoven",
+                "firstName": [ "Maarten" ]
+              },
+              "officialAddress": {
+                "streetName": "Rue de la Loi",
+                "houseNumber": "16",
+                "postalCode": "1000",
+                "cityName": "Bruxelles",
+                "countryCode": "B"
+              },
+              "communicationLanguage": "french"
+            },
+            "debitAmount": "0.00"
+          }
+        ],
+        "claimAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "policyType": "financing",
+            "bookingDate": "2026-03-16",
+            "eventDateTime": "2026-01-15",
+            "policyReference": {
+              "referenceContent": "334108821"
+            },
+            "claimReference": {
+              "referenceContent": "424212"
+            },
+            "intermediaryClaimReference": {
+              "referenceContent": "456789"
+            },
+            "companyPremiumInvoiceNumber": {
+              "referenceContent": "462589713"
+            },
+            "creditAmount": "526.50",
+            "description": "0225-15-28/07/2021-01-00",
+            "mainPolicyHolder": {
+              "naturalOrLegalPersonCode": "naturalPerson",
+              "officialName": {
+                "lastName": "Melillo",
+                "firstName": [ "Christophe" ]
+              },
+              "officialAddress": {
+                "streetName": "Rue de la Loi",
+                "houseNumber": "16",
+                "postalCode": "1000",
+                "cityName": "Bruxelles",
+                "countryCode": "B"
+              },
+              "communicationLanguage": "french"
+            },
+            "debitAmount": "0.00"
+          }
+        ],
+        "miscellaneousAccountStatementLine": [
+          {
+            "hasCurrencyConverted": false,
+            "bookingDate": "2026-03-12",
+            "policyReference": {
+              "referenceContent": "353518741"
+            },
+            "debitAmount": "305.92",
+            "description": "Rechtzetting - Rectification 5478Ba4",
+            "creditAmount": "0.00"
+          }
+        ],
+        "financialOperationAccountStatementLine": [
+          { "hasCurrencyConverted": false, "bookingDate": "2026-03-29", "debitAmount": "1053.28", "description": "Versement - Betaling 28/02/2026", "creditAmount": "0.00" }
+        ]
+      }
+    }
+  ]
+}

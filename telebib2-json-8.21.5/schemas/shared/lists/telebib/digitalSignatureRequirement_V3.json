@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/digitalSignatureRequirement_V3.json",
+  "title": "DigitalSignatureRequirement",
+  "description": "Telebib2 code list 'DigitalSignatureRequirement' — version 3.",
+  "type": "string",
+  "enum": [ "toBeSigned", "signed", "toBeSignedAndReturned", "signedAndReturned", "signedAndArchived", "toBeSignedElectronicallyLevel1", "toBeSignedElectronicallyLevel2", "toBeSignedElectronicallyLevel3" ],
+  "x-enum-labels": {
+    "toBeSigned": {
+      "fr": "A signer",
+      "nl": "Te ondertekenen"
+    },
+    "signed": {
+      "fr": "Signé",
+      "nl": "Ondertekend"
+    },
+    "toBeSignedAndReturned": {
+      "fr": "A signer et à retourner",
+      "nl": "Te ondertekenen en terug te zenden"
+    },
+    "signedAndReturned": {
+      "fr": "Signé et retourné",
+      "nl": "Ondertekend en terug gezonden"
+    },
+    "signedAndArchived": {
+      "fr": "Signé et classé",
+      "nl": "Ondertekend en geklasseerd"
+    },
+    "toBeSignedElectronicallyLevel1": {
+      "fr": "à signer électroniquement niveau habituel",
+      "nl": "te ondertekenen digitaal gewoon niveau"
+    },
+    "toBeSignedElectronicallyLevel2": {
+      "fr": "à signer électroniquement niveau avancé",
+      "nl": "te ondertekenen digitaal geavanceerd niveau"
+    },
+    "toBeSignedElectronicallyLevel3": {
+      "fr": "à signer électroniquement niveau qualifié",
+      "nl": "te ondertekenen digitaal gekwalificeerd niveau"
+    }
+  }
+}

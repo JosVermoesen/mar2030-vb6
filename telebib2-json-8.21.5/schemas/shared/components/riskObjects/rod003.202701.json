@@ -1,0 +1,378 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod003.202701.json",
+ "title": "RiskObjectROD003",
+ "description": "ROD003 — Vessel risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'vessel'.",
+ "description_i18n": {
+  "fr": "ROD003 — Fragment d'objet de risque embarcation. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'vessel'.",
+  "nl": "ROD003 — Risicoobjectfragment vaartuig. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'vessel'."
+ },
+ "type": "object",
+ "properties": {
+  "objectQualifier": {
+   "description": "Risk object type discriminant. Fixed to 'vessel' for this fragment.",
+   "description_i18n": {
+    "fr": "Discriminant du type d'objet de risque. Fixé à 'vessel' pour ce fragment.",
+    "nl": "Discriminant van het risicoobjecttype. Vast op 'vessel' voor dit fragment."
+   },
+   "const": "vessel"
+  },
+  "officialName": {
+   "description": "Official name of the vessel.",
+   "description_i18n": {
+    "fr": "Nom officiel de l'embarcation.",
+    "nl": "Officiële naam van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+  },
+  "makeName": {
+   "description": "Make (brand name) of the vessel.",
+   "description_i18n": {
+    "fr": "Marque du navire.",
+    "nl": "Merk van het vaartuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "modelName": {
+   "description": "Model name of the vessel.",
+   "description_i18n": {
+    "fr": "Nom du modèle du navire.",
+    "nl": "Modelnaam van het vaartuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "typeName": {
+   "description": "Type or variant designation of the vessel.",
+   "description_i18n": {
+    "fr": "Désignation du type ou de la variante du navire.",
+    "nl": "Type- of variantaanduiding van het vaartuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "constructionAddress": {
+   "description": "Address where the vessel was constructed.",
+   "description_i18n": {
+    "fr": "Adresse où l'embarcation a été construite.",
+    "nl": "Adres waar het vaartuig werd gebouwd."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+  },
+  "hullIdentificationNumber": {
+   "description": "Hull identification number of the vessel.",
+   "description_i18n": {
+    "fr": "Numéro d'identification de la coque de l'embarcation.",
+    "nl": "Romp-identificatienummer van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "vesselRegistrationLetter": {
+   "description": "Certificate of colours code reference.",
+   "description_i18n": {
+    "fr": "Référence du code de certificat de couleurs.",
+    "nl": "Kode-referentie van het kleurencertificaat."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "vesselRegistrationLetterNumber": {
+   "description": "Certificate of colours number reference.",
+   "description_i18n": {
+    "fr": "Référence du numéro de certificat de couleurs.",
+    "nl": "Nummer-referentie van het kleurencertificaat."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "vesselUsage": {
+   "description": "Usage or purpose of the vessel.",
+   "description_i18n": {
+    "fr": "Usage ou destination de l'embarcation.",
+    "nl": "Gebruik of gebruiksdoel van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselUsage_V1.json"
+  },
+  "vesselType": {
+   "description": "Type or category of the vessel.",
+   "description_i18n": {
+    "fr": "Type ou catégorie de l'embarcation.",
+    "nl": "Type of categorie van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselType_V2.json"
+  },
+  "riggingType": {
+   "description": "Rigging type of the vessel.",
+   "description_i18n": {
+    "fr": "Type de gréement de l'embarcation.",
+    "nl": "Type tuigage van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/riggingType_V1.json"
+  },
+  "vesselHullMaterial": {
+   "description": "Construction materials used for the vessel hull.",
+   "description_i18n": {
+    "fr": "Matériaux de construction utilisés pour la coque de l'embarcation.",
+    "nl": "Constructiematerialen gebruikt voor de romp van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselHullMaterial_V1.json"
+  },
+  "hasCabin": {
+   "description": "Indicates whether the vessel has a cabin.",
+   "description_i18n": {
+    "fr": "Indique si l'embarcation est équipée d'une cabine.",
+    "nl": "Geeft aan of het vaartuig is voorzien van een kajuit."
+   },
+   "type": "boolean"
+  },
+  "vesselTotalLengthInM": {
+   "description": "Total length of the vessel, in metres (2 decimal places).",
+   "description_i18n": {
+    "fr": "Longueur totale de l'embarcation, en mètres (2 décimales).",
+    "nl": "Totale lengte van het vaartuig, in meter (2 decimalen)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "lengthInM": {
+   "description": "Waterline or hull length of the vessel, in metres (2 decimal places).",
+   "description_i18n": {
+    "fr": "Longueur à la flottaison ou de la coque de l'embarcation, en mètres (2 décimales).",
+    "nl": "Waterlijn- of romplengte van het vaartuig, in meter (2 decimalen)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "widthInMm": {
+   "description": "Beam (width) of the vessel, in metres (2 decimal places).",
+   "description_i18n": {
+    "fr": "Largeur (bau) de l'embarcation, en mètres (2 décimales).",
+    "nl": "Breedte (breedte op de spanten) van het vaartuig, in meter (2 decimalen)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "vesselDraughtInM": {
+   "description": "Draught (depth below waterline) of the vessel, in metres (2 decimal places).",
+   "description_i18n": {
+    "fr": "Tirant d'eau de l'embarcation, en mètres (2 décimales).",
+    "nl": "Diepgang van het vaartuig, in meter (2 decimalen)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "navigationCertificate": {
+   "description": "Certificate of navigability document with validity dates and an optional embedded multimedia file (scan of the certificate).",
+   "description_i18n": {
+    "fr": "Document certificat de navigabilité avec dates de validité et un fichier multimédia embarqué optionnel (scan du certificat).",
+    "nl": "Vaarbewijsdocument met geldigheidsdata en een optioneel ingesloten multimediabestand (scan van het attest)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "properties": {
+      "validityStartDate": {
+       "description": "Start date of the certificate of navigability validity.",
+       "description_i18n": {
+        "fr": "Date de début de validité du certificat de navigabilité.",
+        "nl": "Begindatum van de geldigheid van het vaarbewijs."
+       },
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "validityEndDate": {
+       "description": "Expiration date of the certificate of navigability.",
+       "description_i18n": {
+        "fr": "Date d'expiration du certificat de navigabilité.",
+        "nl": "Vervaldatum van het vaarbewijs."
+       },
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "multimediaDatafile": {
+       "description": "Embedded multimedia file (scan or image of the certificate).",
+       "description_i18n": {
+        "fr": "Fichier multimédia embarqué (scan ou image du certificat).",
+        "nl": "Ingesloten multimediabestand (scan of afbeelding van het attest)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/multiMediaDatafile.202701.json"
+      },
+      "documentQualifier": {
+       "const": "certificateOfNavigability",
+       "description": "Document type fixed to 'certificateOfNavigability' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « certificateOfNavigability » (Certificat de navigation) pour cet usage.",
+        "nl": "Documenttype vast op 'certificateOfNavigability' (Certificaat voor de vaart) op deze gebruikssite."
+       }
+      }
+     },
+     "type": "object"
+    }
+   ],
+   "unevaluatedProperties": false
+  },
+  "homePort": {
+   "description": "Port of register party for this vessel.",
+   "description_i18n": {
+    "fr": "Partie port d'immatriculation de cette embarcation.",
+    "nl": "Haven van inschrijvingspartij voor dit vaartuig."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "officialName": {
+     "description": "Official name of the port of register.",
+     "description_i18n": {
+      "fr": "Nom officiel du port d'immatriculation.",
+      "nl": "Officiële naam van de haven van inschrijving."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    }
+   }
+  },
+  "shipyard": {
+   "description": "Shipyard party where the vessel was constructed.",
+   "description_i18n": {
+    "fr": "Partie chantier naval où l'embarcation a été construite.",
+    "nl": "Scheepswerfpartij waar het vaartuig werd gebouwd."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "officialName": {
+     "description": "Official name of the shipyard.",
+     "description_i18n": {
+      "fr": "Nom officiel du chantier naval.",
+      "nl": "Officiële naam van de scheepswerf."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    }
+   }
+  },
+  "propulsionUnit": {
+   "description": "Drive unit (motor) subsidiary risk object for this vessel.",
+   "description_i18n": {
+    "fr": "Sous-objet de risque groupe motopropulseur de cette embarcation.",
+    "nl": "Aandrijfaggregaat-subrisicoobject voor dit vaartuig."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "makeName": {
+     "description": "Make (brand name) of the boat motor.",
+     "description_i18n": {
+      "fr": "Marque du moteur du bateau.",
+      "nl": "Merk van de bootmotor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 35
+    },
+    "modelName": {
+     "description": "Model name of the boat motor.",
+     "description_i18n": {
+      "fr": "Nom du modèle du moteur du bateau.",
+      "nl": "Modelnaam van de bootmotor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 35
+    },
+    "typeName": {
+     "description": "Type or variant designation of the boat motor.",
+     "description_i18n": {
+      "fr": "Désignation du type ou de la variante du moteur du bateau.",
+      "nl": "Type- of variantaanduiding van de bootmotor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 35
+    },
+    "serialNumber": {
+     "description": "Serial number of the boat motor.",
+     "description_i18n": {
+      "fr": "Numéro de série du moteur de bateau.",
+      "nl": "Serienummer van de bootmotor."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "enginePlacement": {
+     "description": "Placement type of the boat motor.",
+     "description_i18n": {
+      "fr": "Type de placement du moteur de bateau.",
+      "nl": "Plaatsingstype van de bootmotor."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+      },
+      {
+       "properties": {
+        "attributeValueCoded": {
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/enginePlacement_V1.json"
+        }
+       }
+      }
+     ]
+    },
+    "vesselEngineFuelType": {
+     "description": "Fuel type of the boat motor.",
+     "description_i18n": {
+      "fr": "Type de carburant du moteur de bateau.",
+      "nl": "Brandstoftype van de bootmotor."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+      },
+      {
+       "properties": {
+        "attributeValueCoded": {
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselEngineFuelType_V1.json"
+        }
+       }
+      }
+     ]
+    },
+    "constructionYear": {
+     "description": "Production year of the boat motor.",
+     "description_i18n": {
+      "fr": "Année de fabrication du moteur de bateau.",
+      "nl": "Productiejaar van de bootmotor."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "description": {
+     "description": "Free-text description of the boat motor.",
+     "description_i18n": {
+      "fr": "Description libre du moteur de bateau.",
+      "nl": "Vrije-tekstbeschrijving van de bootmotor."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 512
+    }
+   }
+  },
+  "constructionYear": {
+   "description": "Production or construction year of the vessel.",
+   "description_i18n": {
+    "fr": "Année de fabrication ou de construction de l'embarcation.",
+    "nl": "Productie- of bouwjaar van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/year"
+  },
+  "numberPlate": {
+   "description": "Vessel registration number.",
+   "description_i18n": {
+    "fr": "Numéro d'immatriculation de l'embarcation.",
+    "nl": "Inschrijvingsnummer van het vaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  }
+ }
+}

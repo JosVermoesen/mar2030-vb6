@@ -1,0 +1,490 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/financial-exchange/currentAccountStatement/M0306.202601.json",
+  "title": "M0306 — Receipt payment-delay notice (unpaid receipts list)",
+  "description": "Payment-delay notice sent by the insurer to the broker listing receipts whose payment is overdue (avis de retard de payement / liste des quittances impayées). Carries the BRB operation indicator, the accounting, period, suspension and termination dates, the policy and premium-notification references, the premium-invoice collection status, the amounts (total, commission, collection costs, down payment) and monetary context, the number of attached documents and a business-action URL, plus the intermediary, main policy holder and insurer parties.",
+  "description_i18n": {
+    "fr": "Avis de retard de payement envoyé par l'assureur au courtier listant les quittances dont le paiement est en retard (liste des quittances impayées). Contient l'indicateur d'opération BRB, les dates de comptabilisation, de période, de suspension et de résiliation, les références de police et de quittance, le statut d'encaissement de la quittance, les montants (total, commission, frais d'encaissement, acompte) et le contexte monétaire, le nombre de documents joints et une URL d'action métier, ainsi que les parties intermédiaire, preneur d'assurance principal et assureur.",
+    "nl": "Bericht van betalingsachterstand verzonden door de verzekeraar naar de makelaar met de kwijtingen waarvan de betaling achterstallig is (lijst van onbetaalde kwijtingen). Bevat de BRB-operatie-indicator, de boekings-, periode-, schorsings- en beëindigingsdata, de polis- en kwijtingsreferenties, de inningsstatus van de kwijting, de bedragen (totaal, commissie, inningskosten, voorschot) en de monetaire context, het aantal bijgevoegde documenten en een business-actie-URL, en de partijen tussenpersoon, hoofdverzekeringsnemer en verzekeraar."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "properties": {
+    "exchangeUnitBusinessContentDescription": {
+      "description": "MIG identifier. Always 'M0306' for this schema.",
+      "description_i18n": {
+        "fr": "Identifiant du MIG. Toujours 'M0306' pour ce schéma.",
+        "nl": "MIG-identificator. Altijd 'M0306' voor dit schema."
+      },
+      "type": "string",
+      "const": "M0306"
+    },
+    "exchangeUnitBusinessContentDescriptionVersion": {
+      "description": "MIG version. Always 6 for this schema (release 202601).",
+      "description_i18n": {
+        "fr": "Version du MIG. Toujours 6 pour ce schéma (version 202601).",
+        "nl": "MIG-versie. Altijd 6 voor dit schema (uitgave 202601)."
+      },
+      "type": "integer",
+      "const": 6
+    },
+    "domain": {
+      "description": "Business domain of the message. Always 'noDomainSpecified' for this message.",
+      "description_i18n": {
+        "fr": "Domaine métier du message. Toujours 'noDomainSpecified' pour ce message.",
+        "nl": "Bedrijfsdomein van het bericht. Altijd 'noDomainSpecified' voor dit bericht."
+      },
+      "type": "string",
+      "const": "noDomainSpecified"
+    },
+    "brbOperation": {
+      "description": "Processing indicator carrying the BRB operation code applicable to this late-payment notification.",
+      "description_i18n": {
+        "fr": "Indicateur de traitement portant le code d'operation BRB applicable a cet avis de retard de paiement.",
+        "nl": "Verwerkingsindicator met de BRB-bewerkingscode die op deze melding van laattijdige betaling van toepassing is."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json" },
+        {
+          "properties": {
+            "processingIndicatorValueCoded": {
+              "description": "Coded value narrowed to the bRBOperationProcesscode code list.",
+              "description_i18n": {
+                "fr": "Valeur codee restreinte a la liste bRBOperationProcesscode.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst bRBOperationProcesscode."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/brbOperation_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "bookingDate": {
+      "description": "Accounting date.",
+      "description_i18n": {
+        "fr": "Date comptable.",
+        "nl": "Boekhoudkundige datum."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "periodStartDate": {
+      "description": "Period start date.",
+      "description_i18n": {
+        "fr": "Date de début de période.",
+        "nl": "Begindatum van de periode."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "suspensionDate": {
+      "description": "Suspension date.",
+      "description_i18n": {
+        "fr": "Date de suspension.",
+        "nl": "Schorsingsdatum."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "terminationDate": {
+      "description": "Termination date.",
+      "description_i18n": {
+        "fr": "Date de résiliation.",
+        "nl": "Beëindigingsdatum."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "companyPremiumInvoiceNumber": {
+      "description": "Premium notification number assigned by the insurer.",
+      "description_i18n": {
+        "fr": "Numéro d'avis de prime attribué par l'assureur.",
+        "nl": "Premieberichtnummer toegekend door de verzekeraar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "policyReference": {
+      "description": "Policy reference.",
+      "description_i18n": {
+        "fr": "Référence de la police.",
+        "nl": "Referentie van de polis."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "messageGuid": {
+      "description": "Globally unique identifier of the message.",
+      "description_i18n": {
+        "fr": "Identifiant unique global du message.",
+        "nl": "Globaal unieke identificatie van het bericht."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "premiumInvoiceCollectionStatus": {
+      "description": "Collection status of the premium invoice.",
+      "description_i18n": {
+        "fr": "Statut d'encaissement de la facture de prime.",
+        "nl": "Inningsstatus van de premiefactuur."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCollectionStatus_V4.json"
+    },
+    "totalToBePaid": {
+      "description": "Total amount to be paid for this late-payment notification.",
+      "description_i18n": {
+        "fr": "Montant total a payer pour cet avis de retard de paiement.",
+        "nl": "Totaal te betalen bedrag voor deze melding van laattijdige betaling."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "commission": {
+      "description": "Commission amount applicable to this late-payment notification.",
+      "description_i18n": {
+        "fr": "Montant de la commission applicable a cet avis de retard de paiement.",
+        "nl": "Commissiebedrag van toepassing op deze melding van laattijdige betaling."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "collectionCosts": {
+      "description": "Collection costs amount applicable to this late-payment notification.",
+      "description_i18n": {
+        "fr": "Montant des frais de recouvrement applicable a cet avis de retard de paiement.",
+        "nl": "Bedrag van de inningskosten van toepassing op deze melding van laattijdige betaling."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "advanceAmount": {
+      "description": "Down payment amount applicable to this late-payment notification.",
+      "description_i18n": {
+        "fr": "Montant de l'acompte applicable a cet avis de retard de paiement.",
+        "nl": "Bedrag van de aanbetaling van toepassing op deze melding van laattijdige betaling."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "numberOfEnclosedDocuments": {
+      "description": "Number of attached documents.",
+      "description_i18n": {
+        "fr": "Nombre de documents joints.",
+        "nl": "Aantal bijgevoegde documenten."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "technicalActionUrl": {
+      "description": "URL for the business action on the specific file.",
+      "description_i18n": {
+        "fr": "URL pour l'action métier sur le dossier spécifique.",
+        "nl": "URL voor de zakelijke actie op het specifieke dossier."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "intermediary": {
+      "description": "Intermediary (broker) acting on behalf of the policyholder for this late-payment notification.",
+      "description_i18n": {
+        "fr": "Intermediaire (courtier) agissant pour le compte du preneur pour cet avis de retard de paiement.",
+        "nl": "Tussenpersoon (makelaar) die optreedt namens de verzekeringnemer voor deze melding van laattijdige betaling."
+      },
+      "$ref": "#/$defs/Intermediary"
+    },
+    "mainPolicyHolder": {
+      "description": "Main policyholder subscribing the policy referenced by this late-payment notification.",
+      "description_i18n": {
+        "fr": "Preneur principal souscrivant la police visee par cet avis de retard de paiement.",
+        "nl": "Hoofdverzekeringnemer die de polis onderschrijft waarnaar deze melding van laattijdige betaling verwijst."
+      },
+      "$ref": "#/$defs/MainPolicyHolder"
+    },
+    "insurer": {
+      "description": "Insurer issuing this late-payment notification.",
+      "description_i18n": {
+        "fr": "Assureur emettant cet avis de retard de paiement.",
+        "nl": "Verzekeraar die deze melding van laattijdige betaling uitgeeft."
+      },
+      "$ref": "#/$defs/Insurer"
+    }
+  },
+  "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion", "companyPremiumInvoiceNumber", "domain" ],
+  "$defs": {
+    "Intermediary": {
+      "title": "Intermediary",
+      "description": "Intermediary (broker) block of the late-payment notification. Carries the party identification entries, the seat or subsidiary identifier and ancillary registry references (KBO/BCE number, establishment unit number, legal-entity identifier and the broker's own policy reference).",
+      "description_i18n": {
+        "fr": "Bloc intermediaire (courtier) de l'avis de retard de paiement. Porte les entrees d'identification de la partie, l'identifiant du siege ou de la filiale et les references annexes au registre (numero BCE, numero d'unite d'etablissement, identifiant d'entite juridique et la reference de police propre au courtier).",
+        "nl": "Tussenpersoonblok (makelaar) van de melding van laattijdige betaling. Bevat de identificatievermeldingen van de partij, de identificator van de zetel of het filiaal en aanvullende registerreferenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit en de eigen polisreferentie van de makelaar)."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the intermediary; at least one entry must use the FSMA identification scheme.",
+          "description_i18n": {
+            "fr": "Entrees d'identification de l'intermediaire; au moins une entree doit utiliser le schema d'identification FSMA.",
+            "nl": "Identificatievermeldingen van de tussenpersoon; ten minste een vermelding moet het FSMA-identificatieschema gebruiken."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "contains": {
+            "type": "object",
+            "properties": {
+              "codeListIdentifier": {
+                "const": "valueSpecificToTheFsma",
+                "description": "Narrowed value for this context.",
+                "description_i18n": {
+                  "fr": "Valeur restreinte dans ce contexte.",
+                  "nl": "Beperkte waarde in deze context."
+                }
+              }
+            },
+            "required": [ "codeListIdentifier" ]
+          },
+          "maxItems": 3,
+          "minItems": 1
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the intermediary.",
+          "description_i18n": {
+            "fr": "Identifiant du siege ou de la filiale de l'intermediaire.",
+            "nl": "Identificator van de zetel of het filiaal van de tussenpersoon."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the intermediary.",
+          "description_i18n": {
+            "fr": "Numero de la Banque-Carrefour des Entreprises (BCE) de l'intermediaire.",
+            "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur restreinte dans ce contexte.",
+                    "nl": "Beperkte waarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the intermediary.",
+          "description_i18n": {
+            "fr": "Numero d'unite d'etablissement de l'intermediaire.",
+            "nl": "Vestigingseenheidsnummer van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur restreinte dans ce contexte.",
+                    "nl": "Beperkte waarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal entity identifier (LEI) of the intermediary.",
+          "description_i18n": {
+            "fr": "Identifiant d'entite juridique (LEI) de l'intermediaire.",
+            "nl": "Identificator voor juridische entiteit (LEI) van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur restreinte dans ce contexte.",
+                    "nl": "Beperkte waarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "intermediaryPolicyReference": {
+          "description": "Policy reference assigned by the intermediary.",
+          "description_i18n": {
+            "fr": "Reference de police attribuee par l'intermediaire.",
+            "nl": "Polisreferentie toegekend door de tussenpersoon."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+          "required": [ "referenceContent" ]
+        }
+      },
+      "required": [ "partyIdentification" ]
+    },
+    "MainPolicyHolder": {
+      "title": "MainPolicyHolder",
+      "description": "Main policyholder block of the late-payment notification. Identifies the natural person, legal entity or group of persons subscribing the policy, with the party identification entries, the seat or subsidiary identifier, the official name and ancillary registry references (KBO/BCE number, establishment unit number, legal-entity identifier).",
+      "description_i18n": {
+        "fr": "Bloc preneur principal de l'avis de retard de paiement. Identifie la personne physique, morale ou le groupe de personnes souscrivant la police, avec les entrees d'identification de la partie, l'identifiant du siege ou de la filiale, le nom officiel et les references annexes au registre (numero BCE, numero d'unite d'etablissement, identifiant d'entite juridique).",
+        "nl": "Hoofdverzekeringnemerblok van de melding van laattijdige betaling. Identificeert de natuurlijke persoon, rechtspersoon of groep van personen die de polis onderschrijft, met de identificatievermeldingen van de partij, de identificator van de zetel of het filiaal, de officiele naam en aanvullende registerreferenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit)."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the main policyholder.",
+          "description_i18n": {
+            "fr": "Entrees d'identification du preneur principal.",
+            "nl": "Identificatievermeldingen van de hoofdverzekeringnemer."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the main policyholder.",
+          "description_i18n": {
+            "fr": "Identifiant du siege ou de la filiale du preneur principal.",
+            "nl": "Identificator van de zetel of het filiaal van de hoofdverzekeringnemer."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the main policyholder.",
+          "description_i18n": {
+            "fr": "Nom officiel du preneur principal.",
+            "nl": "Officiele naam van de hoofdverzekeringnemer."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the main policyholder.",
+          "description_i18n": {
+            "fr": "Numero de la Banque-Carrefour des Entreprises (BCE) du preneur principal.",
+            "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de hoofdverzekeringnemer."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur restreinte dans ce contexte.",
+                    "nl": "Beperkte waarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the main policyholder.",
+          "description_i18n": {
+            "fr": "Numero d'unite d'etablissement du preneur principal.",
+            "nl": "Vestigingseenheidsnummer van de hoofdverzekeringnemer."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur restreinte dans ce contexte.",
+                    "nl": "Beperkte waarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal entity identifier (LEI) of the main policyholder.",
+          "description_i18n": {
+            "fr": "Identifiant d'entite juridique (LEI) du preneur principal.",
+            "nl": "Identificator voor juridische entiteit (LEI) van de hoofdverzekeringnemer."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur restreinte dans ce contexte.",
+                    "nl": "Beperkte waarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        }
+      }
+    },
+    "Insurer": {
+      "title": "Insurer",
+      "description": "Insurer block of the late-payment notification. Identifies the insurance company through its party identification entries and the seat or subsidiary identifier, and indicates its role in a co-insurance arrangement.",
+      "description_i18n": {
+        "fr": "Bloc assureur de l'avis de retard de paiement. Identifie la compagnie d'assurance par ses entrees d'identification de partie et l'identifiant du siege ou de la filiale, et indique son role dans un dispositif de coassurance.",
+        "nl": "Verzekeraarsblok van de melding van laattijdige betaling. Identificeert de verzekeringsmaatschappij via haar identificatievermeldingen en de identificator van de zetel of het filiaal, en geeft haar rol in een medeverzekering aan."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the insurer.",
+          "description_i18n": {
+            "fr": "Entrees d'identification de l'assureur.",
+            "nl": "Identificatievermeldingen van de verzekeraar."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the insurer.",
+          "description_i18n": {
+            "fr": "Identifiant du siege ou de la filiale de l'assureur.",
+            "nl": "Identificator van de zetel of het filiaal van de verzekeraar."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "coInsuranceCompanyType": {
+          "description": "Role indicator describing the insurer in a co-insurance arrangement.",
+          "description_i18n": {
+            "fr": "Indicateur de role decrivant l'assureur dans un dispositif de coassurance.",
+            "nl": "Rolindicator die de verzekeraar in een medeverzekering beschrijft."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json"
+        }
+      }
+    }
+  }
+}

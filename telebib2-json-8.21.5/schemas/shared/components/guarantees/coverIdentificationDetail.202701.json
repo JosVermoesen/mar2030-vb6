@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/coverIdentificationDetail.202701.json",
+  "title": "CoverIdentificationDetail",
+  "description": "One cover identification entry. Carries a cover type qualifier and optional cover details (code list identifier, responsible agency, and free-text cover name).",
+  "description_i18n": {
+    "fr": "Une entrée d'identification de couverture. Porte un qualificateur de type de couverture et des détails optionnels (identifiant de liste de codes, agence responsable et nom libre de la couverture).",
+    "nl": "Één dekking-identificatie-vermelding. Draagt een dekkingtype-kwalificator en optionele details (codelijstidentificator, verantwoordelijke instantie en vrije tekstnaam van de dekking)."
+  },
+  "type": "object",
+  "properties": {
+    "coverQualifier": {
+      "description": "Cover type qualifier identifying the nature of this cover entry.",
+      "description_i18n": {
+        "fr": "Qualificateur de type de couverture identifiant la nature de cette entrée.",
+        "nl": "Dekkingtype-kwalificator die de aard van deze vermelding identificeert."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coverQualifier_V1.json"
+    },
+    "coverDetail": {
+      "description": "Optional cover detail: the code list identifier, the responsible agency, and the free-text cover name.",
+      "description_i18n": {
+        "fr": "Détail optionnel de la couverture: l'identifiant de la liste de codes, l'agence responsable et le nom libre de la couverture.",
+        "nl": "Optioneel dekkingsdetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstnaam van de dekking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    }
+  }
+}

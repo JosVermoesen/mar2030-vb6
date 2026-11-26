@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/geographicalCoordinateSystem_V1.json",
+  "title": "GeographicalCoordinateSystem",
+  "description": "Telebib2 code list 'GeographicalCoordinateSystem' — version 1.",
+  "type": "string",
+  "enum": [ "wgs84", "itrs" ],
+  "x-enum-labels": {
+    "wgs84": {
+      "fr": "WGS 84",
+      "nl": "WGS 84"
+    },
+    "itrs": {
+      "fr": "ITRS",
+      "nl": "ITRS"
+    }
+  }
+}

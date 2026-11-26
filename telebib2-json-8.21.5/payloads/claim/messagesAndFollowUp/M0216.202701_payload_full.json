@@ -1,0 +1,568 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0216-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0216",
+    "exchangeUnitBusinessContentDescriptionVersion": 5,
+    "domain": "motor",
+    "policyType": "tourismAndBusinessMixedUsage",
+    "product": {
+     "productCode": "X",
+     "productIdentifier": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "picture": {
+     "documentQualifier": "picture",
+     "documentIdentifier": "X",
+     "documentDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     },
+     "statusCoded": "permanent",
+     "typeOfDocumentSentToInsurer": "europeanOfficialReportOfAccident",
+     "jpeg": {
+      "multimediafileName": "X",
+      "mIMElikeContentTransferEncoding": "X",
+      "datastringLength": 0,
+      "datastring": "X"
+     }
+    },
+    "fileOpeningOrReopeningDate": "2026-03-18",
+    "fileClosureDate": "2026-01-15",
+    "eventDateTime": "2026-03-15",
+    "submissionSentToInsurerDate": "2026-03-18",
+    "claimReference": {
+     "referenceContent": "SIN-2026-008812",
+     "statusCoded": "permanent"
+    },
+    "relatedClaimReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "replacedClaimReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "policyReference": {
+     "referenceContent": "POL-44781920",
+     "statusCoded": "permanent"
+    },
+    "messageGuid": {
+     "referenceContent": "550e8400-e29b-41d4-a716-446655440000",
+     "statusCoded": "permanent"
+    },
+    "endorsementReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "otherInsurerPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "managedBy": "company",
+    "fileStatus": "ongoing",
+    "liabilityOrProbableLiability": "insuredProbablyResponsible",
+    "natureOfAccidentInLiability": "privateLife",
+    "vehicleOnDeclaration": "vehicleA",
+    "isLiabilityDetermined": false,
+    "isExpertAppointed": true,
+    "hasAgreementToPayThirdParty": false,
+    "isPaymentRequestReceivedFromThirdParty": true,
+    "isThirdPartyProsecuted": true,
+    "numberOfEnclosedDocuments": 0,
+    "communicationText": "Constat europeen recu, vehicule A immobilise sur la chaussee.",
+    "policyHolderLiabilityOpinion": "Le preneur estime ne pas etre responsable.",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0405764064",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "typeOfDocumentSentToInsurer": "europeanOfficialReportOfAccident",
+     "kboBceNumber": {
+      "referenceContent": "0405764064",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "relatedCorrespondent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "AG Insurance Claims Department",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "claims@ag.be"
+     }
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "104578",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "BRK-POL-5520",
+      "statusCoded": "permanent"
+     },
+     "intermediaryClaimReference": {
+      "referenceContent": "BRK-CLM-7781",
+      "statusCoded": "temporary"
+     },
+     "relatedCorrespondent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "officialName": {
+       "lastName": "X",
+       "firstName": [
+        "X"
+       ],
+       "nameExtension": "X",
+       "title": "mister",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "titleName": "X"
+      },
+      "officePhoneNumber": "X",
+      "faxNumber": "X",
+      "emailAddress": "X"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dubois",
+      "firstName": [
+       "Marie",
+       "Claire"
+      ],
+      "nameExtension": "X",
+      "title": "madam",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "dateOfBirth": "1985-06-15",
+     "bic": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "iban": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "policyHolderClaimReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "vatNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "privatePhoneNumber": "X",
+     "officePhoneNumber": "X",
+     "mobilePhoneNumber": "+32 478 12 34 56",
+     "emailAddress": "marie.dubois@example.be",
+     "mainOccupation": {
+      "jobQualifier": "primaryOccupation",
+      "jobIdentifier": "X",
+      "jobDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      },
+      "jobCategoryCoded": "houseStaff",
+      "percentage": "-10.0"
+     },
+     "communicationLanguage": "french",
+     "roleOfThePolicyHolderInTheClaim": "oppositeParty",
+     "naceCode": {
+      "attributeValueCoded": "62010"
+     },
+     "naceBel2025Code": [
+      {
+       "attributeValueCoded": "01.110",
+       "attributeDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      }
+     ]
+    },
+    "roadTrafficAccident": {
+     "eventDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     },
+     "eventName": "Accident carrefour Rue de la Loi",
+     "eventAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "1040",
+      "cityName": "Etterbeek",
+      "countryCode": "B",
+      "countryName": "X"
+     },
+     "policeReportAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "eventDateTime": "2026-03-15T08:45:00+01:00",
+     "naturalDisasterReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "circumstancesOfAccident": [
+      "insuredMadeAUTurn"
+     ],
+     "accidentCauserType": "thePolicyholder",
+     "relationshipPolicyHolderToCauser": "owner",
+     "sectorAgreement": "vehicleCollision",
+     "waterDamageOrigin": "leakOrLineBreak",
+     "glazingType": "outdoorWindow",
+     "intrusionMethod": "burglary",
+     "receivedAccidentStatementVersion": {
+      "attributeValueCoded": "original",
+      "attributeDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "hasPoliceReport": true,
+     "hasWitnesses": true,
+     "hasFatalitiesOrInjuries": false,
+     "statementMentionsInjured": true,
+     "areOtherVehiclesInvolved": true,
+     "hasMaterialDamage": true,
+     "hasOtherMaterialDamageOtherThanVehicleDamage": true,
+     "hasNonMaterialDamage": true,
+     "isSectorAgreementApplied": true,
+     "isRdrAgreementApplied": true,
+     "isInsuredCoveredInLiability": true,
+     "isRdrAgreementSignedByInsurer": true,
+     "hasAccidentOccurredInBelgium": true,
+     "areVehiclesSubjectToCompulsoryInsurance": true,
+     "meetsRdrCriteria": true,
+     "isAccessLocked": true,
+     "arePremisesOccupied": true,
+     "hasInvolvedThreatOrViolence": true,
+     "doSketchAndCircumstancesAgree": true,
+     "doRemarksAndCircumstancesAgree": true,
+     "description": "Collision laterale a un carrefour avec feux tricolores.",
+     "placeOfEventDescription": "X",
+     "circumstancesDescription": "Vehicule A tournait a gauche, vehicule B venait en sens inverse.",
+     "witnessesFreeText": "X",
+     "interveningAuthority": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "authorityType": "localPolice",
+      "localPoliceZoneCode": {
+       "attributeValueCoded": "5267",
+       "attributeDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      },
+      "district": "Bruxelles-Capitale",
+      "policeReport": {
+       "documentQualifier": "report",
+       "documentIdentifier": "X",
+       "documentDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       },
+       "statusCoded": "permanent",
+       "documentIssueDate": "2026-03-15",
+       "documentNumber": {
+        "referenceContent": "PV-2026-3322",
+        "statusCoded": "permanent"
+       },
+       "description": "Proces-verbal etabli sur place."
+      }
+     },
+     "witness": [
+      {
+       "officialName": {
+        "lastName": "Janssens",
+        "firstName": [
+         "Pieter"
+        ]
+       },
+       "privatePhoneNumber": "+32 475 99 88 77",
+       "addressFreeText": "Avenue Louise 250, 1050 Bruxelles"
+      }
+     ],
+     "motorisedVehicle": [
+      {
+       "vehicleRiskObject": {
+        "objectQualifier": "tractorVehicle",
+        "guarantees": [
+         {
+          "guaranteeType": "cLMaterialDamage",
+          "coverages": [
+           {
+            "coverQualifier": "materialDamages"
+           }
+          ]
+         }
+        ],
+        "vehicleMakeModelType": {
+         "makeName": "Volkswagen",
+         "modelName": "Golf",
+         "typeName": "1.5 TSI"
+        },
+        "numberPlate": {
+         "referenceContent": "1-ABC-123"
+        },
+        "chassisNumber": {
+         "referenceContent": "WVWZZZ1KZAW000001"
+        },
+        "isFinanced": false,
+        "driver": {
+         "officialName": {
+          "lastName": "Dubois",
+          "firstName": [
+           "Marie"
+          ]
+         },
+         "dateOfBirth": "1985-06-15",
+         "hasBreathTestPerformed": true
+        }
+       },
+       "registrationCountryAddress": {
+        "countryCode": "B"
+       },
+       "vehicleCategoryCode": {
+        "attributeValueCoded": "A"
+       },
+       "firstContactPoint": {
+        "attributeValueCoded": "leftsideFront"
+       },
+       "wasTurningRight": false,
+       "wasTurningLeft": true,
+       "didNotRespectRedLight": false,
+       "isAccidentFormJointlySigned": true,
+       "numberOfTickedBoxes": 3,
+       "engineCapacityInCC": 1498,
+       "enginePowerInKw": 110,
+       "damageDescription": "Aile avant gauche enfoncee, phare casse.",
+       "driver": {
+        "officialName": {
+         "lastName": "Dubois",
+         "firstName": [
+          "Marie",
+          "Claire"
+         ]
+        },
+        "officialAddress": {
+         "streetName": "Rue de la Loi",
+         "houseNumber": "16",
+         "postalCode": "1000",
+         "cityName": "Bruxelles",
+         "countryCode": "B"
+        },
+        "dateOfBirth": "1985-06-15",
+        "hasBreathTestPerformed": true,
+        "isBreathTestRefused": false,
+        "isPrimaryDriver": true,
+        "drivingLicence": {
+         "documentQualifier": "driverLicense",
+         "documentNumber": {
+          "referenceContent": "DL-3344556"
+         },
+         "validityEndDate": "2030-06-15",
+         "drivingLicenceCategories": [
+          {
+           "hasOneOrMoreDrivingLicenceCategories": true,
+           "validityEndDate": "2030-06-15",
+           "drivingLicenceCategory": "bVehicles"
+          }
+         ]
+        }
+       },
+       "insurer": {
+        "officialName": {
+         "lastName": "AG Insurance"
+        },
+        "policyReference": {
+         "referenceContent": "POL-44781920"
+        },
+        "isInsuredCoveredForOwnDamage": true
+       },
+       "vehicleOnDeclaration": {
+        "attributeValueCoded": "vehicleA",
+        "attributeDetail": {
+         "codeListIdentifier": "telebibCmpValue",
+         "codeListResponsibleAgencyCoded": "X",
+         "value": "X"
+        }
+       }
+      }
+     ],
+     "trailer": [
+      {
+       "objectQualifier": "trailer",
+       "vehicleOnDeclaration": {
+        "attributeValueCoded": "vehicleA"
+       },
+       "vehicleMakeModelType": {
+        "makeName": "Humbaur",
+        "modelName": "HA752111"
+       },
+       "numberPlate": {
+        "referenceContent": "Q-AAA-001"
+       },
+       "maximumAuthorisedWeightInKg": "750"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

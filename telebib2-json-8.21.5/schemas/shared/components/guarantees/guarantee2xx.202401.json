@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee2xx.202401.json",
+  "title": "Guarantee2xx",
+  "description": "Accident and health guarantee specific data. Applied when the guarantee code falls in the 2xx range (general accidents, disability, hospitalisation, sickness, etc.).",
+  "description_i18n": {
+    "fr": "Données spécifiques aux garanties accidents et santé. Appliqué lorsque le code de garantie appartient à la plage 2xx (accidents généraux, invalidité, hospitalisation, maladie, etc.).",
+    "nl": "Specifieke gegevens voor ongevallen- en gezondheidsgaranties. Toegepast wanneer de garantiecode in het 2xx-bereik valt (algemene ongevallen, invaliditeit, hospitalisatie, ziekte, enz.)."
+  },
+  "type": "object",
+  "properties": {
+    "compensationDuration": {
+      "description": "Duration of the compensation period.",
+      "description_i18n": {
+        "fr": "Durée de la période d'indemnisation.",
+        "nl": "Duur van de vergoedingsperiode."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "permanentDisabilityCapitalPayoutType": {
+      "description": "Payment type code for permanent disability.",
+      "description_i18n": {
+        "fr": "Code de type de paiement pour invalidité permanente.",
+        "nl": "Betalingstypecode voor blijvende invaliditeit."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/permanentDisabilityCapitalPayoutType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "coveredDisabilityCause": {
+      "description": "Code for the covered incapacity cause.",
+      "description_i18n": {
+        "fr": "Code de la cause d'incapacité couverte.",
+        "nl": "Code voor de gedekte arbeidsongeschiktheidsoorzaak."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityCause_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "coveredDisabilityType": {
+      "description": "Code for the covered incapacity type.",
+      "description_i18n": {
+        "fr": "Code du type d'incapacité couverte.",
+        "nl": "Code voor het gedekte arbeidsongeschikheidstype."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "disabilityEvolutionType": {
+      "description": "Evolution code for the disability allowance.",
+      "description_i18n": {
+        "fr": "Code d'évolution de l'allocation d'invalidité.",
+        "nl": "Evolutiecode voor de invaliditeitsuitkering."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/disabilityEvolutionType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "hasAgreedSubrogation": {
+      "description": "Indicates whether agreed subrogation applies to this guarantee.",
+      "description_i18n": {
+        "fr": "Indique si la subrogation conventionnelle s'applique à cette garantie.",
+        "nl": "Geeft aan of overeengekomen subrogatie van toepassing is op deze garantie."
+      },
+      "type": "boolean"
+    },
+    "isPartialDisabilityCovered": {
+      "description": "Indicates whether partial disability is covered.",
+      "description_i18n": {
+        "fr": "Indique si l'invalidité partielle est couverte.",
+        "nl": "Geeft aan of gedeeltelijke invaliditeit gedekt is."
+      },
+      "type": "boolean"
+    },
+    "isAnnuityTransferableToSecondLife": {
+      "description": "Indicates whether the annuity transposes to the second insured head.",
+      "description_i18n": {
+        "fr": "Indique si la rente est transposée au deuxième assuré.",
+        "nl": "Geeft aan of de rente wordt omgezet naar het tweede verzekerd hoofd."
+      },
+      "type": "boolean"
+    },
+    "deathBenefitAmount": {
+      "description": "Death benefit amount.",
+      "description_i18n": {
+        "fr": "Montant du capital décès.",
+        "nl": "Overlijdensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "temporaryDisabilityDailyBenefit": {
+      "description": "Capital for daily allowance in case of incapacity.",
+      "description_i18n": {
+        "fr": "Capital pour indemnité journalière en cas d'incapacité.",
+        "nl": "Kapitaal voor dagvergoeding bij arbeidsongeschiktheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "permanentDisabilityCapital": {
+      "description": "Capital for permanent disability.",
+      "description_i18n": {
+        "fr": "Capital pour invalidité permanente.",
+        "nl": "Kapitaal voor blijvende invaliditeit."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "disabilityAnnualAnnuity": {
+      "description": "Annual capital compensation amount.",
+      "description_i18n": {
+        "fr": "Montant annuel de compensation du capital.",
+        "nl": "Jaarlijks kapitaalcompensatiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "disabilityThresholdPercentage": {
+      "description": "Incapacity percentage from which the insurer intervenes.",
+      "description_i18n": {
+        "fr": "Pourcentage d'incapacité à partir duquel l'assureur intervient.",
+        "nl": "Arbeidsongeschiktheidspercentage vanaf hetwelk de verzekeraar tussenkomt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "totalPermanentDisabilityThresholdPercentage": {
+      "description": "Threshold percentage for permanent incapacity coverage.",
+      "description_i18n": {
+        "fr": "Pourcentage seuil pour la couverture d'invalidité permanente.",
+        "nl": "Drempelpercentage voor blijvende invaliditeitsdekking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "disabilityAnnuityGrowthRate": {
+      "description": "Growth rate of the allowance.",
+      "description_i18n": {
+        "fr": "Taux de croissance de l'allocation.",
+        "nl": "Groeipercentage van de uitkering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "disabilityAnnuityAnnualAccrualPercentage": {
+      "description": "Yearly growth rate of the allowance.",
+      "description_i18n": {
+        "fr": "Taux de croissance annuel de l'allocation.",
+        "nl": "Jaarlijks groeipercentage van de uitkering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    }
+  }
+}

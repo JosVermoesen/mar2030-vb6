@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationOneYearOutlook_V1.json",
+  "title": "FinancialSituationOneYearOutlook",
+  "description": "Telebib2 code list 'FinancialSituationOneYearOutlook' — version 1.",
+  "type": "string",
+  "enum": [ "yesNegative", "no", "yesPositive" ],
+  "x-enum-labels": {
+    "yesNegative": {
+      "fr": "Oui - négativement",
+      "nl": "Ja - negatief"
+    },
+    "no": {
+      "fr": "Non",
+      "nl": "Neen"
+    },
+    "yesPositive": {
+      "fr": "Oui - positivement",
+      "nl": "Ja - positief"
+    }
+  }
+}

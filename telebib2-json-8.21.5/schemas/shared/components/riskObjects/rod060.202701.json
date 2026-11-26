@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod060.202701.json",
+  "title": "RiskObjectROD060",
+  "description": "ROD060 — Private family risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'familyPrivate'.",
+  "description_i18n": {
+    "fr": "ROD060 — Fragment d'objet de risque famille privée. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'familyPrivate'.",
+    "nl": "ROD060 — Risicoobjectfragment privégezin. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'familyPrivate'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'familyPrivate' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'familyPrivate' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'familyPrivate' voor dit fragment."
+      },
+      "const": "familyPrivate"
+    },
+    "officialName": {
+      "description": "Official name of the head of the household.",
+      "description_i18n": {
+        "fr": "Nom officiel du chef de famille.",
+        "nl": "Officiële naam van het gezinshoofd."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official address of the family.",
+      "description_i18n": {
+        "fr": "Adresse officielle de la famille.",
+        "nl": "Officieel adres van het gezin."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "liabilityPrivateLifeCoverageType": {
+      "description": "Type of private-life civil liability coverage applicable to the family.",
+      "description_i18n": {
+        "fr": "Type de couverture responsabilité civile vie privée applicable à la famille.",
+        "nl": "Type dekking burgerlijke aansprakelijkheid privé-leven van toepassing op het gezin."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityPrivateLifeCoverageType_V2.json"
+    },
+    "familyType": {
+      "description": "Type of family composition.",
+      "description_i18n": {
+        "fr": "Type de composition familiale.",
+        "nl": "Type gezinssamenstelling."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/familyType_V1.json"
+    },
+    "numberOfFamilyMembers": {
+      "description": "Total number of persons in the family unit.",
+      "description_i18n": {
+        "fr": "Nombre total de personnes dans la cellule familiale.",
+        "nl": "Totaal aantal personen in het gezin."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfChildren": {
+      "description": "Number of children in the family.",
+      "description_i18n": {
+        "fr": "Nombre d'enfants dans la famille.",
+        "nl": "Aantal kinderen in het gezin."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    }
+  }
+}

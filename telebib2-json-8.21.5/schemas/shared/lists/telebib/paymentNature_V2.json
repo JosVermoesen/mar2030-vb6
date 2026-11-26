@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentNature_V2.json",
+  "title": "PaymentNature",
+  "description": "Telebib2 code list 'PaymentNature' — version 2.",
+  "type": "string",
+  "enum": [ "compensation", "expenses", "expensesInvoice", "expensesTender", "expensesAsAgreed" ],
+  "x-enum-labels": {
+    "compensation": {
+      "fr": "Indemnités",
+      "nl": "Vergoedingen"
+    },
+    "expenses": {
+      "fr": "Frais",
+      "nl": "Kosten"
+    },
+    "expensesInvoice": {
+      "fr": "Frais - facture",
+      "nl": "Kosten - faktuur"
+    },
+    "expensesTender": {
+      "fr": "Frais - devis",
+      "nl": "Kosten - offerte"
+    },
+    "expensesAsAgreed": {
+      "fr": "Frais - forfait",
+      "nl": "Kosten - forfait"
+    }
+  }
+}

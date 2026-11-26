@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/glazingType_V1.json",
+  "title": "GlazingType",
+  "description": "Telebib2 code list 'GlazingType' — version 1.",
+  "type": "string",
+  "enum": [ "outdoorWindow", "exteriorDoor", "dome", "innerDoor", "insideWindow", "mirror", "other" ],
+  "x-enum-labels": {
+    "outdoorWindow": {
+      "fr": "Fenêtre extérieure",
+      "nl": "Buitenvenster"
+    },
+    "exteriorDoor": {
+      "fr": "Porte extérieure",
+      "nl": "Buitendeur"
+    },
+    "dome": {
+      "fr": "Dome",
+      "nl": "Koepel"
+    },
+    "innerDoor": {
+      "fr": "Porte intérieure",
+      "nl": "Binnendeur"
+    },
+    "insideWindow": {
+      "fr": "Vitre intérieure",
+      "nl": "Binnenruit"
+    },
+    "mirror": {
+      "fr": "Miroir",
+      "nl": "Spiegel"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/reducedCapacityType_V2.json",
+  "title": "ReducedCapacityType",
+  "description": "Telebib2 code list 'ReducedCapacityType' — version 2.",
+  "type": "string",
+  "enum": [ "sickness", "physicalHandicap", "disablement", "mentalHandicap" ],
+  "x-enum-labels": {
+    "sickness": {
+      "fr": "Maladie",
+      "nl": "Ziekte"
+    },
+    "physicalHandicap": {
+      "fr": "Handicap physique",
+      "nl": "Fysische handicap"
+    },
+    "disablement": {
+      "fr": "Invalidité",
+      "nl": "Invaliditeit"
+    },
+    "mentalHandicap": {
+      "fr": "Handicap mental",
+      "nl": "Mentale handicap"
+    }
+  }
+}

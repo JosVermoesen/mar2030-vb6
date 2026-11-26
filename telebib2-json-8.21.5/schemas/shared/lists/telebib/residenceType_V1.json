@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/residenceType_V1.json",
+  "title": "ResidenceType",
+  "description": "Telebib2 code list 'ResidenceType' — version 1.",
+  "type": "string",
+  "enum": [ "mainResidence", "secondaryResidence", "otherResidence" ],
+  "x-enum-labels": {
+    "mainResidence": {
+      "fr": "Résidence principale",
+      "nl": "Hoofdverblijfplaats"
+    },
+    "secondaryResidence": {
+      "fr": "Résidence secondaire",
+      "nl": "Tweede verblijfplaats"
+    },
+    "otherResidence": {
+      "fr": "Autre résidence",
+      "nl": "Andere verblijfplaats"
+    }
+  }
+}

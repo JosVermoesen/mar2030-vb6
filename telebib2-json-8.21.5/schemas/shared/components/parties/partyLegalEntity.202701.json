@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/parties/partyLegalEntity.202701.json",
+  "title": "PartyLegalEntity",
+  "description": "Marker schema for a legal entity party (naturalOrLegalPersonCode = LegalPerson). All legal entity properties are inherited from partyCommon. Reserved for future legal-entity-specific extensions.",
+  "description_i18n": {
+    "fr": "Schéma marqueur pour une personne morale (naturalOrLegalPersonCode = LegalPerson). Toutes les propriétés sont héritées de partyCommon. Réservé pour de futures extensions spécifiques aux personnes morales.",
+    "nl": "Markerschema voor een rechtspersoon (naturalOrLegalPersonCode = LegalPerson). Alle eigenschappen worden geërfd van partyCommon. Gereserveerd voor toekomstige uitbreidingen specifiek voor rechtspersonen."
+  },
+  "type": "object"
+}

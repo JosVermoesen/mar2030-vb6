@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/businessInterruptionBenefitType_V2.json",
+  "title": "BusinessInterruptionBenefitType",
+  "description": "Telebib2 code list 'BusinessInterruptionBenefitType' — version 2.",
+  "type": "string",
+  "enum": [ "dailyCompensation", "referenceCapital", "flatrateCompensation" ],
+  "x-enum-labels": {
+    "dailyCompensation": {
+      "fr": "Indemnité périodique",
+      "nl": "Periodieke vergoeding"
+    },
+    "referenceCapital": {
+      "fr": "Capital de référence",
+      "nl": "Referentiekapitaal"
+    },
+    "flatrateCompensation": {
+      "fr": "Indemnité forfaitaire",
+      "nl": "Forfaitaire vergoeding"
+    }
+  }
+}

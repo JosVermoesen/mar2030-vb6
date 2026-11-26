@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/acceptanceStatus_V2.json",
+  "title": "AcceptanceStatus",
+  "description": "Telebib2 code list 'AcceptanceStatus' — version 2.",
+  "type": "string",
+  "enum": [ "accepted", "noConsequences", "refusedByTheCompany", "refusedByTheCustomer", "acceptedIncludingChanges", "underStudyWithoutTemporaryCoverage", "underStudyWithTemporaryCoverage", "underStudyWithPartialCoverage" ],
+  "x-enum-labels": {
+    "accepted": {
+      "fr": "Acceptation",
+      "nl": "Aanvaard"
+    },
+    "noConsequences": {
+      "fr": "Mise sans suite",
+      "nl": "Zonder gevolg"
+    },
+    "refusedByTheCompany": {
+      "fr": "Refus par la compagnie",
+      "nl": "Geweigerd door de maatschappij"
+    },
+    "refusedByTheCustomer": {
+      "fr": "Refus par le client",
+      "nl": "Geweigerd door de klant"
+    },
+    "acceptedIncludingChanges": {
+      "fr": "Acceptation avec modification",
+      "nl": "Aanvaard met wijziging"
+    },
+    "underStudyWithoutTemporaryCoverage": {
+      "fr": "Mise à l'examen sans couverture provisoire",
+      "nl": "Ter studie zonder voorlopige dekking"
+    },
+    "underStudyWithTemporaryCoverage": {
+      "fr": "Mise à l'examen avec couverture provisoire",
+      "nl": "Ter studie met voorlopige dekking"
+    },
+    "underStudyWithPartialCoverage": {
+      "fr": "Mise à l'examen avec couverture partielle",
+      "nl": "Ter studie met gedeeltelijke dekking"
+    }
+  }
+}

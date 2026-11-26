@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/distributionChannelType_V1.json",
+  "title": "DistributionChannelType",
+  "description": "Telebib2 code list 'DistributionChannelType' — version 1.",
+  "type": "string",
+  "enum": [ "none", "brokerZone", "insurerZone", "doccle", "zoomit", "pOM", "email", "peppol", "eBox" ],
+  "x-enum-labels": {
+    "none": {
+      "fr": "Acune - courrier postal",
+      "nl": "Geen - per postbrief"
+    },
+    "brokerZone": {
+      "fr": "Espace digital courtier",
+      "nl": "Digitale zone makelaar"
+    },
+    "insurerZone": {
+      "fr": "Espace digital assureur",
+      "nl": "Digitale zone verzekeraar"
+    },
+    "doccle": {
+      "fr": "Doccle - Zone générique",
+      "nl": "Doccle - Gobale zone"
+    },
+    "zoomit": {
+      "fr": "Zoomit - Canal générique",
+      "nl": "Zoomit - Gobaal kanaal"
+    },
+    "pOM": {
+      "fr": "POM - Canal générique",
+      "nl": "POM - Globaal kanaal"
+    },
+    "email": {
+      "fr": "E-mail",
+      "nl": "E-mail"
+    },
+    "peppol": {
+      "fr": "Peppol",
+      "nl": "Peppol"
+    },
+    "eBox": {
+      "fr": "eBox",
+      "nl": "eBox"
+    }
+  }
+}

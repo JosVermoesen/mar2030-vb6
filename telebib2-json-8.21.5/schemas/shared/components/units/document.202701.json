@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json",
+  "title": "Document",
+  "description": "Canonical document component: identifier, qualified detail (code list scheme + agency + free-text name) and status.",
+  "description_i18n": {
+    "fr": "Composant canonique de document: identifiant, détail qualifié (schéma de liste de codes + agence + nom libre) et statut.",
+    "nl": "Canoniek documentcomponent: identificator, gekwalificeerd detail (codelijstschema + agentschap + vrije tekstnaam) en status."
+  },
+  "type": "object",
+  "properties": {
+    "documentQualifier": {
+      "description": "Document type qualifier (which kind of document this is). Constrained to a fixed value at typed usage sites via allOf; carries the full list at generic sites.",
+      "description_i18n": {
+        "fr": "Qualifiant de type de document (de quel type de document il s'agit). Contraint à une valeur fixe aux sites d'usage typés via allOf; porte la liste complète aux sites génériques.",
+        "nl": "Documenttypekwalificator (welk soort document dit is). Beperkt tot een vaste waarde op getypeerde gebruikssites via allOf; draagt de volledige lijst op generieke sites."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/documentQualifier_V1.json"
+    },
+    "documentIdentifier": {
+      "description": "Document identifier: reference or number identifying the document.",
+      "description_i18n": {
+        "fr": "Identifiant du document: référence ou numéro identifiant le document.",
+        "nl": "Documentidentificator: referentie of nummer dat het document identificeert."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "documentDetail": {
+      "description": "Document detail: code list identifier, responsible agency, and free-text document name.",
+      "description_i18n": {
+        "fr": "Détail du document: identifiant de liste de codes, agence responsable et nom libre du document.",
+        "nl": "Documentdetail: codelijstidentificator, verantwoordelijk agentschap en vrije tekst documentnaam."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    },
+    "statusCoded": {
+      "description": "Status code associated with the document.",
+      "description_i18n": {
+        "fr": "Code de statut associé au document.",
+        "nl": "Statuscode gekoppeld aan het document."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/statusCoded_V1.json"
+    }
+  },
+  "required": [
+    "documentQualifier"
+  ]
+}

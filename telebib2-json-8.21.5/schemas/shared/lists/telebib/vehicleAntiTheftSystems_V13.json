@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleAntiTheftSystems_V13.json",
+  "title": "VehicleAntiTheftSystems",
+  "description": "Telebib2 code list 'VehicleAntiTheftSystems' — version 13.",
+  "type": "string",
+  "enum": [ "im", "im1", "im2", "al1", "al2", "ia1", "ia2", "ia3", "ia4", "at1", "at2", "tt1", "tt2", "tt3", "tt4", "tt5" ],
+  "x-enum-labels": {
+    "im": {
+      "fr": "IM",
+      "nl": "IM"
+    },
+    "im1": {
+      "fr": "IM1",
+      "nl": "IM1"
+    },
+    "im2": {
+      "fr": "IM2",
+      "nl": "IM2"
+    },
+    "al1": {
+      "fr": "AL1",
+      "nl": "AL1"
+    },
+    "al2": {
+      "fr": "AL2",
+      "nl": "AL2"
+    },
+    "ia1": {
+      "fr": "IA1",
+      "nl": "IA1"
+    },
+    "ia2": {
+      "fr": "IA2",
+      "nl": "IA2"
+    },
+    "ia3": {
+      "fr": "IA3",
+      "nl": "IA3"
+    },
+    "ia4": {
+      "fr": "IA4",
+      "nl": "IA4"
+    },
+    "at1": {
+      "fr": "AT1",
+      "nl": "AT1"
+    },
+    "at2": {
+      "fr": "AT2",
+      "nl": "AT2"
+    },
+    "tt1": {
+      "fr": "TT1",
+      "nl": "TT1"
+    },
+    "tt2": {
+      "fr": "TT2",
+      "nl": "TT2"
+    },
+    "tt3": {
+      "fr": "TT3",
+      "nl": "TT3"
+    },
+    "tt4": {
+      "fr": "TT4",
+      "nl": "TT4"
+    },
+    "tt5": {
+      "fr": "TT5",
+      "nl": "TT5"
+    }
+  }
+}

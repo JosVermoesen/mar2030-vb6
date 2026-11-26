@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/jobCategoryCoded_V1.json",
+  "title": "JobCategoryCoded",
+  "description": "Telebib2 code list 'JobCategoryCoded' — version 1.",
+  "type": "string",
+  "enum": [ "houseStaff", "employee", "worker", "submittedByExtension", "professionalAthlete", "houseAndGardenHelper", "childKeeper" ],
+  "x-enum-labels": {
+    "houseStaff": {
+      "fr": "Personnel de maison",
+      "nl": "Huispersoneel"
+    },
+    "employee": {
+      "fr": "Employé",
+      "nl": "Bediende"
+    },
+    "worker": {
+      "fr": "Ouvrier",
+      "nl": "Arbeider"
+    },
+    "submittedByExtension": {
+      "fr": "Soumis par propagation",
+      "nl": "Onderworpen door uitbreiding"
+    },
+    "professionalAthlete": {
+      "fr": "Sportif professionnel",
+      "nl": "Beroepssportman"
+    },
+    "houseAndGardenHelper": {
+      "fr": "Personne à tout faire",
+      "nl": "Huis-/Tuinhulp"
+    },
+    "childKeeper": {
+      "fr": "Gardienne",
+      "nl": "Onthaal"
+    }
+  }
+}

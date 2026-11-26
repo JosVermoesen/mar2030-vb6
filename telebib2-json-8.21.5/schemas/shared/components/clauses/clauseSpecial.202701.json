@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/clauses/clauseSpecial.202701.json",
+  "title": "ClauseSpecial",
+  "description": "Special clause block. Carries the clause identifier with its code list metadata, a clause reference, a particular conditions reference, and an optional clause title.",
+  "description_i18n": {
+    "fr": "Bloc de clause spéciale. Porte l'identifiant de clause avec ses métadonnées de liste de codes, une référence de clause, une référence aux conditions particulières et un titre optionnel.",
+    "nl": "Bijzonder clausuleblok. Draagt de clausule-identificator met haar codelijstmetadata, een clausulereferentie, een referentie naar de bijzondere voorwaarden en een optionele titel."
+  },
+  "type": "object",
+  "properties": {
+    "clauseIdentifier": {
+      "description": "Coded identifier of the clause.",
+      "description_i18n": {
+        "fr": "Identifiant codé de la clause.",
+        "nl": "Gecodeerde identificator van de clausule."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "codeListIdentifier": {
+      "description": "Identifier of the code list used for the clause identifier.",
+      "description_i18n": {
+        "fr": "Identifiant de la liste de codes utilisée pour l'identifiant de clause.",
+        "nl": "Identificator van de codelijst die wordt gebruikt voor de clausule-identificator."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by the clause identifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par l'identifiant de clause.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar de clausule-identificator verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "clauseNumber": {
+      "description": "Reference identifying this specific clause.",
+      "description_i18n": {
+        "fr": "Référence identifiant cette clause spécifique.",
+        "nl": "Referentie die deze specifieke clausule identificeert."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "specialConditionsReference": {
+      "description": "Reference to the particular conditions document.",
+      "description_i18n": {
+        "fr": "Référence au document de conditions particulières.",
+        "nl": "Referentie naar het document met bijzondere voorwaarden."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "clauseTitle": {
+      "description": "Title of the special clause.",
+      "description_i18n": {
+        "fr": "Titre de la clause spéciale.",
+        "nl": "Titel van de bijzondere clausule."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  }
+}

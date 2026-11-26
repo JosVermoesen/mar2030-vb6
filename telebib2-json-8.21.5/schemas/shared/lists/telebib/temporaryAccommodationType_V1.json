@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/temporaryAccommodationType_V1.json",
+  "title": "TemporaryAccommodationType",
+  "description": "Telebib2 code list 'TemporaryAccommodationType' — version 1.",
+  "type": "string",
+  "enum": [ "holidayAccomodation", "studentRoom", "partyVenue", "rental" ],
+  "x-enum-labels": {
+    "holidayAccomodation": {
+      "fr": "Villégiature",
+      "nl": "Vakantieverbijf"
+    },
+    "studentRoom": {
+      "fr": "Kot étudiant",
+      "nl": "Studentenkamer"
+    },
+    "partyVenue": {
+      "fr": "Salle de fête",
+      "nl": "Feestzaal"
+    },
+    "rental": {
+      "fr": "Location",
+      "nl": "Huur"
+    }
+  }
+}

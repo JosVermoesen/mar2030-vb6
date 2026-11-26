@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/blueCollarRiskClass_V1.json",
+  "title": "BlueCollarRiskClass",
+  "description": "Telebib2 code list 'BlueCollarRiskClass' — version 1.",
+  "type": "string",
+  "enum": [ "workerWithoutDisplacements", "workerAtTheYard", "caretakers", "cleaningAndMaintenancePersonnel", "kitchenStaff", "driver" ],
+  "x-enum-labels": {
+    "workerWithoutDisplacements": {
+      "fr": "Ouvriers sans déplacement",
+      "nl": "Arbeider zonder verplaatsingen"
+    },
+    "workerAtTheYard": {
+      "fr": "Ouvriers sur chantiers",
+      "nl": "Arbeider op de werf"
+    },
+    "caretakers": {
+      "fr": "Concierges",
+      "nl": "Huisbewaarders"
+    },
+    "cleaningAndMaintenancePersonnel": {
+      "fr": "Personnel de nettoyage et d'entretien",
+      "nl": "Schoonmaak- en onderhoudspersoneel"
+    },
+    "kitchenStaff": {
+      "fr": "Personnel de cuisine",
+      "nl": "Keukenpersoneel"
+    },
+    "driver": {
+      "fr": "Chauffeurs",
+      "nl": "Chauffeur"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json",
+  "title": "Response",
+  "description": "Response composite. Carries a coded response value (or boolean for Yes/No declarations) and optional response details (code list identifier, responsible agency, free-text value). Mirror of `attribute.202701` for response data.",
+  "description_i18n": {
+    "fr": "Composite réponse. Porte une valeur de réponse codée (ou booléenne pour les déclarations Oui/Non) et des détails optionnels de réponse (identifiant de liste de codes, agence responsable, valeur libre). Miroir de `attribute.202701` pour les données de réponse.",
+    "nl": "Antwoord-composite. Draagt een gecodeerde antwoordwaarde (of booleaan voor Ja/Nee-verklaringen) en optionele antwoorddetails (codelijstidentificator, verantwoordelijke instantie, vrije-tekstwaarde). Spiegelt `attribute.202701` voor antwoordgegevens."
+  },
+  "type": "object",
+  "properties": {
+    "responseValueCoded": {
+      "description": "Coded response value. String for code list entries, or boolean for Yes/No-only declarations. May be further constrained to a specific list at the usage site via allOf.",
+      "description_i18n": {
+        "fr": "Valeur de réponse codée. Chaîne pour les entrées de liste de codes, ou booléen pour les déclarations Oui/Non uniquement. Peut être contrainte à une liste spécifique au site d'utilisation via allOf.",
+        "nl": "Gecodeerde antwoordwaarde. Tekenreeks voor codelijst-entries, of booleaan voor enkel Ja/Nee-verklaringen. Kan via allOf op de gebruikslocatie verder worden beperkt tot een specifieke lijst."
+      },
+      "anyOf": [
+        { "type": "string", "minLength": 1, "maxLength": 250 },
+        { "type": "boolean" }
+      ]
+    },
+    "responseDetail": {
+      "description": "Optional response detail: code list identifier, responsible agency, and free-text response value.",
+      "description_i18n": {
+        "fr": "Détail optionnel de la réponse: identifiant de liste de codes, agence responsable et valeur libre de la réponse.",
+        "nl": "Optioneel antwoorddetail: codelijstidentificator, verantwoordelijke instantie en vrije-tekstantwoordwaarde."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    }
+  },
+  "additionalProperties": false
+}

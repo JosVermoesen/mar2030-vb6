@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/technicalInspectionOutcome_V1.json",
+  "title": "TechnicalInspectionOutcome",
+  "description": "Telebib2 code list 'TechnicalInspectionOutcome' — version 1.",
+  "type": "string",
+  "enum": [ "green", "redWithGracePeriod", "redWithImmediateEffect" ],
+  "x-enum-labels": {
+    "green": {
+      "fr": "Carte verte",
+      "nl": "Groen"
+    },
+    "redWithGracePeriod": {
+      "fr": "Rouge avec délai",
+      "nl": "Rood met respijt"
+    },
+    "redWithImmediateEffect": {
+      "fr": "Rouge",
+      "nl": "Rood"
+    }
+  }
+}

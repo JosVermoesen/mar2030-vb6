@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObject.202701.json",
+  "title": "RiskObject",
+  "description": "Discriminated union of all risk object types. Each arm is the composition of riskObjectCommon with a specific ROD fragment, closed by unevaluatedProperties:false. Discriminant: objectQualifier.",
+  "description_i18n": {
+    "fr": "Union discriminée de tous les types d'objets de risque. Chaque branche compose riskObjectCommon avec un fragment ROD spécifique, fermé par unevaluatedProperties:false. Discriminant: objectQualifier.",
+    "nl": "Gediscrimineerde unie van alle risicoobjecttypen. Elke tak is de samenstelling van riskObjectCommon met een specifiek ROD-fragment, afgesloten door unevaluatedProperties:false. Discriminant: objectQualifier."
+  },
+  "oneOf": [
+    {
+      "title": "RiskObjectROD001",
+      "description": "ROD001 — Tractor Vehicle. objectQualifier='tractorVehicle'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod001.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD002",
+      "description": "ROD002 — Trailer. objectQualifier='trailer'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod002.202501.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD003",
+      "description": "ROD003 — Vessel. objectQualifier='vessel'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod003.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD004",
+      "description": "ROD004 — Fleet. objectQualifier='fleet'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod004.202001.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD006",
+      "description": "ROD006 — Non-motorised vehicle. objectQualifier='nonMotorisedVehicle'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod006.202001.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD009",
+      "description": "ROD009 — Aircraft / drone. objectQualifier='aircraft'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod009.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD01x",
+      "description": "ROD01x — Building and related objects. objectQualifier in {building, contents, caravan, propertyEstate, equipment, furnitureAndHouseholdEffects, realEstateEmbellishments, lift, constructionSite}.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod01x.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD020",
+      "description": "ROD020 — Terrain. objectQualifier='terrain'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod020.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD030",
+      "description": "ROD030 — Individual Person. objectQualifier='personIndividual'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod030.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD04x",
+      "description": "ROD04x — Group of Persons. objectQualifier in {groupOfPersonsFamily, groupOfPersonsWorkers, groupOfPersonsOfficeWorkers, groupOfPersonsPrivateOrPublicInstitutions, groupOfPersonsCollective, groupOfPersonsAllEmployees}.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod04x.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD05x",
+      "description": "ROD05x — Person/business carrying out an activity. objectQualifier in {personCarryingOutAnActivity, businessEngagedInSomeActivity}.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod05x.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD060",
+      "description": "ROD060 — Private Family. objectQualifier='familyPrivate'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod060.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD070",
+      "description": "ROD070 — Group carrying out an activity. objectQualifier='groupCarryingOutAnActivity'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod070.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD090",
+      "description": "ROD090 — Animal. objectQualifier='animal'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod090.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD110",
+      "description": "ROD110 — Trip. objectQualifier='trip'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod110.202001.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD120",
+      "description": "ROD120 — Machines and Appliances. objectQualifier='machinesAndAppliances'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod120.202701.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectROD149",
+      "description": "ROD149 — Loan. objectQualifier='loan'.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod149.201401.json" }
+      ],
+      "unevaluatedProperties": false
+    },
+    {
+      "title": "RiskObjectOther",
+      "description": "Wildcard arm for ROD variants not yet individually modelled. Accepts any objectQualifier not covered by an explicit arm. Open to additional properties until each ROD fragment is implemented.",
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectCommon.202701.json" },
+        {
+          "properties": {
+            "objectQualifier": {
+              "description": "Risk object type qualifier. Must NOT match any already-modelled arm.",
+              "not": {
+                "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft", "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments", "lift", "constructionSite", "terrain", "personIndividual", "groupOfPersonsFamily", "groupOfPersonsWorkers", "groupOfPersonsOfficeWorkers", "groupOfPersonsPrivateOrPublicInstitutions", "groupOfPersonsCollective", "groupOfPersonsAllEmployees", "personCarryingOutAnActivity", "businessEngagedInSomeActivity", "familyPrivate", "groupCarryingOutAnActivity", "animal", "trip", "machinesAndAppliances", "loan" ]
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

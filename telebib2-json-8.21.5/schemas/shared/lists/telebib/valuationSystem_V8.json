@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/valuationSystem_V8.json",
+  "title": "ValuationSystem",
+  "description": "Telebib2 code list 'ValuationSystem' — version 8.",
+  "type": "string",
+  "enum": [ "noChart", "numberOfRooms", "annualRent", "assessment", "firstRisk", "feprabel", "assuralia", "companyOwnedRoster", "mortgageLoanAssessment", "fixedByDelegateCompany", "percentageruleValueOfTheContentsOrAmountToBeInsuredBuilding", "rosterTakenFromPreviousInsurer", "estimationByBroker", "estimationByCustomer", "rosterRejected", "onInvoice", "surfaceExteriorWallsExcluded", "surfaceExteriorWallsIncluded", "volume", "approvedExternalRating", "externalSourceBasedValuation" ],
+  "x-enum-labels": {
+    "noChart": {
+      "fr": "Pas de grille",
+      "nl": "Geen rooster"
+    },
+    "numberOfRooms": {
+      "fr": "Nombre de pièces",
+      "nl": "Plaatsenstelsel"
+    },
+    "annualRent": {
+      "fr": "Loyer annuel",
+      "nl": "Jaarlijkse huur"
+    },
+    "assessment": {
+      "fr": "Expertise",
+      "nl": "Expertise"
+    },
+    "firstRisk": {
+      "fr": "Premier risque",
+      "nl": "Eerste risico"
+    },
+    "feprabel": {
+      "fr": "FEPRABEL",
+      "nl": "FEPRABEL = VAL-rooster"
+    },
+    "assuralia": {
+      "fr": "Assuralia",
+      "nl": "Assuralia-stelsel"
+    },
+    "companyOwnedRoster": {
+      "fr": "Grille propre à la compagnie",
+      "nl": "Rooster eigen aan de maatschappij"
+    },
+    "mortgageLoanAssessment": {
+      "fr": "Expertise PH",
+      "nl": "Expertise HL"
+    },
+    "fixedByDelegateCompany": {
+      "fr": "Fixation par le délégué compagnie",
+      "nl": "Bepaling door afgevaardigde maatschappij"
+    },
+    "percentageruleValueOfTheContentsOrAmountToBeInsuredBuilding": {
+      "fr": "Règle de % valeur du contenu / montant à assurer bâtiment",
+      "nl": "%-Regel waarde inboedel / te verzekeren bedrag gebouw"
+    },
+    "rosterTakenFromPreviousInsurer": {
+      "fr": "Grille reprise de la compagnie précédente",
+      "nl": "Rooster overgenomen van vorige maatschappij"
+    },
+    "estimationByBroker": {
+      "fr": "Estimation courtier",
+      "nl": "Schatting makelaar"
+    },
+    "estimationByCustomer": {
+      "fr": "Estimation client",
+      "nl": "Schatting klant"
+    },
+    "rosterRejected": {
+      "fr": "Refus grille",
+      "nl": "Rooster verworpen"
+    },
+    "onInvoice": {
+      "fr": "Sur facture",
+      "nl": "Op factuur"
+    },
+    "surfaceExteriorWallsExcluded": {
+      "fr": "Superficie murs extérieurs exclus",
+      "nl": "Oppervlakte buitenmuren niet inbegrepen"
+    },
+    "surfaceExteriorWallsIncluded": {
+      "fr": "Superficie murs extérieurs inclus",
+      "nl": "Oppervlakte buitenmuren inbegrepen"
+    },
+    "volume": {
+      "fr": "Volume",
+      "nl": "Volume"
+    },
+    "approvedExternalRating": {
+      "fr": "Estimation externe agréé",
+      "nl": "Externe aanvaarde schatting"
+    },
+    "externalSourceBasedValuation": {
+      "fr": "Estimation sur base d’une source externe",
+      "nl": "Waardering op basis van een externe bron"
+    }
+  }
+}

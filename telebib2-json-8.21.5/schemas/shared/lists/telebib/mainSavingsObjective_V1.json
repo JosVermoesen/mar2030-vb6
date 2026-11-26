@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/mainSavingsObjective_V1.json",
+  "title": "MainSavingsObjective",
+  "description": "Telebib2 code list 'MainSavingsObjective' — version 1.",
+  "type": "string",
+  "enum": [ "amountForSpecificFutureExpense", "aGeneralCapitalGrowth", "respondToStockMarketDevelopments", "aSupplementToMyCurrentIncome", "aSupplementToMyFutureIncome" ],
+  "x-enum-labels": {
+    "amountForSpecificFutureExpense": {
+      "fr": "Montant spécifique pour dépense future",
+      "nl": "Bedrag voor specifieke toekomstige uitgave"
+    },
+    "aGeneralCapitalGrowth": {
+      "fr": "Faire fructifier un capital.",
+      "nl": "Een algemene vermogensgroei."
+    },
+    "respondToStockMarketDevelopments": {
+      "fr": "Anticiper les évolutions de la bourse.",
+      "nl": "Inspelen op beursontwikkelingen."
+    },
+    "aSupplementToMyCurrentIncome": {
+      "fr": "Un revenu pour compléter mon revenu actuel.",
+      "nl": "Een aanvulling op mijn huidig inkomen"
+    },
+    "aSupplementToMyFutureIncome": {
+      "fr": "Un revenu pour compléter mon revenu futur.",
+      "nl": "Een aanvulling op mijn toekomstig inkomen"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod020.202701.json",
+  "title": "RiskObjectROD020",
+  "description": "ROD020 — Terrain risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'terrain'.",
+  "description_i18n": {
+    "fr": "ROD020 — Fragment d'objet de risque terrain. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'terrain'.",
+    "nl": "ROD020 — Risicoobjectfragment terrein. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'terrain'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'terrain' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'terrain' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'terrain' voor dit fragment."
+      },
+      "const": "terrain"
+    },
+    "riskAddress": {
+      "description": "Address of the terrain.",
+      "description_i18n": {
+        "fr": "Adresse du terrain.",
+        "nl": "Adres van het terrein."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "totalSurfaceAreaInM2": {
+      "description": "Total surface area of the terrain, in square metres (2 decimal places).",
+      "description_i18n": {
+        "fr": "Surface totale du terrain, en mètres carrés (2 décimales).",
+        "nl": "Totale oppervlakte van het terrein, in vierkante meter (2 decimalen)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "lengthInM": {
+      "description": "Length of the terrain, in metres (2 decimal places).",
+      "description_i18n": {
+        "fr": "Longueur du terrain, en mètres (2 décimales).",
+        "nl": "Lengte van het terrein, in meter (2 decimalen)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "widthInMm": {
+      "description": "Width of the terrain, in metres (2 decimal places).",
+      "description_i18n": {
+        "fr": "Largeur du terrain, en mètres (2 décimales).",
+        "nl": "Breedte van het terrein, in meter (2 decimalen)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "locationDescription": {
+      "description": "Free-text description of the terrain location.",
+      "description_i18n": {
+        "fr": "Description libre de la localisation du terrain.",
+        "nl": "Vrije-tekstbeschrijving van de locatie van het terrein."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

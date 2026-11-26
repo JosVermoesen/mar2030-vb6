@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/disabilityEvolutionType_V1.json",
+  "title": "DisabilityEvolutionType",
+  "description": "Telebib2 code list 'DisabilityEvolutionType' — version 1.",
+  "type": "string",
+  "enum": [ "constantAnnuity", "increasingAnnuityAfterClaim", "increasingAnnuityFromStart" ],
+  "x-enum-labels": {
+    "constantAnnuity": {
+      "fr": "Rente constante",
+      "nl": "Constante rente"
+    },
+    "increasingAnnuityAfterClaim": {
+      "fr": "Rente croissante après sinistre",
+      "nl": "Rente aangroeiend na schadegeval"
+    },
+    "increasingAnnuityFromStart": {
+      "fr": "Rente croissante dès le début du contrat",
+      "nl": "Rente aangroeiend vanaf start contract"
+    }
+  }
+}

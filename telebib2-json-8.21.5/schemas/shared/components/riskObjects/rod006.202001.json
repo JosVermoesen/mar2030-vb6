@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod006.202001.json",
+  "title": "RiskObjectROD006",
+  "description": "ROD006 — Non-motorised vehicle risk object fragment (bicycle, etc.). To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'nonMotorisedVehicle'.",
+  "description_i18n": {
+    "fr": "ROD006 — Fragment d'objet de risque véhicule non motorisé (vélo, etc.). À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'nonMotorisedVehicle'.",
+    "nl": "ROD006 — Risicoobjectfragment niet-gemotoriseerd voertuig (fiets, enz.). Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'nonMotorisedVehicle'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'nonMotorisedVehicle' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'nonMotorisedVehicle' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'nonMotorisedVehicle' voor dit fragment."
+      },
+      "const": "nonMotorisedVehicle"
+    },
+    "makeName": {
+      "description": "Make (brand name) of the non-motorised vehicle.",
+      "description_i18n": {
+        "fr": "Marque du véhicule non motorisé.",
+        "nl": "Merk van het niet-gemotoriseerde voertuig."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "modelName": {
+      "description": "Model name of the non-motorised vehicle.",
+      "description_i18n": {
+        "fr": "Nom du modèle du véhicule non motorisé.",
+        "nl": "Modelnaam van het niet-gemotoriseerde voertuig."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "typeName": {
+      "description": "Type or variant designation of the non-motorised vehicle.",
+      "description_i18n": {
+        "fr": "Désignation du type ou de la variante du véhicule non motorisé.",
+        "nl": "Type- of variantaanduiding van het niet-gemotoriseerde voertuig."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "purchaseDate": {
+      "description": "Purchase date of the non-motorised vehicle.",
+      "description_i18n": {
+        "fr": "Date d'achat du véhicule non motorisé.",
+        "nl": "Aankoopdatum van het niet-gemotoriseerde voertuig."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "firstRegistrationDate": {
+      "description": "Date of first use of the non-motorised vehicle.",
+      "description_i18n": {
+        "fr": "Date de première utilisation du véhicule non motorisé.",
+        "nl": "Datum van eerste gebruik van het niet-gemotoriseerde voertuig."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "chassisNumber": {
+      "description": "Chassis or frame number of the non-motorised vehicle.",
+      "description_i18n": {
+        "fr": "Numéro de châssis ou de cadre du véhicule non motorisé.",
+        "nl": "Chassis- of raamwerk-nummer van het niet-gemotoriseerde voertuig."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    }
+  }
+}

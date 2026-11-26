@@ -1,0 +1,39 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0126",
+        "exchangeUnitBusinessContentDescriptionVersion": 16,
+        "domain": "noDomainSpecified",
+        "inceptionDate": "2026-09-01",
+        "action": {
+          "actionQualifier": "bid",
+          "mpbCodeInsurerOrigin": {
+            "attributeValueCoded": "sentDocument"
+          }
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123456", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-987654", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        }
+      }
+    }
+  ]
+}

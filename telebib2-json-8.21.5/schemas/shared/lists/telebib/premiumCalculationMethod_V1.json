@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumCalculationMethod_V1.json",
+  "title": "PremiumCalculationMethod",
+  "description": "Telebib2 code list 'PremiumCalculationMethod' — version 1.",
+  "type": "string",
+  "enum": [ "auto_viaPrograms", "manually_byAnAdministrator" ],
+  "x-enum-labels": {
+    "auto_viaPrograms": {
+      "fr": "Automatique ( par programme )",
+      "nl": "Automatisch ( via programma )"
+    },
+    "manually_byAnAdministrator": {
+      "fr": "Manuel ( par un gestionnaire )",
+      "nl": "Manueel ( door een beheerder )"
+    }
+  }
+}

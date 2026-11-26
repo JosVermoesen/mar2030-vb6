@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/damageObjectDefinedIn_V1.json",
+  "title": "DamageObjectDefinedIn",
+  "description": "Telebib2 code list 'DamageObjectDefinedIn' — version 1.",
+  "type": "string",
+  "enum": [ "inTheSpecialTermsAndConditions", "inTheGeneralTermsAndConditions", "asDamageToThirdParties" ],
+  "x-enum-labels": {
+    "inTheSpecialTermsAndConditions": {
+      "fr": "dans les conditions spécifiques",
+      "nl": "in de bijzondere voorwaarden"
+    },
+    "inTheGeneralTermsAndConditions": {
+      "fr": "dans les conditions générales",
+      "nl": "in de algemene voorwaarden"
+    },
+    "asDamageToThirdParties": {
+      "fr": "comme dommages aux tiers",
+      "nl": "als schade aan derden"
+    }
+  }
+}

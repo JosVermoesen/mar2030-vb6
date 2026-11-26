@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/clientFacingCollectionMethod_V3.json",
+  "title": "ClientFacingCollectionMethod",
+  "description": "Telebib2 code list 'ClientFacingCollectionMethod' — version 3.",
+  "type": "string",
+  "enum": [ "renewalNotice", "standingOrder", "directDebit", "monthlyDeposit", "advancesWithFinalStatement", "customer", "subAgent", "commercialRepresentative", "administrator", "renewalNoticeNotToBeSent", "renewalNoticeNoPrinting", "renewalNoticeAndPersonalLetter", "paymentPlan", "thirdParty", "electronicInvoicing", "eInvoicing", "sepaDirectDebit" ],
+  "x-enum-labels": {
+    "renewalNotice": {
+      "fr": "Avis d'échéance",
+      "nl": "Vervaldagbericht"
+    },
+    "standingOrder": {
+      "fr": "Ordre permanent",
+      "nl": "Permanente opdracht"
+    },
+    "directDebit": {
+      "fr": "Domiciliation",
+      "nl": "Domiciliëring"
+    },
+    "monthlyDeposit": {
+      "fr": "Mensualisation",
+      "nl": "Maandelijkse storting"
+    },
+    "advancesWithFinalStatement": {
+      "fr": "Avances avec décompte",
+      "nl": "Voorschotten met afrekening"
+    },
+    "customer": {
+      "fr": "Client",
+      "nl": "Klant"
+    },
+    "subAgent": {
+      "fr": "Sous-agent",
+      "nl": "Onderagent"
+    },
+    "commercialRepresentative": {
+      "fr": "Délégué commercial",
+      "nl": "Commercieel afgevaardigde"
+    },
+    "administrator": {
+      "fr": "Gestionnaire",
+      "nl": "Beheerder"
+    },
+    "renewalNoticeNotToBeSent": {
+      "fr": "Avis à ne pas envoyer",
+      "nl": "Vervaldagbericht niet versturen"
+    },
+    "renewalNoticeNoPrinting": {
+      "fr": "Avis à ne pas imprimer",
+      "nl": "Vervaldagbericht niet afdrukken"
+    },
+    "renewalNoticeAndPersonalLetter": {
+      "fr": "Avis d'échéance et lettre personnelle",
+      "nl": "Vervaldagbericht en persoonlijke brief"
+    },
+    "paymentPlan": {
+      "fr": "Plan de paiement",
+      "nl": "Betalingsplan"
+    },
+    "thirdParty": {
+      "fr": "Tiers",
+      "nl": "Derde"
+    },
+    "electronicInvoicing": {
+      "fr": "Facture électronique",
+      "nl": "Electronische facturatie"
+    },
+    "eInvoicing": {
+      "fr": "e-Invoicing",
+      "nl": "e-Invoicing"
+    },
+    "sepaDirectDebit": {
+      "fr": "SEPA Direct Debit",
+      "nl": "SEPA Direct Debit"
+    }
+  }
+}

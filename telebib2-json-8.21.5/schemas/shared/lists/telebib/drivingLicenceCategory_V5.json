@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/drivingLicenceCategory_V5.json",
+  "title": "DrivingLicenceCategory",
+  "description": "Telebib2 code list 'DrivingLicenceCategory' — version 5.",
+  "type": "string",
+  "enum": [ "c1eTruckAndTrailer12t", "d1eBusAndTrailer12t", "aMotorcycle", "a1Motorcycle", "a2Motorcycle", "a3Moped", "amMoped", "bVehicles", "b96VehiclesWith96Code", "beVehicleWithHeavyTrailer", "cTruckPlus75t", "c1Truck35minus75t", "ceTruckPlus75tWithHeavyTrailer", "dBus", "d1Bus16Seats", "deBusAndHeavyTrailer", "eHeavyTrailer", "fVehicleAdaptedToDisability", "gFarmingTractor" ],
+  "x-enum-labels": {
+    "c1eTruckAndTrailer12t": {
+      "fr": "C1E - Camion + remorque 12t",
+      "nl": "C1E - Vrachtwagenstel tot 12 ton"
+    },
+    "d1eBusAndTrailer12t": {
+      "fr": "D1E - Autobus + remorque 12t",
+      "nl": "D1E - Busstel tot 12 ton"
+    },
+    "aMotorcycle": {
+      "fr": "A - Motocyclette",
+      "nl": "A - Motorfiets"
+    },
+    "a1Motorcycle": {
+      "fr": "A1 - Moto",
+      "nl": "A1 - Motor"
+    },
+    "a2Motorcycle": {
+      "fr": "A2 - Moto",
+      "nl": "A2 - Motor"
+    },
+    "a3Moped": {
+      "fr": "A3 - Cyclomoteurs",
+      "nl": "A3 - Bromfietsen"
+    },
+    "amMoped": {
+      "fr": "AM - Cyclomoteurs",
+      "nl": "AM - Bromfietsen"
+    },
+    "bVehicles": {
+      "fr": "B - Véhicules",
+      "nl": "B - Motorvoertuigen"
+    },
+    "b96VehiclesWith96Code": {
+      "fr": "B 96 - Véhicules, avec code 96",
+      "nl": "B 96 - Motorvoertuigen, met code 96"
+    },
+    "beVehicleWithHeavyTrailer": {
+      "fr": "BE - Véhicules avec remorque lourde",
+      "nl": "BE - Motorvoertuigen met zware aanhangwagen"
+    },
+    "cTruckPlus75t": {
+      "fr": "C - Camion +7,5t",
+      "nl": "C - Vrachtwagens +7,5t"
+    },
+    "c1Truck35minus75t": {
+      "fr": "C1 - Camion 3,5-7,5t",
+      "nl": "C1 - Vrachtwagens 3,5-7,5t"
+    },
+    "ceTruckPlus75tWithHeavyTrailer": {
+      "fr": "CE - Camion +7,5t avec remorque lourde",
+      "nl": "CE - Vrachtwagens +7,5t met zware aanhangwagen"
+    },
+    "dBus": {
+      "fr": "D - Autobus",
+      "nl": "D - Autobus"
+    },
+    "d1Bus16Seats": {
+      "fr": "D1 - Autobus 16 places",
+      "nl": "D1 - Autobus 16 plaatsen"
+    },
+    "deBusAndHeavyTrailer": {
+      "fr": "DE - Autobus + remorque lourde",
+      "nl": "DE - Autobus + zware aanhangwagen"
+    },
+    "eHeavyTrailer": {
+      "fr": "E - Remorque lourde",
+      "nl": "E - Zware aanhangwagen"
+    },
+    "fVehicleAdaptedToDisability": {
+      "fr": "F - Véhicule adapté",
+      "nl": "F - Voertuig aangepast aan invaliditeit"
+    },
+    "gFarmingTractor": {
+      "fr": "G - Tracteur agricole",
+      "nl": "G - Landbouwtrekker"
+    }
+  }
+}

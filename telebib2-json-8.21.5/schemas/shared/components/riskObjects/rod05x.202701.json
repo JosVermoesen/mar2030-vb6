@@ -1,0 +1,483 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod05x.202701.json",
+  "title": "RiskObjectROD05x",
+  "description": "ROD05x — Person carrying out an activity, or business engaged in some activity, with insured persons in the group and one or more subobjects of work delivered. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier in {personCarryingOutAnActivity, businessEngagedInSomeActivity}.",
+  "description_i18n": {
+    "fr": "ROD05x — Personne exerçant une activité, ou entreprise exerçant une activité, avec des personnes assurées dans le groupe et un ou plusieurs sous-objets de travaux livrés. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier dans {personCarryingOutAnActivity, businessEngagedInSomeActivity}.",
+    "nl": "ROD05x — Persoon die een activiteit uitoefent, of onderneming die een activiteit uitoefent, met verzekerde personen in de groep en een of meer subobjecten van geleverde werken. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier in {personCarryingOutAnActivity, businessEngagedInSomeActivity}."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant for the activity-bearing party family.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque pour la famille des parties exerçant une activité.",
+        "nl": "Discriminant van het risicoobjecttype voor de familie van actief uitoefenende partijen."
+      },
+      "enum": [ "personCarryingOutAnActivity", "businessEngagedInSomeActivity" ]
+    },
+    "officialName": {
+      "description": "Official name of the insured party.",
+      "description_i18n": {
+        "fr": "Nom officiel de la partie assurée.",
+        "nl": "Officiële naam van de verzekerde partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official address of the insured party.",
+      "description_i18n": {
+        "fr": "Adresse officielle de la partie assurée.",
+        "nl": "Officieel adres van de verzekerde partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "kboBceNumber": {
+      "description": "Belgian KBO/BCE company registration number.",
+      "description_i18n": {
+        "fr": "Numéro d'entreprise belge BCE.",
+        "nl": "Belgisch KBO-ondernemingsnummer."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+      "description": "Establishment unit number identifying a physical place of activity.",
+      "description_i18n": {
+        "fr": "Numéro d'unité d'établissement identifiant un lieu d'activité physique.",
+        "nl": "Vestigingseenheidsnummer dat een fysieke activiteitsplaats identificeert."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "legalEntityIdentifierReference": {
+      "description": "Legal Entity Identifier (LEI) reference.",
+      "description_i18n": {
+        "fr": "Référence Legal Entity Identifier (LEI).",
+        "nl": "Legal Entity Identifier (LEI)-referentie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "naceBel2025Code": {
+      "description": "NACE-BEL 2025 activity codes (up to 5).",
+      "description_i18n": {
+        "fr": "Codes d'activité NACE-BEL 2025 (jusqu'à 5).",
+        "nl": "NACE-BEL 2025 activiteitscodes (tot 5)."
+      },
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "allOf": [
+          { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+          {
+            "properties": {
+              "attributeValueCoded": {
+                "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "numberOfInsuredInGroup": {
+      "description": "Number of insured persons within the group.",
+      "description_i18n": {
+        "fr": "Nombre de personnes assurées au sein du groupe.",
+        "nl": "Aantal verzekerde personen binnen de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "description": {
+      "description": "Free-text description of the insured party or activity.",
+      "description_i18n": {
+        "fr": "Description libre de la partie assurée ou de l'activité.",
+        "nl": "Vrije-tekstbeschrijving van de verzekerde partij of activiteit."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "insured": {
+      "description": "List of individual insured persons within the group (0..n).",
+      "description_i18n": {
+        "fr": "Liste des personnes assurées individuellement au sein du groupe (0..n).",
+        "nl": "Lijst van individueel verzekerde personen binnen de groep (0..n)."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "officialName": {
+            "description": "Official name of the insured individual.",
+            "description_i18n": {
+              "fr": "Nom officiel de la personne assurée individuellement.",
+              "nl": "Officiële naam van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+          },
+          "officialAddress": {
+            "description": "Official domicile address of the insured individual.",
+            "description_i18n": {
+              "fr": "Adresse domiciliaire officielle de la personne assurée individuellement.",
+              "nl": "Officieel domicilieadres van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "dateOfBirth": {
+            "description": "Date of birth of the insured individual.",
+            "description_i18n": {
+              "fr": "Date de naissance de la personne assurée individuellement.",
+              "nl": "Geboortedatum van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "authenticAddressCaptureDate": {
+            "description": "Date on which the official address was authenticated.",
+            "description_i18n": {
+              "fr": "Date à laquelle l'adresse officielle a été authentifiée.",
+              "nl": "Datum waarop het officieel adres werd geverifieerd."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "nationalRegisterNumber": {
+            "description": "National Register identification number.",
+            "description_i18n": {
+              "fr": "Numéro d'identification au Registre National.",
+              "nl": "Identificatienummer in het Rijksregister."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "privatePhoneNumber": {
+            "description": "Private telephone number.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone privé.",
+              "nl": "Privé-telefoonnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "officePhoneNumber": {
+            "description": "Office telephone number.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone professionnel.",
+              "nl": "Professioneel telefoonnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "mobilePhoneNumber": {
+            "description": "Mobile telephone number.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone mobile.",
+              "nl": "Mobiel telefoonnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "faxNumber": {
+            "description": "Fax number.",
+            "description_i18n": {
+              "fr": "Numéro de fax.",
+              "nl": "Faxnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "emailAddress": {
+            "description": "Email address.",
+            "description_i18n": {
+              "fr": "Adresse email.",
+              "nl": "E-mailadres."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "mainOccupation": {
+            "description": "Primary occupation of the insured individual.",
+            "description_i18n": {
+              "fr": "Profession principale de la personne assurée.",
+              "nl": "Hoofdberoep van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json" },
+              {
+                "properties": {
+                  "jobQualifier": {
+                    "const": "primaryOccupation"
+                  }
+                }
+              }
+            ]
+          },
+          "communicationLanguage": {
+            "description": "Preferred communication language.",
+            "description_i18n": {
+              "fr": "Langue de communication préférée.",
+              "nl": "Voorkeurstaal voor communicatie."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+                  }
+                }
+              }
+            ]
+          },
+          "nationality": {
+            "description": "Nationality of the insured individual.",
+            "description_i18n": {
+              "fr": "Nationalité de la personne assurée.",
+              "nl": "Nationaliteit van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+                  }
+                }
+              }
+            ]
+          },
+          "sex": {
+            "description": "Gender of the insured individual.",
+            "description_i18n": {
+              "fr": "Sexe de la personne assurée.",
+              "nl": "Geslacht van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+                  }
+                }
+              }
+            ]
+          },
+          "socialStatus": {
+            "description": "Social status of the insured individual.",
+            "description_i18n": {
+              "fr": "Statut social de la personne assurée.",
+              "nl": "Sociale status van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/socialStatus_V6.json"
+          },
+          "isEidDataCompliant": {
+            "description": "Indicates whether the eID card data is unchanged and compliant.",
+            "description_i18n": {
+              "fr": "Indique si les données de la carte eID sont inchangées et conformes.",
+              "nl": "Geeft aan of de eID-kaartgegevens ongewijzigd en conform zijn."
+            },
+            "type": "boolean"
+          },
+          "isOfficialAddressAuthentic": {
+            "description": "Indicates whether the official address has been authenticated.",
+            "description_i18n": {
+              "fr": "Indique si l'adresse officielle a été authentifiée.",
+              "nl": "Geeft aan of het officieel adres geverifieerd is."
+            },
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "executedWork": {
+      "description": "List of work-delivered subobjects (each describes a specific construction or service work, with its identifier, address, dates, nature, surface, amount, and architect details). 0..n.",
+      "description_i18n": {
+        "fr": "Liste des sous-objets de travaux livrés (chacun décrit un chantier ou prestation spécifique, avec son identifiant, son adresse, ses dates, sa nature, sa surface, son montant et les détails de l'architecte). 0..n.",
+        "nl": "Lijst van geleverde-werken-subobjecten (elk beschrijft een specifiek bouw- of dienstwerk, met zijn identificator, adres, datums, aard, oppervlakte, bedrag en architectgegevens). 0..n."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "subobjectIdentifier": {
+            "description": "Coded identifier of the work-delivered subobject.",
+            "description_i18n": {
+              "fr": "Identifiant codé du sous-objet de travaux livrés.",
+              "nl": "Gecodeerde identificator van het geleverde-werken-subobject."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 17
+          },
+          "subobjectDetail": {
+            "description": "Code list metadata and free-text name of the subobject.",
+            "description_i18n": {
+              "fr": "Métadonnées de liste de codes et nom libre du sous-objet.",
+              "nl": "Codelijstmetadata en vrije-tekstnaam van het subobject."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+          },
+          "riskAddress": {
+            "description": "Address of the risk location where the work is being delivered.",
+            "description_i18n": {
+              "fr": "Adresse du lieu de risque où le travail est livré.",
+              "nl": "Adres van de risicoplaats waar het werk wordt geleverd."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "signatureDate": {
+            "description": "Date of signature of the works contract.",
+            "description_i18n": {
+              "fr": "Date de signature du contrat de travaux.",
+              "nl": "Datum van ondertekening van het werkcontract."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "buildingPermitDate": {
+            "description": "Date the planning permit was issued.",
+            "description_i18n": {
+              "fr": "Date de délivrance du permis d'urbanisme.",
+              "nl": "Datum van afgifte van de stedenbouwkundige vergunning."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "constructionStartDate": {
+            "description": "Date works started or are scheduled to start.",
+            "description_i18n": {
+              "fr": "Date de début des travaux ou date prévue.",
+              "nl": "Begindatum of geplande startdatum van de werken."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "finalHandoverDate": {
+            "description": "Date of final delivery / acceptance of the works.",
+            "description_i18n": {
+              "fr": "Date de réception définitive des travaux.",
+              "nl": "Datum van definitieve oplevering van de werken."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "tenYearCertificateType": {
+            "description": "Type of ten-year liability certificate (insurance ten-year guarantee).",
+            "description_i18n": {
+              "fr": "Type de certificat de garantie décennale.",
+              "nl": "Type tienjarig waarborgcertificaat."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/tenYearCertificateType_V1.json"
+                  }
+                }
+              }
+            ]
+          },
+          "natureOfWorksCarriedOut": {
+            "description": "Nature of the work carried out (up to 5 codes).",
+            "description_i18n": {
+              "fr": "Nature des travaux exécutés (jusqu'à 5 codes).",
+              "nl": "Aard van de uitgevoerde werken (tot 5 codes)."
+            },
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "allOf": [
+                { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+                {
+                  "properties": {
+                    "attributeValueCoded": {
+                      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfWorksCarriedOut_V2.json"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "isBuildingPrimarilyResidential": {
+            "description": "Indicates whether more than 50% of the building surface is destined to individual occupation (housing).",
+            "description_i18n": {
+              "fr": "Indique si plus de 50% de la surface du bâtiment est destinée à l'occupation individuelle (logement).",
+              "nl": "Geeft aan of meer dan 50% van de gebouwoppervlakte bestemd is voor individueel gebruik (bewoning)."
+            },
+            "type": "boolean"
+          },
+          "estimatedAmountExcludingVat": {
+            "description": "Estimated VAT-exclusive amount of the works.",
+            "description_i18n": {
+              "fr": "Montant estimé hors TVA des travaux.",
+              "nl": "Geraamd bedrag exclusief btw van de werken."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+          },
+          "constructionWorkTypeDescription": {
+            "description": "Free-text description of the nature of the work performed.",
+            "description_i18n": {
+              "fr": "Description libre de la nature des travaux effectués.",
+              "nl": "Vrije-tekstbeschrijving van de aard van de uitgevoerde werken."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 350
+          },
+          "cadastralReference": {
+            "description": "Cadastral references of the real-estate concerned by the works.",
+            "description_i18n": {
+              "fr": "Références cadastrales du bien immobilier concerné par les travaux.",
+              "nl": "Kadastrale referenties van het onroerend goed dat door de werken wordt betroffen."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 350
+          },
+          "buildingPermitReference": {
+            "description": "Reference of the planning permit (free text).",
+            "description_i18n": {
+              "fr": "Référence du permis d'urbanisme (texte libre).",
+              "nl": "Referentie van de stedenbouwkundige vergunning (vrije tekst)."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 350
+          },
+          "architect": {
+            "description": "Architect responsible for the works delivered.",
+            "description_i18n": {
+              "fr": "Architecte responsable des travaux livrés.",
+              "nl": "Architect verantwoordelijk voor de geleverde werken."
+            },
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "architectRegistrationNumber": {
+                "description": "Architect's registration reference (Order of Architects number).",
+                "description_i18n": {
+                  "fr": "Référence d'inscription de l'architecte (numéro à l'Ordre des Architectes).",
+                  "nl": "Inschrijvingsreferentie van de architect (nummer bij de Orde van Architecten)."
+                },
+                "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

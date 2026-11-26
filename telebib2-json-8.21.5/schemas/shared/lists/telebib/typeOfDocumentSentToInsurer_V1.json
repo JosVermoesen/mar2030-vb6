@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfDocumentSentToInsurer_V1.json",
+  "title": "TypeOfDocumentSentToInsurer",
+  "description": "Telebib2 code list 'TypeOfDocumentSentToInsurer' — version 1.",
+  "type": "string",
+  "enum": [ "europeanOfficialReportOfAccident", "priceOfferOfTheReparations", "invoiceOfTheReparations", "additionalInvoice", "vatForm", "letterOfTheInsured", "thirdPartyLetter", "statementsOfTheWitnesses", "copyOfNoticeAtDefaultToCounterparty", "noticeOfDefaultOfTheCounterparty", "assessmentReport", "medicalCertificate", "medicalFees", "signedComplaintRenunciation", "proposalForAFriendlySolution", "signedDischargeNote" ],
+  "x-enum-labels": {
+    "europeanOfficialReportOfAccident": {
+      "fr": "Constat européen d'accident",
+      "nl": "Europees proces-verbaal van ongeval"
+    },
+    "priceOfferOfTheReparations": {
+      "fr": "Devis des réparations",
+      "nl": "Bestek van de herstellingen"
+    },
+    "invoiceOfTheReparations": {
+      "fr": "Facture des réparations",
+      "nl": "Factuur van de herstellingen"
+    },
+    "additionalInvoice": {
+      "fr": "Facture complémentaire",
+      "nl": "Bijkomende factuur"
+    },
+    "vatForm": {
+      "fr": "Formulaire T.V.A.",
+      "nl": "B.T.W. formulier"
+    },
+    "letterOfTheInsured": {
+      "fr": "Lettre de l'assuré",
+      "nl": "Brief van de verzekerde"
+    },
+    "thirdPartyLetter": {
+      "fr": "Lettre du tiers",
+      "nl": "Brief derde"
+    },
+    "statementsOfTheWitnesses": {
+      "fr": "Déclarations des témoins",
+      "nl": "Verklaringen van de getuigen"
+    },
+    "copyOfNoticeAtDefaultToCounterparty": {
+      "fr": "Copie mise en demeure à partie adv.",
+      "nl": "Kopie .v.d. ingebrekestelling a.d. tegenpartij"
+    },
+    "noticeOfDefaultOfTheCounterparty": {
+      "fr": "Mise en demeure de la partie adverse",
+      "nl": "Ingebrekestelling van de tegenpartij"
+    },
+    "assessmentReport": {
+      "fr": "P.V. d'expertise",
+      "nl": "P.V. expertise"
+    },
+    "medicalCertificate": {
+      "fr": "Attestation médicale",
+      "nl": "Medisch attest"
+    },
+    "medicalFees": {
+      "fr": "Honoraires médicaux",
+      "nl": "Medisch honorarium"
+    },
+    "signedComplaintRenunciation": {
+      "fr": "Abandon de plainte signé",
+      "nl": "Getekende klachtafstand"
+    },
+    "proposalForAFriendlySolution": {
+      "fr": "Proposition d'arrangement à l'amiable",
+      "nl": "Voorstel tot minnelijke schikking"
+    },
+    "signedDischargeNote": {
+      "fr": "Quittance signée",
+      "nl": "Getekende kwijting"
+    }
+  }
+}

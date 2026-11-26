@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/isPremiumInvoiceWithConditionsImpact_V2.json",
+  "title": "IsPremiumInvoiceWithConditionsImpact",
+  "description": "Telebib2 code list 'IsPremiumInvoiceWithConditionsImpact' — version 2.",
+  "type": "string",
+  "enum": [ "yesNoLegalDisclaimer", "noNoLegalDisclaimer", "yesWithLegalDisclaimer", "noWithLegalDisclaimer" ],
+  "x-enum-labels": {
+    "yesNoLegalDisclaimer": {
+      "fr": "Oui - sans legal disclaimer",
+      "nl": "Ja - zonder legal disclaimer"
+    },
+    "noNoLegalDisclaimer": {
+      "fr": "Non - sans legal disclaimer",
+      "nl": "Neen - zonder legal disclaimer"
+    },
+    "yesWithLegalDisclaimer": {
+      "fr": "Oui - avec legal disclaimer",
+      "nl": "Ja - met legal disclaimer"
+    },
+    "noWithLegalDisclaimer": {
+      "fr": "Non - avec legal disclaimer",
+      "nl": "Neen - met legal disclaimer"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/jobQualifier_V1.json",
+  "title": "JobQualifier",
+  "description": "Telebib2 code list 'JobQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "primaryOccupation", "additionalOccupation", "additionalActivity" ],
+  "x-enum-labels": {
+    "primaryOccupation": {
+      "fr": "Profession",
+      "nl": "Hoofdberoep"
+    },
+    "additionalOccupation": {
+      "fr": "Profession annexe",
+      "nl": "Bijberoep"
+    },
+    "additionalActivity": {
+      "fr": "Activité supplémentaire",
+      "nl": "Nevenactiviteit"
+    }
+  }
+}

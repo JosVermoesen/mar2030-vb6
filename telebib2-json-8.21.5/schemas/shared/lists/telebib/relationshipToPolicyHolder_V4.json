@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToPolicyHolder_V4.json",
+  "title": "RelationshipToPolicyHolder",
+  "description": "Telebib2 code list 'RelationshipToPolicyHolder' — version 4.",
+  "type": "string",
+  "enum": [ "fatherMother", "sonDaughter", "grandfatherGrandmother", "grandsonGranddaughter", "brotherSister", "uncleAunt", "nephewNiece", "spouse", "other", "relativeInGeneral", "employee", "managerOrAdministrator", "partnerOrAssociate", "subcontractor", "mainContractor", "temporaryAssociate", "owner", "tenant", "occupant", "policyholder", "copilcyholderNamed", "copilcyholderUnnamed", "unknown", "none" ],
+  "x-enum-labels": {
+    "fatherMother": {
+      "fr": "Père / mère",
+      "nl": "Vader / moeder"
+    },
+    "sonDaughter": {
+      "fr": "Fils / fille",
+      "nl": "Zoon / dochter"
+    },
+    "grandfatherGrandmother": {
+      "fr": "Grand-père / grand-mère",
+      "nl": "Grootvader / grootmoeder"
+    },
+    "grandsonGranddaughter": {
+      "fr": "Petit-fils / petite-fille",
+      "nl": "Kleinzoon / kleindochter"
+    },
+    "brotherSister": {
+      "fr": "Frère / soeur",
+      "nl": "Broeder / zuster"
+    },
+    "uncleAunt": {
+      "fr": "Oncle / tante",
+      "nl": "Oom / tante"
+    },
+    "nephewNiece": {
+      "fr": "Neveu / nièce",
+      "nl": "Neef / nicht"
+    },
+    "spouse": {
+      "fr": "Epoux / épouse",
+      "nl": "Echtgenoot / echtgenote"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    },
+    "relativeInGeneral": {
+      "fr": "Parent en général",
+      "nl": "Verwante in het algemeen"
+    },
+    "employee": {
+      "fr": "Employé",
+      "nl": "Werknemer"
+    },
+    "managerOrAdministrator": {
+      "fr": "Gérant ou administrateur",
+      "nl": "(Site-)beheerder"
+    },
+    "partnerOrAssociate": {
+      "fr": "Associé",
+      "nl": "Vennoot of partner"
+    },
+    "subcontractor": {
+      "fr": "Sous-traitant",
+      "nl": "Onderaannemer"
+    },
+    "mainContractor": {
+      "fr": "Entrepreneur principal",
+      "nl": "Hoofd-aannemer"
+    },
+    "temporaryAssociate": {
+      "fr": "Associé momentané",
+      "nl": "Tijdelijke partner"
+    },
+    "owner": {
+      "fr": "Propriétaire",
+      "nl": "Eigenaar"
+    },
+    "tenant": {
+      "fr": "Locataire",
+      "nl": "Huurder"
+    },
+    "occupant": {
+      "fr": "Occupant",
+      "nl": "Gebruiker"
+    },
+    "policyholder": {
+      "fr": "Preneur d'assurance lui-même",
+      "nl": "Verzekeringnemer zelf"
+    },
+    "copilcyholderNamed": {
+      "fr": "Co-preneur d'assurance nommé",
+      "nl": "Medeverzekeringnemer met naam"
+    },
+    "copilcyholderUnnamed": {
+      "fr": "Co-preneur d'assurance non-nommé",
+      "nl": "Medeverzekeringnemer zonder naam"
+    },
+    "unknown": {
+      "fr": "Inconnu",
+      "nl": "Onbekend"
+    },
+    "none": {
+      "fr": "Aucune",
+      "nl": "Geen enkele"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialProfiling_V1.json",
+  "title": "FinancialProfiling",
+  "description": "Telebib2 code list 'FinancialProfiling' — version 1.",
+  "type": "string",
+  "enum": [ "defensive", "neutral", "balanced", "dynamic" ],
+  "x-enum-labels": {
+    "defensive": {
+      "fr": "Défensif",
+      "nl": "Defensief"
+    },
+    "neutral": {
+      "fr": "Neutre",
+      "nl": "Neutraal"
+    },
+    "balanced": {
+      "fr": "Equilibré",
+      "nl": "Evenwichtig"
+    },
+    "dynamic": {
+      "fr": "Dynamique",
+      "nl": "Dynamisch"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0104Mod",
+    "exchangeUnitBusinessContentDescriptionVersion": 23,
+    "domain": "noDomainSpecified",
+    "isInfraAnnualTerminationApplicable": {
+     "processingIndicatorValueCoded": false
+    },
+    "documentNature": "terminationWithinConvention",
+    "communicationType": "changesOnly",
+    "inceptionDate": "2024-01-01",
+    "policyReference": [
+     {
+      "referenceContent": "POL-2024-001"
+     }
+    ],
+    "endorsementReference": [
+     {
+      "referenceContent": "END-2024-001"
+     }
+    ],
+    "policyStatus": "suspended",
+    "instalmentCollectionMethod": "intermediary",
+    "cashPremiumInvoiceCollectionMethod": "intermediary",
+    "generalConditionsClause": [
+     {
+      "generalConditionsReference": {
+       "referenceContent": "CG-AUTO-2024-V1"
+      }
+     }
+    ],
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "BRK-887766",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ]
+    },
+    "mainPolicyHolder": {
+     "officialName": {
+      "lastName": "Dupont",
+      "firstName": [
+       "Jean"
+      ]
+     },
+     "officialAddress": {
+      "streetName": "Rue de la Loi",
+      "houseNumber": "16",
+      "postalCode": "1000",
+      "cityName": "Bruxelles",
+      "countryCode": "B"
+     },
+     "naturalOrLegalPersonCode": "naturalPerson",
+     "communicationLanguage": "french"
+    },
+    "riskObjects": [
+     {
+      "objectQualifier": "personIndividual"
+     }
+    ]
+   }
+  }
+ ]
+}

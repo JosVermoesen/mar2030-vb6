@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/pedalAssistance_V1.json",
+  "title": "PedalAssistance",
+  "description": "Telebib2 code list 'PedalAssistance' — version 1.",
+  "type": "string",
+  "enum": [ "assistanceAndAutonomous", "notApplicable", "assistanceOnly" ],
+  "x-enum-labels": {
+    "assistanceAndAutonomous": {
+      "fr": "Assistance et moteur autonome",
+      "nl": "Trapondersteuning en autonoom rijden"
+    },
+    "notApplicable": {
+      "fr": "Ne s'applique pas",
+      "nl": "Niet van toepassing"
+    },
+    "assistanceOnly": {
+      "fr": "Uniquement assistance au pédalage",
+      "nl": "Enkel trapondersteuning"
+    }
+  }
+}

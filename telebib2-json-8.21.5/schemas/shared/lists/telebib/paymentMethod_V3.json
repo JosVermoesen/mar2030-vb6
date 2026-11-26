@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentMethod_V3.json",
+  "title": "PaymentMethod",
+  "description": "Telebib2 code list 'PaymentMethod' — version 3.",
+  "type": "string",
+  "enum": [ "creditInProducerAccount", "bankAccount" ],
+  "x-enum-labels": {
+    "creditInProducerAccount": {
+      "fr": "Crédit en compte producteur",
+      "nl": "Credit op rekening producent"
+    },
+    "bankAccount": {
+      "fr": "Compte bancaire",
+      "nl": "Bankrekening"
+    }
+  }
+}

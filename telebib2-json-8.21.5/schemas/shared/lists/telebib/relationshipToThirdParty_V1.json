@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipToThirdParty_V1.json",
+  "title": "RelationshipToThirdParty",
+  "description": "Telebib2 code list 'RelationshipToThirdParty' — version 1.",
+  "type": "string",
+  "enum": [ "relative", "employee", "other" ],
+  "x-enum-labels": {
+    "relative": {
+      "fr": "Parent",
+      "nl": "Verwant"
+    },
+    "employee": {
+      "fr": "Employé",
+      "nl": "Aangestelde (mede-)"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/maritalStatus_V5.json",
+  "title": "MaritalStatus",
+  "description": "Telebib2 code list 'MaritalStatus' — version 5.",
+  "type": "string",
+  "enum": [ "unknown", "married", "single", "widowOrwidower", "legallyDivorced", "factuallySeparated", "coInhabitant", "physicallySeparated", "legallyCoInhabitant", "partnershipContract" ],
+  "x-enum-labels": {
+    "unknown": {
+      "fr": "Inconnu",
+      "nl": "Onbekend"
+    },
+    "married": {
+      "fr": "Marié(e)",
+      "nl": "Gehuwd"
+    },
+    "single": {
+      "fr": "Célibataire",
+      "nl": "Ongehuwd"
+    },
+    "widowOrwidower": {
+      "fr": "Veuf/veuve",
+      "nl": "Weduw(e)naar"
+    },
+    "legallyDivorced": {
+      "fr": "Divorcé(e) légalement",
+      "nl": "Wettelijk gescheiden"
+    },
+    "factuallySeparated": {
+      "fr": "Séparé(e) de fait",
+      "nl": "Feitelijk gescheiden"
+    },
+    "coInhabitant": {
+      "fr": "Cohabitant",
+      "nl": "Samenwonend"
+    },
+    "physicallySeparated": {
+      "fr": "Séparé(e) de corps",
+      "nl": "Gescheiden van tafel en bed"
+    },
+    "legallyCoInhabitant": {
+      "fr": "Cohabitant légalement",
+      "nl": "Wettelijk samenwonend"
+    },
+    "partnershipContract": {
+      "fr": "Contrat de vie commune",
+      "nl": "Samenlevingscontract"
+    }
+  }
+}

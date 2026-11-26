@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/enginePlacement_V1.json",
+  "title": "EnginePlacement",
+  "description": "Telebib2 code list 'EnginePlacement' — version 1.",
+  "type": "string",
+  "enum": [ "outboardMotor", "sternmountedWithIntegratedExhaust", "sternmountedWithoutIntegratedExhaust", "inboardMotor" ],
+  "x-enum-labels": {
+    "outboardMotor": {
+      "fr": "Hors-bord",
+      "nl": "Buitenboord"
+    },
+    "sternmountedWithIntegratedExhaust": {
+      "fr": "Embase arrière avec échappement intégré",
+      "nl": "Hekmotor met geïntegreerde uitlaat"
+    },
+    "sternmountedWithoutIntegratedExhaust": {
+      "fr": "Embase arrière sans échappement intégré",
+      "nl": "Hekmotor zonder geïntegreerde uitlaat"
+    },
+    "inboardMotor": {
+      "fr": "Incorporé",
+      "nl": "Binnenboord"
+    }
+  }
+}

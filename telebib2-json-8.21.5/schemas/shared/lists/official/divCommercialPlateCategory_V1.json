@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/divCommercialPlateCategory_V1.json",
+  "title": "DivCommercialPlateCategory",
+  "description": "Telebib2 code list 'DivCommercialPlateCategory' — version 1.",
+  "type": "string",
+  "oneOf": [
+    { "const": "CAR", "title": "Auto" },
+    { "const": "MOT", "title": "Moto" },
+    { "const": "SCC", "title": "Scooter" },
+    { "const": "TRA", "title": "Trailer" }
+  ]
+}

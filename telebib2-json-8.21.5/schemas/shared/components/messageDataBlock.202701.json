@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/messageDataBlock.202701.json",
+  "title": "messageDataBlock",
+  "description": "A data block carrying routed business content. The content property holds all business data and is validated against the MIG schema selected by the schema router.",
+  "description_i18n": {
+    "fr": "Un bloc de données portant le contenu métier routé. La propriété content contient toutes les données métier et est validée par le schéma MIG sélectionné par le routeur de schémas.",
+    "nl": "Een gegevensblok met gerouteerde bedrijfsinhoud. De eigenschap content bevat alle bedrijfsgegevens en wordt gevalideerd door het MIG-schema geselecteerd door de schemarouterder."
+  },
+  "type": "object",
+  "required": [ "exchangeUnitType", "exchangeUnitActionCoded", "exchangeUnitTypeVersionNumber", "exchangeUnitIssuingFormat", "content" ],
+  "properties": {
+    "exchangeUnitType": {
+      "description": "Exchange unit type. Identifies the category of the exchange unit.",
+      "description_i18n": {
+        "fr": "Type d'unité d'échange. Identifie la catégorie de l'unité d'échange.",
+        "nl": "Type uitwisselingseenheid. Identificeert de categorie van de uitwisselingseenheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/exchangeUnitType_V1.json"
+    },
+    "exchangeUnitActionCoded": {
+      "description": "Action code identifying the specific MIG within its family.",
+      "description_i18n": {
+        "fr": "Code d'action identifiant le MIG spécifique au sein de sa famille.",
+        "nl": "Actiecode die de specifieke MIG binnen zijn familie identificeert."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/exchangeUnitActionCoded_V1.json"
+    },
+    "senderExchangeUnitIdentifier": {
+      "description": "Free reference assigned by the sender to this exchange unit.",
+      "description_i18n": {
+        "fr": "Référence libre attribuée par l'émetteur à cette unité d'échange.",
+        "nl": "Vrije referentie toegewezen door de verzender aan deze uitwisselingseenheid."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "exchangeUnitTypeVersionNumber": {
+      "description": "Version number of the exchange unit type specification.",
+      "description_i18n": {
+        "fr": "Numéro de version de la spécification du type d'unité d'échange.",
+        "nl": "Versienummer van de specificatie van het type uitwisselingseenheid."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "recipientExchangeUnitIdentifier": {
+      "description": "Free reference assigned by the recipient to this exchange unit.",
+      "description_i18n": {
+        "fr": "Référence libre attribuée par le destinataire à cette unité d'échange.",
+        "nl": "Vrije referentie toegewezen door de ontvanger aan deze uitwisselingseenheid."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "currencyConversionIndicator": {
+      "description": "Currency conversion indicator. Always 'AmountsRequestedInEuro' when present.",
+      "description_i18n": {
+        "fr": "Indicateur de conversion de devise. Toujours 'AmountsRequestedInEuro' lorsque présent.",
+        "nl": "Valutaconversie-indicator. Altijd 'AmountsRequestedInEuro' wanneer aanwezig."
+      },
+      "type": "string",
+      "const": "AmountsRequestedInEuro"
+    },
+    "exchangeUnitIssueDateTime": {
+      "description": "Date and time at which the exchange unit was issued.",
+      "description_i18n": {
+        "fr": "Date et heure d'émission de l'unité d'échange.",
+        "nl": "Datum en tijdstip waarop de uitwisselingseenheid werd uitgegeven."
+      },
+      "type": "string",
+      "format": "date-time"
+    },
+    "applicationReturnCode": {
+      "description": "Application return code. Used in acknowledgement messages.",
+      "description_i18n": {
+        "fr": "Code de retour applicatif. Utilisé dans les messages d'accusé de réception.",
+        "nl": "Applicatieretourocode. Gebruikt in bevestigingsberichten."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/applicationReturnCode_V1.json"
+    },
+    "errorCode": {
+      "description": "Error code returned by the receiving application.",
+      "description_i18n": {
+        "fr": "Code d'erreur retourné par l'application réceptrice.",
+        "nl": "Foutcode teruggegeven door de ontvangende applicatie."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "exchangeUnitIssuingFormat": {
+      "description": "Issuing format of the exchange unit. Always 'json' for Telebib2 JSON exchanges. The legacy JSIfact format is a distinct issuing format and is not produced by this registry.",
+      "description_i18n": {
+        "fr": "Format d'émission de l'unité d'échange. Toujours 'json' pour les échanges JSON Telebib2. Le format JSIfact historique est un format d'émission distinct, non produit par ce registre.",
+        "nl": "Uitgifteformaat van de uitwisselingseenheid. Altijd 'json' voor Telebib2 JSON-uitwisselingen. Het historische JSIfact-formaat is een afzonderlijk uitgifteformaat en wordt niet door dit register geproduceerd."
+      },
+      "type": "string",
+      "const": "json"
+    },
+    "exchangeUnitIssuingApplication": {
+      "description": "Identifier of the application that issued the exchange unit.",
+      "description_i18n": {
+        "fr": "Identifiant de l'application ayant émis l'unité d'échange.",
+        "nl": "Identificator van de applicatie die de uitwisselingseenheid heeft uitgegeven."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "exchangeUnitIssuingApplicationVersionNumber": {
+      "description": "Version number of the application that issued the exchange unit.",
+      "description_i18n": {
+        "fr": "Numéro de version de l'application ayant émis l'unité d'échange.",
+        "nl": "Versienummer van de applicatie die de uitwisselingseenheid heeft uitgegeven."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "content": {
+      "description": "Business content of the data block. The schema router selects the correct MIG schema based on the content description identifier and version found in the first two properties of this object.",
+      "description_i18n": {
+        "fr": "Contenu métier du bloc de données. Le routeur de schémas sélectionne le schéma MIG correct en fonction de l'identifiant de description de contenu et de la version trouvés dans les deux premières propriétés de cet objet.",
+        "nl": "Bedrijfsinhoud van het gegevensblok. De schemarouterder selecteert het juiste MIG-schema op basis van de inhoudbeschrijvingsidentificator en versie in de eerste twee eigenschappen van dit object."
+      },
+      "$ref": "https://json.telebib2.org/schemas/schemaRouter.json"
+    }
+  },
+  "unevaluatedProperties": false
+}

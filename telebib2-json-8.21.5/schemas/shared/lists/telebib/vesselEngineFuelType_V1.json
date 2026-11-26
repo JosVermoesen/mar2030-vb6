@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselEngineFuelType_V1.json",
+  "title": "VesselEngineFuelType",
+  "description": "Telebib2 code list 'VesselEngineFuelType' — version 1.",
+  "type": "string",
+  "enum": [ "gas", "diesel", "lpg", "electricity", "dieselAndElectricity" ],
+  "x-enum-labels": {
+    "gas": {
+      "fr": "Essence",
+      "nl": "Benzine"
+    },
+    "diesel": {
+      "fr": "Diesel",
+      "nl": "Diesel"
+    },
+    "lpg": {
+      "fr": "LPG",
+      "nl": "LPG"
+    },
+    "electricity": {
+      "fr": "Electricité",
+      "nl": "Elektriciteit"
+    },
+    "dieselAndElectricity": {
+      "fr": "Diesel et éléctricité",
+      "nl": "Diesel en elektriciteit"
+    }
+  }
+}

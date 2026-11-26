@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/nauticalLicenceCategory_V1.json",
+  "title": "NauticalLicenceCategory",
+  "description": "Telebib2 code list 'NauticalLicenceCategory' — version 1.",
+  "type": "string",
+  "enum": [ "generalLicence", "limitedLicence" ],
+  "x-enum-labels": {
+    "generalLicence": {
+      "fr": "Brevet de conduite général",
+      "nl": "Algemeen stuurbrevet"
+    },
+    "limitedLicence": {
+      "fr": "Brevet de conduite restreint",
+      "nl": "Beperkt stuurbrevet"
+    }
+  }
+}

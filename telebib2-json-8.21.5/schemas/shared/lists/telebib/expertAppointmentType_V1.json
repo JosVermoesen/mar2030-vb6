@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertAppointmentType_V1.json",
+  "title": "ExpertAppointmentType",
+  "description": "Telebib2 code list 'ExpertAppointmentType' — version 1.",
+  "type": "string",
+  "enum": [ "explicit", "implicit" ],
+  "x-enum-labels": {
+    "explicit": {
+      "fr": "Explicite",
+      "nl": "Expliciet"
+    },
+    "implicit": {
+      "fr": "Implicite",
+      "nl": "Impliciet"
+    }
+  }
+}

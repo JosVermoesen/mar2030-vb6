@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/documentNature_V7.json",
+  "title": "DocumentNature",
+  "description": "Telebib2 code list 'DocumentNature' — version 7.",
+  "type": "string",
+  "enum": [ "transferOfPolicyholder", "advance", "redemption", "performanceAsGuaranteed", "transferOfReserve", "intermediationChangeNotification", "freeTextMessage", "terminationWithinConvention", "intermediationChangeNotificationAccepted", "explicitRenewal", "endorsement", "termination", "cancellation", "suspension", "reinstatement" ],
+  "x-enum-labels": {
+    "transferOfPolicyholder": {
+      "fr": "Transfert de preneur",
+      "nl": "Transfer verzekeringnemer"
+    },
+    "advance": {
+      "fr": "Avance",
+      "nl": "Voorschot"
+    },
+    "redemption": {
+      "fr": "Rachat",
+      "nl": "Afkoop"
+    },
+    "performanceAsGuaranteed": {
+      "fr": "Prestation",
+      "nl": "Prestatie"
+    },
+    "transferOfReserve": {
+      "fr": "Transfert de réserve",
+      "nl": "Transfer van reserve"
+    },
+    "intermediationChangeNotification": {
+      "fr": "Changement d'intermédiaire - obtenu par l'intermédiaire",
+      "nl": "Wijziging tussenpersoon - bekomen door de tussenpersoon"
+    },
+    "freeTextMessage": {
+      "fr": "Message libre",
+      "nl": "Vrij bericht"
+    },
+    "terminationWithinConvention": {
+      "fr": "Résiliation (convention)",
+      "nl": "Opzeg (conventie)"
+    },
+    "intermediationChangeNotificationAccepted": {
+      "fr": "Changement d'intermédiaire - acté par l'assureur",
+      "nl": "Wijziging tussenpersoon - geacteerd door de verzekeraar"
+    },
+    "explicitRenewal": {
+      "fr": "Reconduction explicite",
+      "nl": "Uitdrukkelijke hernieuwing"
+    },
+    "endorsement": {
+      "fr": "Modification",
+      "nl": "Wijziging"
+    },
+    "termination": {
+      "fr": "Résiliation",
+      "nl": "Opzeg"
+    },
+    "cancellation": {
+      "fr": "Annulation",
+      "nl": "Annulering"
+    },
+    "suspension": {
+      "fr": "Suspension",
+      "nl": "Schorsing"
+    },
+    "reinstatement": {
+      "fr": "Remise en vigueur",
+      "nl": "Weder in voege treding"
+    }
+  }
+}

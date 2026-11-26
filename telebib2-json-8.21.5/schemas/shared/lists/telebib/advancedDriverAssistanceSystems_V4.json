@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/advancedDriverAssistanceSystems_V4.json",
+  "title": "AdvancedDriverAssistanceSystems",
+  "description": "Telebib2 code list 'AdvancedDriverAssistanceSystems' — version 4.",
+  "type": "string",
+  "enum": [ "drlSystem", "parkingAid", "parkingRobot", "attentionAid", "brakeAssistance", "brakeRobot", "pedestrianCyclistDetection", "adaptiveCruiseControl", "laneDepartureWarning", "laneDepartureRobot", "blindSpotWarning", "eCall", "rearEndCollisionWarning" ],
+  "x-enum-labels": {
+    "drlSystem": {
+      "fr": "système DRL",
+      "nl": "DRL systeem"
+    },
+    "parkingAid": {
+      "fr": "Système Aide au Stationnement",
+      "nl": "Parkeerhulp systeem"
+    },
+    "parkingRobot": {
+      "fr": "Système Stationnement Robotisé",
+      "nl": "Parkeerrobot systeem"
+    },
+    "attentionAid": {
+      "fr": "Système Détecteur de Fatigue",
+      "nl": "Detectie Vermoeidheid systeem"
+    },
+    "brakeAssistance": {
+      "fr": "Système Assistance au Freinage",
+      "nl": "Rem Assistentie systeem"
+    },
+    "brakeRobot": {
+      "fr": "Système Robotisé de Freinage",
+      "nl": "Rem Robot systeem"
+    },
+    "pedestrianCyclistDetection": {
+      "fr": "Système Détection Piétonnier Cycliste",
+      "nl": "Detectie Voetganger Fietser systeem"
+    },
+    "adaptiveCruiseControl": {
+      "fr": "Système Adaptive Cruise Control",
+      "nl": "Adaptive Cruise Control systeem"
+    },
+    "laneDepartureWarning": {
+      "fr": "Système Lane Departure Warning",
+      "nl": "Lane Departure Warning systeem"
+    },
+    "laneDepartureRobot": {
+      "fr": "Système Lane Departure Robot",
+      "nl": "Lane Departure Robot systeem"
+    },
+    "blindSpotWarning": {
+      "fr": "Système Blind Spot Warning",
+      "nl": "Blind Spot Warning systeem"
+    },
+    "eCall": {
+      "fr": "eCall appel d'urgence",
+      "nl": "eCall noodoproep"
+    },
+    "rearEndCollisionWarning": {
+      "fr": "Avertisseur de collision arrière",
+      "nl": "Waarschuwing voor aanrijding achteraan"
+    }
+  }
+}

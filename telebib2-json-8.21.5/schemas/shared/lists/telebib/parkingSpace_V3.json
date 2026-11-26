@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/parkingSpace_V3.json",
+  "title": "ParkingSpace",
+  "description": "Telebib2 code list 'ParkingSpace' — version 3.",
+  "type": "string",
+  "enum": [ "privateGarage", "collectiveGarageWithoutPrivateBox", "inTheStreet", "privateLockedGarage", "guardedGarage", "innerCourtyard", "carportWithLockedAccess", "privateBoxInCollectiveGarage", "elsewhere" ],
+  "x-enum-labels": {
+    "privateGarage": {
+      "fr": "Garage privé",
+      "nl": "Privé-garage"
+    },
+    "collectiveGarageWithoutPrivateBox": {
+      "fr": "Garage collectif sans box privé",
+      "nl": "Collectieve garage zonder private box"
+    },
+    "inTheStreet": {
+      "fr": "Dans la rue",
+      "nl": "Straat"
+    },
+    "privateLockedGarage": {
+      "fr": "Garage privé fermé à clé",
+      "nl": "Slotvaste privé-garage"
+    },
+    "guardedGarage": {
+      "fr": "Garage surveillé",
+      "nl": "Bewaakte garage"
+    },
+    "innerCourtyard": {
+      "fr": "Cour intérieure",
+      "nl": "Binnenkoer"
+    },
+    "carportWithLockedAccess": {
+      "fr": "Carport avec accès fermé",
+      "nl": "Carport met afgesloten toegang"
+    },
+    "privateBoxInCollectiveGarage": {
+      "fr": "Box privé dans garage collectif",
+      "nl": "Private box in collectieve garage"
+    },
+    "elsewhere": {
+      "fr": "Ailleurs",
+      "nl": "Elders"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfThePayment_V1.json",
+  "title": "RecipientOfThePayment",
+  "description": "Telebib2 code list 'RecipientOfThePayment' — version 1.",
+  "type": "string",
+  "enum": [ "victim", "employer", "intermediary", "mutualInsuranceCompany", "doctor", "lawyer", "expert", "miscellaneous" ],
+  "x-enum-labels": {
+    "victim": {
+      "fr": "Victime",
+      "nl": "Slachtoffer"
+    },
+    "employer": {
+      "fr": "Employeur",
+      "nl": "Werkgever"
+    },
+    "intermediary": {
+      "fr": "Producteur",
+      "nl": "Producent"
+    },
+    "mutualInsuranceCompany": {
+      "fr": "Mutuelle",
+      "nl": "Mutualiteit"
+    },
+    "doctor": {
+      "fr": "Médecin",
+      "nl": "Dokter"
+    },
+    "lawyer": {
+      "fr": "Avocat",
+      "nl": "Advocaat"
+    },
+    "expert": {
+      "fr": "Expert",
+      "nl": "Expert"
+    },
+    "miscellaneous": {
+      "fr": "Divers",
+      "nl": "Varia"
+    }
+  }
+}

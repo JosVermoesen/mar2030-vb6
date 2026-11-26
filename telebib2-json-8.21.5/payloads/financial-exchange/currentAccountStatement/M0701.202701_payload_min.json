@@ -1,0 +1,41 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ACME CORP."
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER A"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "currentAccountStatement_ExchangeUnit",
+      "exchangeUnitActionCoded": "currentAccount",
+      "exchangeUnitTypeVersionNumber": "1",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0701",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "documentIssueDate": "2026-04-05",
+        "accountStatementClosingDate": "2026-03-31",
+        "openingDebitBalance": "0.00",
+        "openingCreditBalance": "2284.50",
+        "debitBalance": "7063.68",
+        "creditBalance": "1684.50",
+        "monthlyTotalCommission": "5379.18",
+        "yearToDateCommission": "12523.58",
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "123456", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "XYZ", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "654321", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        }
+      }
+    }
+  ]
+}

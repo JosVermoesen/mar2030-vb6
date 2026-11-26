@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/multimediafileTypeCode_V1.json",
+  "title": "MultimediafileTypeCode",
+  "description": "Telebib2 code list 'MultimediafileTypeCode' — version 1.",
+  "type": "string",
+  "enum": [ "jpegDatafile", "tiffDatafile", "pdfDatafile", "pngDatafile", "mp4Datafile", "movDatafile", "wmvDatafile", "flvDatafile", "aviDatafile", "avchdDatafile", "webmDatafile", "mkvDatafile" ],
+  "x-enum-labels": {
+    "jpegDatafile": {
+      "fr": "Fichier JPEG",
+      "nl": "JPEG-bestand"
+    },
+    "tiffDatafile": {
+      "fr": "Fichier TIFF",
+      "nl": "TIFF-bestand"
+    },
+    "pdfDatafile": {
+      "fr": "Fichier PDF",
+      "nl": "PDF-bestand"
+    },
+    "pngDatafile": {
+      "fr": "Fichier PNG",
+      "nl": "PNG-bestand"
+    },
+    "mp4Datafile": {
+      "fr": "Fichier MP4",
+      "nl": "MP4-bestand"
+    },
+    "movDatafile": {
+      "fr": "Fichier MOV",
+      "nl": "MOV-bestand"
+    },
+    "wmvDatafile": {
+      "fr": "Fichier WMV",
+      "nl": "WMV-bestand"
+    },
+    "flvDatafile": {
+      "fr": "Fichier FLV",
+      "nl": "FLV-bestand"
+    },
+    "aviDatafile": {
+      "fr": "Fichier AVI",
+      "nl": "AVI-bestand"
+    },
+    "avchdDatafile": {
+      "fr": "Fichier AVCHD",
+      "nl": "AVCHD-bestand"
+    },
+    "webmDatafile": {
+      "fr": "Fichier WebM",
+      "nl": "WebM-bestand"
+    },
+    "mkvDatafile": {
+      "fr": "Fichier MKV",
+      "nl": "MKV-bestand"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/billingRecipient_V1.json",
+ "title": "BillingRecipient",
+ "description": "Telebib2 code list 'BillingRecipient' — version 1.",
+ "type": "string",
+ "enum": [
+  "policyholder",
+  "correspondent",
+  "representative",
+  "driver",
+  "syndic",
+  "insuredPerson"
+ ],
+ "x-enum-labels": {
+  "policyholder": {
+   "fr": "Preneur",
+   "nl": "Verzekeringnemer"
+  },
+  "correspondent": {
+   "fr": "Correspondant",
+   "nl": "Correspondent"
+  },
+  "representative": {
+   "fr": "Représentant",
+   "nl": "Vertegenwoordiger"
+  },
+  "driver": {
+   "fr": "Conducteur",
+   "nl": "Bestuurder"
+  },
+  "syndic": {
+   "fr": "Syndic",
+   "nl": "Syndicus"
+  },
+  "insuredPerson": {
+   "fr": "Personne assurée",
+   "nl": "Verzekerde persoon"
+  }
+ }
+}

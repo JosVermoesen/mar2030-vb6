@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityType_V1.json",
+  "title": "CoveredDisabilityType",
+  "description": "Telebib2 code list 'CoveredDisabilityType' — version 1.",
+  "type": "string",
+  "enum": [ "onlyPhysiologicalDisability", "thePhysiologicalAndEconomicDisability_highestOfBoth", "onlyEconomicDisability" ],
+  "x-enum-labels": {
+    "onlyPhysiologicalDisability": {
+      "fr": "Uniquement l’incapacité physiologique",
+      "nl": "Enkel de fysiologische invaliditeit"
+    },
+    "thePhysiologicalAndEconomicDisability_highestOfBoth": {
+      "fr": "L’invalidité physiologique et économique",
+      "nl": "Fysiologische en economische invaliditeit"
+    },
+    "onlyEconomicDisability": {
+      "fr": "Uniquement l’incapacité économique",
+      "nl": "Enkel de economische invaliditeit"
+    }
+  }
+}

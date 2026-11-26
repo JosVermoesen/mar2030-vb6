@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/changeScheduleType_V3.json",
+  "title": "ChangeScheduleType",
+  "description": "Telebib2 code list 'ChangeScheduleType' — version 3.",
+  "type": "string",
+  "enum": [ "depositsPlanningDeletion", "withdrawalsDividingKey", "depositsRenewalAnnually", "withdrawalsRenewalAnnually", "depositsAmountFixed", "depositsSplitting", "depositsSplittingKey", "bonusKey", "withdrawalsDeletionPlanning", "withdrawalsAmountFixed", "withdrawalsSplitting" ],
+  "x-enum-labels": {
+    "depositsPlanningDeletion": {
+      "fr": "Versements : annulation planning",
+      "nl": "Stortingen : schrapping planning"
+    },
+    "withdrawalsDividingKey": {
+      "fr": "Retraits : répartition",
+      "nl": "Opnemingen : verdeelsleutel"
+    },
+    "depositsRenewalAnnually": {
+      "fr": "Versements : échéance (annuelle)",
+      "nl": "Stortingen : vervaldag (jaarlijks)"
+    },
+    "withdrawalsRenewalAnnually": {
+      "fr": "Retraits : échéance (annuelle)",
+      "nl": "Opnemingen : vervaldag (jaarlijks)"
+    },
+    "depositsAmountFixed": {
+      "fr": "Versements : montant planifié",
+      "nl": "Stortingen : vastgelegd bedrag"
+    },
+    "depositsSplitting": {
+      "fr": "Versements : fractionnement",
+      "nl": "Stortingen : splitsing"
+    },
+    "depositsSplittingKey": {
+      "fr": "Versements : répartition",
+      "nl": "Stortingen : verdeelsleutel"
+    },
+    "bonusKey": {
+      "fr": "Bonus : répartition",
+      "nl": "Bonus : verdeelsleutel"
+    },
+    "withdrawalsDeletionPlanning": {
+      "fr": "Retraits : annulation planning",
+      "nl": "Opnemingen : schrapping planning"
+    },
+    "withdrawalsAmountFixed": {
+      "fr": "Retraits : montant planifié",
+      "nl": "Opnemingen : vastgelegd bedrag"
+    },
+    "withdrawalsSplitting": {
+      "fr": "Retraits : fractionnement",
+      "nl": "Opnemingen : splitsing"
+    }
+  }
+}

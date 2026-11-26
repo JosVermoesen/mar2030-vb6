@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/groupType_V1.json",
+  "title": "GroupType",
+  "description": "Telebib2 code list 'GroupType' — version 1.",
+  "type": "string",
+  "enum": [ "replyRecord", "logdeal", "bordereau", "as2ReservedResponseRecord", "currentAccountIncludingTotalscheck", "claimsCertificate" ],
+  "x-enum-labels": {
+    "replyRecord": {
+      "fr": "Bloc retour",
+      "nl": "Antwoordrecord (bloc retour)"
+    },
+    "logdeal": {
+      "fr": "Logdeal",
+      "nl": "Logdeal"
+    },
+    "bordereau": {
+      "fr": "Bordereau",
+      "nl": "Borderel"
+    },
+    "as2ReservedResponseRecord": {
+      "fr": "Réservé pour AS/2 (bloc retour)",
+      "nl": "Voorbehouden aan AS/2 (Antwoordrecord)"
+    },
+    "currentAccountIncludingTotalscheck": {
+      "fr": "Extrait de compte avec total de contrôle",
+      "nl": "Rekeninguittreksel met controletotaal"
+    },
+    "claimsCertificate": {
+      "fr": "Attestation de sinistre",
+      "nl": "Schadeattest"
+    }
+  }
+}

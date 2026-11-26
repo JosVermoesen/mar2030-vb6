@@ -1,0 +1,31 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "ACME CORP."
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "ASSUREUR"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "technicalObject_ExchangeUnit",
+   "exchangeUnitActionCoded": "technicalObjectEnclosedDocument",
+   "exchangeUnitTypeVersionNumber": "6",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M9730",
+    "exchangeUnitBusinessContentDescriptionVersion": 6,
+    "domain": "noDomainSpecified",
+    "referencedMessageGuid": {
+     "referenceContent": "MSG-2026-0098765"
+    },
+    "documents": {
+     "documentQualifier": "invoice",
+     "isMultimediaFilePresent": {
+       "processingIndicatorValueCoded": true
+     }
+    }
+   }
+  }
+ ]
+}

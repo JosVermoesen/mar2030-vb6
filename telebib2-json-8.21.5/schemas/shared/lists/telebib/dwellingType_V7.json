@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/dwellingType_V7.json",
+  "title": "DwellingType",
+  "description": "Telebib2 code list 'DwellingType' — version 7.",
+  "type": "string",
+  "enum": [ "singleFamilyHouse", "multifamilyHome", "apartment", "building" ],
+  "x-enum-labels": {
+    "singleFamilyHouse": {
+      "fr": "Maison unifamiliale",
+      "nl": "Eengezinswoning"
+    },
+    "multifamilyHome": {
+      "fr": "Maison multifamiliale",
+      "nl": "Meergezinswoning"
+    },
+    "apartment": {
+      "fr": "Appartement",
+      "nl": "Appartement"
+    },
+    "building": {
+      "fr": "Building",
+      "nl": "Building"
+    }
+  }
+}

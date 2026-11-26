@@ -1,0 +1,25 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ASSUREUR NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "COURTIER SPRL"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "currentAccountStatement_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationPaymentOverdue",
+      "exchangeUnitTypeVersionNumber": "6",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0306",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "companyPremiumInvoiceNumber": {
+          "referenceContent": "PN-2026-0099812"
+        }
+      }
+    }
+  ]
+}

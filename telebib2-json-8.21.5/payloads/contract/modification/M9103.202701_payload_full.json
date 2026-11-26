@@ -1,0 +1,201 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M9103-EXCH-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M9103",
+        "exchangeUnitBusinessContentDescriptionVersion": 10,
+        "domain": "noDomainSpecified",
+        "partyQualifier": "mainPolicyHolder",
+        "partyIdentification": [
+          { "partyIdentifier": "0123456789", "codeListIdentifier": "valueSpecificToTheCompany", "codeListResponsibleAgencyCoded": "ZZZ" },
+          { "partyIdentifier": "FSMA-67890", "codeListIdentifier": "valueSpecificToTheFsma", "codeListResponsibleAgencyCoded": "FSMA" }
+        ],
+        "seatSubsidiaryIdentifier": {
+          "seatSubsidiaryIdentifier": "SEAT-001",
+          "codeListIdentifier": "valueSpecificToTheCompany",
+          "codeListResponsibleAgencyCoded": "ZZZ"
+        },
+        "isPolicyHolderAddressUpdated": {
+          "processingIndicatorValueCoded": true
+        },
+        "updatePolicyHolderCorrespondenceAddress": {
+          "processingIndicatorValueCoded": true
+        },
+        "updateLegalForm": {
+          "processingIndicatorValueCoded": true
+        },
+        "updatePartyName": {
+          "processingIndicatorValueCoded": true
+        },
+        "officialName": {
+          "lastName": "Dupont",
+          "firstName": [ "Jean", "Marie" ],
+          "nameExtension": "X",
+          "title": "mister",
+          "codeListIdentifier": "telebibCmpValue",
+          "codeListResponsibleAgencyCoded": "X",
+          "titleName": "X"
+        },
+        "officialAddress": {
+          "streetName": "Rue de la Loi",
+          "houseNumber": "16",
+          "boxNumber": "3",
+          "busBoiteIndicator": "bus",
+          "addressExtension": "X",
+          "addressIdentifier": "X",
+          "addressIdentifierResponsibleAgency": "dedale",
+          "postalCode": "1000",
+          "cityName": "Bruxelles",
+          "countryCode": "B",
+          "countryName": "X"
+        },
+        "postalAddress": {
+          "streetName": "Avenue Louise",
+          "houseNumber": "200",
+          "boxNumber": "X",
+          "busBoiteIndicator": "bus",
+          "addressExtension": "X",
+          "addressIdentifier": "X",
+          "addressIdentifierResponsibleAgency": "dedale",
+          "postalCode": "1050",
+          "cityName": "Bruxelles",
+          "countryCode": "B",
+          "countryName": "X"
+        },
+        "billingAddress": {
+          "streetName": "Chaussee de Wavre",
+          "houseNumber": "100",
+          "boxNumber": "X",
+          "busBoiteIndicator": "bus",
+          "addressExtension": "X",
+          "addressIdentifier": "X",
+          "addressIdentifierResponsibleAgency": "dedale",
+          "postalCode": "1040",
+          "cityName": "Etterbeek",
+          "countryCode": "B",
+          "countryName": "X"
+        },
+        "dateOfBirth": "1985-06-15",
+        "authenticAddressCaptureDate": "2024-03-20",
+        "kboBceNumber": {
+          "referenceContent": "0123456789",
+          "statusCoded": "permanent"
+        },
+        "establishmentUnitNumber": {
+          "referenceContent": "2123456789",
+          "statusCoded": "permanent"
+        },
+        "legalEntityIdentifierReference": {
+          "referenceContent": "529900T8BM49AURSDO55",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "550e8400-e29b-41d4-a716-446655440000",
+          "statusCoded": "permanent"
+        },
+        "privatePhoneNumber": "+32 2 123 45 67",
+        "faxNumber": "+32 2 123 45 68",
+        "emailAddress": "jean.dupont@example.be",
+        "officePhoneNumber": "+32 2 234 56 78",
+        "mobilePhoneNumber": "+32 478 12 34 56",
+        "legalFormCode": {
+          "attributeValueCoded": "privateLimitedLiabilityCompany",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "isEidDataCompliant": true,
+        "isOfficialAddressAuthentic": false,
+        "numberOfEnclosedDocuments": 2,
+        "technicalActionUrl": "https://broker.example.be/files/F-2026-001",
+        "foreignLegalForm": "Limited Liability Company (UK)",
+        "relatedCurrentInsurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0012345", "codeListIdentifier": "valueSpecificToTheFsma", "codeListResponsibleAgencyCoded": "FSMA" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "INS-SEAT-01",
+            "codeListIdentifier": "valueSpecificToTheCompany",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "updatePolicyHolderDigitalPreference": {
+            "processingIndicatorValueCoded": true
+          },
+          "digitalPreferencesUpdateDate": "2026-01-15",
+          "kboBceNumber": {
+            "referenceContent": "0400123456",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "2400123456",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "549300ABCDEFGHIJKL01",
+            "statusCoded": "permanent"
+          },
+          "policyReference": {
+            "referenceContent": "POL-2026-001",
+            "statusCoded": "permanent"
+          },
+          "policyGroupingReference": {
+            "referenceContent": "GRP-2026-001",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "BRK-2026-001",
+            "statusCoded": "permanent"
+          },
+          "partyIdentificationNumberAtInsurer": {
+            "referenceContent": "INS-PID-12345",
+            "statusCoded": "permanent"
+          },
+          "fileReference": {
+            "referenceContent": "FILE-2026-001",
+            "statusCoded": "permanent"
+          },
+          "iban": {
+            "referenceContent": "BE68539007547034",
+            "statusCoded": "permanent"
+          },
+          "policyDigitalPreference": {
+            "attributeValueCoded": "brokerZone",
+            "attributeDetail": {
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "value": "X"
+            }
+          },
+          "renewalNoticeDigitalPreference": {
+            "attributeValueCoded": "doccle",
+            "attributeDetail": {
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "value": "X"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

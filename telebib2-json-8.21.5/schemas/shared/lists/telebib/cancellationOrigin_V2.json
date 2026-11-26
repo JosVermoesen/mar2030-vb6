@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/cancellationOrigin_V2.json",
+  "title": "CancellationOrigin",
+  "description": "Telebib2 code list 'CancellationOrigin' — version 2.",
+  "type": "string",
+  "enum": [ "policyholder", "company", "commonAgreement", "noticeOnIntermediaryChange" ],
+  "x-enum-labels": {
+    "policyholder": {
+      "fr": "Preneur d'assurances",
+      "nl": "Verzekeringsnemer"
+    },
+    "company": {
+      "fr": "Compagnie",
+      "nl": "Maatschappij"
+    },
+    "commonAgreement": {
+      "fr": "Commun accord",
+      "nl": "Gemeen akkoord"
+    },
+    "noticeOnIntermediaryChange": {
+      "fr": "Avis de changement d'intermédiaire",
+      "nl": "Bericht wijziging tussenpersoon"
+    }
+  }
+}

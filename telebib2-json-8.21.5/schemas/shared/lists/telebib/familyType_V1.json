@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/familyType_V1.json",
+  "title": "FamilyType",
+  "description": "Telebib2 code list 'FamilyType' — version 1.",
+  "type": "string",
+  "enum": [ "familyWithChildren", "oneParentFamily", "familyWithoutChildren", "singlePersonFamily" ],
+  "x-enum-labels": {
+    "familyWithChildren": {
+      "fr": "Famille avec enfants",
+      "nl": "Gezin met kinderen"
+    },
+    "oneParentFamily": {
+      "fr": "Famille monoparentale",
+      "nl": "Eénoudergezin"
+    },
+    "familyWithoutChildren": {
+      "fr": "Famille sans enfants",
+      "nl": "Gezin zonder kinderen"
+    },
+    "singlePersonFamily": {
+      "fr": "Famille d'une seule personne",
+      "nl": "Eénpersoonsgezin"
+    }
+  }
+}

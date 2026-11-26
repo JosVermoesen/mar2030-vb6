@@ -1,0 +1,413 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json",
+  "title": "PolicyType",
+  "description": "Telebib2 code list 'PolicyType' — version 11.",
+  "type": "string",
+  "enum": [
+    "loansGeneric",
+    "mortgages",
+    "installationLoans",
+    "privateLoans",
+    "financing",
+    "leasing",
+    "renting",
+    "investmentProducts",
+    "individualLife_branch21",
+    "insuranceCoupons",
+    "individualLifeWithElectiveDeposits_universalLife",
+    "individualLifeUnitLinked_branch23",
+    "lifeOther_branches22And24To29",
+    "individualLife_multipleBranches",
+    "groupLife_branch21",
+    "groupLifeWithElectiveDeposits_universalLife",
+    "groupLifeUnitLinked",
+    "collectivePensionSchemesManagement",
+    "groupLife_multipleBranches",
+    "personalAccidentsGeneric",
+    "accidentsAndSevereIllnessYouth",
+    "trafficAndPassengers",
+    "travelPolicies",
+    "guaranteedIncome",
+    "illness",
+    "healthCare",
+    "hospitalization",
+    "medicalExpenses",
+    "familyAccidents",
+    "familyIllness",
+    "familyHospitalization",
+    "familyMedicalExpenses",
+    "fireSirResidential_simpleRisks",
+    "familyPoliciesGroupingFireAndOther_liabilityEtc",
+    "fireSirOffices",
+    "fireSirCommercial",
+    "policiesGroupingCommercialFireAndOther_liabilityEtc",
+    "fireSirFarming",
+    "fireSirUnclassified",
+    "theftSirResidential",
+    "theftSirCommercial",
+    "theftSirFarming",
+    "theftSirUnclassified",
+    "lossOfProfits",
+    "premisesAllRisks",
+    "privateLifeLiability",
+    "multiguaranteeLiabilityPrivateIndividual",
+    "liabilityAssociationsAndInstitutions",
+    "liabilityEventsOrganizer",
+    "liabilityHunting_rd19770228",
+    "liabilityAnimals_ExampleHorses",
+    "liabilityPremisesAndAffiliated",
+    "commercialLiability",
+    "liabilityFarming",
+    "liabilityProfessional_intellectualLiberalCommercial",
+    "liabilityMedicalOccupations",
+    "liabilityCompanyAgentsRepresentatives",
+    "impartialLiabilityAsOfTheOperator_law19790730",
+    "tourismAndBusinessMixedUsage",
+    "registrationsForTestDrivesAndCommercialPurposes",
+    "transportOfPersons",
+    "vans",
+    "trucksOpt_ownPartyTransport",
+    "trucksTpt_thirdPartyTransport",
+    "mopeds",
+    "motorcycles",
+    "machineryAndTractors",
+    "specialVehicles",
+    "organizersOfMotorRaces",
+    "mixedFleet_ofVehicles",
+    "industrialAccidentsNonSubordinated",
+    "industrialAccidentsExcessInsurance",
+    "groupAccidents",
+    "groupIllness",
+    "groupHospitalization",
+    "groupHealthCare",
+    "groupSecuredIncome",
+    "industrialAccidents_lawl",
+    "industrialAccidentsPublicSector",
+    "industrialAccidentsDomestic_servants",
+    "combinedPoliciesIaccidentsLiabilityEtc",
+    "fireSpr_specialRisks",
+    "warehousesAntwerpTradingZone",
+    "theftSpr",
+    "lossOfProfits_spr",
+    "premisesSprAllRisks",
+    "marine_hullAndLiability",
+    "inlandNavigation_hullAndLiability",
+    "pleasureCrafts_hullAndLiability",
+    "fishingCrafts_hullAndLiability",
+    "transportByRoad_hull",
+    "transportByRail_hullAndLiability",
+    "liabilityShippingOffice",
+    "liabilityCarrier_cmrIncluded",
+    "aircrafts_hullAndLiability",
+    "lightAviation",
+    "aviationUnclassifiedAndSpaceTravel",
+    "groupPoliciesAviationPassengersAndCrew",
+    "damagesToGoodsTransported",
+    "damagesToGoodsStored",
+    "removals",
+    "expositionsAnd_annual_Fairs",
+    "multiBranches_privateIndividuals",
+    "multiBranches_commercialSmallIndustrialManualCrafts",
+    "multiBranches_industrialWholesale",
+    "packageOfPolicies_privateIndividuals",
+    "packageOfPolicies_commSmallIndustrManualCrafts",
+    "packageOfPolicies_industrialWholesale",
+    "machineryBreakdown",
+    "allRisks_enterprises",
+    "expositionsAndFairs",
+    "allRisksElectronics",
+    "allRisksConstructionSite",
+    "stagingAndTesting",
+    "liablityDecadeLasting",
+    "warrantyInsurance",
+    "pecuniaryLosses_fsma16",
+    "allValuables",
+    "forcesOfNature",
+    "harvest_badWeatherInsectsDiseases",
+    "events",
+    "theft",
+    "violenceHoldupExtorsion",
+    "conservatories",
+    "cyberInsurance",
+    "travelInsurances",
+    "caravanning",
+    "assistance_fsma18",
+    "allRisks",
+    "legalAssistanceVehicle",
+    "legalAssistancePrivateLife_possiblyMotorIncluded",
+    "legalAssistanceProfessionalLife_possiblyMotorIncl",
+    "legalAssistanceGeneric_multiObjectTypes",
+    "animalInsurances",
+    "credit",
+    "caution_money",
+    "politicalAndFinancialRisks",
+    "reinsurance"
+  ],
+  "x-enum-labels": {
+    "loansGeneric": { "fr": "Prêts Général", "nl": "Leningen Algemeen" },
+    "mortgages": { "fr": "Prêts Hypothécaires", "nl": "Hypothecaire Leningen" },
+    "installationLoans": { "fr": "Prêts d'installation", "nl": "Installatieleningen" },
+    "privateLoans": { "fr": "Prêts Individuels", "nl": "Persoonlijke Leningen" },
+    "financing": { "fr": "Financements", "nl": "Financieringen" },
+    "leasing": { "fr": "Leasing", "nl": "Leasing" },
+    "renting": { "fr": "Renting", "nl": "Renting" },
+    "investmentProducts": { "fr": "Produits de placement bancaires", "nl": "Bancaire beleggingsproducten" },
+    "individualLife_branch21": {
+      "fr": "Vie Individuelle Classique (Branche 21)",
+      "nl": "Individueel Leven Klassiek (Tak 21)"
+    },
+    "insuranceCoupons": { "fr": "Bons d'assurance", "nl": "Verzekeringsbons" },
+    "individualLifeWithElectiveDeposits_universalLife": {
+      "fr": "Vie Indiv. à versements facultatifs (B21-Universal Life)",
+      "nl": "Individueel Leven met vrije stortingen (Tak21-Universal Life"
+    },
+    "individualLifeUnitLinked_branch23": {
+      "fr": "Vie Individuelle liée à un fonds d'investissement (br.23)",
+      "nl": "Individueel Leven i.v.m. Beleggingsfondsen (Tak 23)"
+    },
+    "lifeOther_branches22And24To29": {
+      "fr": "Autres opérations Vie (Branches 22, 24-29)",
+      "nl": "Andere verrichtingen Leven (Takken 22, 24-29)"
+    },
+    "individualLife_multipleBranches": {
+      "fr": "Vie Individuelle (Branches multiples)",
+      "nl": "Individueel Leven (Meerdere Takken)"
+    },
+    "groupLife_branch21": { "fr": "Vie Collective (Branche 21)", "nl": "Leven Collectief (Tak 21)" },
+    "groupLifeWithElectiveDeposits_universalLife": {
+      "fr": "Vie Collective à versements facultatifs (B21-Universal Life)",
+      "nl": "Leven Collectief met vrije stortingen (Tak21-Universal Life)"
+    },
+    "groupLifeUnitLinked": {
+      "fr": "Vie Collective liée à un fonds d'investissement",
+      "nl": "Leven Collectief i.v.m. Beleggingsfondsen"
+    },
+    "collectivePensionSchemesManagement": {
+      "fr": "Gestion de fonds de pension collectifs",
+      "nl": "Beheer van Collectieve Pensioenfondsen"
+    },
+    "groupLife_multipleBranches": {
+      "fr": "Vie Collective (Branches multiples)",
+      "nl": "Leven Collectief (Meerdere Takken)"
+    },
+    "personalAccidentsGeneric": { "fr": "Individuelle Accidents Général", "nl": "Persoonlijke Ongevallen algemeen" },
+    "accidentsAndSevereIllnessYouth": {
+      "fr": "Accidents et Maladies graves Jeunesse",
+      "nl": "Ongevallen en Zware Ziekten Jeugd"
+    },
+    "trafficAndPassengers": { "fr": "Circulation & Passagers", "nl": "Verkeer & Inzittenden" },
+    "travelPolicies": { "fr": "Polices Voyage", "nl": "Reispolissen" },
+    "guaranteedIncome": { "fr": "Revenu garanti", "nl": "Gewaarborgd inkomen" },
+    "illness": { "fr": "Maladie", "nl": "Ziekte" },
+    "healthCare": { "fr": "Soins de santé", "nl": "Gezondheidszorgen" },
+    "hospitalization": { "fr": "Hospitalisation", "nl": "Hospitalisatie" },
+    "medicalExpenses": { "fr": "Frais médicaux", "nl": "Medische kosten" },
+    "familyAccidents": { "fr": "Familiale Accidents", "nl": "Familiale Ongevallen" },
+    "familyIllness": { "fr": "Familiale Maladie", "nl": "Familiale Ziekte" },
+    "familyHospitalization": { "fr": "Familiale Hospitalisation", "nl": "Familiale Hospitalisatie" },
+    "familyMedicalExpenses": { "fr": "Familiale Frais médicaux", "nl": "Familiale Medische kosten" },
+    "fireSirResidential_simpleRisks": { "fr": "Incendie RSi - habitations", "nl": "Brand ER - woonhuizen" },
+    "familyPoliciesGroupingFireAndOther_liabilityEtc": {
+      "fr": "Polices familiales regroupées Incendie + autres (RC, Famil.)",
+      "nl": "Gegroepeerde gezinspolissen Brand + andere (BA Gezin, ...)"
+    },
+    "fireSirOffices": { "fr": "Incendie RSi - Bureaux", "nl": "Brand ER - Kantoren" },
+    "fireSirCommercial": { "fr": "Incendie RSi - Maisons de commerce", "nl": "Brand ER - Handelshuizen" },
+    "policiesGroupingCommercialFireAndOther_liabilityEtc": {
+      "fr": "Polices regroupées Incendie Commerce + autres (RC, ...)",
+      "nl": "Gegroepeerde polissen Brand Handel + andere (BA, ...)"
+    },
+    "fireSirFarming": { "fr": "Incendie RSi - Agriculture", "nl": "Brand ER - Landbouw" },
+    "fireSirUnclassified": { "fr": "Incendie RSi - Hors catégorie", "nl": "Brand ER - Buiten Categorie" },
+    "theftSirResidential": { "fr": "Vol Habitation", "nl": "Diefstal Woning" },
+    "theftSirCommercial": { "fr": "Vol Commerce", "nl": "Diefstal Handel" },
+    "theftSirFarming": { "fr": "Vol Agriculture", "nl": "Diefstal Landbouw" },
+    "theftSirUnclassified": { "fr": "Vol RS Hors catégorie", "nl": "Diefstal ER Buiten Categorie" },
+    "lossOfProfits": { "fr": "Perte d' exploitation", "nl": "Bedrijfsschade" },
+    "premisesAllRisks": { "fr": "Tous risques Immeuble", "nl": "Alle Risico's Gebouw" },
+    "privateLifeLiability": { "fr": "RC Vie privée", "nl": "BA Privéleven" },
+    "multiguaranteeLiabilityPrivateIndividual": {
+      "fr": "Multi-garantie RC particulier",
+      "nl": "Multiwaarborg BA particulier"
+    },
+    "liabilityAssociationsAndInstitutions": {
+      "fr": "RC Associations et Institutions",
+      "nl": "BA Verenigingen en Instellingen"
+    },
+    "liabilityEventsOrganizer": { "fr": "RC Organisateurs d'événements", "nl": "BA Inrichters van Evenementen" },
+    "liabilityHunting_rd19770228": { "fr": "RC Chasse (AR 28/2/1977)", "nl": "BA Jacht (KB 28/2/1977)" },
+    "liabilityAnimals_ExampleHorses": { "fr": "RC Animaux (e.a. Chevaux)", "nl": "BA Dieren (oa. Paarden)" },
+    "liabilityPremisesAndAffiliated": { "fr": "RC Immeuble et connexes", "nl": "BA Gebouw en aanverwanten" },
+    "commercialLiability": { "fr": "RC Entreprises et activités", "nl": "BA Onderneming" },
+    "liabilityFarming": { "fr": "RC Agriculture", "nl": "BA Landbouw" },
+    "liabilityProfessional_intellectualLiberalCommercial": {
+      "fr": "RC Professions (intellectuelles, libérales, commerciales)",
+      "nl": "BA Beroep (Intellectuele, Vrije, Commerciële)"
+    },
+    "liabilityMedicalOccupations": { "fr": "RC Professions médicales", "nl": "BA Medische Beroepen" },
+    "liabilityCompanyAgentsRepresentatives": {
+      "fr": "RC Mandataires sociaux",
+      "nl": "BA Lasthebbers van vennootschappen"
+    },
+    "impartialLiabilityAsOfTheOperator_law19790730": {
+      "fr": "Responsabilité objective d'exploitants (loi du 30/7/1979)",
+      "nl": "Objectieve Aansprakelijkheid van uitbaters (wet 30/7/1979)"
+    },
+    "tourismAndBusinessMixedUsage": {
+      "fr": "Tourisme et Affaires, usage mixte",
+      "nl": "Toerisme en Zaken, gemengd gebruik"
+    },
+    "registrationsForTestDrivesAndCommercialPurposes": { "fr": "Plaques commerciales", "nl": "Commerciële platen" },
+    "transportOfPersons": { "fr": "Transport de personnes", "nl": "Vervoer van Personen" },
+    "vans": { "fr": "Camionnettes", "nl": "Lichte Vrachtwagens" },
+    "trucksOpt_ownPartyTransport": {
+      "fr": "Camions T.C.P (Transport Compte Propre)",
+      "nl": "Vrachtwagens,V.E.R.(Vervoer Eigen Rek.)"
+    },
+    "trucksTpt_thirdPartyTransport": {
+      "fr": "Camions T.C.A (Transport Compte Autre)",
+      "nl": "Vrachtwagens,V.R.D.(Vervoer Rek. Derden)"
+    },
+    "mopeds": { "fr": "Cyclomoteurs", "nl": "Bromfietsen" },
+    "motorcycles": { "fr": "Motocyclettes", "nl": "Motorfietsen" },
+    "machineryAndTractors": { "fr": "Outils et Tracteurs", "nl": "Werktuigen en Tractoren" },
+    "specialVehicles": { "fr": "Véhicules spéciaux", "nl": "Bijzondere voertuigen" },
+    "organizersOfMotorRaces": { "fr": "Organisateurs de courses automobiles", "nl": "Inrichters van autowedstrijden" },
+    "mixedFleet_ofVehicles": { "fr": "Flotte mixte", "nl": "Gemengde vloot" },
+    "industrialAccidentsNonSubordinated": {
+      "fr": "Accidents du travail non assujettis",
+      "nl": "Arbeidsongevallen niet onderworpenen"
+    },
+    "industrialAccidentsExcessInsurance": { "fr": "Accidents du travail excédent", "nl": "Arbeidsongevallen excedent" },
+    "groupAccidents": { "fr": "Collective Accidents", "nl": "Collectieve Ongevallen" },
+    "groupIllness": { "fr": "Collective Maladie", "nl": "Collectieve Ziekte" },
+    "groupHospitalization": { "fr": "Collective Hospitalisation", "nl": "Collectieve Hospitalisatie" },
+    "groupHealthCare": { "fr": "Collective Soins De Santé", "nl": "Collectieve Gezondheidszorgen" },
+    "groupSecuredIncome": { "fr": "Collective Revenu garanti", "nl": "Collectieve Gewaarborgd Inkomen" },
+    "industrialAccidents_lawl": { "fr": "Accidents du travail (Loi)", "nl": "Arbeidsongevallen (Wet)" },
+    "industrialAccidentsPublicSector": {
+      "fr": "Accidents du travail Secteur public",
+      "nl": "Arbeidsongevallen Overheidssector"
+    },
+    "industrialAccidentsDomestic_servants": { "fr": "AT gens de maison", "nl": "AO huispersoneel" },
+    "combinedPoliciesIaccidentsLiabilityEtc": {
+      "fr": "Polices regroupées AT, RC, ...",
+      "nl": "Gegroepeerde Polissen AO, BA, ..."
+    },
+    "fireSpr_specialRisks": { "fr": "Incendie RSp", "nl": "Brand SR" },
+    "warehousesAntwerpTradingZone": {
+      "fr": "Entrepôts - Place commerciale Anvers",
+      "nl": "Pakhuizen - Handelsplaats Antwerpen"
+    },
+    "theftSpr": { "fr": "Vol RSp", "nl": "Diefstal SR" },
+    "lossOfProfits_spr": { "fr": "Perte d'exploitation", "nl": "Bedrijfsschade" },
+    "premisesSprAllRisks": { "fr": "Tous risques Immeuble RSp", "nl": "Alle Risico's Gebouw SR" },
+    "marine_hullAndLiability": { "fr": "Véhicules maritimes (Corps & RC)", "nl": "Zeeschepen (Casco & BA)" },
+    "inlandNavigation_hullAndLiability": {
+      "fr": "Navigation fluviale (Corps & RC)",
+      "nl": "Binnenschepen (Casco & BA)"
+    },
+    "pleasureCrafts_hullAndLiability": {
+      "fr": "Bateaux de plaisance (Corps & RC)",
+      "nl": "Pleziervaartuigen (Casco & BA)"
+    },
+    "fishingCrafts_hullAndLiability": { "fr": "Bateaux de pêche (Corps & RC)", "nl": "Vissersschepen (Casco & BA)" },
+    "transportByRoad_hull": { "fr": "Transport routier (corps)", "nl": "Vervoer over de weg (Casco)" },
+    "transportByRail_hullAndLiability": { "fr": "Transport ferroviaire", "nl": "Spoorvervoer (Casco & BA)" },
+    "liabilityShippingOffice": { "fr": "RC Affréteur", "nl": "BA Bevrachter" },
+    "liabilityCarrier_cmrIncluded": { "fr": "RC Transporteur (CMR inclus)", "nl": "BA Vervoerder (incl. CMR)" },
+    "aircrafts_hullAndLiability": { "fr": "Avions (Corps & RC)", "nl": "Vliegtuigen  (Casco & BA)" },
+    "lightAviation": { "fr": "Aviation légère", "nl": "Lichte luchtvaart" },
+    "aviationUnclassifiedAndSpaceTravel": {
+      "fr": "Autre aviation et Navigation spatiale",
+      "nl": "Andere luchtvaart en Ruimtevaart"
+    },
+    "groupPoliciesAviationPassengersAndCrew": {
+      "fr": "Polices collectives aviation - passagers, membres d'équipage",
+      "nl": "Collectieve polissen luchtvaart - passagiers en bemanning"
+    },
+    "damagesToGoodsTransported": {
+      "fr": "Dommages à marchandises transportées",
+      "nl": "Schade aan vervoerde goederen"
+    },
+    "damagesToGoodsStored": {
+      "fr": "Dommages à marchandises durant séjour",
+      "nl": "Schade aan goederen tijdens verblijf"
+    },
+    "removals": { "fr": "Déménagements", "nl": "Verhuizingen" },
+    "expositionsAnd_annual_Fairs": {
+      "fr": "Expositions et foires annuelles",
+      "nl": "Tentoonstellingen en jaarmarkten"
+    },
+    "multiBranches_privateIndividuals": { "fr": "Multi-branches (Particuliers)", "nl": "Multi-tak (Particulieren)" },
+    "multiBranches_commercialSmallIndustrialManualCrafts": {
+      "fr": "Multi-branches (Commerce, Petite industrie, Métiers manuels)",
+      "nl": "Multi-tak (Handel, kleine nijverheid, Manuele Beroepen)"
+    },
+    "multiBranches_industrialWholesale": {
+      "fr": "Multi-branches (Industrie, Commerce de gros)",
+      "nl": "Multi-tak (Nijverheid, Groothandel)"
+    },
+    "packageOfPolicies_privateIndividuals": {
+      "fr": "Police-package (particuliers)",
+      "nl": "Polis-package (particulieren)"
+    },
+    "packageOfPolicies_commSmallIndustrManualCrafts": {
+      "fr": "Police-package (commerce, petite industrie, métiers manuels)",
+      "nl": "Polis-package (handel, kleine nijverheid, manuele beroepen)"
+    },
+    "packageOfPolicies_industrialWholesale": {
+      "fr": "Police-package (industrie, commerce de gros)",
+      "nl": "Polis-package (nijverheid, groothandel)"
+    },
+    "machineryBreakdown": { "fr": "Bris de machines", "nl": "Machinebreuk" },
+    "allRisks_enterprises": { "fr": "Tous risques (entreprises)", "nl": "Alle Risico's (ondernemingen)" },
+    "expositionsAndFairs": { "fr": "Expositions et foires", "nl": "Tentoonstellingen en beurzen" },
+    "allRisksElectronics": { "fr": "Tous risques Electronique", "nl": "Alle Risico's Electronica" },
+    "allRisksConstructionSite": { "fr": "TRC (Tous Risques Chantier)", "nl": "ABR (Alle bouwplaatsrisico's)" },
+    "stagingAndTesting": { "fr": "Montage et Essais", "nl": "Montage en Proeven" },
+    "liablityDecadeLasting": { "fr": "Responsabilité décennale", "nl": "Decennale Aansprakelijkheid" },
+    "warrantyInsurance": { "fr": "Assurance de garantie", "nl": "Garantieverzekering" },
+    "pecuniaryLosses_fsma16": {
+      "fr": "Pertes pécuniaires diverses (FSMA 16)",
+      "nl": "Diverse geldelijke verliezen (FSMA 16)"
+    },
+    "allValuables": { "fr": "Toutes valeurs", "nl": "Alle Waarden" },
+    "forcesOfNature": { "fr": "Eléments naturels", "nl": "Natuurelementen" },
+    "harvest_badWeatherInsectsDiseases": {
+      "fr": "Culture/récolte (intempéries, insectes, maladies)",
+      "nl": "Teelt/oogst (ongunstig weer, insekten, ziekten)"
+    },
+    "events": { "fr": "Evénement", "nl": "Evenementen" },
+    "theft": { "fr": "Vol", "nl": "Diefstal" },
+    "violenceHoldupExtorsion": { "fr": "Violence, Hold-up, Extorsion", "nl": "Geweld, Hold-Up, Afpersing" },
+    "conservatories": { "fr": "Serres", "nl": "Serres" },
+    "cyberInsurance": { "fr": "Assurance Cyber", "nl": "Cyber-verzekering" },
+    "travelInsurances": { "fr": "Assurances voyage", "nl": "Reisverzekeringen" },
+    "caravanning": { "fr": "Caravanning", "nl": "Caravanning" },
+    "assistance_fsma18": { "fr": "Assistance (FSMA 18)", "nl": "Bijstand (FSMA 18)" },
+    "allRisks": { "fr": "Tous risques", "nl": "Alle Risico's" },
+    "legalAssistanceVehicle": { "fr": "Protection juridique Auto (Véhicule)", "nl": "Rechtsbijstand Auto (Voertuig)" },
+    "legalAssistancePrivateLife_possiblyMotorIncluded": {
+      "fr": "Protection juridique Vie Privée (éventuellement avec Auto)",
+      "nl": "Rechtsbijstand Privéleven (eventueel met Auto)"
+    },
+    "legalAssistanceProfessionalLife_possiblyMotorIncl": {
+      "fr": "PJ Activités professionnelles (éventuellement avec Auto)",
+      "nl": "Rechtsbijstand Beroepsactiviteiten (ev met Auto)"
+    },
+    "legalAssistanceGeneric_multiObjectTypes": {
+      "fr": "PJ général (multi type d'objet)",
+      "nl": "Algemene rechtsbijstand (multi objecttype)"
+    },
+    "animalInsurances": { "fr": "Assurances Animaux", "nl": "Dierenverzekeringen" },
+    "credit": { "fr": "Crédit", "nl": "Krediet" },
+    "caution_money": { "fr": "Caution", "nl": "Borgtocht" },
+    "politicalAndFinancialRisks": {
+      "fr": "Risques politiques et financiers",
+      "nl": "Politieke en Financiële Risico's"
+    },
+    "reinsurance": { "fr": "Réassurance", "nl": "Herverzekeringen" }
+  }
+}

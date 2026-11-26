@@ -1,0 +1,1456 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/contract/modification/M0124.202701.json",
+ "title": "M0124 — Contrat, message production origine assureur",
+ "description": "Telebib2 insurer-originated contract production message. Issued by the insurer to the intermediary with the contract production data (mirror of M0123 which is broker-originated). Carries the action being communicated, the parties, the underlying product and the risk objects.",
+ "description_i18n": {
+  "fr": "Message Telebib2 de production de contrat émis par la compagnie. Transmis par la compagnie au courtier avec les données de production contractuelle (message miroir de M0123 émis par le courtier). Porte l'action communiquée, les parties, le produit sous-jacent et les objets de risque.",
+  "nl": "Telebib2-contractproductiebericht uitgaande van de verzekeraar. Verzonden door de maatschappij naar de makelaar met de productiegegevens van het contract (spiegelbericht van M0123 dat door de makelaar wordt verzonden). Bevat de gecommuniceerde actie, de partijen, het onderliggende product en de risico-objecten."
+ },
+ "type": "object",
+ "unevaluatedProperties": false,
+ "properties": {
+  "exchangeUnitBusinessContentDescription": {
+   "description": "MIG identifier. Always 'M0124' for this schema.",
+   "description_i18n": {
+    "fr": "Identifiant du MIG. Toujours 'M0124' pour ce schéma.",
+    "nl": "MIG-identificator. Altijd 'M0124' voor dit schema."
+   },
+   "type": "string",
+   "const": "M0124"
+  },
+  "exchangeUnitBusinessContentDescriptionVersion": {
+   "description": "MIG version. Always 18 for this schema (release 202701).",
+   "description_i18n": {
+    "fr": "Version du MIG. Toujours 18 pour ce schéma (version 202701).",
+    "nl": "MIG-versie. Altijd 18 voor dit schema (uitgave 202701)."
+   },
+   "type": "integer",
+   "const": 18
+  },
+  "domain": {
+   "description": "Business domain of the message.",
+   "description_i18n": {
+    "fr": "Domaine métier du message.",
+    "nl": "Bedrijfsdomein van het bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+  },
+  "isInformationalContractForRiskCoverageManagement": {
+   "description": "Informative contract flag indicating an agreement on risks and guarantees management (typically a fleet management arrangement).",
+   "description_i18n": {
+    "fr": "Indicateur de contrat informatif signalant une convention de gestion de risques et garanties (typiquement une convention de gestion de flotte).",
+    "nl": "Indicator van een informatief contract dat een conventie inzake risico- en waarborgbeheer aanduidt (typisch een vlootbeheerconventie)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to a boolean Yes/No declaration.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à une déclaration booléenne Oui/Non.",
+        "nl": "Gecodeerde waarde beperkt tot een booleaanse Ja/Nee-verklaring."
+       },
+       "type": "boolean"
+      }
+     }
+    }
+   ]
+  },
+  "documentNature": {
+   "description": "Nature of the message (new business, modification, cancellation, etc.) as carried by this insurer-originated production message.",
+   "description_i18n": {
+    "fr": "Nature du message (nouvelle affaire, modification, annulation, etc.) portée par ce message de production origine assureur.",
+    "nl": "Aard van het bericht (nieuwe zaak, wijziging, annulatie, enz.) gedragen door dit verzekeraar-georigineerde productiebericht."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to the message-nature code list.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à la liste de codes de nature de message.",
+        "nl": "Gecodeerde waarde beperkt tot de codelijst van berichtaard."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/documentNature_V7.json"
+      }
+     }
+    }
+   ]
+  },
+  "changeType": {
+   "description": "Type of change conveyed by the message (endorsement, renewal, modification of a policy attribute, etc.).",
+   "description_i18n": {
+    "fr": "Type de changement véhiculé par le message (avenant, renouvellement, modification d'un attribut de police, etc.).",
+    "nl": "Type van wijziging meegedeeld in het bericht (bijvoegsel, hernieuwing, wijziging van een polisattribuut, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to the change-type code list.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à la liste de codes des types de changement.",
+        "nl": "Gecodeerde waarde beperkt tot de codelijst van wijzigingstypes."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/changeType_V11.json"
+      }
+     }
+    }
+   ]
+  },
+  "communicationType": {
+   "description": "Type of communication (formal contractual exchange, informal advisory note, etc.).",
+   "description_i18n": {
+    "fr": "Type de communication (échange contractuel formel, note informelle, etc.).",
+    "nl": "Type van communicatie (formele contractuele uitwisseling, informele nota, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to the communication-type code list.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à la liste de codes du type de communication.",
+        "nl": "Gecodeerde waarde beperkt tot de codelijst van communicatietypes."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationType_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "changeScheduleType": {
+   "description": "Planning-related change indicator (e.g. deferred renewal, planned anniversary change).",
+   "description_i18n": {
+    "fr": "Indicateur de changement lié à la planification (par ex. renouvellement différé, changement anniversaire planifié).",
+    "nl": "Wijzigingsindicator gerelateerd aan planning (bv. uitgestelde vernieuwing, geplande verjaardagswijziging)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to the planning-change-type code list.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à la liste de codes des types de changement de planning.",
+        "nl": "Gecodeerde waarde beperkt tot de codelijst van planning-wijzigingstypes."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/changeScheduleType_V3.json"
+      }
+     }
+    }
+   ]
+  },
+  "updatePolicyHolderDigitalPreference": {
+   "description": "Indicates that the digital communication preferences of the policyholder must be updated.",
+   "description_i18n": {
+    "fr": "Indique que les préférences digitales du preneur d'assurance doivent être modifiées.",
+    "nl": "Geeft aan dat de digitale voorkeur van de verzekeringsnemer gewijzigd moet worden."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to a boolean Yes/No declaration.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à une déclaration booléenne Oui/Non.",
+        "nl": "Gecodeerde waarde beperkt tot een booleaanse Ja/Nee-verklaring."
+       },
+       "type": "boolean"
+      }
+     }
+    }
+   ]
+  },
+  "policyType": {
+   "description": "Type of policy (product code).",
+   "description_i18n": {
+    "fr": "Type de police (code produit).",
+    "nl": "Polistype (productcode)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json"
+  },
+  "product": {
+   "description": "Product carried by the contract: short product code plus a typed product identifier whose value carries the free-text product name when available.",
+   "description_i18n": {
+    "fr": "Produit porté par le contrat : code court de produit et identifiant typé dont la valeur porte le nom libre du produit lorsque disponible.",
+    "nl": "Product gedragen door het contract: korte productcode en getypeerde identificator waarvan de waarde de vrije productnaam draagt wanneer beschikbaar."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json"
+  },
+  "inceptionDate": {
+   "description": "Inception date of the policy.",
+   "description_i18n": {
+    "fr": "Date d'effet.",
+    "nl": "Aanvangsdatum."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "policyReference": {
+   "description": "Policy number.",
+   "description_i18n": {
+    "fr": "Numéro de police.",
+    "nl": "Polisnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "endorsementReference": {
+   "description": "Endorsement number.",
+   "description_i18n": {
+    "fr": "Numéro d'avenant.",
+    "nl": "Nummer bijvoegsel."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "fleetNumber": {
+   "description": "Fleet reference.",
+   "description_i18n": {
+    "fr": "Référence de la flotte.",
+    "nl": "Vlootnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "messageGuid": {
+   "description": "Message GUID.",
+   "description_i18n": {
+    "fr": "GUID du message.",
+    "nl": "GUID van bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "referencedMessageGuid": {
+   "description": "Globally unique identifier of the referenced message.",
+   "description_i18n": {
+    "fr": "GUID du message référencé.",
+    "nl": "GUID van bericht waarnaar verwezen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "paymentReference": {
+   "description": "Payment reference.",
+   "description_i18n": {
+    "fr": "Référence lors du payement.",
+    "nl": "Referte bij betaling."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "sepaPaymentReference": {
+   "description": "SEPA payment reference.",
+   "description_i18n": {
+    "fr": "Référence lors du payement (SEPA).",
+    "nl": "Referte bij betaling (SEPA)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "globalLocationNumber": {
+   "description": "Global Location Number.",
+   "description_i18n": {
+    "fr": "Global Location Number.",
+    "nl": "Global Location Number."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "procurementOnlineOrderReference": {
+   "description": "Procurement Online Order reference.",
+   "description_i18n": {
+    "fr": "Référence commande en ligne (Procurement Online Order).",
+    "nl": "Procurement Online Order Reference."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "transferReason": {
+   "description": "Reason for transferring the policy (portfolio takeover, change of intermediary, etc.).",
+   "description_i18n": {
+    "fr": "Motif du transfert de la police (reprise de portefeuille, changement d'intermédiaire, etc.).",
+    "nl": "Reden van overdracht van de polis (portefeuilleoverdracht, wijziging van tussenpersoon, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/transferReason_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "policyStatus": {
+   "description": "Contract status code.",
+   "description_i18n": {
+    "fr": "État de la police.",
+    "nl": "Status van de polis."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyStatus_V3.json"
+  },
+  "terminationReason": {
+   "description": "Reason given when the contract is terminated.",
+   "description_i18n": {
+    "fr": "Motif donné lors de la résiliation du contrat.",
+    "nl": "Reden vermeld bij de opzegging van het contract."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/terminationReason_V6.json"
+      }
+     }
+    }
+   ]
+  },
+  "cancellationOrigin": {
+   "description": "Party at the origin of the cancellation (policyholder, insurer, intermediary, etc.).",
+   "description_i18n": {
+    "fr": "Partie à l'origine de l'annulation (preneur, assureur, intermédiaire, etc.).",
+    "nl": "Partij die aan de oorsprong ligt van de annulering (verzekeringnemer, verzekeraar, tussenpersoon, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/cancellationOrigin_V2.json"
+      }
+     }
+    }
+   ]
+  },
+  "policyDigitalPreference": {
+   "description": "Customer digital communication preference for the contract life cycle (paper, email, mobile app, etc.).",
+   "description_i18n": {
+    "fr": "Préférence du client en matière de communication digitale pour le cycle de vie du contrat (papier, courriel, application mobile, etc.).",
+    "nl": "Voorkeur van de klant voor digitale communicatie tijdens de contractlevenscyclus (papier, e-mail, mobiele app, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyDigitalPreference_V2.json"
+      }
+     }
+    }
+   ]
+  },
+  "renewalNoticeDigitalPreference": {
+   "description": "Customer digital communication preference for renewal notices specifically.",
+   "description_i18n": {
+    "fr": "Préférence du client en matière de communication digitale spécifiquement pour les avis d'échéance.",
+    "nl": "Voorkeur van de klant voor digitale communicatie specifiek voor vervaldagberichten."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/renewalNoticeDigitalPreference_V3.json"
+      }
+     }
+    }
+   ]
+  },
+  "numberOfEnclosedDocuments": {
+   "description": "Number of documents attached.",
+   "description_i18n": {
+    "fr": "Nombre de documents joints.",
+    "nl": "Aantal bijgesloten documenten."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+  },
+  "actions": {
+   "description": "Action contexts conveyed by this message — each item describes one management action with its metadata and designated correspondent.",
+   "description_i18n": {
+    "fr": "Contextes d'action véhiculés par ce message — chaque entrée décrit une action de gestion avec ses métadonnées et son correspondant désigné.",
+    "nl": "Actiecontexten gedragen door dit bericht — elke vermelding beschrijft een beheersactie met haar metadata en aangewezen correspondent."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Action"
+   }
+  },
+  "rating": {
+   "description": "Rating action block conveyed by the message (tariff-rating exchange tied to the contract).",
+   "description_i18n": {
+    "fr": "Bloc d'action de tarification véhiculé par le message (échange de tarification lié au contrat).",
+    "nl": "Tariferingsactieblok gedragen door het bericht (tariferingsuitwisseling gekoppeld aan het contract)."
+   },
+   "$ref": "#/$defs/ActionRating"
+  },
+  "policyPackage": {
+   "description": "Group-policy document attached to the contract — references the commercial grouping it belongs to.",
+   "description_i18n": {
+    "fr": "Document de police groupée attaché au contrat — référence le regroupement commercial auquel il appartient.",
+    "nl": "Groepspolisdocument gekoppeld aan het contract — verwijst naar de commerciële groepering waartoe het behoort."
+   },
+   "$ref": "#/$defs/DocumentGroupPolicy"
+  },
+  "sepaDirectDebitMandate": {
+   "description": "SEPA direct-debit mandate form attached to the contract.",
+   "description_i18n": {
+    "fr": "Formulaire de mandat de domiciliation SEPA attaché au contrat.",
+    "nl": "SEPA-domiciliëringsmandaat gekoppeld aan het contract."
+   },
+   "$ref": "#/$defs/DocumentDirectDebitSepaForm"
+  },
+  "insurer": {
+   "description": "Insurer party for the contract.",
+   "description_i18n": {
+    "fr": "Partie assureur pour le contrat.",
+    "nl": "Verzekeraarpartij voor het contract."
+   },
+   "$ref": "#/$defs/Insurer"
+  },
+  "intermediary": {
+   "description": "Intermediary (broker) party for the contract.",
+   "description_i18n": {
+    "fr": "Partie intermédiaire (courtier) pour le contrat.",
+    "nl": "Tussenpersoonpartij (makelaar) voor het contract."
+   },
+   "$ref": "#/$defs/Intermediary"
+  },
+  "mainPolicyHolder": {
+   "description": "Main policyholder of the contract. May be a natural person, a legal entity, or a group of natural and/or legal persons.",
+   "description_i18n": {
+    "fr": "Preneur principal du contrat. Peut être une personne physique, une entité juridique ou un groupement de personnes physiques et/ou morales.",
+    "nl": "Hoofdverzekeringnemer van het contract. Kan een natuurlijke persoon, een rechtspersoon of een groep van natuurlijke en/of rechtspersonen zijn."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json",
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "minItems": 1
+    }
+   }
+  },
+  "additionalPolicyHolder": {
+   "description": "Additional policyholder of the contract. Restricted to a natural person.",
+   "description_i18n": {
+    "fr": "Preneur additionnel du contrat. Restreint à une personne physique.",
+    "nl": "Bijkomende verzekeringnemer van het contract. Beperkt tot een natuurlijke persoon."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyCommon.202701.json"
+    },
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyPhysicalPerson.202701.json"
+    },
+    {
+     "properties": {
+      "naturalOrLegalPersonCode": {
+       "const": "naturalPerson",
+       "description": "Narrowed to natural person for an additional policyholder.",
+       "description_i18n": {
+        "fr": "Restreint à une personne physique pour un preneur additionnel.",
+        "nl": "Beperkt tot een natuurlijke persoon voor een bijkomende verzekeringnemer."
+       }
+      }
+     }
+    }
+   ]
+  },
+  "riskObjects": {
+   "description": "Risk objects covered by the contract. Discriminated by their object qualifier (vehicle, building, person, etc.).",
+   "description_i18n": {
+    "fr": "Objets de risque couverts par le contrat. Discriminés par leur qualifiant d'objet (véhicule, bâtiment, personne, etc.).",
+    "nl": "Risico-objecten gedekt door het contract. Onderscheiden door hun objectkwalificatie (voertuig, gebouw, persoon, enz.)."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObject.202701.json"
+   }
+  }
+ },
+ "required": [
+  "exchangeUnitBusinessContentDescription",
+  "exchangeUnitBusinessContentDescriptionVersion",
+  "communicationType",
+  "policyReference",
+  "insurer",
+  "intermediary",
+  "mainPolicyHolder",
+  "domain"
+ ],
+ "$defs": {
+  "PartyCorrespondent": {
+   "title": "PartyCorrespondent",
+   "description": "Correspondent party — standalone identification block holding the operational contact for a management action, with its identifications, seat or subsidiary identifier, official name, official address, file reference, and email address.",
+   "description_i18n": {
+    "fr": "Partie correspondante — bloc autonome d'identification portant le contact opérationnel pour une action de gestion, avec ses identifications, son identifiant de siège ou de filiale, son nom officiel, son adresse officielle, sa référence de dossier et son adresse e-mail.",
+    "nl": "Correspondentpartij — autonoom identificatieblok dat het operationele contactpunt voor een beheersactie draagt, met haar identificaties, zetel- of filiaalidentificator, officiële naam, officieel adres, dossierreferentie en e-mailadres."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "officialName",
+    "officialAddress"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de la partie.",
+      "nl": "Identificatievermeldingen van de partij."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale.",
+      "nl": "Identificator van de zetel of het filiaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name of the correspondent party.",
+     "description_i18n": {
+      "fr": "Nom officiel de la partie correspondante.",
+      "nl": "Officiële naam van de correspondentpartij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address of the correspondent party.",
+     "description_i18n": {
+      "fr": "Adresse officielle de la partie correspondante.",
+      "nl": "Officieel adres van de correspondentpartij."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "fileReference": {
+     "description": "File reference assigned to the correspondent for this action.",
+     "description_i18n": {
+      "fr": "Référence de dossier attribuée au correspondant pour cette action.",
+      "nl": "Dossierreferentie toegekend aan de correspondent voor deze actie."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "emailAddress": {
+     "description": "Email address of the correspondent.",
+     "description_i18n": {
+      "fr": "Adresse e-mail du correspondant.",
+      "nl": "E-mailadres van de correspondent."
+     },
+     "type": "string",
+     "format": "email",
+     "maxLength": 70
+    }
+   }
+  },
+  "Action": {
+   "title": "Action",
+   "description": "Action context — the action codes themselves plus their associated metadata (dates, MPB origin code, free text, addressee processing) and the related correspondent.",
+   "description_i18n": {
+    "fr": "Contexte d'action — les codes d'action eux-mêmes avec leurs métadonnées associées (dates, code MPB d'origine, texte libre, indicateur d'adressage) et le correspondant lié.",
+    "nl": "Actiecontext — de actiecodes zelf met hun bijbehorende metadata (datums, MPB-oorsprongscode, vrije tekst, adresseringsindicator) en de gerelateerde correspondent."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "actionQualifier",
+    "mpbCodeInsurerOrigin"
+   ],
+   "properties": {
+    "actionQualifier": {
+     "description": "Action type performed in this management action context.",
+     "description_i18n": {
+      "fr": "Type d'action effectué dans ce contexte d'action de gestion.",
+      "nl": "Actietype uitgevoerd in deze beheersactiecontext."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/actionQualifier_V1.json"
+    },
+    "documentRecipient": {
+     "description": "Indicator describing who should receive the documents associated with this management action.",
+     "description_i18n": {
+      "fr": "Indicateur précisant qui doit recevoir les documents associés à cette action de gestion.",
+      "nl": "Indicator die aangeeft wie de documenten verbonden aan deze beheersactie moet ontvangen."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+      },
+      {
+       "properties": {
+        "processingIndicatorValueCoded": {
+         "description": "Coded value narrowed to the documents-addressee code list.",
+         "description_i18n": {
+          "fr": "Valeur codée restreinte à la liste de codes des destinataires de documents.",
+          "nl": "Gecodeerde waarde beperkt tot de codelijst van documentbestemmingen."
+         },
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/documentRecipient_V4.json"
+        }
+       }
+      }
+     ]
+    },
+    "managementActionScheduledDate": {
+     "description": "Foreseen or executed date of the management action.",
+     "description_i18n": {
+      "fr": "Date prévue ou exécutée de l'action de gestion.",
+      "nl": "Voorgestelde of uitgevoerde datum van de beheersactie."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "documentReferenceYear": {
+     "description": "Reference year for the document covered by the action.",
+     "description_i18n": {
+      "fr": "Année de référence du document couvert par l'action.",
+      "nl": "Referentiejaar van het document gedekt door de actie."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/year"
+    },
+    "mpbCodeInsurerOrigin": {
+     "description": "MPB (Multi-Producer Brokerage) origin code identifying the insurance company software or platform that produced the message.",
+     "description_i18n": {
+      "fr": "Code MPB (courtage multi-producteur) identifiant le logiciel ou la plateforme de la compagnie d'assurances ayant produit le message.",
+      "nl": "MPB-code (multi-producent makelaardij) die de software of het platform van de verzekeringsmaatschappij identificeert dat het bericht heeft geproduceerd."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+      },
+      {
+       "properties": {
+        "attributeValueCoded": {
+         "description": "Narrowed value for this context (see referenced base schema for full description).",
+         "description_i18n": {
+          "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+          "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+         },
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mpbCodeInsurerOrigin_V18.json"
+        }
+       }
+      }
+     ]
+    },
+    "communicationText": {
+     "description": "Free-text communication note attached to the management action.",
+     "description_i18n": {
+      "fr": "Note libre de communication attachée à l'action de gestion.",
+      "nl": "Vrije communicatienota gekoppeld aan de beheersactie."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "technicalActionUrl": {
+     "description": "URL of the technical action on the specific file.",
+     "description_i18n": {
+      "fr": "URL de l'action technique sur le dossier spécifique.",
+      "nl": "URL van de technische actie op het specifieke dossier."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "correspondent": {
+     "description": "Correspondent party designated for this action (insurer-side contact).",
+     "description_i18n": {
+      "fr": "Partie correspondante désignée pour cette action (contact côté assureur).",
+      "nl": "Toegewezen correspondent voor deze actie (contactpunt aan verzekeraarszijde)."
+     },
+     "$ref": "#/$defs/PartyCorrespondent"
+    }
+   }
+  },
+  "ActionRating": {
+   "title": "ActionRating",
+   "description": "Rating action context — narrows the action to a tariff-rating exchange, plus its addressee indicator, assumed-executed date, MPB origin code, free-text note, and URL on the specific file.",
+   "description_i18n": {
+    "fr": "Contexte d'action de tarification — restreint l'action à un échange de tarification, complété par son indicateur d'adressage, la date présumée d'exécution, le code MPB d'origine, la note en texte libre et l'URL sur le dossier spécifique.",
+    "nl": "Tariferingsactiecontext — beperkt de actie tot een tariferingsuitwisseling, aangevuld met haar adresseringsindicator, de veronderstelde uitvoeringsdatum, de MPB-oorsprongscode, de vrije-tekstnota en de URL op het specifieke dossier."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "actionQualifier"
+   ],
+   "properties": {
+    "actionQualifier": {
+     "description": "Action type carried by this block — narrowed to a tariff-rating exchange.",
+     "description_i18n": {
+      "fr": "Type d'action porté par ce bloc — restreint à un échange de tarification.",
+      "nl": "Actietype gedragen door dit blok — beperkt tot een tariferingsuitwisseling."
+     },
+     "const": "rating"
+    },
+    "documentRecipient": {
+     "description": "Indicator describing who should receive the documents associated with this rating action.",
+     "description_i18n": {
+      "fr": "Indicateur précisant qui doit recevoir les documents associés à cette action de tarification.",
+      "nl": "Indicator die aangeeft wie de documenten verbonden aan deze tariferingsactie moet ontvangen."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+      },
+      {
+       "properties": {
+        "processingIndicatorValueCoded": {
+         "description": "Coded value narrowed to the documents-addressee code list.",
+         "description_i18n": {
+          "fr": "Valeur codée restreinte à la liste de codes des destinataires de documents.",
+          "nl": "Gecodeerde waarde beperkt tot de codelijst van documentbestemmingen."
+         },
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/documentRecipient_V4.json"
+        }
+       }
+      }
+     ]
+    },
+    "managementActionScheduledDate": {
+     "description": "Foreseen or executed date of the rating action.",
+     "description_i18n": {
+      "fr": "Date prévue ou exécutée de l'action de tarification.",
+      "nl": "Voorgestelde of uitgevoerde datum van de tariferingsactie."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "mpbCodeInsurerOrigin": {
+     "description": "MPB origin code identifying the insurance company software or platform attached to this rating action.",
+     "description_i18n": {
+      "fr": "Code MPB identifiant le logiciel ou la plateforme de la compagnie d'assurances attaché à cette action de tarification.",
+      "nl": "MPB-code die de software of het platform van de verzekeringsmaatschappij identificeert dat aan deze tariferingsactie gekoppeld is."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+      },
+      {
+       "properties": {
+        "attributeValueCoded": {
+         "description": "Narrowed value for this context (see referenced base schema for full description).",
+         "description_i18n": {
+          "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+          "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+         },
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mpbCodeInsurerOrigin_V18.json"
+        }
+       }
+      }
+     ]
+    },
+    "communicationText": {
+     "description": "Free-text communication note attached to the rating action.",
+     "description_i18n": {
+      "fr": "Note libre de communication attachée à l'action de tarification.",
+      "nl": "Vrije communicatienota gekoppeld aan de tariferingsactie."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "technicalActionUrl": {
+     "description": "URL of the technical action on the specific file for this rating.",
+     "description_i18n": {
+      "fr": "URL de l'action technique sur le dossier spécifique pour cette tarification.",
+      "nl": "URL van de technische actie op het specifieke dossier voor deze tarifering."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   }
+  },
+  "DocumentGroupPolicy": {
+   "title": "DocumentGroupPolicy",
+   "description": "Group-policy document — links the contract to a commercial grouping (product code, grouping reference, optional descriptive URL).",
+   "description_i18n": {
+    "fr": "Document de police groupée — relie le contrat à un regroupement commercial (code produit, référence du regroupement, URL descriptive optionnelle).",
+    "nl": "Groepspolisdocument — verbindt het contract met een commerciële groepering (productcode, groeperingsreferentie, optionele beschrijvende URL)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "type": "object",
+     "required": [
+      "commercialGrouping",
+      "policyGroupingReference"
+     ],
+     "properties": {
+      "commercialGrouping": {
+       "description": "Commercial grouping product carried by the group policy (short code plus typed product identifier).",
+       "description_i18n": {
+        "fr": "Produit de regroupement commercial porté par la police groupée (code court et identifiant typé).",
+        "nl": "Commerciële groeperingsproduct gedragen door de groepspolis (korte code en getypeerde identificator)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json"
+      },
+      "policyGroupingReference": {
+       "description": "Reference number identifying the policy grouping.",
+       "description_i18n": {
+        "fr": "Numéro de référence identifiant le regroupement de polices.",
+        "nl": "Referentienummer dat de polisgroepering identificeert."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "groupingFileUrl": {
+       "description": "URL of the contract-grouping description sheet.",
+       "description_i18n": {
+        "fr": "URL de la fiche descriptive du regroupement contractuel.",
+        "nl": "URL van de beschrijvingsfiche van de contractgroepering."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "documentQualifier": {
+       "const": "groupPolicy",
+       "description": "Document type fixed to 'groupPolicy' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « groupPolicy » (Package (de polices)) pour cet usage.",
+        "nl": "Documenttype vast op 'groupPolicy' ((Polis)package) op deze gebruikssite."
+       }
+      }
+     }
+    }
+   ],
+   "unevaluatedProperties": false
+  },
+  "DocumentDirectDebitSepaForm": {
+   "title": "DocumentDirectDebitSepaForm",
+   "description": "SEPA direct-debit mandate form attached to the contract — uses the canonical document component (coded identifier, qualified document detail, status) and adds mandate-specific dates, references, recurrent and B2B collection indicators, and the place of signature.",
+   "description_i18n": {
+    "fr": "Formulaire de mandat de domiciliation SEPA attaché au contrat — utilise le composant document canonique (identifiant codé, détail qualifié de document, statut) et ajoute les dates, références, indicateurs (prélèvement récurrent ou B2B) et le lieu de signature propres au mandat.",
+    "nl": "SEPA-domiciliëringsmandaat gekoppeld aan het contract — gebruikt het canonieke documentcomponent (gecodeerde identificator, gekwalificeerd documentdetail, status) en voegt mandaatspecifieke datums, referenties, indicatoren (terugkerende inning of B2B) en de ondertekeningsplaats toe."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "type": "object",
+     "required": [
+      "validityStartDate",
+      "policyReference",
+      "hasRecurringCollection",
+      "signingLocation"
+     ],
+     "properties": {
+      "validityStartDate": {
+       "description": "Date on which the mandate becomes valid.",
+       "description_i18n": {
+        "fr": "Date à partir de laquelle le mandat devient valable.",
+        "nl": "Datum waarop het mandaat geldig wordt."
+       },
+       "type": "string",
+       "format": "date",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "directDebitMandateReference": {
+       "description": "Reference of the SEPA direct-debit mandate.",
+       "description_i18n": {
+        "fr": "Référence du mandat de domiciliation SEPA.",
+        "nl": "Referentie van het SEPA-domiciliëringsmandaat."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "policyReference": {
+       "description": "Policy number to which the mandate applies.",
+       "description_i18n": {
+        "fr": "Numéro de police auquel s'applique le mandat.",
+        "nl": "Polisnummer waarvoor het mandaat geldt."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "partyIdentificationNumberAtInsurer": {
+       "description": "Party identification as assigned by the insurer (debtor reference).",
+       "description_i18n": {
+        "fr": "Identification de la partie attribuée par l'assureur (référence du débiteur).",
+        "nl": "Partij-identificatie toegekend door de verzekeraar (debiteurreferentie)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "hasRecurringCollection": {
+       "description": "Indicates that the mandate authorises recurrent collections.",
+       "description_i18n": {
+        "fr": "Indique que le mandat autorise des prélèvements récurrents.",
+        "nl": "Geeft aan dat het mandaat terugkerende incasso's toestaat."
+       },
+       "type": "boolean"
+      },
+      "isB2bCollection": {
+       "description": "Indicates that the mandate is a SEPA business-to-business (B2B) mandate.",
+       "description_i18n": {
+        "fr": "Indique que le mandat est un mandat SEPA inter-entreprises (B2B).",
+        "nl": "Geeft aan dat het mandaat een SEPA business-to-business (B2B) mandaat is."
+       },
+       "type": "boolean"
+      },
+      "signingLocation": {
+       "description": "Place of signature of the mandate.",
+       "description_i18n": {
+        "fr": "Lieu de signature du mandat.",
+        "nl": "Plaats van ondertekening van het mandaat."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "documentQualifier": {
+       "const": "directDebitSepaForm",
+       "description": "Document type fixed to 'directDebitSepaForm' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « directDebitSepaForm » (Domiciliation - formulaire SEPA) pour cet usage.",
+        "nl": "Documenttype vast op 'directDebitSepaForm' (Domiciliëring - SEPA formulier) op deze gebruikssite."
+       }
+      }
+     }
+    }
+   ],
+   "unevaluatedProperties": false
+  },
+  "Insurer": {
+   "title": "Insurer",
+   "description": "Insurer block. Identifies the insurance company that underwrites the contract, with its FSMA-registered identification entries, an optional seat or subsidiary identifier, ancillary references (KBO/BCE number, establishment unit number, legal-entity identifier, and an indicator describing the insurer's role in case of co-insurance), and a designated correspondent for operational communication.",
+   "description_i18n": {
+    "fr": "Bloc assureur. Identifie la compagnie d'assurances qui souscrit le contrat, avec ses entrées d'identification enregistrées à la FSMA, un identifiant optionnel de siège ou de filiale, des références annexes (numéro BCE, numéro d'unité d'établissement, identifiant d'entité juridique, et un indicateur décrivant le rôle de l'assureur en cas de coassurance) et un correspondant désigné pour la communication opérationnelle.",
+    "nl": "Verzekeraarblok. Identificeert de verzekeringsmaatschappij die het contract onderschrijft, met haar bij de FSMA geregistreerde identificatievermeldingen, een optionele zetel- of filiaalidentificator, aanvullende referenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit en een indicator die de rol van de verzekeraar bij medeverzekering beschrijft) en een toegewezen correspondent voor operationele communicatie."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries. At least one entry must use the FSMA identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification. Au moins une entrée doit utiliser le schéma d'identification FSMA.",
+      "nl": "Identificatievermeldingen. Ten minste één vermelding moet het FSMA-identificatieschema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheFsma",
+        "description": "Narrowed value for this context (see referenced base schema for full description).",
+        "description_i18n": {
+         "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+         "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+        }
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale.",
+      "nl": "Identificator van de zetel of het filiaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the insurer.",
+     "description_i18n": {
+      "fr": "Numéro de la Banque-Carrefour des Entreprises (BCE) de l'assureur.",
+      "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number of the insurer.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement de l'assureur.",
+      "nl": "Vestigingseenheidsnummer van de verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier (LEI) of the insurer.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique (LEI) de l'assureur.",
+      "nl": "Identificator voor juridische entiteit (LEI) van de verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "coInsuranceCompanyType": {
+     "description": "Role indicator describing the insurer in a co-insurance arrangement (lead insurer or follower).",
+     "description_i18n": {
+      "fr": "Indicateur de rôle décrivant l'assureur dans un dispositif de coassurance (apériteur ou suiveur).",
+      "nl": "Rolindicator die de verzekeraar in een medeverzekering beschrijft (leidende verzekeraar of volger)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json"
+    },
+    "relatedCorrespondent": {
+     "description": "Correspondent or manager designated by the insurer; holds the operational contact details.",
+     "description_i18n": {
+      "fr": "Correspondant ou gestionnaire désigné par l'assureur ; contient les coordonnées opérationnelles.",
+      "nl": "Door de verzekeraar aangeduide correspondent of beheerder; bevat de operationele contactgegevens."
+     },
+     "allOf": [
+      {
+       "$ref": "#/$defs/Correspondent"
+      },
+      {
+       "type": "object",
+       "required": [
+        "emailAddress"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "Correspondent": {
+   "title": "Correspondent",
+   "description": "Correspondent block carrying the operational contact details for an insurer or intermediary: official name, optional phone and fax numbers, and an email address.",
+   "description_i18n": {
+    "fr": "Bloc correspondant portant les coordonnées de contact opérationnel pour un assureur ou un intermédiaire : nom officiel, numéros de téléphone et de fax optionnels, et adresse e-mail.",
+    "nl": "Correspondentblok met de operationele contactgegevens voor een verzekeraar of tussenpersoon: officiële naam, optionele telefoon- en faxnummers, en een e-mailadres."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "officialName"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de la partie.",
+      "nl": "Identificatievermeldingen van de partij."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale.",
+      "nl": "Identificator van de zetel of het filiaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name of the correspondent.",
+     "description_i18n": {
+      "fr": "Nom officiel du correspondant.",
+      "nl": "Officiële naam van de correspondent."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officePhoneNumber": {
+     "description": "Office phone number of the correspondent.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone du bureau du correspondant.",
+      "nl": "Kantoortelefoonnummer van de correspondent."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "faxNumber": {
+     "description": "Fax number of the correspondent.",
+     "description_i18n": {
+      "fr": "Numéro de fax du correspondant.",
+      "nl": "Faxnummer van de correspondent."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "emailAddress": {
+     "description": "Email address of the correspondent.",
+     "description_i18n": {
+      "fr": "Adresse e-mail du correspondant.",
+      "nl": "E-mailadres van de correspondent."
+     },
+     "type": "string",
+     "format": "email",
+     "maxLength": 70
+    }
+   }
+  },
+  "Intermediary": {
+   "title": "Intermediary",
+   "description": "Intermediary (broker) block. Identifies the intermediary acting on behalf of the policyholder for the contract, with its FSMA and company-specific identification entries, an optional seat or subsidiary identifier, ancillary references (KBO/BCE number, establishment unit number, legal-entity identifier, intermediary policy reference, file reference), and an embedded correspondent block holding the operational contact.",
+   "description_i18n": {
+    "fr": "Bloc intermédiaire (courtier). Identifie l'intermédiaire agissant pour le compte du preneur sur le contrat, avec ses entrées d'identification FSMA et spécifique à la compagnie, un identifiant optionnel de siège ou de filiale, des références annexes (numéro BCE, numéro d'unité d'établissement, identifiant d'entité juridique, référence de police intermédiaire, référence de dossier) et un bloc correspondant imbriqué contenant le contact opérationnel.",
+    "nl": "Tussenpersoonblok (makelaar). Identificeert de tussenpersoon die optreedt voor de verzekeringnemer in het contract, met haar FSMA- en bedrijfsspecifieke identificatievermeldingen, een optionele zetel- of filiaalidentificator, aanvullende referenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit, tussenpersoonpolisreferentie, dossierreferentie) en een ingebed correspondentblok met het operationele contact."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries. At least one entry must use the company-specific identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification. Au moins une entrée doit utiliser le schéma d'identification propre à la compagnie.",
+      "nl": "Identificatievermeldingen. Ten minste één vermelding moet het bedrijfsspecifieke identificatieschema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheCompany",
+        "description": "Narrowed value for this context (see referenced base schema for full description).",
+        "description_i18n": {
+         "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+         "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+        }
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale.",
+      "nl": "Identificator van de zetel of het filiaal."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the intermediary.",
+     "description_i18n": {
+      "fr": "Numéro de la Banque-Carrefour des Entreprises (BCE) de l'intermédiaire.",
+      "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de tussenpersoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number of the intermediary.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement de l'intermédiaire.",
+      "nl": "Vestigingseenheidsnummer van de tussenpersoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier (LEI) of the intermediary.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique (LEI) de l'intermédiaire.",
+      "nl": "Identificator voor juridische entiteit (LEI) van de tussenpersoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "intermediaryPolicyReference": {
+     "description": "Reference of the policy assigned by the intermediary.",
+     "description_i18n": {
+      "fr": "Référence de la police attribuée par l'intermédiaire.",
+      "nl": "Polisreferentie toegekend door de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "fileReference": {
+     "description": "File reference assigned by the intermediary.",
+     "description_i18n": {
+      "fr": "Référence de dossier attribuée par l'intermédiaire.",
+      "nl": "Dossierreferentie toegekend door de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "relatedCorrespondent": {
+     "description": "Correspondent or manager designated by the intermediary; holds the operational contact details.",
+     "description_i18n": {
+      "fr": "Correspondant ou gestionnaire désigné par l'intermédiaire ; contient les coordonnées opérationnelles.",
+      "nl": "Door de tussenpersoon aangeduide correspondent of beheerder; bevat de operationele contactgegevens."
+     },
+     "$ref": "#/$defs/Correspondent"
+    }
+   }
+  }
+ }
+}

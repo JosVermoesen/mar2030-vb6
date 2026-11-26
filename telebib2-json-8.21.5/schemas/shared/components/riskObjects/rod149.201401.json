@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod149.201401.json",
+  "title": "RiskObjectROD149",
+  "description": "ROD149 — Loan risk object fragment (mortgage or other loan with type, repayment terms, mortgage rank, reference index, durations, amounts, percentages and free description). Used for life insurance products tied to a loan and credit-protection products. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'loan'.",
+  "description_i18n": {
+    "fr": "ROD149 — Fragment d'objet de risque prêt (prêt hypothécaire ou autre prêt avec type, modalités de remboursement, rang d'hypothèque, indice de référence, durées, montants, pourcentages et description libre). Utilisé pour les produits d'assurance-vie liés à un prêt et les produits de protection de crédit. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'loan'.",
+    "nl": "ROD149 — Risicoobjectfragment lening (hypothecaire lening of andere lening met type, terugbetalingsmodaliteiten, hypotheekrang, referentie-index, looptijden, bedragen, percentages en vrije beschrijving). Gebruikt voor levensverzekeringsproducten gekoppeld aan een lening en kredietbeschermingsproducten. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'loan'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'loan' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'loan' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'loan' voor dit fragment."
+      },
+      "const": "loan"
+    },
+    "duration": {
+      "description": "Total length of the loan.",
+      "description_i18n": {
+        "fr": "Durée totale du prêt.",
+        "nl": "Totale looptijd van de lening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "initialFixedRatePeriod": {
+      "description": "Initial period during which the loan terms are firm (fixed-rate period before the first review).",
+      "description_i18n": {
+        "fr": "Période initiale pendant laquelle les conditions du prêt sont fermes (période de taux fixe avant la première révision).",
+        "nl": "Initiële periode waarin de leningsvoorwaarden vast zijn (periode met vaste rente vóór de eerste herziening)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "mortgageReferenceIndexInYearMonth": {
+      "description": "Year and month of the mortgage reference index used for rate computation.",
+      "description_i18n": {
+        "fr": "Année et mois de l'indice de référence hypothécaire utilisé pour le calcul du taux.",
+        "nl": "Jaar en maand van de hypothecaire referentie-index gebruikt voor de tariefberekening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/yearMonth"
+    },
+    "loanDrawdownPeriodInMonths": {
+      "description": "Duration in months allowed to collect the outstanding debt sum.",
+      "description_i18n": {
+        "fr": "Durée en mois autorisée pour le recouvrement de la somme due.",
+        "nl": "Toegestane looptijd in maanden voor het innen van het verschuldigde bedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "loanType": {
+      "description": "Type of loan from the standard Telebib loan code list.",
+      "description_i18n": {
+        "fr": "Type de prêt issu de la liste standard Telebib.",
+        "nl": "Type lening uit de standaard Telebib-lijst."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/loanType_V1.json"
+    },
+    "loanRevisionType": {
+      "description": "Loan review type (e.g. fixed rate, variable with annual review,...).",
+      "description_i18n": {
+        "fr": "Type de révision du prêt (taux fixe, variable avec révision annuelle,...).",
+        "nl": "Type leningsherziening (vaste rente, variabel met jaarlijkse herziening,...)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/loanRevisionType_V1.json"
+    },
+    "mortgageDeedType": {
+      "description": "Mortgage deed type (notarised deed, private deed,...).",
+      "description_i18n": {
+        "fr": "Type d'acte hypothécaire (acte notarié, acte sous seing privé,...).",
+        "nl": "Type hypotheekakte (notariële akte, onderhandse akte,...)."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageDeedType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "mortgageRank": {
+      "description": "Mortgage rank (first, second,...) determining priority among multiple mortgages on the same property.",
+      "description_i18n": {
+        "fr": "Rang d'hypothèque (premier, deuxième,...) déterminant la priorité parmi plusieurs hypothèques sur le même bien.",
+        "nl": "Hypotheekrang (eerste, tweede,...) die de prioriteit bepaalt tussen meerdere hypotheken op hetzelfde goed."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageRank_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "repaymentType": {
+      "description": "Loan repayment type (constant amortisation, constant annuity, bullet,...).",
+      "description_i18n": {
+        "fr": "Type de remboursement du prêt (amortissement constant, annuité constante, in fine,...).",
+        "nl": "Type leningsterugbetaling (constante aflossing, constante annuïteit, bullet,...)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/repaymentType_V2.json"
+    },
+    "mortgageReferenceIndexCode": {
+      "description": "Reference index used for variable-rate mortgages (Index A, Index B, OLO, EURIBOR,...).",
+      "description_i18n": {
+        "fr": "Indice de référence utilisé pour les prêts hypothécaires à taux variable (Indice A, Indice B, OLO, EURIBOR,...).",
+        "nl": "Referentie-index gebruikt voor hypotheken met variabele rente (Index A, Index B, OLO, EURIBOR,...)."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/official/mortgageReferenceIndexCode_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "mortgageReferenceIndexPeriodicity": {
+      "description": "Periodicity at which the reference index is reviewed (annual, triennial, quinquennial,...).",
+      "description_i18n": {
+        "fr": "Périodicité à laquelle l'indice de référence est révisé (annuelle, triennale, quinquennale,...).",
+        "nl": "Periodiciteit waarmee de referentie-index wordt herzien (jaarlijks, driejaarlijks, vijfjaarlijks,...)."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageReferenceIndexPeriodicity_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "loanedAmount": {
+      "description": "Total amount borrowed (principal of the loan).",
+      "description_i18n": {
+        "fr": "Montant total emprunté (capital du prêt).",
+        "nl": "Totaal geleend bedrag (hoofdsom van de lening)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "outstandingBalance": {
+      "description": "Remaining outstanding balance currently overdue on the loan.",
+      "description_i18n": {
+        "fr": "Solde restant dû actuellement en retard sur le prêt.",
+        "nl": "Resterend openstaand saldo dat momenteel achterstallig is op de lening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "maximumNumberOfPartialWithdrawals": {
+      "description": "Maximum number of withdrawals allowed on the loan account (typical for revolving credits).",
+      "description_i18n": {
+        "fr": "Nombre maximum de retraits autorisés sur le compte du prêt (typique pour les crédits revolving).",
+        "nl": "Maximum aantal opnames toegestaan op de leningrekening (typisch voor doorlopende kredieten)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfWithdrawalsExecuted": {
+      "description": "Number of withdrawals already performed on the loan account.",
+      "description_i18n": {
+        "fr": "Nombre de retraits déjà effectués sur le compte du prêt.",
+        "nl": "Aantal reeds uitgevoerde opnames op de leningrekening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "loanGrantInterestRate": {
+      "description": "Interest rate at the time of loan approval.",
+      "description_i18n": {
+        "fr": "Taux d'intérêt au moment de l'approbation du prêt.",
+        "nl": "Rentevoet op het moment van goedkeuring van de lening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "capPlusPercentage": {
+      "description": "Upper cap (positive deviation) on the variable interest rate, expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Plafond supérieur (écart positif) sur le taux d'intérêt variable, exprimé en pourcentage.",
+        "nl": "Bovengrens (positieve afwijking) op de variabele rentevoet, uitgedrukt in percentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "capMinusPercentage": {
+      "description": "Lower cap (negative deviation) on the variable interest rate, expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Plafond inférieur (écart négatif) sur le taux d'intérêt variable, exprimé en pourcentage.",
+        "nl": "Ondergrens (negatieve afwijking) op de variabele rentevoet, uitgedrukt in percentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "oloIndexValuePercentage": {
+      "description": "Initial long-term commitment percentage of the loan.",
+      "description_i18n": {
+        "fr": "Pourcentage d'engagement initial à long terme du prêt.",
+        "nl": "Initieel langetermijnverbintenispercentage van de lening."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "loanToValueRatio": {
+      "description": "Loan amount quotient (loan-to-value ratio or similar fractional measure).",
+      "description_i18n": {
+        "fr": "Quotient du montant du prêt (rapport prêt/valeur ou mesure fractionnaire similaire).",
+        "nl": "Leenbedragquotiënt (loan-to-value-ratio of soortgelijke fractionele maatstaf)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "mortgageReferenceIndexPercentage": {
+      "description": "Mortgage reference index value (the actual percentage of the index at the reference date).",
+      "description_i18n": {
+        "fr": "Valeur de l'indice de référence hypothécaire (le pourcentage réel de l'indice à la date de référence).",
+        "nl": "Waarde van de hypothecaire referentie-index (het werkelijke percentage van de index op de referentiedatum)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "loanTypeDescription": {
+      "description": "Free-text description of the loan type or specific clauses.",
+      "description_i18n": {
+        "fr": "Description libre du type de prêt ou des clauses spécifiques.",
+        "nl": "Vrije-tekstbeschrijving van het leningtype of specifieke clausules."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

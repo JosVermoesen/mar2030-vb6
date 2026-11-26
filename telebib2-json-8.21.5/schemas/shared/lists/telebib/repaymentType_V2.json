@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/repaymentType_V2.json",
+  "title": "RepaymentType",
+  "description": "Telebib2 code list 'RepaymentType' — version 2.",
+  "type": "string",
+  "enum": ["noRepayments_OnlyInterest", "constantAnnuityRepayment", "repaymentWithConstantFractions"],
+  "x-enum-labels": {
+    "noRepayments_OnlyInterest": {
+      "fr": "Pas d'amortissement - uniquement intérêts",
+      "nl": "Geen aflossingen - enkel intrest"
+    },
+    "constantAnnuityRepayment": {
+      "fr": "Amortissement par annuités constantes",
+      "nl": "Aflossing met konstante annuiteiten"
+    },
+    "repaymentWithConstantFractions": {
+      "fr": "Amortissement par tranches constantes",
+      "nl": "Aflossing met konstante schijven"
+    }
+  }
+}

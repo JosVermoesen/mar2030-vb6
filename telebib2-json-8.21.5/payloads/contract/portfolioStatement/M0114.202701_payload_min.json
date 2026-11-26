@@ -1,0 +1,70 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0114",
+        "exchangeUnitBusinessContentDescriptionVersion": 23,
+        "domain": "noDomainSpecified",
+        "isInfraAnnualTerminationApplicable": {
+          "processingIndicatorValueCoded": true
+        },
+        "policyType": "loansGeneric",
+        "mainRenewalDateInMonthDay": "01-01",
+        "inceptionDate": "2026-01-15",
+        "policyReference": {
+          "referenceContent": "POL-2026-12345"
+        },
+        "policyStatus": "valid",
+        "paymentPeriodicity": "yearly",
+        "instalmentCollectionMethod": "company",
+        "cashPremiumInvoiceCollectionMethod": "company",
+        "generalConditionsClause": [
+          {
+            "generalConditionsReference": {
+              "referenceContent": "GC-2026-V1"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0405765668", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "12345", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dupont",
+            "firstName": [ "Jean" ]
+          },
+          "officialAddress": {
+            "streetName": "Rue de la Loi",
+            "houseNumber": "16",
+            "postalCode": "1000",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        },
+        "riskObjects": [
+          { "objectQualifier": "tractorVehicle", "enginePowerInKw": "85.00", "propulsionUnits": [ { "enginePowerInKw": "85.00" } ] }
+        ]
+      }
+    }
+  ]
+}

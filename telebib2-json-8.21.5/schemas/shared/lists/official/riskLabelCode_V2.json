@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/riskLabelCode_V2.json",
+  "title": "RiskLabelCode",
+  "description": "Telebib2 code list 'RiskLabelCode' — version 2.",
+  "type": "string",
+  "oneOf": [
+    { "const": "1", "title": "The lowest risk class" },
+    { "const": "2", "title": "A low risk class" },
+    { "const": "3", "title": "A medium-low risk class" },
+    { "const": "4", "title": "A medium risk class" },
+    { "const": "5", "title": "A medium-high risk class" },
+    { "const": "6", "title": "The second-highest risk class" },
+    { "const": "7", "title": "The highest risk class" }
+  ]
+}

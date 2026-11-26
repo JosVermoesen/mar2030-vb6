@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+  "title": "reference",
+  "description": "A reference content and its optional status code.",
+  "description_i18n": {
+    "fr": "Un contenu de référence et son code de statut optionnel.",
+    "nl": "Een referentie-inhoud en de optionele statuscode ervan."
+  },
+  "type": "object",
+  "properties": {
+    "referenceContent": {
+      "description": "Reference content value.",
+      "description_i18n": {
+        "fr": "Valeur du contenu de la référence.",
+        "nl": "Waarde van de referentie-inhoud."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "statusCoded": {
+      "description": "Status code associated with the reference.",
+      "description_i18n": {
+        "fr": "Code de statut associé à la référence.",
+        "nl": "Statuscode gekoppeld aan de referentie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/statusCoded_V1.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": [ "referenceContent" ]
+}

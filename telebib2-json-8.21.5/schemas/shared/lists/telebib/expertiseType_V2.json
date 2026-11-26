@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/expertiseType_V2.json",
+  "title": "ExpertiseType",
+  "description": "Telebib2 code list 'ExpertiseType' — version 2.",
+  "type": "string",
+  "enum": [ "insuredValueOfMaterialDamage", "cl", "kfk_directSettlement", "appraisalAgreement", "theft", "fire", "defenseAndAppeal", "realValueOfMaterialDamage", "miscellaneous", "theftAttempt", "commonLaw", "brokenGlass", "vehicleGuarantee", "crossAssessment", "carOccupants", "leakageDetection" ],
+  "x-enum-labels": {
+    "insuredValueOfMaterialDamage": {
+      "fr": "D.M. valeur assurée",
+      "nl": "E.S. verzekerde waarde"
+    },
+    "cl": {
+      "fr": "R.C.",
+      "nl": "B.A."
+    },
+    "kfk_directSettlement": {
+      "fr": "R.D.R.",
+      "nl": "R.D.R."
+    },
+    "appraisalAgreement": {
+      "fr": "Convention d'expertise",
+      "nl": "Expertiseovereenkomst"
+    },
+    "theft": {
+      "fr": "Vol",
+      "nl": "Diefstal"
+    },
+    "fire": {
+      "fr": "Incendie",
+      "nl": "Brand"
+    },
+    "defenseAndAppeal": {
+      "fr": "Défense et recours",
+      "nl": "Verdediging en verhaal"
+    },
+    "realValueOfMaterialDamage": {
+      "fr": "D.M. valeur réelle",
+      "nl": "E.S. werkelijke waarde"
+    },
+    "miscellaneous": {
+      "fr": "Divers",
+      "nl": "Diversen"
+    },
+    "theftAttempt": {
+      "fr": "Tentative de vol",
+      "nl": "Poging tot diefstal"
+    },
+    "commonLaw": {
+      "fr": "Droit commun",
+      "nl": "Gemeen recht"
+    },
+    "brokenGlass": {
+      "fr": "Bris de glace",
+      "nl": "Glasbreuk"
+    },
+    "vehicleGuarantee": {
+      "fr": "Garantie véhicule",
+      "nl": "Waarborg voertuig"
+    },
+    "crossAssessment": {
+      "fr": "Contre-expertise",
+      "nl": "Tegenexpertise"
+    },
+    "carOccupants": {
+      "fr": "Occupants de voiture",
+      "nl": "Auto-inzittenden"
+    },
+    "leakageDetection": {
+      "fr": "Détection des fuites",
+      "nl": "Lekdetectie"
+    }
+  }
+}

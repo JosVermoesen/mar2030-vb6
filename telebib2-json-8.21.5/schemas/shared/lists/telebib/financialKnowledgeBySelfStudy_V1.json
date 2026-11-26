@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialKnowledgeBySelfStudy_V1.json",
+  "title": "FinancialKnowledgeBySelfStudy",
+  "description": "Telebib2 code list 'FinancialKnowledgeBySelfStudy' — version 1.",
+  "type": "string",
+  "enum": [ "financialKnowledgeAcquired", "noFinancialKnowledge" ],
+  "x-enum-labels": {
+    "financialKnowledgeAcquired": {
+      "fr": "Connaissances financières obtenues",
+      "nl": "Financiële kennis verworven"
+    },
+    "noFinancialKnowledge": {
+      "fr": "Pas de connaissances financières",
+      "nl": "Geen financiële kennis"
+    }
+  }
+}

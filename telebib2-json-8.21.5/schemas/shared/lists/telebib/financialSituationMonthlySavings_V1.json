@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationMonthlySavings_V1.json",
+  "title": "FinancialSituationMonthlySavings",
+  "description": "Telebib2 code list 'FinancialSituationMonthlySavings' — version 1.",
+  "type": "string",
+  "enum": [ "lessThan250Eur", "from250UpTo500Eur", "from500UpTo1000Eur", "_1000EurAndMore" ],
+  "x-enum-labels": {
+    "lessThan250Eur": {
+      "fr": "Moins de 250 EUR",
+      "nl": "Minder dan 250 EUR"
+    },
+    "from250UpTo500Eur": {
+      "fr": "De 250 jusque 500 EUR",
+      "nl": "Van 250 tot 500 EUR"
+    },
+    "from500UpTo1000Eur": {
+      "fr": "De 500 jusque 1.000 EUR",
+      "nl": "Van 500 tot 1.000 EUR"
+    },
+    "_1000EurAndMore": {
+      "fr": "1.000 EUR ou plus",
+      "nl": "1.000 EUR of meer"
+    }
+  }
+}

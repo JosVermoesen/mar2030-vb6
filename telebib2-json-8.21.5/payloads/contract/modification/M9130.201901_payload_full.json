@@ -1,0 +1,126 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M9130-EXCH-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M9130",
+    "exchangeUnitBusinessContentDescriptionVersion": 1,
+    "domain": "noDomainSpecified",
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "INT-12345",
+       "codeListIdentifier": "valueSpecificToTheCompany",
+       "codeListResponsibleAgencyCoded": "CMP01"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "SEAT-001",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     }
+    },
+    "renumberingFromDate": "2026-06-01",
+    "renewalManagementRenumberingFromDate": "2026-06",
+    "policyOrEndorsement": [
+     {
+      "documentQualifier": "policyOrAmendment",
+      "documentIdentifier": "031",
+      "renumberingFromDate": "2026-06-01",
+      "renewalManagementRenumberingFromDate": "2026-06",
+      "policyReference": [
+       {
+        "referenceContent": "POL-OLD-001",
+        "statusCoded": "old"
+       },
+       {
+        "referenceContent": "POL-NEW-001",
+        "statusCoded": "new"
+       }
+      ],
+      "endorsementReference": [
+       {
+        "referenceContent": "END-OLD-001",
+        "statusCoded": "old"
+       },
+       {
+        "referenceContent": "END-NEW-001",
+        "statusCoded": "new"
+       }
+      ]
+     }
+    ],
+    "claimNotificationForm": [
+     {
+      "documentQualifier": "claimNotification",
+      "documentIdentifier": "079",
+      "renumberingFromDate": "2026-06-01",
+      "claimReference": [
+       {
+        "referenceContent": "CLM-OLD-001",
+        "statusCoded": "old"
+       },
+       {
+        "referenceContent": "CLM-NEW-001",
+        "statusCoded": "new"
+       }
+      ]
+     }
+    ],
+    "relatedCurrentInsurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123456",
+       "codeListIdentifier": "valueSpecificToTheFsma",
+       "codeListResponsibleAgencyCoded": "FSMA"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "INS-SEAT-1",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "producerAccountNumber": {
+      "referenceContent": "AGT-ACC-OLD-001",
+      "statusCoded": "old"
+     }
+    },
+    "relatedPreviousInsurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0987654",
+       "codeListIdentifier": "valueSpecificToTheFsma",
+       "codeListResponsibleAgencyCoded": "FSMA"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "AGT-SEAT-1",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "producerAccountNumber": {
+      "referenceContent": "PREV-AGT-ACC-001",
+      "statusCoded": "old"
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json",
+  "title": "DomainCode",
+  "description": "Telebib2 code list 'DomainCode' — version 2.",
+  "type": "string",
+  "enum": [ "noDomainSpecified", "lifeAndInvestments", "personalAccidentsAndHealth", "fireSimpleRisks", "civilLiability", "motor", "workmansCompensationAndCollectiveInsurances", "clNonPrivate", "objectiveLiabilityAndAsOfRealEstate", "legalProtection", "fireSpecialRisks", "transportAndMarine", "loan", "trip", "assistance", "miscellaneous", "multiDomain" ],
+  "x-enum-labels": {
+    "noDomainSpecified": {
+      "fr": "Pas de domaine",
+      "nl": "Geen domein"
+    },
+    "lifeAndInvestments": {
+      "fr": "Vie et placements",
+      "nl": "Leven en beleggingen"
+    },
+    "personalAccidentsAndHealth": {
+      "fr": "Accidents et maladies",
+      "nl": "Ongevallen en ziekte"
+    },
+    "fireSimpleRisks": {
+      "fr": "Incendie risques simples",
+      "nl": "Brand eenvoudige risico's"
+    },
+    "civilLiability": {
+      "fr": "RC du particulier",
+      "nl": "BA particulieren"
+    },
+    "motor": {
+      "fr": "Auto",
+      "nl": "Auto"
+    },
+    "workmansCompensationAndCollectiveInsurances": {
+      "fr": "Accidents du travail et assurances collectives",
+      "nl": "Arbeidsongevallen en collectieve verzekeringen"
+    },
+    "clNonPrivate": {
+      "fr": "RC autre que particuliers",
+      "nl": "BA andere dan particulieren"
+    },
+    "objectiveLiabilityAndAsOfRealEstate": {
+      "fr": "Responsabilité Objective et - immeuble",
+      "nl": "Objectieve aansprakelijkheid en - van onroerende goederen"
+    },
+    "legalProtection": {
+      "fr": "Protection juridique",
+      "nl": "Rechtsbijstand"
+    },
+    "fireSpecialRisks": {
+      "fr": "Incendie risques spéciaux",
+      "nl": "Brand bijzondere risico's"
+    },
+    "transportAndMarine": {
+      "fr": "Transport et Marine",
+      "nl": "Transport en Marine"
+    },
+    "loan": {
+      "fr": "Prêt",
+      "nl": "Lening"
+    },
+    "trip": {
+      "fr": "Voyage",
+      "nl": "Reis"
+    },
+    "assistance": {
+      "fr": "Assistance",
+      "nl": "Bijstand"
+    },
+    "miscellaneous": {
+      "fr": "Divers",
+      "nl": "Diversen"
+    },
+    "multiDomain": {
+      "fr": "Multi-domaine",
+      "nl": "Multi-domein"
+    }
+  }
+}

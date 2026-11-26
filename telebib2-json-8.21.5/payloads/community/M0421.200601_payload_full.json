@@ -1,0 +1,91 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "ASSUREUR ALPHA SA",
+  "senderUserAddress": "0123",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "ASSUREUR BETA SA",
+  "recipientUserAddress": "0456",
+  "recipientTypeCoded": "receivingCompany"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "request_ExchangeUnit",
+   "exchangeUnitActionCoded": "requestClaimsCertificate",
+   "exchangeUnitTypeVersionNumber": "1",
+   "exchangeUnitIssuingFormat": "json",
+   "senderExchangeUnitIdentifier": "M0421-2026-001",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0421",
+    "exchangeUnitBusinessContentDescriptionVersion": 1,
+    "domain": "noDomainSpecified",
+    "sendingCompany": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheFsma",
+       "codeListResponsibleAgencyCoded": "FSMA"
+      },
+      {
+       "partyIdentifier": "ALPHA-INT-77",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "BRU-01",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0404483367",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "2100000001",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "549300ABCDEF12345678",
+      "statusCoded": "permanent"
+     },
+     "fileReference": {
+      "referenceContent": "DOSSIER-2026-A-4471",
+      "statusCoded": "permanent"
+     }
+    },
+    "receivingCompany": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0456",
+       "codeListIdentifier": "valueSpecificToTheFsma",
+       "codeListResponsibleAgencyCoded": "FSMA"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "ANT-09",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0405764064",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "549300ZYXWVU87654321",
+      "statusCoded": "permanent"
+     },
+     "policyReference": {
+      "referenceContent": "POL-AUTO-998877",
+      "statusCoded": "permanent"
+     }
+    }
+   }
+  }
+ ]
+}

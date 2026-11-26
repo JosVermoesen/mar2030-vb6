@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/messageEnvelope.202701.json",
+  "title": "messageEnvelope",
+  "description": "A set of messages (datablocks) exchanged between a sender and a receiver.",
+  "description_i18n": {
+    "fr": "Un ensemble de messages (datablocks) échangés entre un émetteur et un récepteur.",
+    "nl": "Een reeks berichten (datablocks) die tussen een zender en een ontvanger worden uitgewisseld."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "required": [ "syntaxVersionNumber", "senderIdentificationDetail", "recipientIdentificationDetail", "dataBlocks" ],
+  "properties": {
+    "metadata": {
+      "description": "Optional technical metadata attached to the envelope.",
+      "description_i18n": {
+        "fr": "Métadonnées techniques optionnelles attachées à l'enveloppe.",
+        "nl": "Optionele technische metadata gekoppeld aan de enveloppe."
+      },
+      "type": "object",
+      "additionalProperties": true
+    },
+    "syntaxVersionNumber": {
+      "description": "Syntax version number. Always 1 for Telebib2 JSON messages.",
+      "description_i18n": {
+        "fr": "Numéro de version de la syntaxe. Toujours 1 pour les messages JSON Telebib2.",
+        "nl": "Versienummer van de syntaxis. Altijd 1 voor Telebib2 JSON-berichten."
+      },
+      "type": "integer",
+      "const": 1
+    },
+    "senderIdentificationDetail": {
+      "description": "Identification of the party sending the message.",
+      "description_i18n": {
+        "fr": "Identification de la partie émettrice du message.",
+        "nl": "Identificatie van de partij die het bericht verstuurt."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "senderDomainAddress" ],
+      "properties": {
+        "senderDomainAddress": {
+          "description": "Domain address of the sender.",
+          "description_i18n": {
+            "fr": "Adresse de domaine de l'émetteur.",
+            "nl": "Domeinadres van de verzender."
+          },
+          "type": "string",
+          "maxLength": 35
+        },
+        "senderUserAddress": {
+          "description": "Optional user-level address of the sender within the domain.",
+          "description_i18n": {
+            "fr": "Adresse utilisateur optionnelle de l'émetteur au sein du domaine.",
+            "nl": "Optioneel gebruikersadres van de verzender binnen het domein."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "senderTypeCoded": {
+          "description": "Coded type of the sender party.",
+          "description_i18n": {
+            "fr": "Type codé de la partie émettrice.",
+            "nl": "Gecodeerd type van de verzendende partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/senderTypeCoded_V1.json"
+        }
+      }
+    },
+    "recipientIdentificationDetail": {
+      "description": "Identification of the party receiving the message.",
+      "description_i18n": {
+        "fr": "Identification de la partie destinataire du message.",
+        "nl": "Identificatie van de partij die het bericht ontvangt."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "recipientDomainAddress" ],
+      "properties": {
+        "recipientDomainAddress": {
+          "description": "Domain address of the recipient.",
+          "description_i18n": {
+            "fr": "Adresse de domaine du destinataire.",
+            "nl": "Domeinadres van de ontvanger."
+          },
+          "type": "string",
+          "maxLength": 35
+        },
+        "recipientUserAddress": {
+          "description": "Optional user-level address of the recipient within the domain.",
+          "description_i18n": {
+            "fr": "Adresse utilisateur optionnelle du destinataire au sein du domaine.",
+            "nl": "Optioneel gebruikersadres van de ontvanger binnen het domein."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "recipientTypeCoded": {
+          "description": "Coded type of the recipient party.",
+          "description_i18n": {
+            "fr": "Type codé de la partie destinataire.",
+            "nl": "Gecodeerd type van de ontvangende partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientTypeCoded_V1.json"
+        }
+      }
+    },
+    "groupType": {
+      "description": "Exchange group type. Conditional: mandatory when the envelope contains heterogeneous datablock types or when the recipient requires it for routing. When absent, the type is inferred from the first datablock.",
+      "description_i18n": {
+        "fr": "Type de groupe d'échange. Conditionnel: obligatoire lorsque l'enveloppe contient des types de datablocks hétérogènes ou quand le destinataire l'exige pour le routage.",
+        "nl": "Type uitwisselingsgroep. Voorwaardelijk: verplicht wanneer de enveloppe heterogene datablok-types bevat of wanneer de ontvanger dit vereist voor routering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/groupType_V1.json"
+    },
+    "dataBlocks": {
+      "description": "One or more datablocks, each containing a complete business message.",
+      "description_i18n": {
+        "fr": "Un ou plusieurs datablocks, chacun contenant un message métier complet.",
+        "nl": "Één of meerdere datablokken, elk met een volledig zakelijk bericht."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/messageDataBlock.202701.json"
+      }
+    }
+  }
+}

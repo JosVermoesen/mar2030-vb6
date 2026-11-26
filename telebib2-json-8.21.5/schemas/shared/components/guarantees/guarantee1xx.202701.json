@@ -1,0 +1,1002 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee1xx.202701.json",
+  "title": "Guarantee1xx",
+  "description": "Life guarantee specific data. Applied when the guarantee code falls in the 1xx range (life insurance, death, debt balance, AIIR, etc.).",
+  "description_i18n": {
+    "fr": "Données spécifiques à la garantie vie. Appliqué lorsque le code de garantie appartient à la plage 1xx (assurance vie, décès, solde restant dû, AIIR, etc.).",
+    "nl": "Levensgarantie-specifieke gegevens. Toegepast wanneer de garantiecode in het 1xx-bereik valt (levensverzekering, overlijden, schuldsaldo, AIIR, enz.)."
+  },
+  "type": "object",
+  "$defs": {
+    "BeneficiaryParty": {
+      "description": "Beneficiary party within a life guarantee. Extends party identification with beneficiary-specific codes, amount, and quota.",
+      "description_i18n": {
+        "fr": "Partie bénéficiaire dans une garantie vie. Étend l'identification de la partie avec des codes spécifiques au bénéficiaire, un montant et un quota.",
+        "nl": "Begunstigde partij binnen een levensgarantie. Breidt partij-identificatie uit met begunstigde-specifieke codes, bedrag en quotum."
+      },
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "description": "Official name of the beneficiary.",
+          "description_i18n": {
+            "fr": "Nom officiel du bénéficiaire.",
+            "nl": "Officiële naam van de begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the beneficiary.",
+          "description_i18n": {
+            "fr": "Adresse officielle du bénéficiaire.",
+            "nl": "Officieel adres van de begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "standardBeneficiaryType": {
+          "description": "Standard beneficiary clause code.",
+          "description_i18n": {
+            "fr": "Code de clause de bénéficiaire standard.",
+            "nl": "Standaard begunstigingsclausulecode."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/standardBeneficiaryType_V3.json"
+                }
+              }
+            }
+          ]
+        },
+        "beneficiaryRank": {
+          "description": "Rank order of this beneficiary.",
+          "description_i18n": {
+            "fr": "Ordre de rang de ce bénéficiaire.",
+            "nl": "Rangordecode van deze begunstigde."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/beneficiaryRank_V2.json"
+                }
+              }
+            }
+          ]
+        },
+        "acceptingBeneficiaryType": {
+          "description": "Code indicating whether the beneficiary has accepted the benefit.",
+          "description_i18n": {
+            "fr": "Code indiquant si le bénéficiaire a accepté le bénéfice.",
+            "nl": "Code die aangeeft of de begunstigde het voordeel heeft aanvaard."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/acceptingBeneficiaryType_V1.json"
+                }
+              }
+            }
+          ]
+        },
+        "hasBeneficiaryAccepted": {
+          "description": "Indicates whether the beneficiary has formally accepted the contractual benefit.",
+          "description_i18n": {
+            "fr": "Indique si le bénéficiaire a formellement accepté le bénéfice contractuel.",
+            "nl": "Geeft aan of de begunstigde het contractuele voordeel formeel heeft aanvaard."
+          },
+          "type": "boolean"
+        },
+        "beneficiaryAmount": {
+          "description": "Amount allocated to this beneficiary.",
+          "description_i18n": {
+            "fr": "Montant alloué à ce bénéficiaire.",
+            "nl": "Bedrag toegewezen aan deze begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "beneficiarySharePercentage": {
+          "description": "Percentage quota allocated to this beneficiary.",
+          "description_i18n": {
+            "fr": "Quota en pourcentage alloué à ce bénéficiaire.",
+            "nl": "Percentagequotum toegewezen aan deze begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+        },
+        "description": {
+          "description": "Free-text description of the beneficiary clause.",
+          "description_i18n": {
+            "fr": "Description libre de la clause bénéficiaire.",
+            "nl": "Vrije tekstbeschrijving van de begunstigingsclausule."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      }
+    },
+    "CessionaryParty": {
+      "description": "Cessionary (assignee) party within a life guarantee.",
+      "description_i18n": {
+        "fr": "Partie cessionnaire dans une garantie vie.",
+        "nl": "Cessionaris (overnemer) partij binnen een levensgarantie."
+      },
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "description": "Official name of the cessionary.",
+          "description_i18n": {
+            "fr": "Nom officiel du cessionnaire.",
+            "nl": "Officiële naam van de cessionaris."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the cessionary.",
+          "description_i18n": {
+            "fr": "Adresse officielle du cessionnaire.",
+            "nl": "Officieel adres van de cessionaris."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "periodStartDate": {
+          "description": "Start date of the cession period.",
+          "description_i18n": {
+            "fr": "Date de début de la période de cession.",
+            "nl": "Begindatum van de cessieperiode."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "periodEndDate": {
+          "description": "End date of the cession period.",
+          "description_i18n": {
+            "fr": "Date de fin de la période de cession.",
+            "nl": "Einddatum van de cessieperiode."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal entity identifier (LEI) of the cessionary.",
+          "description_i18n": {
+            "fr": "Identifiant d'entité juridique (LEI) du cessionnaire.",
+            "nl": "Rechtspersoon-identificator (LEI) van de cessionaris."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "fileReference": {
+          "description": "File reference of the cessionary.",
+          "description_i18n": {
+            "fr": "Référence de dossier du cessionnaire.",
+            "nl": "Dossierreferentie van de cessionaris."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "description": {
+          "description": "Free-text description of the cession.",
+          "description_i18n": {
+            "fr": "Description libre de la cession.",
+            "nl": "Vrije tekstbeschrijving van de cessie."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "kboBceNumber": {
+          "description": "Company number of the cessionary.",
+          "description_i18n": {
+            "fr": "Numéro de compagnie du cessionnaire.",
+            "nl": "Maatschappijnummer van de cessionaris."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the cessionary.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement du cessionnaire.",
+            "nl": "Vestigingseenheidsnummer van de cessionaris."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        }
+      }
+    }
+  },
+  "properties": {
+    "lifeBenefitPaymentDate": {
+      "description": "Date of the life benefit payment.",
+      "description_i18n": {
+        "fr": "Date de paiement du bénéfice vie.",
+        "nl": "Datum van de levensprestatiebetaling."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lastPerequationDate": {
+      "description": "Date of the last equalization.",
+      "description_i18n": {
+        "fr": "Date de la dernière égalisation.",
+        "nl": "Datum van de laatste gelijkschakeling."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lastDepositDate": {
+      "description": "Date of the last deposit.",
+      "description_i18n": {
+        "fr": "Date du dernier versement.",
+        "nl": "Datum van de laatste storting."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reserveValuationDate": {
+      "description": "Date of the reserve valuation.",
+      "description_i18n": {
+        "fr": "Date de valorisation de la réserve.",
+        "nl": "Datum van de reservewaardebepaling."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "projectionCalculationDate": {
+      "description": "Date as of which the data is reported.",
+      "description_i18n": {
+        "fr": "Date à laquelle les données sont rapportées.",
+        "nl": "Datum waarvoor de gegevens worden gerapporteerd."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "fiscalEndCapitalCalculationDate": {
+      "description": "Fiscal end date for capital calculation.",
+      "description_i18n": {
+        "fr": "Date fiscale de fin de calcul du capital.",
+        "nl": "Fiscale einddatum voor kapitaalberekening."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "depositPeriodicity": {
+      "description": "Periodicity of deposits.",
+      "description_i18n": {
+        "fr": "Périodicité des versements.",
+        "nl": "Periodiciteit van stortingen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "withdrawalPeriodicity": {
+      "description": "Periodicity of withdrawals.",
+      "description_i18n": {
+        "fr": "Périodicité des retraits.",
+        "nl": "Periodiciteit van onttrekkingen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "withdrawalMainDueDateInMonthDay": {
+      "description": "Main renewal month and day for withdrawals.",
+      "description_i18n": {
+        "fr": "Mois et jour de renouvellement principal des retraits.",
+        "nl": "Hoofdvernieuwingsmaand en -dag voor onttrekkingen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/monthDay"
+    },
+    "secondPillarTransparencyLawEstimateDate": {
+      "description": "Estimation date for the second pillar benefit.",
+      "description_i18n": {
+        "fr": "Date d'estimation du bénéfice du deuxième pilier.",
+        "nl": "Schattingsdatum voor het tweede-pijlervoordeel."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sourceTransferPolicyReference": {
+      "description": "References to the policies sourcing the funds.",
+      "description_i18n": {
+        "fr": "Références aux polices sources des fonds.",
+        "nl": "Referenties naar de polissen die de fondsen leveren."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      }
+    },
+    "lifeGuaranteeType": {
+      "description": "Life guarantee type code.",
+      "description_i18n": {
+        "fr": "Code de type de garantie vie.",
+        "nl": "Levensgarantietypecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/lifeGuaranteeType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "outstandingBalanceType": {
+      "description": "Debt balance type code.",
+      "description_i18n": {
+        "fr": "Code de type de solde restant dû.",
+        "nl": "Schuldsaldotypecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/outstandingBalanceType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "benefitFiscalRegime": {
+      "description": "Taxability code for performance.",
+      "description_i18n": {
+        "fr": "Code de fiscalité de la performance.",
+        "nl": "Belastbaarheidsscode voor prestaties."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/benefitFiscalRegime_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "lifePremiumTaxTreatment": {
+      "description": "Fiscal status code of the life insurance premium.",
+      "description_i18n": {
+        "fr": "Code de statut fiscal de la prime d'assurance vie.",
+        "nl": "Fiscale statuscode van de levensverzekeringspremie."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/lifePremiumTaxTreatment_V8.json"
+            }
+          }
+        }
+      ]
+    },
+    "guaranteedReturnType": {
+      "description": "Yield guarantee type code.",
+      "description_i18n": {
+        "fr": "Code de type de garantie de rendement.",
+        "nl": "Rendementsgarantietypecode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteedReturnType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "riskLabelCode": {
+      "description": "Risk label code.",
+      "description_i18n": {
+        "fr": "Code d'étiquette de risque.",
+        "nl": "Risicolabelcode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/official/riskLabelCode_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "premiumPaymentOrigin": {
+      "description": "Origin of premium payments code.",
+      "description_i18n": {
+        "fr": "Code d'origine des paiements de prime.",
+        "nl": "Herkomstcode van premiebetaling."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumPaymentOrigin_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "sourceOfFunds": {
+      "description": "Funding clarification code.",
+      "description_i18n": {
+        "fr": "Code de clarification du financement.",
+        "nl": "Financieringstoelichtingscode."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sourceOfFunds_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "permanentDisabilityCapitalPayoutType": {
+      "description": "Payment type code for permanent disability.",
+      "description_i18n": {
+        "fr": "Code de type de paiement pour invalidité permanente.",
+        "nl": "Betalingstypecode voor blijvende invaliditeit."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/permanentDisabilityCapitalPayoutType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "coveredDisabilityCause": {
+      "description": "Code for the covered incapacity cause.",
+      "description_i18n": {
+        "fr": "Code de la cause d'incapacité couverte.",
+        "nl": "Code voor de gedekte arbeidsongeschiktheidsoorzaak."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityCause_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "coveredDisabilityType": {
+      "description": "Code for the covered incapacity type.",
+      "description_i18n": {
+        "fr": "Code du type d'incapacité couverte.",
+        "nl": "Code voor het gedekte arbeidsongeschikheidstype."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coveredDisabilityType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "disabilityEvolutionType": {
+      "description": "Evolution code for the disability allowance.",
+      "description_i18n": {
+        "fr": "Code d'évolution de l'allocation d'invalidité.",
+        "nl": "Evolutiecode voor de invaliditeitsuitkering."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/disabilityEvolutionType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "hasAdvanceOnPolicy": {
+      "description": "Indicates whether an advance on policy applies.",
+      "description_i18n": {
+        "fr": "Indique si une avance sur police s'applique.",
+        "nl": "Geeft aan of een polisvoorschot van toepassing is."
+      },
+      "type": "boolean"
+    },
+    "hasAiirGuaranteeAdvance": {
+      "description": "Indicates whether an advance on AIIR guarantee applies.",
+      "description_i18n": {
+        "fr": "Indique si une avance sur garantie AIIR s'applique.",
+        "nl": "Geeft aan of een AIIR-garantievoorschot van toepassing is."
+      },
+      "type": "boolean"
+    },
+    "generatesProfitSharing": {
+      "description": "Indicates whether the contract generates profit-sharing.",
+      "description_i18n": {
+        "fr": "Indique si le contrat génère une participation aux bénéfices.",
+        "nl": "Geeft aan of het contract winstdeling genereert."
+      },
+      "type": "boolean"
+    },
+    "isSubjectToPerequation": {
+      "description": "Indicates whether the contract is subject to equalization.",
+      "description_i18n": {
+        "fr": "Indique si le contrat est soumis à l'égalisation.",
+        "nl": "Geeft aan of het contract onderhevig is aan gelijkschakeling."
+      },
+      "type": "boolean"
+    },
+    "hasMinimumDeathBenefitAmount": {
+      "description": "Indicates whether a minimum amount applies in case of death.",
+      "description_i18n": {
+        "fr": "Indique si un montant minimum s'applique en cas de décès.",
+        "nl": "Geeft aan of een minimumbedrag van toepassing is bij overlijden."
+      },
+      "type": "boolean"
+    },
+    "hasAdditionalDeathBenefitAmount": {
+      "description": "Indicates whether a supplemental amount applies in case of death.",
+      "description_i18n": {
+        "fr": "Indique si un montant supplémentaire s'applique en cas de décès.",
+        "nl": "Geeft aan of een aanvullend bedrag van toepassing is bij overlijden."
+      },
+      "type": "boolean"
+    },
+    "isAdditionalDeathBenefitAppliedFirst": {
+      "description": "Indicates whether the supplemental amount is applied first.",
+      "description_i18n": {
+        "fr": "Indique si le montant supplémentaire est appliqué en premier.",
+        "nl": "Geeft aan of het aanvullende bedrag als eerste wordt toegepast."
+      },
+      "type": "boolean"
+    },
+    "hasDecreasingDeathBenefit": {
+      "description": "Indicates whether the death benefit is decreasing.",
+      "description_i18n": {
+        "fr": "Indique si le capital décès est décroissant.",
+        "nl": "Geeft aan of het overlijdensvoordeel afnemend is."
+      },
+      "type": "boolean"
+    },
+    "isDeathCapitalBasedOnPaidPremiums": {
+      "description": "Indicates whether the death benefit is calculated.",
+      "description_i18n": {
+        "fr": "Indique si le capital décès est calculé.",
+        "nl": "Geeft aan of het overlijdensvoordeel berekend is."
+      },
+      "type": "boolean"
+    },
+    "isDeathBenefitDefinedOtherwise": {
+      "description": "Indicates whether the death benefit is defined differently from the life benefit.",
+      "description_i18n": {
+        "fr": "Indique si le capital décès est défini différemment du bénéfice vie.",
+        "nl": "Geeft aan of het overlijdensvoordeel anders is gedefinieerd dan het levensvoordeel."
+      },
+      "type": "boolean"
+    },
+    "isReservePaidOnDeath": {
+      "description": "Indicates whether the reserve is paid out in case of death.",
+      "description_i18n": {
+        "fr": "Indique si la réserve est versée en cas de décès.",
+        "nl": "Geeft aan of de reserve wordt uitbetaald bij overlijden."
+      },
+      "type": "boolean"
+    },
+    "isPartialDisabilityCovered": {
+      "description": "Indicates whether partial disability is covered.",
+      "description_i18n": {
+        "fr": "Indique si l'invalidité partielle est couverte.",
+        "nl": "Geeft aan of gedeeltelijke invaliditeit gedekt is."
+      },
+      "type": "boolean"
+    },
+    "isAnnuityTransferableToSecondLife": {
+      "description": "Indicates whether the annuity transposes to the second insured head.",
+      "description_i18n": {
+        "fr": "Indique si la rente est transposée au deuxième assuré.",
+        "nl": "Geeft aan of de rente wordt omgezet naar het tweede verzekerd hoofd."
+      },
+      "type": "boolean"
+    },
+    "lifeBenefitAmount": {
+      "description": "Life benefit amount.",
+      "description_i18n": {
+        "fr": "Montant du bénéfice vie.",
+        "nl": "Levensprestatiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "reserveValue": {
+      "description": "Reserve value amount.",
+      "description_i18n": {
+        "fr": "Montant de la valeur de réserve.",
+        "nl": "Reservewaardebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "currentYearProfitShareOnSurvival": {
+      "description": "Yearly bonus loading amount for life benefit.",
+      "description_i18n": {
+        "fr": "Montant annuel de chargement bonus pour bénéfice vie.",
+        "nl": "Jaarlijks bonusladingbedrag voor levensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "accruedProfitShareOnSurvival": {
+      "description": "Acquired bonus loading amount for life benefit.",
+      "description_i18n": {
+        "fr": "Montant de chargement bonus acquis pour bénéfice vie.",
+        "nl": "Verworven bonusladingbedrag voor levensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "lifeBenefitChangeAmount": {
+      "description": "Change in life benefit amount.",
+      "description_i18n": {
+        "fr": "Variation du montant du bénéfice vie.",
+        "nl": "Wijziging in het levensprestatiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "deathBenefitAmount": {
+      "description": "Death benefit amount.",
+      "description_i18n": {
+        "fr": "Montant du capital décès.",
+        "nl": "Overlijdensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "currentYearProfitShareOnDeath": {
+      "description": "Yearly bonus loading amount for death benefit.",
+      "description_i18n": {
+        "fr": "Montant annuel de chargement bonus pour capital décès.",
+        "nl": "Jaarlijks bonusladingbedrag voor overlijdensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "accruedProfitShareOnDeath": {
+      "description": "Acquired bonus loading amount for death benefit.",
+      "description_i18n": {
+        "fr": "Montant de chargement bonus acquis pour capital décès.",
+        "nl": "Verworven bonusladingbedrag voor overlijdensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "deathBenefitChangeAmount": {
+      "description": "Change in death benefit amount.",
+      "description_i18n": {
+        "fr": "Variation du montant du capital décès.",
+        "nl": "Wijziging in het overlijdensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "lifeAnnuityAmount": {
+      "description": "Yearly interest amount in life insurance.",
+      "description_i18n": {
+        "fr": "Montant d'intérêt annuel en assurance vie.",
+        "nl": "Jaarlijks rentebedrag in levensverzekering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "disabilityAnnualAnnuity": {
+      "description": "Annual capital compensation amount.",
+      "description_i18n": {
+        "fr": "Montant annuel de compensation du capital.",
+        "nl": "Jaarlijks kapitaalcompensatiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "minimumDeathBenefitAmount": {
+      "description": "Minimum amount guaranteed in case of death.",
+      "description_i18n": {
+        "fr": "Montant minimum garanti en cas de décès.",
+        "nl": "Minimumbedrag gegarandeerd bij overlijden."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "additionalDeathBenefitAmount": {
+      "description": "Supplemental amount in case of death.",
+      "description_i18n": {
+        "fr": "Montant supplémentaire en cas de décès.",
+        "nl": "Aanvullend bedrag bij overlijden."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "conservativeEndCapitalProjection": {
+      "description": "Final capital under the cautious prognosis scenario.",
+      "description_i18n": {
+        "fr": "Capital final selon le scénario de prévision prudente.",
+        "nl": "Eindkapitaal bij voorzichtig prognosescenario."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "neutralEndCapitalProjection": {
+      "description": "Final capital under the normal prognosis scenario.",
+      "description_i18n": {
+        "fr": "Capital final selon le scénario de prévision normale.",
+        "nl": "Eindkapitaal bij normaal prognosescenario."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "optimisticEndCapitalProjection": {
+      "description": "Final capital under the optimistic prognosis scenario.",
+      "description_i18n": {
+        "fr": "Capital final selon le scénario de prévision optimiste.",
+        "nl": "Eindkapitaal bij optimistisch prognosescenario."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "fiscalPaidUpEndCapitalAmount": {
+      "description": "Fiscal end capital without additional premiums.",
+      "description_i18n": {
+        "fr": "Capital fiscal de fin sans primes supplémentaires.",
+        "nl": "Fiscaal eindkapitaal zonder aanvullende premies."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "fiscalPremiumPayingEndCapitalAmount": {
+      "description": "Fiscal end capital with premiums paid.",
+      "description_i18n": {
+        "fr": "Capital fiscal de fin avec primes payées.",
+        "nl": "Fiscaal eindkapitaal met betaalde premies."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "surrenderValue": {
+      "description": "Surrender value of the contract.",
+      "description_i18n": {
+        "fr": "Valeur de rachat du contrat.",
+        "nl": "Afkoopwaarde van het contract."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "survivalCapitalAsTheoreticalAnnuity": {
+      "description": "Life capital converted into a theoretical annuity.",
+      "description_i18n": {
+        "fr": "Capital vie converti en rente théorique.",
+        "nl": "Levenskapitaal omgezet in theoretische rente."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedGrossDepositAmount": {
+      "description": "Amount planned for future deposit.",
+      "description_i18n": {
+        "fr": "Montant planifié pour dépôt futur.",
+        "nl": "Gepland bedrag voor toekomstige storting."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedNetDepositAmount": {
+      "description": "Net amount planned for future deposit.",
+      "description_i18n": {
+        "fr": "Montant net planifié pour dépôt futur.",
+        "nl": "Netto gepland bedrag voor toekomstige storting."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedGrossWithdrawalAmount": {
+      "description": "Amount planned for future withdrawal.",
+      "description_i18n": {
+        "fr": "Montant planifié pour retrait futur.",
+        "nl": "Gepland bedrag voor toekomstige onttrekking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedNetWithdrawalAmount": {
+      "description": "Net amount planned for future withdrawal.",
+      "description_i18n": {
+        "fr": "Montant net planifié pour retrait futur.",
+        "nl": "Netto gepland bedrag voor toekomstige onttrekking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "pessimisticSecondPillarTransparencyLawEstimate": {
+      "description": "Expected second pillar benefit under the unfavorable scenario.",
+      "description_i18n": {
+        "fr": "Bénéfice attendu du deuxième pilier selon le scénario défavorable.",
+        "nl": "Verwacht tweede-pijlervoordeel bij ongunstig scenario."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "neutralSecondPillarTransparencyLawEstimate": {
+      "description": "Expected second pillar benefit under the neutral scenario.",
+      "description_i18n": {
+        "fr": "Bénéfice attendu du deuxième pilier selon le scénario neutre.",
+        "nl": "Verwacht tweede-pijlervoordeel bij neutraal scenario."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "optimisticSecondPillarTransparencyLawEstimate": {
+      "description": "Expected second pillar benefit under the favorable scenario.",
+      "description_i18n": {
+        "fr": "Bénéfice attendu du deuxième pilier selon le scénario favorable.",
+        "nl": "Verwacht tweede-pijlervoordeel bij gunstig scenario."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "aiarmMultiplicationCoefficient": {
+      "description": "AIAR multiplicator quantity.",
+      "description_i18n": {
+        "fr": "Quantité multiplicateur AIIR.",
+        "nl": "AIIR-multiplicatorhoeveelheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    },
+    "outstandingBalanceInterestRate": {
+      "description": "Rate applied on remaining balance due.",
+      "description_i18n": {
+        "fr": "Taux appliqué sur le solde restant dû.",
+        "nl": "Tarief toegepast op het resterende verschuldigde saldo."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "disabilityThresholdPercentage": {
+      "description": "Incapacity percentage from which the insurer intervenes.",
+      "description_i18n": {
+        "fr": "Pourcentage d'incapacité à partir duquel l'assureur intervient.",
+        "nl": "Arbeidsongeschiktheidspercentage vanaf hetwelk de verzekeraar tussenkomt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "totalPermanentDisabilityThresholdPercentage": {
+      "description": "Threshold percentage for permanent incapacity coverage.",
+      "description_i18n": {
+        "fr": "Pourcentage seuil pour la couverture d'invalidité permanente.",
+        "nl": "Drempelpercentage voor blijvende invaliditeitsdekking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "disabilityAnnuityGrowthRate": {
+      "description": "Growth rate of the allowance.",
+      "description_i18n": {
+        "fr": "Taux de croissance de l'allocation.",
+        "nl": "Groeipercentage van de uitkering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "disabilityAnnuityAnnualAccrualPercentage": {
+      "description": "Yearly growth rate of the allowance.",
+      "description_i18n": {
+        "fr": "Taux de croissance annuel de l'allocation.",
+        "nl": "Jaarlijks groeipercentage van de uitkering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "guaranteedLifeInterestRate": {
+      "description": "Guaranteed interest rate for the life benefit.",
+      "description_i18n": {
+        "fr": "Taux d'intérêt garanti pour le bénéfice vie.",
+        "nl": "Gegarandeerde rentevoet voor het levensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "guaranteedReserveInterestRate": {
+      "description": "Guaranteed interest rate on the reserve.",
+      "description_i18n": {
+        "fr": "Taux d'intérêt garanti sur la réserve.",
+        "nl": "Gegarandeerde rentevoet op de reserve."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "lifeProfitSharePercentage": {
+      "description": "Bonus loading rate in case of life benefit.",
+      "description_i18n": {
+        "fr": "Taux de chargement bonus en cas de bénéfice vie.",
+        "nl": "Bonusladingpercentage bij levensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "deathProfitSharePercentage": {
+      "description": "Bonus loading rate in case of death benefit.",
+      "description_i18n": {
+        "fr": "Taux de chargement bonus en cas de capital décès.",
+        "nl": "Bonusladingpercentage bij overlijdensvoordeel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "netInvestmentPercentage": {
+      "description": "Net investment rate.",
+      "description_i18n": {
+        "fr": "Taux d'investissement net.",
+        "nl": "Netto beleggingstariefpercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "reinvestmentPercentage": {
+      "description": "Reinvestment rate.",
+      "description_i18n": {
+        "fr": "Taux de réinvestissement.",
+        "nl": "Herbeleggingstariefpercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "deathBenefitAssetsPercentage": {
+      "description": "Death cover rate expressed as a percentage of assets.",
+      "description_i18n": {
+        "fr": "Taux de couverture décès exprimé en pourcentage des actifs.",
+        "nl": "Overlijdensdekking uitgedrukt als percentage van activa."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "beneficiary": {
+      "description": "General beneficiary parties.",
+      "description_i18n": {
+        "fr": "Parties bénéficiaires générales.",
+        "nl": "Algemene begunstigde partijen."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/BeneficiaryParty"
+      }
+    },
+    "beneficiaryInCaseOfLife": {
+      "description": "Beneficiary parties in case of life.",
+      "description_i18n": {
+        "fr": "Parties bénéficiaires en cas de vie.",
+        "nl": "Begunstigde partijen bij leven."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/BeneficiaryParty"
+      }
+    },
+    "beneficiaryInCaseOfDeath": {
+      "description": "Beneficiary parties in case of death.",
+      "description_i18n": {
+        "fr": "Parties bénéficiaires en cas de décès.",
+        "nl": "Begunstigde partijen bij overlijden."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/BeneficiaryParty"
+      }
+    },
+    "assignee": {
+      "description": "Cessionary (assignee) parties.",
+      "description_i18n": {
+        "fr": "Parties cessionnaires.",
+        "nl": "Cessionaris (overnemer) partijen."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CessionaryParty"
+      }
+    },
+    "funds": {
+      "description": "Investment fund blocks associated with this life guarantee.",
+      "description_i18n": {
+        "fr": "Blocs de fonds d'investissement associés à cette garantie vie.",
+        "nl": "Beleggingsfondsblokken gekoppeld aan deze levensgarantie."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/fund.202701.json"
+      }
+    }
+  }
+}

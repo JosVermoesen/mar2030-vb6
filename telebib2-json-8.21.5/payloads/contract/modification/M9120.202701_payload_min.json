@@ -1,0 +1,48 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M9120",
+    "exchangeUnitBusinessContentDescriptionVersion": 5,
+    "domain": "noDomainSpecified",
+    "commercialProgram": {
+     "documentQualifier": "commercialProgram",
+     "movementInCommercialProgramme": {
+      "processingIndicatorValueCoded": "change"
+     },
+     "commercialProgramProduct": {
+      "productCode": "AUTO"
+     },
+     "documentIssueDate": "2026-01-15",
+     "lastUpdateDate": "2026-04-20",
+     "reference": {
+      "referenceContent": "CMP-REF-001"
+     }
+    },
+    "relatedCurrentInsurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "12345",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "INS-987",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

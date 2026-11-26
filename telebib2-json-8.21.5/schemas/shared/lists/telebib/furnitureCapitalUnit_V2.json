@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/furnitureCapitalUnit_V2.json",
+  "title": "FurnitureCapitalUnit",
+  "description": "Telebib2 code list 'FurnitureCapitalUnit' — version 2.",
+  "type": "string",
+  "enum": [ "amount", "inSquareMeters", "inNumberOfPlaces", "inCubicMetres" ],
+  "x-enum-labels": {
+    "amount": {
+      "fr": "Montant",
+      "nl": "Bedrag"
+    },
+    "inSquareMeters": {
+      "fr": "En mètres carrés",
+      "nl": "In vierkante meter"
+    },
+    "inNumberOfPlaces": {
+      "fr": "En nombre de places",
+      "nl": "In aantal plaatsen"
+    },
+    "inCubicMetres": {
+      "fr": "En mètres cubes",
+      "nl": "In kubieke meter"
+    }
+  }
+}

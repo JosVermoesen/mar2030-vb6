@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/premiumInvoiceCancellationReason_V1.json",
+  "title": "PremiumInvoiceCancellationReason",
+  "description": "Telebib2 code list 'PremiumInvoiceCancellationReason' — version 1.",
+  "type": "string",
+  "enum": [ "reductionOfTheContract", "redemption", "change", "contractCancellation" ],
+  "x-enum-labels": {
+    "reductionOfTheContract": {
+      "fr": "Réduction du contrat",
+      "nl": "Reductie van het contract"
+    },
+    "redemption": {
+      "fr": "Rachat",
+      "nl": "Afkoop"
+    },
+    "change": {
+      "fr": "Modification",
+      "nl": "Wijziging"
+    },
+    "contractCancellation": {
+      "fr": "Annulation du contrat",
+      "nl": "Schrapping van het contract"
+    }
+  }
+}

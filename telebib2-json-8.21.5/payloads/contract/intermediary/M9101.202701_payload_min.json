@@ -1,0 +1,35 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ACME CORP."
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER A"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "partyDescription_ExchangeUnit",
+      "exchangeUnitActionCoded": "operationalBrokerDescriptionSend",
+      "exchangeUnitTypeVersionNumber": "1",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M9101",
+        "exchangeUnitBusinessContentDescriptionVersion": 3,
+        "domain": "noDomainSpecified",
+        "partyQualifier": "correspondent",
+        "officialName": {
+          "lastName": "Dupont & Associés SPRL"
+        },
+        "officialAddress": {
+          "streetName": "Avenue Louise",
+          "postalCode": "1050",
+          "countryCode": "GS"
+        },
+        "as2OperationalDate": "2015-04-01",
+        "portimaConnectionNumber": {
+          "referenceContent": "ASSURNET-2026-123456"
+        }
+      }
+    }
+  ]
+}

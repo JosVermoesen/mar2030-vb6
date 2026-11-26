@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIxD1xx.202301.json",
+  "title": "PerRodIxD1xx",
+  "description": "Life-branch specific data (1xx range) that extends perRodIcdGen/perRodIsdGen when the guarantee qualifier identifies a life insurance cover (death, debt-balance, AIIR, etc.). Carries life-specific amounts (death benefit, life benefit, yearly interest) and the underlying funds (FND sub-group with ISIN / fund company references and per-fund amounts).",
+  "description_i18n": {
+    "fr": "Données spécifiques aux garanties de la branche Vie (plage 1xx) qui étendent perRodIcdGen/perRodIsdGen lorsque le qualifiant de garantie identifie une couverture vie (décès, solde restant dû, AIIR, etc.). Porte les montants spécifiques vie (capital décès, capital vie, intérêts annuels) et les fonds sous-jacents (sous-groupe FND avec références ISIN / société de fonds et montants par fonds).",
+    "nl": "Tak-specifieke gegevens voor Leven (1xx-bereik) die perRodIcdGen/perRodIsdGen uitbreiden wanneer de garantiequalifier een levensverzekeringsdekking identificeert (overlijden, schuldsaldo, AIIR enz.). Bevat leven-specifieke bedragen (overlijdenskapitaal, levenskapitaal, jaarlijkse intrest) en de onderliggende fondsen (FND-subgroep met ISIN/fondsmaatschappij-referenties en bedragen per fonds)."
+  },
+  "type": "object",
+  "properties": {
+    "lifeBenefitAmount": {
+      "description": "Life benefit amount for the life-specific guarantee data.",
+      "description_i18n": {
+        "fr": "Montant du bénéfice vie pour les données spécifiques de la garantie vie.",
+        "nl": "Levensprestatiebedrag voor de levensspecifieke garantiegegevens."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "lifeAnnuityAmount": {
+      "description": "Yearly interest amount in life insurance for this life-specific data carrier.",
+      "description_i18n": {
+        "fr": "Montant d'intérêt annuel en assurance vie pour ce porteur de données spécifiques vie.",
+        "nl": "Jaarlijks rentebedrag in levensverzekering voor deze levensspecifieke gegevensdrager."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "deathBenefitAmount": {
+      "description": "Death benefit amount for the life-specific guarantee data.",
+      "description_i18n": {
+        "fr": "Montant du capital décès pour les données spécifiques de la garantie vie.",
+        "nl": "Overlijdensvoordeel voor de levensspecifieke garantiegegevens."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "funds": {
+      "description": "Investment fund blocks associated with this life-specific data.",
+      "description_i18n": {
+        "fr": "Blocs de fonds d'investissement associés à ces données spécifiques vie.",
+        "nl": "Beleggingsfondsblokken gekoppeld aan deze levensspecifieke gegevens."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Fund"
+      }
+    }
+  },
+  "$defs": {
+    "Fund": {
+      "title": "Fund",
+      "description": "Investment fund block within the life-specific guarantee data. Extends the canonical fund block with the Amount-typed fee and withdrawn variants used in this life-specific data carrier.",
+      "description_i18n": {
+        "fr": "Bloc de fonds d'investissement dans les données spécifiques vie. Étend le bloc fonds canonique avec les variantes montants des frais et retraits utilisées dans ce porteur de données spécifiques vie.",
+        "nl": "Beleggingsfondsblok binnen de levensspecifieke gegevens. Breidt het canonieke fondsblok uit met de bedrag-getypeerde varianten van vergoedingen en onttrekkingen gebruikt in deze levensspecifieke gegevensdrager."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/fund.202701.json" },
+        {
+          "type": "object",
+          "properties": {
+            "entryFee": {
+              "description": "Boarding fee amount applied to deposits into this fund.",
+              "description_i18n": {
+                "fr": "Montant des frais d'entrée appliqués aux versements dans ce fonds.",
+                "nl": "Instaptariefbedrag toegepast op stortingen in dit fonds."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+            },
+            "netWithdrawalAmount": {
+              "description": "Net amount withdrawn from this fund.",
+              "description_i18n": {
+                "fr": "Montant net retiré de ce fonds.",
+                "nl": "Netto onttrokken bedrag uit dit fonds."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+            },
+            "managementFee": {
+              "description": "Annual management fee amount for this fund.",
+              "description_i18n": {
+                "fr": "Montant annuel des frais de gestion pour ce fonds.",
+                "nl": "Jaarlijks beheervergoedingbedrag voor dit fonds."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+            },
+            "exitFee": {
+              "description": "Exit fee amount applicable to this fund.",
+              "description_i18n": {
+                "fr": "Montant des frais de sortie applicable à ce fonds.",
+                "nl": "Uitstaptariefbedrag van toepassing op dit fonds."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+            },
+            "grossWithdrawalAmount": {
+              "description": "Gross amount withdrawn from this fund.",
+              "description_i18n": {
+                "fr": "Montant brut retiré de ce fonds.",
+                "nl": "Bruto onttrokken bedrag uit dit fonds."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

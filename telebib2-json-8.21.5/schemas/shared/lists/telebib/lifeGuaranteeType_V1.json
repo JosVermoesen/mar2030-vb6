@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/lifeGuaranteeType_V1.json",
+  "title": "LifeGuaranteeType",
+  "description": "Telebib2 code list 'LifeGuaranteeType' — version 1.",
+  "type": "string",
+  "enum": [ "branch21Classic", "branch21Free", "branch23Funds" ],
+  "x-enum-labels": {
+    "branch21Classic": {
+      "fr": "Branche 21 Vie Classique",
+      "nl": "Tak 21 Klassiek Leven"
+    },
+    "branch21Free": {
+      "fr": "Branche 21 Versements facultatifs",
+      "nl": "Tak 21 Leven met vrije stortingen"
+    },
+    "branch23Funds": {
+      "fr": "Branche 23 liée aux fonds d'investissement",
+      "nl": "Tak 23 Leven met beleggingsfondsen"
+    }
+  }
+}

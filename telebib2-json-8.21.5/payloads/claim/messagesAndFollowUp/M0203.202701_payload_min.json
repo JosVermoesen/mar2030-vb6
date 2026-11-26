@@ -1,0 +1,49 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0203",
+        "exchangeUnitBusinessContentDescriptionVersion": 10,
+        "domain": "noDomainSpecified",
+        "claimReference": {
+          "referenceContent": "SIN-2026-004512"
+        },
+        "policyReference": {
+          "referenceContent": "POL-77-889900"
+        },
+        "managementAct": [
+          { "msbCodeBrokerOrigin": "weSendDamagesReferenceOfTheIntermediary" }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0404483367", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "012345A", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "intermediaryClaimReference": {
+            "referenceContent": "BRK-SIN-9087"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dubois"
+          }
+        }
+      }
+    }
+  ]
+}

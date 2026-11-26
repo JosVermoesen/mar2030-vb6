@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleValueCalculationBasisType_V9.json",
+  "title": "VehicleValueCalculationBasisType",
+  "description": "Telebib2 code list 'VehicleValueCalculationBasisType' — version 9.",
+  "type": "string",
+  "enum": [ "firstRisk", "valueAsInvoiced", "catalogueValue", "dealerValue", "expertEvaluationValue", "leasingValue", "negociatedValue" ],
+  "x-enum-labels": {
+    "firstRisk": {
+      "fr": "Premier risque",
+      "nl": "Eerste risico"
+    },
+    "valueAsInvoiced": {
+      "fr": "Valeur facture",
+      "nl": "Waarde volgens factuur"
+    },
+    "catalogueValue": {
+      "fr": "Valeur catalogue",
+      "nl": "Cataloguswaarde"
+    },
+    "dealerValue": {
+      "fr": "Valeur dealer",
+      "nl": "Dealerwaarde"
+    },
+    "expertEvaluationValue": {
+      "fr": "Valeur expertisée-évaluée",
+      "nl": "Expertise-evaluatiewaarde"
+    },
+    "leasingValue": {
+      "fr": "Valeur leasing",
+      "nl": "Leasingwaarde"
+    },
+    "negociatedValue": {
+      "fr": "Valeur négociée",
+      "nl": "Afgesproken waarde"
+    }
+  }
+}

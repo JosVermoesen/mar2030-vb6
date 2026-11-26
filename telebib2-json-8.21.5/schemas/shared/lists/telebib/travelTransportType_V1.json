@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/travelTransportType_V1.json",
+  "title": "TravelTransportType",
+  "description": "Telebib2 code list 'TravelTransportType' — version 1.",
+  "type": "string",
+  "enum": [ "seagoing", "byRoad", "aviation", "inlandNavigation", "byRail", "ferry", "post", "messenger", "storage", "other" ],
+  "x-enum-labels": {
+    "seagoing": {
+      "fr": "Navigation maritime",
+      "nl": "Over zee"
+    },
+    "byRoad": {
+      "fr": "Circulation routière",
+      "nl": "Over land"
+    },
+    "aviation": {
+      "fr": "Navigation aérienne",
+      "nl": "Luchtvaart"
+    },
+    "inlandNavigation": {
+      "fr": "Bateau de navigation intérieure",
+      "nl": "Binnenschip"
+    },
+    "byRail": {
+      "fr": "Voie ferrée",
+      "nl": "Spoorweg"
+    },
+    "ferry": {
+      "fr": "Ferry",
+      "nl": "Ferry"
+    },
+    "post": {
+      "fr": "Poste",
+      "nl": "Post"
+    },
+    "messenger": {
+      "fr": "Messager",
+      "nl": "Bode"
+    },
+    "storage": {
+      "fr": "Entreposage",
+      "nl": "Opslag"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

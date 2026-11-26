@@ -1,0 +1,368 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/community/M0151.202701.json",
+  "title": "M0151 — Claims attestation, contract-data part",
+  "description": "Contract-data part of an inter-company claims-history attestation (paired with M0213 for the claims-data part). Carries the main renewal month-day and policy reference, the insurer and main policy holder parties, and the insured motorised vehicle risk object with its civil-liability motor guarantee.",
+  "description_i18n": {
+    "fr": "Partie « données contrat » d'une attestation de sinistres inter-compagnies (à associer à M0213 pour la partie sinistres). Contient le jour-mois de la principale échéance et la référence de police, les parties assureur et preneur d'assurance principal, ainsi que l'objet de risque véhicule automoteur assuré avec sa garantie responsabilité civile auto.",
+    "nl": "Gedeelte « contractgegevens » van een inter-maatschappij schadeattest (samen met M0213 voor het schadegedeelte). Bevat de hoofdvervaldag (dag-maand) en de polisreferentie, de partijen verzekeraar en hoofdverzekeringsnemer, en het verzekerde gemotoriseerde voertuig-risico-object met zijn BA-motorrijtuig dekking."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "properties": {
+    "exchangeUnitBusinessContentDescription": {
+      "description": "MIG identifier. Always 'M0151' for this schema.",
+      "description_i18n": {
+        "fr": "Identifiant du MIG. Toujours 'M0151' pour ce schéma.",
+        "nl": "MIG-identificator. Altijd 'M0151' voor dit schema."
+      },
+      "type": "string",
+      "const": "M0151"
+    },
+    "exchangeUnitBusinessContentDescriptionVersion": {
+      "description": "MIG version. Always 3 for this schema (release 202701).",
+      "description_i18n": {
+        "fr": "Version du MIG. Toujours 3 pour ce schéma (version 202701).",
+        "nl": "MIG-versie. Altijd 3 voor dit schema (uitgave 202701)."
+      },
+      "type": "integer",
+      "const": 3
+    },
+    "domain": {
+      "description": "Business domain of the message. Always 'motor' for this message.",
+      "description_i18n": {
+        "fr": "Domaine métier du message. Toujours 'motor' pour ce message.",
+        "nl": "Bedrijfsdomein van het bericht. Altijd 'motor' voor dit bericht."
+      },
+      "type": "string",
+      "const": "motor"
+    },
+    "mainRenewalDateInMonthDay": {
+      "description": "Main renewal date of the policy as a recurring month and day.",
+      "description_i18n": {
+        "fr": "Date d'échéance principale du contrat sous forme de mois et de jour récurrents.",
+        "nl": "Hoofdvervaldag van het contract als terugkerende maand en dag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/monthDay"
+    },
+    "policyReference": {
+      "description": "Reference identifying the insurance policy.",
+      "description_i18n": {
+        "fr": "Référence identifiant le contrat d'assurance.",
+        "nl": "Referentie die het verzekeringscontract identificeert."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "insurer": {
+      "description": "Insurer of the policy.",
+      "description_i18n": {
+        "fr": "Assureur du contrat.",
+        "nl": "Verzekeraar van het contract."
+      },
+      "$ref": "#/$defs/Insurer"
+    },
+    "mainPolicyHolder": {
+      "description": "Main policyholder of the policy.",
+      "description_i18n": {
+        "fr": "Preneur d'assurance principal du contrat.",
+        "nl": "Hoofdverzekeringnemer van het contract."
+      },
+      "$ref": "#/$defs/MainPolicyHolder"
+    },
+    "motorisedVehicle": {
+      "description": "Insured motorised vehicle risk object.",
+      "description_i18n": {
+        "fr": "Objet de risque véhicule motorisé assuré.",
+        "nl": "Verzekerd gemotoriseerd voertuig als risico-object."
+      },
+      "$ref": "#/$defs/MotorisedVehicle"
+    }
+  },
+  "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion", "mainRenewalDateInMonthDay", "policyReference", "insurer", "mainPolicyHolder", "motorisedVehicle", "domain" ],
+  "$defs": {
+    "Insurer": {
+      "title": "Insurer",
+      "description": "Insurer party block carrying its party identifications, seat identifier, official name and official address.",
+      "description_i18n": {
+        "fr": "Bloc de la partie assureur, portant ses identifications de partie, son identifiant de siège, son nom officiel et son adresse officielle.",
+        "nl": "Blok van de verzekeraarpartij met zijn partij-identificaties, vestigingsidentificatie, officiële naam en officieel adres."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName", "officialAddress", "partyIdentification" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Coded identifications of the insurer.",
+          "description_i18n": {
+            "fr": "Identifications codées de l'assureur.",
+            "nl": "Gecodeerde identificaties van de verzekeraar."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3,
+          "minItems": 1
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identification of the insurer.",
+          "description_i18n": {
+            "fr": "Identification du siège ou de la filiale de l'assureur.",
+            "nl": "Identificatie van de zetel of het filiaal van de verzekeraar."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the insurer.",
+          "description_i18n": {
+            "fr": "Nom officiel de l'assureur.",
+            "nl": "Officiële naam van de verzekeraar."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the insurer.",
+          "description_i18n": {
+            "fr": "Adresse officielle de l'assureur.",
+            "nl": "Officieel adres van de verzekeraar."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+          "required": [ "cityName", "countryCode", "houseNumber", "postalCode", "streetName" ]
+        }
+      }
+    },
+    "MainPolicyHolder": {
+      "title": "MainPolicyHolder",
+      "description": "Main policyholder party block carrying its party identifications, seat identifier, name, address and company-register references.",
+      "description_i18n": {
+        "fr": "Bloc de la partie preneur d'assurance principal, portant ses identifications de partie, son identifiant de siège, son nom, son adresse et ses références au registre des entreprises.",
+        "nl": "Blok van de hoofdverzekeringnemerpartij met zijn partij-identificaties, vestigingsidentificatie, naam, adres en ondernemingsregisterreferenties."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName", "officialAddress" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Coded identifications of the main policyholder.",
+          "description_i18n": {
+            "fr": "Identifications codées du preneur d'assurance principal.",
+            "nl": "Gecodeerde identificaties van de hoofdverzekeringnemer."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3,
+          "contains": {
+            "type": "object",
+            "properties": {
+              "codeListIdentifier": {
+                "const": "valueSpecificToTheCompany"
+              }
+            },
+            "required": [ "codeListIdentifier" ]
+          }
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identification of the main policyholder.",
+          "description_i18n": {
+            "fr": "Identification du siège ou de la filiale du preneur d'assurance principal.",
+            "nl": "Identificatie van de zetel of het filiaal van de hoofdverzekeringnemer."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the main policyholder.",
+          "description_i18n": {
+            "fr": "Nom officiel du preneur d'assurance principal.",
+            "nl": "Officiële naam van de hoofdverzekeringnemer."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+          "required": [ "firstName" ]
+        },
+        "officialAddress": {
+          "description": "Official address of the main policyholder.",
+          "description_i18n": {
+            "fr": "Adresse officielle du preneur d'assurance principal.",
+            "nl": "Officieel adres van de hoofdverzekeringnemer."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+          "required": [ "cityName", "countryCode", "houseNumber", "postalCode", "streetName" ]
+        },
+        "kboBceNumber": {
+          "description": "Belgian company register (KBO/BCE) number of the main policyholder.",
+          "description_i18n": {
+            "fr": "Numéro d'entreprise (BCE) du preneur d'assurance principal.",
+            "nl": "Ondernemingsnummer (KBO) van de hoofdverzekeringnemer."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the main policyholder.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement du preneur d'assurance principal.",
+            "nl": "Vestigingseenheidsnummer van de hoofdverzekeringnemer."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal Entity Identifier (LEI) reference of the main policyholder.",
+          "description_i18n": {
+            "fr": "Référence de l'identifiant d'entité juridique (LEI) du preneur d'assurance principal.",
+            "nl": "Referentie van de identificatiecode voor juridische entiteiten (LEI) van de hoofdverzekeringnemer."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint pour ce contexte.",
+                    "nl": "Status beperkt voor deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        }
+      }
+    },
+    "MotorisedVehicle": {
+      "title": "MotorisedVehicle",
+      "description": "Insured motorised vehicle risk object carrying its registration plate, vehicle attributes and motor-liability guarantee.",
+      "description_i18n": {
+        "fr": "Objet de risque véhicule motorisé assuré, portant sa plaque d'immatriculation, ses attributs de véhicule et sa garantie de responsabilité civile auto.",
+        "nl": "Verzekerd gemotoriseerd voertuig als risico-object met zijn nummerplaat, voertuigattributen en motorrijtuigaansprakelijkheidswaarborg."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "objectQualifier", "numberPlate", "divVehicleTypeCode", "sasInsuredVehicleUse", "motorThirdPartyLiabilityGuarantee" ],
+      "properties": {
+        "objectQualifier": {
+          "description": "Discriminator identifying this risk object as a tractor vehicle.",
+          "description_i18n": {
+            "fr": "Discriminant identifiant cet objet de risque comme un véhicule tracteur.",
+            "nl": "Discriminator die dit risico-object aanduidt als een trekkend voertuig."
+          },
+          "const": "tractorVehicle"
+        },
+        "numberPlate": {
+          "description": "Registration plate reference of the insured vehicle.",
+          "description_i18n": {
+            "fr": "Référence de la plaque d'immatriculation du véhicule assuré.",
+            "nl": "Referentie van de nummerplaat van het verzekerde voertuig."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+          "required": [ "referenceContent" ]
+        },
+        "divVehicleTypeCode": {
+          "description": "Type of vehicle.",
+          "description_i18n": {
+            "fr": "Type de véhicule.",
+            "nl": "Type voertuig."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/official/divVehicleTypeCode_V7.json"
+        },
+        "sasInsuredVehicleUse": {
+          "description": "Usage of the insured vehicle.",
+          "description_i18n": {
+            "fr": "Usage du véhicule assuré.",
+            "nl": "Gebruik van het verzekerde voertuig."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sasInsuredVehicleUsageCode_V1.json"
+        },
+        "motorThirdPartyLiabilityGuarantee": {
+          "description": "Motor liability (CL) guarantee carried by this vehicle.",
+          "description_i18n": {
+            "fr": "Garantie de responsabilité civile auto (RC) portée par ce véhicule.",
+            "nl": "Motorrijtuigaansprakelijkheidswaarborg (BA) gedragen door dit voertuig."
+          },
+          "$ref": "#/$defs/GuaranteeCLMotor"
+        }
+      }
+    },
+    "GuaranteeCLMotor": {
+      "title": "GuaranteeCLMotor",
+      "description": "Motor liability (CL) guarantee carrying its inception and end dates and its bonus-malus level.",
+      "description_i18n": {
+        "fr": "Garantie de responsabilité civile auto (RC) portant ses dates de prise d'effet et de fin et son niveau bonus-malus.",
+        "nl": "Motorrijtuigaansprakelijkheidswaarborg (BA) met zijn ingangs- en einddatum en zijn bonus-malusniveau."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "guaranteeType", "inceptionDate", "periodEndDate", "appliedBonusMalusGrade" ],
+      "properties": {
+        "guaranteeType": {
+          "description": "Discriminator identifying this guarantee as motor liability cover.",
+          "description_i18n": {
+            "fr": "Discriminant identifiant cette garantie comme couverture de responsabilité civile auto.",
+            "nl": "Discriminator die deze waarborg aanduidt als motorrijtuigaansprakelijkheidsdekking."
+          },
+          "const": "cLMotor"
+        },
+        "inceptionDate": {
+          "description": "Inception date of the guarantee.",
+          "description_i18n": {
+            "fr": "Date de prise d'effet de la garantie.",
+            "nl": "Ingangsdatum van de waarborg."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "periodEndDate": {
+          "description": "End date of the period.",
+          "description_i18n": {
+            "fr": "Date de fin de la période.",
+            "nl": "Einddatum van de periode."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "appliedBonusMalusGrade": {
+          "description": "Actual no-claims bonus-malus level.",
+          "description_i18n": {
+            "fr": "Niveau bonus-malus actuel.",
+            "nl": "Huidige bonus-malusniveau."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/appliedBonusMalusGrade_V2.json"
+        }
+      }
+    }
+  }
+}

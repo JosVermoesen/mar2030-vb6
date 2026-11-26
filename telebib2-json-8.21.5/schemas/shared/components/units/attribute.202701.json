@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json",
+  "title": "Attribute",
+  "description": "Attribute value. Carries a coded attribute value and optional attribute details (code list identifier, responsible agency, and free-text attribute value).",
+  "description_i18n": {
+    "fr": "Valeur d'attribut. Porte une valeur d'attribut codée et des détails optionnels d'attribut (identifiant de liste de codes, agence responsable et valeur libre).",
+    "nl": "Attribuutwaarde. Draagt een gecodeerde attribuutwaarde en optionele attribuutdetails (codelijstidentificator, verantwoordelijke instantie en vrije tekstwaarde)."
+  },
+  "type": "object",
+  "properties": {
+    "attributeValueCoded": {
+      "description": "Coded attribute value.",
+      "description_i18n": {
+        "fr": "Valeur d'attribut codée.",
+        "nl": "Gecodeerde attribuutwaarde."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 250
+    },
+    "attributeDetail": {
+      "description": "Optional attribute detail: the code list identifier, the responsible agency, and the free-text attribute value.",
+      "description_i18n": {
+        "fr": "Détail optionnel de l'attribut: l'identifiant de la liste de codes, l'agence responsable et la valeur libre de l'attribut.",
+        "nl": "Optioneel attribuutdetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstwaarde van het attribuut."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    }
+  },
+  "additionalProperties": false,
+  "required": [ "attributeValueCoded" ]
+}

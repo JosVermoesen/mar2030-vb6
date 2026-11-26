@@ -1,0 +1,25 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ASSUREUR NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "COURTIER SPRL"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationExpectedCommissionAnnulment",
+      "exchangeUnitTypeVersionNumber": "6",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0307",
+        "exchangeUnitBusinessContentDescriptionVersion": 4,
+        "domain": "noDomainSpecified",
+        "companyPremiumInvoiceNumber": {
+          "referenceContent": "AVC-2026-0731"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0108",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "documentNature": {
+          "processingIndicatorValueCoded": "intermediationChangeNotification"
+        },
+        "lastCommissionDate": "2026-04-15",
+        "policyReference": {
+          "referenceContent": "POL-2026-0108"
+        },
+        "endorsementReference": {
+          "referenceContent": "AVN-2026-0108-007"
+        },
+        "cancellationOrigin": {
+          "attributeValueCoded": "company"
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-108", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        }
+      }
+    }
+  ]
+}

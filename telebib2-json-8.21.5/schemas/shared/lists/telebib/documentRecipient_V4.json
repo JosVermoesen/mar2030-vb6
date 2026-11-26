@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/documentRecipient_V4.json",
+  "title": "DocumentRecipient",
+  "description": "Telebib2 code list 'DocumentRecipient' — version 4.",
+  "type": "string",
+  "enum": [ "toIntermediary", "toPolicyholderDigitalAndPdfCopy", "doNotMailOut_preSignedPolicy", "toIndicatedAddresseeDigitalAndPdfCopy", "toPolicyholderPaperOnly", "toPolicyholderDigitalOnly", "toPolicyholderPaperAndPdfCopy", "toIndicatedAddresseePaperOnly", "toIndicatedAddresseeDigitalOnly", "toIndicatedAddresseePaperAndPdfCopy", "informativeCopyToProducerOfDocumentSentByInsurer" ],
+  "x-enum-labels": {
+    "toIntermediary": {
+      "fr": "Au producteur",
+      "nl": "Aan producent"
+    },
+    "toPolicyholderDigitalAndPdfCopy": {
+      "fr": "Preneur d'assurances - digital et copie pdf au producteur",
+      "nl": "Verzekeringsnemer - digitaal met kopij pdf aan producent"
+    },
+    "doNotMailOut_preSignedPolicy": {
+      "fr": "Ne rien envoyer (police présignée)",
+      "nl": "Niets opsturen (voorgetekend polis)"
+    },
+    "toIndicatedAddresseeDigitalAndPdfCopy": {
+      "fr": "Destinataire spécifié - digital et copie pdf au producteur",
+      "nl": "Vermelde bestemmeling - digitaal met kopij pdf aan producent"
+    },
+    "toPolicyholderPaperOnly": {
+      "fr": "Preneur d'assurances - papier sans plus",
+      "nl": "Verzekeringsnemer - papier zonder meer"
+    },
+    "toPolicyholderDigitalOnly": {
+      "fr": "Preneur d'assurances - digital sans plus",
+      "nl": "Verzekeringsnemer - digitaal zonder meer"
+    },
+    "toPolicyholderPaperAndPdfCopy": {
+      "fr": "Preneur d'assurances - papier et copie pdf au producteur",
+      "nl": "Verzekeringsnemer - papier met kopij pdf aan producent"
+    },
+    "toIndicatedAddresseePaperOnly": {
+      "fr": "Destinataire spécifié - papier sans plus",
+      "nl": "Vermelde bestemmeling - papier zonder meer"
+    },
+    "toIndicatedAddresseeDigitalOnly": {
+      "fr": "Destinataire spécifié - digital sans plus",
+      "nl": "Vermelde bestemmeling - digitaal zonder meer"
+    },
+    "toIndicatedAddresseePaperAndPdfCopy": {
+      "fr": "Destinataire spécifié - papier et copie pdf au producteur",
+      "nl": "Vermelde bestemmeling - papier met kopij pdf aan producent"
+    },
+    "informativeCopyToProducerOfDocumentSentByInsurer": {
+      "fr": "Copie producteur - document envoyé par assureur au preneur",
+      "nl": "Kopij producent - doc. verzonden door verzekeraar aan -nemer"
+    }
+  }
+}

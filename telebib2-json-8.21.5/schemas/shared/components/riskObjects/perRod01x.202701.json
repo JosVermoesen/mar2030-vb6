@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod01x.202701.json",
+  "title": "PerRod01x",
+  "description": "Building / contents specific risk object data (01x range) that extends perRodGen when the objectQualifier identifies a building, its contents, a caravan, property estate, equipment, furniture, or real-estate embellishments. Carries the risk address and the maximum insured amount.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux objets de risque bâtiment/contenu (plage 01x) qui étendent perRodGen lorsque le qualifiant objectQualifier identifie un bâtiment, son contenu, une caravane, un patrimoine immobilier, du matériel, du mobilier ou des embellissements immobiliers. Porte l'adresse du risque et le montant maximal assuré.",
+    "nl": "Gebouw-/inhoudspecifieke risico-objectgegevens (01x-bereik) die perRodGen uitbreiden wanneer de objectQualifier een gebouw, de inhoud, een caravan, vastgoed, materieel, meubilair of vastgoedverfraaiingen identificeert. Bevat het risico-adres en het maximaal verzekerde bedrag."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant for the building family. One of the building-family qualifiers.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque pour la famille bâtiment. L'un des qualificateurs de la famille bâtiment.",
+        "nl": "Discriminant van het risicoobjecttype voor de gebouw-familie. Eén van de gebouw-familie kwalificatoren."
+      },
+      "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments" ]
+    },
+    "riskAddress": {
+      "description": "Postal address of the risk location.",
+      "description_i18n": {
+        "fr": "Adresse postale du lieu du risque.",
+        "nl": "Postadres van de risicolocatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "maximumInsuredAmount": {
+      "description": "Maximum capital insured at the risk location.",
+      "description_i18n": {
+        "fr": "Capital maximal assuré au lieu du risque.",
+        "nl": "Maximaal verzekerd kapitaal op de risicolocatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "guarantees": {
+      "description": "Guarantees applicable to this risk-object block.",
+      "description_i18n": {
+        "fr": "Garanties applicables à ce bloc objet de risque.",
+        "nl": "Dekkingen van toepassing op dit risico-objectblok."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json"
+      }
+    }
+  }
+}

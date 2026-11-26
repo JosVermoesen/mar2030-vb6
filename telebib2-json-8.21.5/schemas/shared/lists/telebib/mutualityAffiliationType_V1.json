@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/mutualityAffiliationType_V1.json",
+  "title": "MutualityAffiliationType",
+  "description": "Telebib2 code list 'MutualityAffiliationType' — version 1.",
+  "type": "string",
+  "enum": [ "smallRisks", "bigRisks", "no" ],
+  "x-enum-labels": {
+    "smallRisks": {
+      "fr": "Petits risques",
+      "nl": "Kleine risico's"
+    },
+    "bigRisks": {
+      "fr": "Gros risques",
+      "nl": "Grote risico's"
+    },
+    "no": {
+      "fr": "Non",
+      "nl": "Neen"
+    }
+  }
+}

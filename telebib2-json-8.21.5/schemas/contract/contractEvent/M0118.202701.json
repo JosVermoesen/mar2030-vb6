@@ -1,0 +1,1744 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/contract/contractEvent/M0118.202701.json",
+ "title": "M0118 — Insurance Project / Quotation [202701]",
+ "description": "Insurance project (quotation / proposal) message: pre-contract data sent from the insurer to the broker. Carries the prospective contract details (product, dates, premium breakdown, clauses), the involved parties (insurer, intermediary, policyholder, additional policyholder), the documents and the risk objects to be covered.",
+ "description_i18n": {
+  "fr": "Message de projet d'assurance (devis / proposition): données pré-contractuelles envoyées par l'assureur au courtier. Porte les détails du futur contrat (produit, dates, décomposition de prime, clauses), les parties impliquées (assureur, intermédiaire, preneur, co-preneur), les documents et les objets de risque à couvrir.",
+  "nl": "Verzekeringsproject-bericht (offerte / voorstel): voorcontractuele gegevens verzonden van de verzekeraar naar de makelaar. Bevat de details van het toekomstige contract (product, datums, premie-opdeling, clausules), de betrokken partijen (verzekeraar, tussenpersoon, verzekeringnemer, co-verzekeringnemer), de documenten en de te dekken risico-objecten."
+ },
+ "type": "object",
+ "unevaluatedProperties": false,
+ "properties": {
+  "exchangeUnitBusinessContentDescription": {
+   "description": "MIG identifier. Always 'M0118' for this schema.",
+   "description_i18n": {
+    "fr": "Identifiant du MIG. Toujours 'M0118' pour ce schéma.",
+    "nl": "MIG-identificator. Altijd 'M0118' voor dit schema."
+   },
+   "type": "string",
+   "const": "M0118"
+  },
+  "exchangeUnitBusinessContentDescriptionVersion": {
+   "description": "MIG version. Always 23 for this schema (release 202701).",
+   "description_i18n": {
+    "fr": "Version du MIG. Toujours 23 pour ce schéma (version 202701).",
+    "nl": "MIG-versie. Altijd 23 voor dit schema (uitgave 202701)."
+   },
+   "type": "integer",
+   "const": 23
+  },
+  "domain": {
+   "description": "Business domain of the message.",
+   "description_i18n": {
+    "fr": "Domaine métier du message.",
+    "nl": "Bedrijfsdomein van het bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+  },
+  "isInformationalContractForRiskCoverageManagement": {
+   "description": "Informative contract flag indicating an agreement on risks and guarantees management (typically a fleet management arrangement).",
+   "description_i18n": {
+    "fr": "Indicateur de contrat informatif signalant une convention de gestion de risques et garanties (typiquement une convention de gestion de flotte).",
+    "nl": "Indicator van een informatief contract dat een conventie inzake risico- en waarborgbeheer aanduidt (typisch een vlootbeheerconventie)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json"
+    },
+    {
+     "properties": {
+      "processingIndicatorValueCoded": {
+       "description": "Coded value narrowed to a boolean Yes/No declaration.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à une déclaration booléenne Oui/Non.",
+        "nl": "Gecodeerde waarde beperkt tot een booleaanse Ja/Nee-verklaring."
+       },
+       "type": "boolean"
+      }
+     }
+    }
+   ]
+  },
+  "policyType": {
+   "description": "Type of policy (product code).",
+   "description_i18n": {
+    "fr": "Type de police (code produit).",
+    "nl": "Polistype (productcode)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json"
+  },
+  "product": {
+   "description": "Product carried by the future contract: free-text product identifier and name.",
+   "description_i18n": {
+    "fr": "Produit porté par le contrat futur: identifiant et nom de produit en texte libre.",
+    "nl": "Product gedragen door het toekomstige contract: vrije-tekstproductidentificator en -naam."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json"
+  },
+  "mainRenewalDateInMonthDay": {
+   "description": "Main renewal date (month-day) of the policy.",
+   "description_i18n": {
+    "fr": "Date d'échéance principale (mois-jour).",
+    "nl": "Hoofdvervaldag (maand-dag)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/monthDay"
+  },
+  "inceptionDate": {
+   "description": "Inception date of the policy.",
+   "description_i18n": {
+    "fr": "Date d'effet.",
+    "nl": "Aanvangsdatum."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "contractInceptionDate": {
+   "description": "Initial inception date of the contract.",
+   "description_i18n": {
+    "fr": "Date initiale du contrat.",
+    "nl": "Initiële aanvangsdatum van het contract."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "expiryDate": {
+   "description": "Expiry date of the contract.",
+   "description_i18n": {
+    "fr": "Date d'expiration.",
+    "nl": "Afloopdatum."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "duration": {
+   "description": "Length / duration of the policy.",
+   "description_i18n": {
+    "fr": "Durée du contrat.",
+    "nl": "Duur van het contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+  },
+  "contractContinuationPeriodInYears": {
+   "description": "Continuation duration of the contract.",
+   "description_i18n": {
+    "fr": "Durée de reconduction du contrat.",
+    "nl": "Duur verderzetting contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+  },
+  "nextInstalmentPremiumDate": {
+   "description": "Date of next premium installment.",
+   "description_i18n": {
+    "fr": "Date de la prochaine prime terme.",
+    "nl": "Datum eerstvolgende termijnpremie."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "lastPremiumDate": {
+   "description": "Date of last premium.",
+   "description_i18n": {
+    "fr": "Date de la dernière prime.",
+    "nl": "Datum laatste premie."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "packagePolicyInclusionDate": {
+   "description": "Date inserted into the package policy.",
+   "description_i18n": {
+    "fr": "Date de mise en police package.",
+    "nl": "Datum opname in pakketpolis."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "depositPeriodicity": {
+   "description": "Periodicity of deposits.",
+   "description_i18n": {
+    "fr": "Périodicité du versement.",
+    "nl": "Periodiciteit van de storting."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+  },
+  "withdrawalPeriodicity": {
+   "description": "Periodicity of withdrawals.",
+   "description_i18n": {
+    "fr": "Périodicité du retrait.",
+    "nl": "Periodiciteit van de opvraging."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+  },
+  "withdrawalMainDueDateInMonthDay": {
+   "description": "Main renewal month-day of withdrawals.",
+   "description_i18n": {
+    "fr": "Date d'échéance principale du retrait (mois-jour).",
+    "nl": "Hoofdvervaldag van de opvraging (maand-dag)."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/monthDay"
+  },
+  "policyReference": {
+   "description": "Policy number.",
+   "description_i18n": {
+    "fr": "Numéro de police.",
+    "nl": "Polisnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "temporaryPolicyReference": {
+   "description": "Temporary policy number.",
+   "description_i18n": {
+    "fr": "Numéro de police temporaire.",
+    "nl": "Tijdelijk polisnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "replacedPolicyReference": {
+   "description": "Replaced policy number.",
+   "description_i18n": {
+    "fr": "Numéro de la police remplacée.",
+    "nl": "Vervangen polisnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "assuraliaPolicyReference": {
+   "description": "Professional Union of Insurance Companies policy number.",
+   "description_i18n": {
+    "fr": "Numéro de police Assuralia.",
+    "nl": "Polisnummer Assuralia."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "fleetNumber": {
+   "description": "Fleet reference number.",
+   "description_i18n": {
+    "fr": "Référence de la flotte.",
+    "nl": "Vlootnummer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "insurerQuotationReference": {
+   "description": "Company quotation number.",
+   "description_i18n": {
+    "fr": "Numéro de la tarification compagnie.",
+    "nl": "Nummer tarifering maatschappij."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "messageGuid": {
+   "description": "Message GUID.",
+   "description_i18n": {
+    "fr": "GUID du message.",
+    "nl": "GUID van bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "paymentReference": {
+   "description": "Payment reference.",
+   "description_i18n": {
+    "fr": "Référence lors du payement.",
+    "nl": "Referte bij betaling."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "sepaPaymentReference": {
+   "description": "SEPA payment reference.",
+   "description_i18n": {
+    "fr": "Référence lors du payement (SEPA).",
+    "nl": "Referte bij betaling (SEPA)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "globalLocationNumber": {
+   "description": "Global Location Number.",
+   "description_i18n": {
+    "fr": "Global Location Number.",
+    "nl": "Global Location Number."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "procurementOnlineOrderReference": {
+   "description": "Procurement Online Order reference.",
+   "description_i18n": {
+    "fr": "Référence commande en ligne (Procurement Online Order).",
+    "nl": "Procurement Online Order Reference."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    {
+     "properties": {
+      "statusCoded": {
+       "description": "Status narrowed for this context.",
+       "description_i18n": {
+        "fr": "Statut restreint dans ce contexte.",
+        "nl": "Status beperkt in deze context."
+       },
+       "const": "permanent"
+      }
+     }
+    }
+   ],
+   "required": [
+    "referenceContent"
+   ]
+  },
+  "acceptanceStatus": {
+   "description": "State of acceptance code.",
+   "description_i18n": {
+    "fr": "État de l'acceptation.",
+    "nl": "Status aanvaarding."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/acceptanceStatus_V2.json"
+  },
+  "projectWithoutCoverAcceptanceStatus": {
+   "description": "State of project acceptance without any coverage code.",
+   "description_i18n": {
+    "fr": "État de l'acceptation du projet d'assurance sans couverture.",
+    "nl": "Status aanvaarding van verzekeringsproject zonder dekking."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/projectWithoutCoverAcceptanceStatus_V1.json"
+  },
+  "policyStatus": {
+   "description": "Contract status code.",
+   "description_i18n": {
+    "fr": "État de la police.",
+    "nl": "Status van de polis."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyStatus_V3.json"
+  },
+  "paymentPeriodicity": {
+   "description": "Premium payment frequency code.",
+   "description_i18n": {
+    "fr": "Fractionnement de la prime.",
+    "nl": "Splitsingscode van de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentPeriodicity_V5.json"
+  },
+  "instalmentCollectionMethod": {
+   "description": "Renewals notification collection mode code.",
+   "description_i18n": {
+    "fr": "Mode d'encaissement quittance terme.",
+    "nl": "Inningswijze termijnkwijtingen."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/instalmentCollectionMethod_V1.json"
+  },
+  "cashPremiumInvoiceCollectionMethod": {
+   "description": "Discharge notification cash collection mode code.",
+   "description_i18n": {
+    "fr": "Mode d'encaissement quittance comptant.",
+    "nl": "Inningswijze contantkwijting."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/cashPremiumInvoiceCollectionMethod_V1.json"
+  },
+  "policyDigitalPreference": {
+   "description": "Customer digital communication preference for the contract life cycle (paper, email, mobile app, etc.).",
+   "description_i18n": {
+    "fr": "Préférence du client en matière de communication digitale pour le cycle de vie du contrat (papier, courriel, application mobile, etc.).",
+    "nl": "Voorkeur van de klant voor digitale communicatie tijdens de contractlevenscyclus (papier, e-mail, mobiele app, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyDigitalPreference_V2.json"
+      }
+     }
+    }
+   ]
+  },
+  "renewalNoticeDigitalPreference": {
+   "description": "Customer digital communication preference for renewal notices (paper, email, mobile app, etc.).",
+   "description_i18n": {
+    "fr": "Préférence du client en matière de communication digitale pour les avis d'échéance (papier, courriel, application mobile, etc.).",
+    "nl": "Voorkeur van de klant voor digitale communicatie voor vervaldagberichten (papier, e-mail, mobiele app, enz.)."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/renewalNoticeDigitalPreference_V3.json"
+      }
+     }
+    }
+   ]
+  },
+  "currencyCode": {
+   "description": "Monetary unit code.",
+   "description_i18n": {
+    "fr": "Unité monétaire.",
+    "nl": "Munteenheid."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/currencyCode_V3.json"
+  },
+  "taxExemptionGrade": {
+   "description": "Degree of tax exemption code.",
+   "description_i18n": {
+    "fr": "Degré d'exonération de taxe.",
+    "nl": "Graad van vrijstelling van taks."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/taxExemptionGrade_V1.json"
+  },
+  "splittingCostsCommunicationCode": {
+   "description": "Splitting costs communication code.",
+   "description_i18n": {
+    "fr": "Code communication des frais de fractionnement.",
+    "nl": "Code communicatie van de splitsingskosten."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/splittingCostsCommunicationCode_V1.json"
+  },
+  "isPolicySoldRemotely": {
+   "description": "Indicates that the policy results from a distance sale.",
+   "description_i18n": {
+    "fr": "Indicateur police résultat de vente à distance.",
+    "nl": "Aanduiding polis resultaat van verkoop op afstand."
+   },
+   "type": "boolean"
+  },
+  "isPolicyInAlimony": {
+   "description": "Indicates a contract by maintained allowance.",
+   "description_i18n": {
+    "fr": "Police avec aliments.",
+    "nl": "Polis in alimenten."
+   },
+   "type": "boolean"
+  },
+  "isPolicyOnSubscription": {
+   "description": "Indicates a contract by subscription.",
+   "description_i18n": {
+    "fr": "Police avec abonnement.",
+    "nl": "Polis in abonnement."
+   },
+   "type": "boolean"
+  },
+  "isCoInsurancePolicy": {
+   "description": "Indicates a co-insurance policy.",
+   "description_i18n": {
+    "fr": "Police de coassurance.",
+    "nl": "Medeverzekeringspolis."
+   },
+   "type": "boolean"
+  },
+  "isResponseToCommercialAction": {
+   "description": "Indicates a response to a commercial action.",
+   "description_i18n": {
+    "fr": "Réponse à une action commerciale.",
+    "nl": "Antwoord op commerciële actie."
+   },
+   "type": "boolean"
+  },
+  "isSplittingCostCalculatedOnTaxesAndCharges": {
+   "description": "Indicates that splitting costs are calculated upon taxes and costs.",
+   "description_i18n": {
+    "fr": "Calcul des frais de fractionnement sur impôts et frais.",
+    "nl": "Berekening splitsingskosten op taksen en kosten."
+   },
+   "type": "boolean"
+  },
+  "isCommissionCalculatedOnSplittingCosts": {
+   "description": "Indicates that commission is calculated upon splitting costs.",
+   "description_i18n": {
+    "fr": "Calcul de la commission sur frais de fractionnement.",
+    "nl": "Berekening commissie op splitsingskosten."
+   },
+   "type": "boolean"
+  },
+  "isFiscalMaximumDesired": {
+   "description": "Indicates that the tax maximum is desired.",
+   "description_i18n": {
+    "fr": "Maximum fiscal demandé.",
+    "nl": "Fiscaal maximum gewenst."
+   },
+   "type": "boolean"
+  },
+  "technicalOrPurePremium": {
+   "description": "Technical or pure premium of the future contract.",
+   "description_i18n": {
+    "fr": "Prime technique ou prime pure du contrat futur.",
+    "nl": "Technische of zuivere premie van het toekomstige contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "technicalCosts": {
+   "description": "Technical costs added to the technical premium.",
+   "description_i18n": {
+    "fr": "Coûts techniques ajoutés à la prime technique.",
+    "nl": "Technische kosten toegevoegd aan de technische premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "motorLiabilityMarketingCosts": {
+   "description": "Commercialisation costs of the motor liability cover.",
+   "description_i18n": {
+    "fr": "Frais de commercialisation de la garantie RC véhicule.",
+    "nl": "Commercialiseringskosten van de waarborg BA voertuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "premiumDiscount": {
+   "description": "Discount applied to the premium.",
+   "description_i18n": {
+    "fr": "Ristourne appliquée à la prime.",
+    "nl": "Korting toegepast op de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "minimumPremium": {
+   "description": "Minimal premium applicable to the future contract.",
+   "description_i18n": {
+    "fr": "Prime minimale applicable au contrat futur.",
+    "nl": "Minimale premie van toepassing op het toekomstige contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "netPremium": {
+   "description": "Net premium of the future contract.",
+   "description_i18n": {
+    "fr": "Prime nette du contrat futur.",
+    "nl": "Nettopremie van het toekomstige contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "otherCostsAddedToNetPremium": {
+   "description": "Additional costs to be added to the net premium.",
+   "description_i18n": {
+    "fr": "Coûts supplémentaires à ajouter à la prime nette.",
+    "nl": "Bijkomende kosten toe te voegen aan de nettopremie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "instalmentSurcharge": {
+   "description": "Premium splitting (instalment) costs.",
+   "description_i18n": {
+    "fr": "Frais de fractionnement de la prime.",
+    "nl": "Splitsingskosten van de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "costs": {
+   "description": "Cost component of the premium.",
+   "description_i18n": {
+    "fr": "Composant frais de la prime.",
+    "nl": "Kostencomponent van de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "charges": {
+   "description": "Charges component of the premium.",
+   "description_i18n": {
+    "fr": "Composant charges de la prime.",
+    "nl": "Lastencomponent van de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "chargesAndCosts": {
+   "description": "Combined charges and costs component of the premium.",
+   "description_i18n": {
+    "fr": "Composant cumulé charges et frais de la prime.",
+    "nl": "Gecombineerde lasten- en kostencomponent van de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "grossPremium": {
+   "description": "Gross premium of the future contract.",
+   "description_i18n": {
+    "fr": "Prime brute du contrat futur.",
+    "nl": "Brutopremie van het toekomstige contract."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "premiumInvoiceCosts": {
+   "description": "Premium notification (receipt) costs.",
+   "description_i18n": {
+    "fr": "Frais de quittance de prime.",
+    "nl": "Kwijtingskosten van de premie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "totalToBePaid": {
+   "description": "Total amount to be paid by the policyholder.",
+   "description_i18n": {
+    "fr": "Total à payer par le preneur.",
+    "nl": "Totaal te betalen door de verzekeringnemer."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "estimatedAcquisitionCostsNonMotorGuarantees": {
+   "description": "Estimated acquisition costs for covers other than motor liability.",
+   "description_i18n": {
+    "fr": "Estimation des frais d'acquisition pour les garanties autres que RC véhicule.",
+    "nl": "Geschatte aanwervingskosten voor de waarborgen andere dan BA voertuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+  },
+  "estimatedAdministrationCostsNonMotorGuarantees": {
+   "description": "Estimated administration costs for covers other than motor liability.",
+   "description_i18n": {
+    "fr": "Estimation des frais d'administration pour les garanties autres que RC véhicule.",
+    "nl": "Geschatte administratiekosten voor de waarborgen andere dan BA voertuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+  },
+  "commission": {
+   "description": "Commission paid to the intermediary.",
+   "description_i18n": {
+    "fr": "Commission versée à l'intermédiaire.",
+    "nl": "Commissie betaald aan de tussenpersoon."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "totalAcquisitionCommission": {
+   "description": "Total acquisition commission.",
+   "description_i18n": {
+    "fr": "Commission d'acquisition totale.",
+    "nl": "Totale aanwervingscommissie."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "plannedGrossDepositAmount": {
+   "description": "Planned gross deposit amount.",
+   "description_i18n": {
+    "fr": "Montant brut planifié de versement.",
+    "nl": "Geplande brutostorting."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "plannedNetDepositAmount": {
+   "description": "Planned net deposit amount.",
+   "description_i18n": {
+    "fr": "Montant net planifié de versement.",
+    "nl": "Geplande nettostorting."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "plannedGrossWithdrawalAmount": {
+   "description": "Planned gross withdrawal amount.",
+   "description_i18n": {
+    "fr": "Montant brut planifié de retrait.",
+    "nl": "Geplande bruto-opname."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "plannedNetWithdrawalAmount": {
+   "description": "Planned net withdrawal amount.",
+   "description_i18n": {
+    "fr": "Montant net planifié de retrait.",
+    "nl": "Geplande netto-opname."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+  },
+  "numberOfEnclosedDocuments": {
+   "description": "Number of documents attached.",
+   "description_i18n": {
+    "fr": "Nombre de documents joints.",
+    "nl": "Aantal bijgesloten documenten."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+  },
+  "coInsuranceSharePercentage": {
+   "description": "Co-insurance participation rate of the insurer.",
+   "description_i18n": {
+    "fr": "Taux de participation en coassurance de l'assureur.",
+    "nl": "Deelnamepercentage van de verzekeraar in medeverzekering."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+  },
+  "coInsuranceCollectionPercentage": {
+   "description": "Co-insurance collection percentage applied to premium collection.",
+   "description_i18n": {
+    "fr": "Pourcentage d'encaissement appliqué en coassurance.",
+    "nl": "Inningspercentage toegepast in medeverzekering."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+  },
+  "instalmentSurchargePercentage": {
+   "description": "Premium surcharge rate that depends on the payment frequency.",
+   "description_i18n": {
+    "fr": "Taux de majoration de prime fonction de la périodicité de paiement.",
+    "nl": "Opslagpercentage afhankelijk van de betalingsperiodiciteit."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+  },
+  "linkedPolicy": {
+   "description": "Policy-related documents accompanying the project: each entry carries its own references, dates, free text and amounts.",
+   "description_i18n": {
+    "fr": "Documents liés à la police accompagnant le projet: chaque entrée porte ses propres références, dates, textes libres et montants.",
+    "nl": "Aan de polis gekoppelde documenten bij het project: elke vermelding heeft zijn eigen referenties, datums, vrije teksten en bedragen."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/DocumentRelatedPolicy"
+   }
+  },
+  "acquiredPolicy": {
+   "description": "Policy take-over documents — references and supporting attributes describing prior policies being taken over.",
+   "description_i18n": {
+    "fr": "Documents de reprise de police — références et attributs décrivant les polices précédentes reprises.",
+    "nl": "Polisovernamedocumenten — referenties en attributen die de overgenomen vorige polissen beschrijven."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/DocumentPolicyTakeOver"
+   }
+  },
+  "commercialProgram": {
+   "description": "Commercial program / package contexts — each carries its product identifier and descriptive metadata.",
+   "description_i18n": {
+    "fr": "Programmes commerciaux / packages — chacun porte son identifiant de produit et ses métadonnées descriptives.",
+    "nl": "Commerciële programma's / pakketten — elk met productidentificator en beschrijvende metadata."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/CommercialProgram"
+   }
+  },
+  "policyPackage": {
+   "description": "Group policy summary block: a coded document identifier with code list reference, the commercial grouping product, the policy grouping number, and an optional URL.",
+   "description_i18n": {
+    "fr": "Bloc fiche regroupement: identifiant de document codé avec référence à la liste de codes, produit du regroupement commercial, numéro de groupement de polices et URL optionnelle.",
+    "nl": "Groeperingsfiche-blok: gecodeerde documentidentificator met verwijzing naar codelijst, product van de commerciële groepering, polisgroeperingsnummer en optionele URL."
+   },
+   "$ref": "#/$defs/DocumentGroupPolicy"
+  },
+  "generalConditionsClause": {
+   "description": "General contract clauses — each carries title, free text, references and identifying qualifiedValue.",
+   "description_i18n": {
+    "fr": "Clauses contractuelles générales — chacune porte titre, texte libre, références et qualifiedValue d'identification.",
+    "nl": "Algemene contractuele clausules — elk met titel, vrije tekst, referenties en identificerende qualifiedValue."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/ClauseGeneral"
+   },
+   "minItems": 1
+  },
+  "specialClause": {
+   "description": "Special contract clauses — each carries title, free text and references specific to the negotiated context.",
+   "description_i18n": {
+    "fr": "Clauses contractuelles spéciales — chacune porte titre, texte libre et références spécifiques au contexte négocié.",
+    "nl": "Bijzondere contractuele clausules — elk met titel, vrije tekst en referenties specifiek voor de onderhandelde context."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/ClauseSpecial"
+   }
+  },
+  "textualClause": {
+   "description": "Literal contract clauses — each carries verbatim title and full literal text included in the contract.",
+   "description_i18n": {
+    "fr": "Clauses contractuelles littérales — chacune porte titre et texte littéral inclus tels quels dans le contrat.",
+    "nl": "Letterlijke contractuele clausules — elk met titel en tekst woordelijk in het contract opgenomen."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/ClauseLiteral"
+   }
+  },
+  "ipidClause": {
+   "description": "References to IPID documents (KID for non-life products) accompanying the contract.",
+   "description_i18n": {
+    "fr": "Références aux documents IPID (KID non-vie) accompagnant le contrat.",
+    "nl": "Verwijzingen naar IPID-documenten (KID niet-leven) bij het contract."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/ClauseIPIDIsKIDInNonLife"
+   }
+  },
+  "kidClause": {
+   "description": "References to KID (Key Information Document) for life insurance and investment products.",
+   "description_i18n": {
+    "fr": "Références aux documents KID (Key Information Document) pour les produits vie et d'investissement.",
+    "nl": "Verwijzingen naar KID-documenten (Key Information Document) voor leven- en beleggingsproducten."
+   },
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/ClauseKIDInLifeInvestment"
+   }
+  },
+  "insurer": {
+   "description": "Insurer of the future contract.",
+   "description_i18n": {
+    "fr": "Assureur du contrat futur.",
+    "nl": "Verzekeraar van het toekomstige contract."
+   },
+   "$ref": "#/$defs/Insurer"
+  },
+  "intermediary": {
+   "description": "Intermediary (broker) of the future contract.",
+   "description_i18n": {
+    "fr": "Intermédiaire (courtier) du contrat futur.",
+    "nl": "Tussenpersoon (makelaar) van het toekomstige contract."
+   },
+   "$ref": "#/$defs/Intermediary"
+  },
+  "mainPolicyHolder": {
+   "description": "Main policyholder of the future contract. May be a natural person, a legal entity or a group of persons.",
+   "description_i18n": {
+    "fr": "Preneur d'assurance principal du contrat futur. Peut être une personne physique, une personne morale ou un groupe de personnes.",
+    "nl": "Hoofdverzekeringnemer van het toekomstige contract. Kan een natuurlijke persoon, een rechtspersoon of een groep van personen zijn."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+  },
+  "additionalPolicyHolder": {
+   "description": "Additional policyholder of the future contract, restricted to a natural person.",
+   "description_i18n": {
+    "fr": "Co-preneur d'assurance du contrat futur, restreint à une personne physique.",
+    "nl": "Medeverzekeringnemer van het toekomstige contract, beperkt tot een natuurlijke persoon."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyCommon.202701.json"
+    },
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyPhysicalPerson.202701.json"
+    },
+    {
+     "properties": {
+      "naturalOrLegalPersonCode": {
+       "const": "naturalPerson",
+       "description": "Narrowed value for this context (see referenced base schema for full description).",
+       "description_i18n": {
+        "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+        "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+       }
+      }
+     }
+    }
+   ]
+  },
+  "riskObjects": {
+   "description": "Risk objects covered by the future contract: discriminated union covering all ROD variants (vehicles, buildings, persons, animals, etc.).",
+   "description_i18n": {
+    "fr": "Objets de risque couverts par le contrat futur: union discriminée couvrant toutes les variantes ROD (véhicules, bâtiments, personnes, animaux, etc.).",
+    "nl": "Risico-objecten gedekt door het toekomstige contract: gediscrimineerde unie die alle ROD-varianten omvat (voertuigen, gebouwen, personen, dieren, enz.)."
+   },
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObject.202701.json"
+   }
+  }
+ },
+ "required": [
+  "exchangeUnitBusinessContentDescription",
+  "exchangeUnitBusinessContentDescriptionVersion",
+  "policyType",
+  "mainRenewalDateInMonthDay",
+  "inceptionDate",
+  "policyStatus",
+  "paymentPeriodicity",
+  "instalmentCollectionMethod",
+  "cashPremiumInvoiceCollectionMethod",
+  "generalConditionsClause",
+  "insurer",
+  "intermediary",
+  "mainPolicyHolder",
+  "riskObjects",
+  "domain"
+ ],
+ "$defs": {
+  "Insurer": {
+   "title": "Insurer",
+   "description": "Insurer block. Identifies the insurance company that underwrites the future contract, with its FSMA-registered identification entries, an optional seat or subsidiary identifier, and ancillary references (KBO/BCE number, establishment unit number, legal-entity identifier, and an indicator describing the insurer's role in case of co-insurance).",
+   "description_i18n": {
+    "fr": "Bloc assureur. Identifie la compagnie d'assurances qui souscrit le contrat futur, avec ses entrées d'identification enregistrées à la FSMA, un identifiant optionnel de siège ou de filiale, ainsi que des références annexes (numéro BCE, numéro d'unité d'établissement, identifiant d'entité juridique, et un indicateur décrivant le rôle de l'assureur en cas de coassurance).",
+    "nl": "Verzekeraarblok. Identificeert de verzekeringsmaatschappij die het toekomstige contract onderschrijft, met haar bij de FSMA geregistreerde identificatievermeldingen, een optionele zetel- of filiaalidentificator, en aanvullende referenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit en een indicator die de rol van de verzekeraar bij medeverzekering beschrijft)."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the insurer. At least one entry must use the FSMA identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'assureur. Au moins une entrée doit utiliser le schéma d'identification FSMA.",
+      "nl": "Identificatievermeldingen van de verzekeraar. Ten minste één vermelding moet het FSMA-identificatieschema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheFsma",
+        "description": "Narrowed value for this context (see referenced base schema for full description).",
+        "description_i18n": {
+         "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+         "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+        }
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary of the insurer.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale de l'assureur.",
+      "nl": "Identificator van de zetel of het filiaal van de verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the insurer.",
+     "description_i18n": {
+      "fr": "Numéro de la Banque-Carrefour des Entreprises (BCE) de l'assureur.",
+      "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number of the insurer.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement de l'assureur.",
+      "nl": "Vestigingseenheidsnummer van de verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier (LEI) of the insurer.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique (LEI) de l'assureur.",
+      "nl": "Identificator voor juridische entiteit (LEI) van de verzekeraar."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "coInsuranceCompanyType": {
+     "description": "Role indicator describing the insurer in a co-insurance arrangement (lead insurer or follower).",
+     "description_i18n": {
+      "fr": "Indicateur de rôle décrivant l'assureur dans un dispositif de coassurance (apériteur ou suiveur).",
+      "nl": "Rolindicator die de verzekeraar in een medeverzekering beschrijft (leidende verzekeraar of volger)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json"
+    }
+   },
+   "required": [
+    "partyIdentification"
+   ]
+  },
+  "Intermediary": {
+   "title": "Intermediary",
+   "description": "Intermediary (broker) block. Identifies the intermediary acting on behalf of the policyholder for the future contract, with its company-specific identification scheme, optional seat or subsidiary identifier, ancillary references (KBO/BCE number, establishment unit number, legal-entity identifier, intermediary policy reference), and an embedded correspondent block holding the operational contact.",
+   "description_i18n": {
+    "fr": "Bloc intermédiaire (courtier). Identifie l'intermédiaire agissant pour le compte du preneur sur le contrat futur, avec son schéma d'identification propre à la compagnie, un identifiant optionnel de siège ou de filiale, des références annexes (numéro BCE, numéro d'unité d'établissement, identifiant d'entité juridique, référence de police intermédiaire) et un bloc correspondant imbriqué contenant le contact opérationnel.",
+    "nl": "Tussenpersoonblok (makelaar). Identificeert de tussenpersoon die optreedt voor de verzekeringnemer in het toekomstige contract, met zijn bedrijfsspecifieke identificatieschema, een optionele zetel- of filiaalidentificator, aanvullende referenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit, tussenpersoonpolisreferentie) en een ingebed correspondentblok met het operationele contact."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the intermediary. At least one entry must use the company-specific identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'intermédiaire. Au moins une entrée doit utiliser le schéma d'identification propre à la compagnie.",
+      "nl": "Identificatievermeldingen van de tussenpersoon. Ten minste één vermelding moet het bedrijfsspecifieke identificatieschema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheCompany",
+        "description": "Narrowed value for this context (see referenced base schema for full description).",
+        "description_i18n": {
+         "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+         "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+        }
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary of the intermediary.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale de l'intermédiaire.",
+      "nl": "Identificator van de zetel of het filiaal van de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "kboBceNumber": {
+     "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the intermediary.",
+     "description_i18n": {
+      "fr": "Numéro de la Banque-Carrefour des Entreprises (BCE) de l'intermédiaire.",
+      "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de tussenpersoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "establishmentUnitNumber": {
+     "description": "Establishment unit number of the intermediary.",
+     "description_i18n": {
+      "fr": "Numéro d'unité d'établissement de l'intermédiaire.",
+      "nl": "Vestigingseenheidsnummer van de tussenpersoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "legalEntityIdentifierReference": {
+     "description": "Legal entity identifier (LEI) of the intermediary.",
+     "description_i18n": {
+      "fr": "Identifiant d'entité juridique (LEI) de l'intermédiaire.",
+      "nl": "Identificator voor juridische entiteit (LEI) van de tussenpersoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "description": "Status narrowed for this context.",
+         "description_i18n": {
+          "fr": "Statut restreint dans ce contexte.",
+          "nl": "Status beperkt in deze context."
+         },
+         "const": "permanent"
+        }
+       }
+      }
+     ],
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "intermediaryPolicyReference": {
+     "description": "Reference of the policy assigned by the intermediary.",
+     "description_i18n": {
+      "fr": "Référence de la police attribuée par l'intermédiaire.",
+      "nl": "Polisreferentie toegekend door de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "relatedCorrespondent": {
+     "description": "Correspondent or manager designated by the intermediary; holds the operational contact details.",
+     "description_i18n": {
+      "fr": "Correspondant ou gestionnaire désigné par l'intermédiaire; contient les coordonnées opérationnelles.",
+      "nl": "Door de tussenpersoon aangeduide correspondent of beheerder; bevat de operationele contactgegevens."
+     },
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "partyIdentification": {
+       "description": "Party identification entries for the correspondent.",
+       "description_i18n": {
+        "fr": "Entrées d'identification du correspondant.",
+        "nl": "Identificatievermeldingen van de correspondent."
+       },
+       "type": "array",
+       "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+       },
+       "maxItems": 3
+      },
+      "seatSubsidiaryIdentifier": {
+       "description": "Identifier of the seat or subsidiary of the correspondent.",
+       "description_i18n": {
+        "fr": "Identifiant du siège ou de la filiale du correspondant.",
+        "nl": "Identificator van de zetel of het filiaal van de correspondent."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+      },
+      "officialName": {
+       "description": "Official name of the correspondent.",
+       "description_i18n": {
+        "fr": "Nom officiel du correspondant.",
+        "nl": "Officiële naam van de correspondent."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+       "required": [
+        "firstName"
+       ]
+      },
+      "officePhoneNumber": {
+       "description": "Office phone number of the correspondent.",
+       "description_i18n": {
+        "fr": "Numéro de téléphone du bureau du correspondant.",
+        "nl": "Kantoortelefoonnummer van de correspondent."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 70
+      },
+      "faxNumber": {
+       "description": "Fax number of the correspondent.",
+       "description_i18n": {
+        "fr": "Numéro de fax du correspondant.",
+        "nl": "Faxnummer van de correspondent."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 70
+      },
+      "emailAddress": {
+       "description": "Email address of the correspondent.",
+       "description_i18n": {
+        "fr": "Adresse email du correspondant.",
+        "nl": "E-mailadres van de correspondent."
+       },
+       "type": "string",
+       "format": "email",
+       "maxLength": 70
+      }
+     }
+    }
+   },
+   "required": [
+    "partyIdentification"
+   ]
+  },
+  "DocumentRelatedPolicy": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [],
+   "properties": {
+    "policyType": {
+     "description": "Type of policy (product code).",
+     "description_i18n": {
+      "fr": "Type de police (code produit).",
+      "nl": "Polistype (productcode)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json"
+    },
+    "policyReference": {
+     "description": "Policy number.",
+     "description_i18n": {
+      "fr": "Numéro de police.",
+      "nl": "Polisnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "fsmaNumber": {
+     "description": "FSMA registration number.",
+     "description_i18n": {
+      "fr": "Numéro FSMA.",
+      "nl": "FSMA-nummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "connexityReason": {
+     "description": "Reason for interpolicy relationship code.",
+     "description_i18n": {
+      "fr": "Motif de connexité.",
+      "nl": "Connexiteitsreden."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/connexityReason_V3.json"
+    },
+    "maximumInsuredAmount": {
+     "description": "Maximum amount insured by this policy or reference document.",
+     "description_i18n": {
+      "fr": "Montant maximum assuré par cette police ou par ce document de référence.",
+      "nl": "Maximum verzekerd bedrag door deze polis of dit referentiedocument."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "enteredPremiumAmount": {
+     "description": "Reference premium amount used as the basis for this document.",
+     "description_i18n": {
+      "fr": "Montant de prime de référence utilisé comme base pour ce document.",
+      "nl": "Referentiepremiebedrag gebruikt als basis voor dit document."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    }
+   },
+   "description": "Policy-related document carrying its references, dates, free-text and associated amounts.",
+   "description_i18n": {
+    "fr": "Document lié à la police, portant ses références, dates, textes libres et montants associés.",
+    "nl": "Aan de polis gekoppeld document met zijn referenties, datums, vrije teksten en bijbehorende bedragen."
+   },
+   "title": "DocumentRelatedPolicy"
+  },
+  "DocumentPolicyTakeOver": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [],
+   "properties": {
+    "contractInceptionDate": {
+     "description": "Initial inception date of the contract.",
+     "description_i18n": {
+      "fr": "Date initiale du contrat.",
+      "nl": "Initiële aanvangsdatum van het contract."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "expiryDate": {
+     "description": "Expiry date of the contract.",
+     "description_i18n": {
+      "fr": "Date d'expiration.",
+      "nl": "Afloopdatum."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "policyReference": {
+     "description": "Policy number.",
+     "description_i18n": {
+      "fr": "Numéro de police.",
+      "nl": "Polisnummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "fsmaNumber": {
+     "description": "FSMA registration number.",
+     "description_i18n": {
+      "fr": "Numéro FSMA.",
+      "nl": "FSMA-nummer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    }
+   },
+   "description": "Policy take-over document — references and supporting attributes describing the prior policy being taken over.",
+   "description_i18n": {
+    "fr": "Document de reprise de police — références et attributs décrivant la police précédente reprise.",
+    "nl": "Polisovernamedocument — referenties en attributen die de overgenomen vorige polis beschrijven."
+   },
+   "title": "DocumentPolicyTakeOver"
+  },
+  "CommercialProgram": {
+   "title": "CommercialProgram",
+   "description": "Commercial program — uses the canonical document unit and adds the program-specific product reference.",
+   "description_i18n": {
+    "fr": "Programme commercial — utilise le composant document canonique et ajoute la référence produit spécifique au programme.",
+    "nl": "Commercieel programma — gebruikt het canonieke documentcomponent en voegt de programma-specifieke productreferentie toe."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "type": "object",
+     "properties": {
+      "commercialProgramProduct": {
+       "description": "Product carried by the future contract: free-text product identifier and name.",
+       "description_i18n": {
+        "fr": "Produit porté par le contrat futur: identifiant et nom de produit en texte libre.",
+        "nl": "Product gedragen door het toekomstige contract: vrije-tekstproductidentificator en -naam."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json"
+      },
+      "reference": {
+       "description": "Internal reference within the commercial programme.",
+       "description_i18n": {
+        "fr": "Référence au sein du programme commercial.",
+        "nl": "Referte binnen commercieel programma."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "commercialProgramUrl": {
+       "description": "URL of the commercial programme.",
+       "description_i18n": {
+        "fr": "URL du programme commercial.",
+        "nl": "URL commercieel programma."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "documentQualifier": {
+       "const": "commercialProgram",
+       "description": "Document type fixed to 'commercialProgram' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « commercialProgram » (Programme commercial) pour cet usage.",
+        "nl": "Documenttype vast op 'commercialProgram' (Commercieel programma) op deze gebruikssite."
+       }
+      }
+     },
+     "required": [
+      "commercialProgramProduct"
+     ]
+    }
+   ],
+   "unevaluatedProperties": false
+  },
+  "DocumentGroupPolicy": {
+   "title": "DocumentGroupPolicy",
+   "description": "Group policy document — uses the canonical document unit and adds the policy-grouping product code identifying the parent collective contract.",
+   "description_i18n": {
+    "fr": "Document de police de groupe — utilise le composant document canonique et ajoute le code produit de regroupement identifiant le contrat collectif parent.",
+    "nl": "Groepspolisdocument — gebruikt het canonieke documentcomponent en voegt de polisgroeperingsproductcode toe die het overkoepelende collectieve contract identificeert."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+    },
+    {
+     "type": "object",
+     "properties": {
+      "commercialGrouping": {
+       "description": "Commercial grouping product carried by the group policy.",
+       "description_i18n": {
+        "fr": "Produit de regroupement commercial porté par la fiche regroupement.",
+        "nl": "Product van commerciële groepering gedragen door de groeperingsfiche."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/product.202701.json"
+      },
+      "policyGroupingReference": {
+       "description": "Policy grouping number.",
+       "description_i18n": {
+        "fr": "Numéro de groupement de polices.",
+        "nl": "Groeperingsnummer polis."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+       "required": [
+        "referenceContent"
+       ]
+      },
+      "groupingFileUrl": {
+       "description": "URL of the contract grouping description sheet.",
+       "description_i18n": {
+        "fr": "URL de la fiche regroupement.",
+        "nl": "URL groeperingsfiche."
+       },
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 350
+      },
+      "documentQualifier": {
+       "const": "groupPolicy",
+       "description": "Document type fixed to 'groupPolicy' at this usage site.",
+       "description_i18n": {
+        "fr": "Type de document fixé à « groupPolicy » (Package (de polices)) pour cet usage.",
+        "nl": "Documenttype vast op 'groupPolicy' ((Polis)package) op deze gebruikssite."
+       }
+      }
+     },
+     "required": [
+      "policyGroupingReference",
+      "commercialGrouping"
+     ]
+    }
+   ],
+   "unevaluatedProperties": false
+  },
+  "ClauseGeneral": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "generalConditionsReference"
+   ],
+   "properties": {
+    "generalConditionsReference": {
+     "description": "General conditions reference.",
+     "description_i18n": {
+      "fr": "Référence des conditions générales.",
+      "nl": "Referte algemene voorwaarden."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "generalConditionsUrl": {
+     "description": "URL of the general clauses.",
+     "description_i18n": {
+      "fr": "URL des conditions générales.",
+      "nl": "URL algemene voorwaarden."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "clauseTitle": {
+     "description": "Clause title.",
+     "description_i18n": {
+      "fr": "Titre de la clause.",
+      "nl": "Titel van de clausule."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "productSheetUrl": {
+     "description": "URL of the product description sheet.",
+     "description_i18n": {
+      "fr": "URL de la fiche produit.",
+      "nl": "URL product-fiche."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   },
+   "description": "General contract clause — title, free text, references and identifying qualifiedValue.",
+   "description_i18n": {
+    "fr": "Clause contractuelle générale — titre, texte libre, références et qualifiedValue d'identification.",
+    "nl": "Algemene contractuele clausule — titel, vrije tekst, referenties en identificerende qualifiedValue."
+   },
+   "title": "ClauseGeneral"
+  },
+  "ClauseSpecial": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "clauseNumber",
+    "specialConditionsReference"
+   ],
+   "properties": {
+    "clauseNumber": {
+     "description": "Clause number.",
+     "description_i18n": {
+      "fr": "Numéro de clause.",
+      "nl": "Nummer clausule."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "specialConditionsReference": {
+     "description": "Particular conditions reference.",
+     "description_i18n": {
+      "fr": "Référence des conditions particulières.",
+      "nl": "Referte bijzondere voorwaarden."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "clauseTitle": {
+     "description": "Clause title.",
+     "description_i18n": {
+      "fr": "Titre de la clause.",
+      "nl": "Titel van de clausule."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   },
+   "description": "Special contract clause — title, free text and references specific to the negotiated contract context.",
+   "description_i18n": {
+    "fr": "Clause contractuelle spéciale — titre, texte libre et références spécifiques au contexte négocié du contrat.",
+    "nl": "Bijzondere contractuele clausule — titel, vrije tekst en referenties specifiek voor de onderhandelde contractuele context."
+   },
+   "title": "ClauseSpecial"
+  },
+  "ClauseLiteral": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "clauseTitle",
+    "clauseFullText"
+   ],
+   "properties": {
+    "clauseNumber": {
+     "description": "Clause number.",
+     "description_i18n": {
+      "fr": "Numéro de clause.",
+      "nl": "Nummer clausule."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    },
+    "clauseTitle": {
+     "description": "Clause title.",
+     "description_i18n": {
+      "fr": "Titre de la clause.",
+      "nl": "Titel van de clausule."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "clauseFullText": {
+     "description": "Full text of the clause. Line breaks separate lines; an empty line separates paragraphs.",
+     "description_i18n": {
+      "fr": "Texte intégral de la clause. Les retours à la ligne séparent les lignes ; une ligne vide sépare les paragraphes.",
+      "nl": "Volledige tekst van de clausule. Regeleinden scheiden regels; een lege regel scheidt alinea's."
+     },
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "description": "Literal contract clause — verbatim title and full literal text included in the contract.",
+   "description_i18n": {
+    "fr": "Clause contractuelle littérale — titre et texte littéral inclus tels quels dans le contrat.",
+    "nl": "Letterlijke contractuele clausule — titel en tekst woordelijk in het contract opgenomen."
+   },
+   "title": "ClauseLiteral"
+  },
+  "ClauseIPIDIsKIDInNonLife": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "ipidDocumentReference"
+   ],
+   "properties": {
+    "ipidDocumentReference": {
+     "description": "IPID (KID non-life) reference.",
+     "description_i18n": {
+      "fr": "IPID (KID non-life).",
+      "nl": "IPID (KID non-life)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    }
+   },
+   "description": "Reference to the Insurance Product Information Document (IPID) acting as the Key Information Document for non-life products.",
+   "description_i18n": {
+    "fr": "Référence au document IPID (KID non-vie) accompagnant le contrat.",
+    "nl": "Verwijzing naar het IPID-document (KID niet-leven) bij het contract."
+   },
+   "title": "ClauseIPIDIsKIDInNonLife"
+  },
+  "ClauseKIDInLifeInvestment": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "kidDocumentReference"
+   ],
+   "properties": {
+    "kidDocumentReference": {
+     "description": "KID Life/Investment reference.",
+     "description_i18n": {
+      "fr": "KID (Vie/Investissement).",
+      "nl": "KID (Leven/Investering)."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+     "required": [
+      "referenceContent"
+     ]
+    }
+   },
+   "description": "Reference to the Key Information Document (KID) for life insurance and investment products.",
+   "description_i18n": {
+    "fr": "Référence au document KID (Key Information Document) pour les produits vie et d'investissement.",
+    "nl": "Verwijzing naar het KID-document (Key Information Document) voor leven- en beleggingsproducten."
+   },
+   "title": "ClauseKIDInLifeInvestment"
+  }
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod030.202701.json",
+ "title": "DptDamDod030",
+ "description": "Person (individual) damaged-object data extending dptDamDodGen. Carries the damaged person and related medical parties (usual doctor, hospital, certified medical doctor) and mutuality data.",
+ "description_i18n": {
+  "fr": "Donnees d'objet endommage personne (individu) etendant dptDamDodGen. Porte la personne endommagee et les parties medicales liees (medecin traitant, hopital, medecin agree) et les donnees de mutualite.",
+  "nl": "Schade-objectgegevens persoon (individu) die dptDamDodGen uitbreiden. Bevat de gewonde persoon en gerelateerde medische partijen (huisarts, ziekenhuis, erkende arts) en mutualiteitsgegevens."
+ },
+ "type": "object",
+ "properties": {
+  "objectQualifier": {
+   "description": "Discriminator identifying this damaged risk object as an individual person.",
+   "description_i18n": {
+    "fr": "Discriminant identifiant cet objet de risque sinistré comme une personne physique.",
+    "nl": "Onderscheidende waarde die dit getroffen risico-object identificeert als een natuurlijke persoon."
+   },
+   "const": "personIndividual"
+  },
+  "mutualityAffiliationType": {
+   "description": "Mutual insurance coverage type at the damaged-object level.",
+   "description_i18n": {
+    "fr": "Type de couverture d'assurance mutuelle au niveau de l'objet sinistré.",
+    "nl": "Type mutualiteitsverzekeringsdekking op het niveau van het getroffen object."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "description": "Coded value narrowed to the mutual insurance coverage code list.",
+       "description_i18n": {
+        "fr": "Valeur codée restreinte à la liste de codes de couverture d'assurance mutuelle.",
+        "nl": "Gecodeerde waarde beperkt tot de codelijst voor mutualiteitsverzekeringsdekking."
+       },
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mutualityAffiliationType_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "claimVictim": {
+   "description": "Damaged person whose individual person object is reported in this block.",
+   "description_i18n": {
+    "fr": "Personne sinistrée dont l'objet personne physique est rapporté dans ce bloc.",
+    "nl": "Gewonde persoon waarvan het natuurlijk-persoon-object in dit blok wordt gerapporteerd."
+   },
+   "$ref": "#/$defs/PartyDamagedPerson"
+  },
+  "treatingPhysician": {
+   "description": "Usual treating physician of the damaged person.",
+   "description_i18n": {
+    "fr": "Médecin traitant habituel de la personne sinistrée.",
+    "nl": "Gewoonlijke behandelende arts van de gewonde persoon."
+   },
+   "$ref": "#/$defs/PartyUsualDoctor"
+  },
+  "hospital": {
+   "description": "Hospital where the damaged person was treated.",
+   "description_i18n": {
+    "fr": "Hôpital où la personne sinistrée a été soignée.",
+    "nl": "Ziekenhuis waar de gewonde persoon werd behandeld."
+   },
+   "$ref": "#/$defs/PartyHospital"
+  },
+  "certifiedPhysician": {
+   "description": "Certified medical doctor who examined the damaged person.",
+   "description_i18n": {
+    "fr": "Médecin agréé ayant examiné la personne sinistrée.",
+    "nl": "Erkende geneesheer die de gewonde persoon heeft onderzocht."
+   },
+   "$ref": "#/$defs/PartyCertifiedMedicalDoctor"
+  }
+ },
+ "$defs": {
+  "PartyDamagedPerson": {
+   "title": "PartyDamagedPerson",
+   "description": "Damaged person — standalone identification block carrying the injured person's party identifications, seat identifier, mutuality affiliation type and permanent incapacity percentage.",
+   "description_i18n": {
+    "fr": "Personne sinistrée — bloc d'identification autonome portant les identifications de partie de la personne lésée, l'identifiant de siège, le type d'affiliation mutuelle et le pourcentage d'incapacité permanente.",
+    "nl": "Gewonde persoon — autonoom identificatieblok met de partij-identificaties van de getroffen persoon, de zetelidentificator, het type mutualiteitsaansluiting en het percentage blijvende ongeschiktheid."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the damaged person.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie pour la personne sinistrée.",
+      "nl": "Partij-identificatie-vermeldingen voor de gewonde persoon."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identification of the damaged person.",
+     "description_i18n": {
+      "fr": "Identification de siège ou de filiale de la personne sinistrée.",
+      "nl": "Zetel- of dochteronderneming-identificatie van de gewonde persoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "mutualityAffiliationType": {
+     "description": "Mutual insurance coverage type for the damaged person.",
+     "description_i18n": {
+      "fr": "Type de couverture d'assurance mutuelle pour la personne sinistrée.",
+      "nl": "Type mutualiteitsverzekeringsdekking voor de gewonde persoon."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+      },
+      {
+       "properties": {
+        "attributeValueCoded": {
+         "description": "Coded value narrowed to the mutual insurance coverage code list.",
+         "description_i18n": {
+          "fr": "Valeur codée restreinte à la liste de codes de couverture d'assurance mutuelle.",
+          "nl": "Gecodeerde waarde beperkt tot de codelijst voor mutualiteitsverzekeringsdekking."
+         },
+         "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/mutualityAffiliationType_V1.json"
+        }
+       }
+      }
+     ]
+    },
+    "permanentDisabilityPercentage": {
+     "description": "Percentage of permanent incapacity assessed for the damaged person.",
+     "description_i18n": {
+      "fr": "Pourcentage d'incapacité permanente évalué pour la personne sinistrée.",
+      "nl": "Percentage blijvende ongeschiktheid vastgesteld voor de gewonde persoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    }
+   }
+  },
+  "PartyUsualDoctor": {
+   "title": "PartyUsualDoctor",
+   "description": "Usual treating physician — standalone identification block carrying the doctor's party identifications, seat identifier, name, address, phone number and file tracking link.",
+   "description_i18n": {
+    "fr": "Médecin traitant habituel — bloc d'identification autonome portant les identifications de partie du médecin, l'identifiant de siège, le nom, l'adresse, le numéro de téléphone et le lien de suivi de dossier.",
+    "nl": "Gewoonlijke behandelende arts — autonoom identificatieblok met de partij-identificaties van de arts, de zetelidentificator, de naam, het adres, het telefoonnummer en de dossieropvolgingslink."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the usual doctor.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie pour le médecin traitant habituel.",
+      "nl": "Partij-identificatie-vermeldingen voor de gewoonlijke behandelende arts."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identification of the usual doctor.",
+     "description_i18n": {
+      "fr": "Identification de siège ou de filiale du médecin traitant habituel.",
+      "nl": "Zetel- of dochteronderneming-identificatie van de gewoonlijke behandelende arts."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name of the usual doctor.",
+     "description_i18n": {
+      "fr": "Nom officiel du médecin traitant habituel.",
+      "nl": "Officiële naam van de gewoonlijke behandelende arts."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address of the usual doctor.",
+     "description_i18n": {
+      "fr": "Adresse officielle du médecin traitant habituel.",
+      "nl": "Officieel adres van de gewoonlijke behandelende arts."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number of the usual doctor.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé du médecin traitant habituel.",
+      "nl": "Privételefoonnummer van de gewoonlijke behandelende arts."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "fileTrackingURL": {
+     "description": "Tracking link for the usual doctor's file.",
+     "description_i18n": {
+      "fr": "Lien de suivi du dossier du médecin traitant habituel.",
+      "nl": "Opvolgingslink voor het dossier van de gewoonlijke behandelende arts."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   }
+  },
+  "PartyHospital": {
+   "title": "PartyHospital",
+   "description": "Hospital — standalone identification block carrying the hospital's party identifications, seat identifier, name, address, phone number and file tracking link.",
+   "description_i18n": {
+    "fr": "Hôpital — bloc d'identification autonome portant les identifications de partie de l'hôpital, l'identifiant de siège, le nom, l'adresse, le numéro de téléphone et le lien de suivi de dossier.",
+    "nl": "Ziekenhuis — autonoom identificatieblok met de partij-identificaties van het ziekenhuis, de zetelidentificator, de naam, het adres, het telefoonnummer en de dossieropvolgingslink."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the hospital.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie pour l'hôpital.",
+      "nl": "Partij-identificatie-vermeldingen voor het ziekenhuis."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identification of the hospital.",
+     "description_i18n": {
+      "fr": "Identification de siège ou de filiale de l'hôpital.",
+      "nl": "Zetel- of dochteronderneming-identificatie van het ziekenhuis."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name of the hospital.",
+     "description_i18n": {
+      "fr": "Nom officiel de l'hôpital.",
+      "nl": "Officiële naam van het ziekenhuis."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address of the hospital.",
+     "description_i18n": {
+      "fr": "Adresse officielle de l'hôpital.",
+      "nl": "Officieel adres van het ziekenhuis."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number of the hospital.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé de l'hôpital.",
+      "nl": "Privételefoonnummer van het ziekenhuis."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "fileTrackingURL": {
+     "description": "Tracking link for the hospital's file.",
+     "description_i18n": {
+      "fr": "Lien de suivi du dossier de l'hôpital.",
+      "nl": "Opvolgingslink voor het dossier van het ziekenhuis."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   }
+  },
+  "PartyCertifiedMedicalDoctor": {
+   "title": "PartyCertifiedMedicalDoctor",
+   "description": "Certified medical doctor — standalone identification block carrying the physician's party identifications, seat identifier, name, address, check-up and document dates, phone number, communication text and file tracking link.",
+   "description_i18n": {
+    "fr": "Médecin agréé — bloc d'identification autonome portant les identifications de partie du médecin, l'identifiant de siège, le nom, l'adresse, les dates de contrôle médical et d'envoi de document, le numéro de téléphone, le texte de communication et le lien de suivi de dossier.",
+    "nl": "Erkende geneesheer — autonoom identificatieblok met de partij-identificaties van de arts, de zetelidentificator, de naam, het adres, de datums van medische controle en documentverzending, het telefoonnummer, de communicatietekst en de dossieropvolgingslink."
+   },
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ],
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the certified medical doctor.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de partie pour le médecin agréé.",
+      "nl": "Partij-identificatie-vermeldingen voor de erkende geneesheer."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Seat or subsidiary identification of the certified medical doctor.",
+     "description_i18n": {
+      "fr": "Identification de siège ou de filiale du médecin agréé.",
+      "nl": "Zetel- of dochteronderneming-identificatie van de erkende geneesheer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+     "description": "Official name of the certified medical doctor.",
+     "description_i18n": {
+      "fr": "Nom officiel du médecin agréé.",
+      "nl": "Officiële naam van de erkende geneesheer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+     "description": "Official address of the certified medical doctor.",
+     "description_i18n": {
+      "fr": "Adresse officielle du médecin agréé.",
+      "nl": "Officieel adres van de erkende geneesheer."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "medicalExaminationDate": {
+     "description": "Date of the medical check-up.",
+     "description_i18n": {
+      "fr": "Date du contrôle médical.",
+      "nl": "Datum van de medische controle."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "documentSentDate": {
+     "description": "Date the document was sent.",
+     "description_i18n": {
+      "fr": "Date d'envoi du document.",
+      "nl": "Datum waarop het document is verzonden."
+     },
+     "type": "string",
+     "format": "date",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "privatePhoneNumber": {
+     "description": "Private telephone number of the certified medical doctor.",
+     "description_i18n": {
+      "fr": "Numéro de téléphone privé du médecin agréé.",
+      "nl": "Privételefoonnummer van de erkende geneesheer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 70
+    },
+    "communicationText": {
+     "description": "Free-text communication note.",
+     "description_i18n": {
+      "fr": "Note de communication en texte libre.",
+      "nl": "Vrije-tekst communicatienota."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    },
+    "fileTrackingURL": {
+     "description": "Tracking link for the certified medical doctor's file.",
+     "description_i18n": {
+      "fr": "Lien de suivi du dossier du médecin agréé.",
+      "nl": "Opvolgingslink voor het dossier van de erkende geneesheer."
+     },
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 350
+    }
+   }
+  }
+ }
+}

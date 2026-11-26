@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/fuelCode_V8.json",
+  "title": "FuelCode",
+  "description": "Telebib2 code list 'FuelCode' — version 8. Type of fuel.",
+  "description_i18n": {
+    "fr": "Type de carburant",
+    "nl": "Type brandstof"
+  },
+  "type": "string",
+  "oneOf": [
+    { "const": "1", "title": "Petrol" },
+    { "const": "10", "title": "Self-lubricating" },
+    { "const": "11", "title": "Diesel and LPG" },
+    { "const": "12", "title": "Electricity/LPG" },
+    { "const": "13", "title": "Bio-ethanol" },
+    { "const": "14", "title": "Electricity/hydrogen" },
+    { "const": "15", "title": "Natural gas and petrol" },
+    { "const": "2", "title": "Diesel" },
+    { "const": "20", "title": "Biodiesel" },
+    { "const": "21", "title": "Biodiesel/electricity" },
+    { "const": "22", "title": "Biodiesel/LPG" },
+    { "const": "25", "title": "LNG" },
+    { "const": "26", "title": "Petrol/LNG" },
+    { "const": "28", "title": "LNG/diesel" },
+    { "const": "29", "title": "Natural gas/diesel" },
+    { "const": "3", "title": "LPG and petrol" },
+    { "const": "30", "title": "LNG/Natural gas" },
+    { "const": "31", "title": "Benzin/Elektrizität/LPG" },
+    { "const": "32", "title": "Natural gas/LPG" },
+    { "const": "33", "title": "Diesel/Hydrogen" },
+    { "const": "4", "title": "Electricity" },
+    { "const": "5", "title": "Other" },
+    { "const": "6", "title": "Natural gas" },
+    { "const": "7", "title": "Electricity/Petrol" },
+    { "const": "8", "title": "Electricity/diesel" },
+    { "const": "9", "title": "Hydrogen" }
+  ]
+}

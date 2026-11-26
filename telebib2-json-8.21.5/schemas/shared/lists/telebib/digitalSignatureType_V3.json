@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/digitalSignatureType_V3.json",
+  "title": "DigitalSignatureType",
+  "description": "Telebib2 code list 'DigitalSignatureType' — version 3.",
+  "type": "string",
+  "enum": [ "no", "signedElectronicallyLevel1", "signedElectronicallyLevel2", "signedElectronicallyLevel3" ],
+  "x-enum-labels": {
+    "no": {
+      "fr": "Non",
+      "nl": "Neen"
+    },
+    "signedElectronicallyLevel1": {
+      "fr": "Habituelle",
+      "nl": "Gewone"
+    },
+    "signedElectronicallyLevel2": {
+      "fr": "Avancée",
+      "nl": "Geavanceerde"
+    },
+    "signedElectronicallyLevel3": {
+      "fr": "Qualifiée",
+      "nl": "Gekwalificeerde"
+    }
+  }
+}

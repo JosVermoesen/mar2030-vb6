@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/transmissionType_V2.json",
+  "title": "TransmissionType",
+  "description": "Telebib2 code list 'TransmissionType' — version 2.",
+  "type": "string",
+  "enum": [ "automaticTransmission", "standardTransmission", "semiAutomaticTransmission", "variableTransmission" ],
+  "x-enum-labels": {
+    "automaticTransmission": {
+      "fr": "Transmission automatique",
+      "nl": "Automatische transmissie"
+    },
+    "standardTransmission": {
+      "fr": "Transmission manuelle",
+      "nl": "Manuele transmissie"
+    },
+    "semiAutomaticTransmission": {
+      "fr": "Transmission semi-automatique",
+      "nl": "Semi-automatische transmissie"
+    },
+    "variableTransmission": {
+      "fr": "Transmission variable",
+      "nl": "Variabele transmissie"
+    }
+  }
+}

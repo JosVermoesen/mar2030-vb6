@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/fileStatus_V3.json",
+  "title": "FileStatus",
+  "description": "Telebib2 code list 'FileStatus' — version 3.",
+  "type": "string",
+  "enum": [ "closed", "transferredToTheCompany", "ongoing", "pendingDeclarationByBroker", "closedWithoutConsequences", "assistanceInProgressOrCompleted" ],
+  "x-enum-labels": {
+    "closed": {
+      "fr": "Clôturé",
+      "nl": "Afgesloten"
+    },
+    "transferredToTheCompany": {
+      "fr": "Transfert à la cie",
+      "nl": "Overgedragen aan mij"
+    },
+    "ongoing": {
+      "fr": "En cours",
+      "nl": "Lopende"
+    },
+    "pendingDeclarationByBroker": {
+      "fr": "En attente de déclaration par le courtier",
+      "nl": "In afwachting van aangifte door makelaar"
+    },
+    "closedWithoutConsequences": {
+      "fr": "Sans suite",
+      "nl": "Zonder gevolg"
+    },
+    "assistanceInProgressOrCompleted": {
+      "fr": "Assistance en cours ou terminée",
+      "nl": "Bijstand in uitvoering of afgehandeld"
+    }
+  }
+}

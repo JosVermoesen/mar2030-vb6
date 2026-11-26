@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/senderTypeCoded_V1.json",
+  "title": "SenderTypeCoded",
+  "description": "Telebib2 code list 'SenderTypeCoded' — version 1.",
+  "type": "string",
+  "enum": [ "sendingBroker", "sendingInsuraneCompany", "sendingCooperatingCompany", "sendingSubsidiaryCompany", "sendingCompanyClientLr", "sendingCompanyClient", "sendingNonAssociatedCompany", "sendingPolicyOrClaimManagerOrEditor", "sendingPortima", "sendingGboServices", "sendingSireusExchangePlatform", "sendingInformex", "sendingBCENumber", "sendingAssuralia", "sendingFSMANumber", "sendingCompany", "sendingAll", "sendingCommercialCollaborationAssociation", "sendingSoftwareSupplier", "sendingInspector", "sendingLawyer", "sendingProfessionalAssociation" ],
+  "x-enum-labels": {
+    "sendingBroker": {
+      "fr": "Courtier",
+      "nl": "Makelaar"
+    },
+    "sendingInsuraneCompany": {
+      "fr": "Compagnie",
+      "nl": "Maatschappij"
+    },
+    "sendingCooperatingCompany": {
+      "fr": "Compagnie coopératrice",
+      "nl": "Maatschappij coöperante"
+    },
+    "sendingSubsidiaryCompany": {
+      "fr": "Compagnie filiale",
+      "nl": "Dochtermaatschappij"
+    },
+    "sendingCompanyClientLr": {
+      "fr": "Compagnie cliente - LR",
+      "nl": "Maatschappij klant - LR"
+    },
+    "sendingCompanyClient": {
+      "fr": "Compagnie cliente",
+      "nl": "Maatschappij klant"
+    },
+    "sendingNonAssociatedCompany": {
+      "fr": "Compagnie non affiliée",
+      "nl": "Niet-aangesloten maatschappij"
+    },
+    "sendingPolicyOrClaimManagerOrEditor": {
+      "fr": "Gestionnaire/Rédacteur",
+      "nl": "Polis-, schadebeheerder/Redacteur"
+    },
+    "sendingPortima": {
+      "fr": "Portima",
+      "nl": "Portima"
+    },
+    "sendingGboServices": {
+      "fr": "GBO Services",
+      "nl": "GBO Services"
+    },
+    "sendingSireusExchangePlatform": {
+      "fr": "Sireus exchange platform",
+      "nl": "Sireus exchange platform"
+    },
+    "sendingInformex": {
+      "fr": "Informex",
+      "nl": "Informex"
+    },
+    "sendingBCENumber": {
+      "fr": "Numéro BCE",
+      "nl": "KBO nummer"
+    },
+    "sendingAssuralia": {
+      "fr": "Assuralia",
+      "nl": "Assuralia"
+    },
+    "sendingFSMANumber": {
+      "fr": "Numéro FSMA",
+      "nl": "FSMA nummer"
+    },
+    "sendingCompany": {
+      "fr": "Entreprise",
+      "nl": "Onderneming"
+    },
+    "sendingAll": {
+      "fr": "Tous",
+      "nl": "Allen"
+    },
+    "sendingCommercialCollaborationAssociation": {
+      "fr": "G.I.E.",
+      "nl": "E.S.V."
+    },
+    "sendingSoftwareSupplier": {
+      "fr": "SSCI",
+      "nl": "Softwarehuis"
+    },
+    "sendingInspector": {
+      "fr": "Inspecteur",
+      "nl": "Inspecteur"
+    },
+    "sendingLawyer": {
+      "fr": "Avocat",
+      "nl": "Advocaat"
+    },
+    "sendingProfessionalAssociation": {
+      "fr": "Union professionnelle",
+      "nl": "Beroepsvereniging"
+    }
+  }
+}

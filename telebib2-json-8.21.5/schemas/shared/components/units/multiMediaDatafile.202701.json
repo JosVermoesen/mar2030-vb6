@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/multiMediaDatafile.202701.json",
+  "title": "MultiMediaDatafile",
+  "description": "Multimedia datafile carrying a binary content (image, document, video) qualified by its file type, with the filename, content transfer encoding, datastring length and the actual datastring content. Used for embedding images of certificates, photos, scanned documents and videos directly in transport-layer/JSON exchanges.",
+  "description_i18n": {
+    "fr": "Fichier multimédia portant un contenu binaire (image, document, vidéo) qualifié par son type, avec le nom de fichier, l'encodage de transfert de contenu, la longueur du datastring et le contenu lui-même. Utilisé pour embarquer des images de certificats, photos, documents scannés et vidéos directement dans les échanges transport-layer/JSON.",
+    "nl": "Multimediabestand met binaire inhoud (afbeelding, document, video) gekwalificeerd door zijn type, met de bestandsnaam, content-transfer-encoding, datastringlengte en de eigenlijke datastring-inhoud. Gebruikt om afbeeldingen van attesten, foto's, gescande documenten en videos rechtstreeks in transport-layer/JSON-uitwisselingen op te nemen."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "multimediafileType": {
+      "description": "Type of multimedia file (file format). Should be constrained to a const value at the call site when the file type is fixed (e.g. 'jpegDatafile'). Left as a free enum for generic usages.",
+      "description_i18n": {
+        "fr": "Type de fichier multimédia (format). À contraindre à une valeur const au call site quand le type de fichier est fixe (ex. 'jpegDatafile'). Laissé en enum libre pour les usages génériques.",
+        "nl": "Type multimediabestand (formaat). Te beperken tot een const-waarde op de aanroepplaats wanneer het bestandstype vast is (bv. 'jpegDatafile'). Gelaten als vrije enum voor generiek gebruik."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/multimediafileTypeCode_V1.json"
+    },
+    "multimediafileName": {
+      "description": "Name of the multimedia file, including its extension.",
+      "description_i18n": {
+        "fr": "Nom du fichier multimédia, extension comprise.",
+        "nl": "Naam van het multimediabestand, inclusief de extensie."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "mIMElikeContentTransferEncoding": {
+      "description": "MIME-like content transfer encoding of the datastring (typically '001' for base64).",
+      "description_i18n": {
+        "fr": "Encodage de transfert de contenu de type MIME du datastring (généralement '001' pour base64).",
+        "nl": "MIME-achtige content-transfer-encoding van de datastring (typisch '001' voor base64)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3
+    },
+    "datastringLength": {
+      "description": "Length of the datastring (number of characters in the encoded representation).",
+      "description_i18n": {
+        "fr": "Longueur du datastring (nombre de caractères dans la représentation encodée).",
+        "nl": "Lengte van de datastring (aantal tekens in de gecodeerde representatie)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "datastring": {
+      "description": "Encoded content of the multimedia file (typically base64-encoded binary).",
+      "description_i18n": {
+        "fr": "Contenu encodé du fichier multimédia (généralement binaire encodé en base64).",
+        "nl": "Gecodeerde inhoud van het multimediabestand (typisch base64-gecodeerd binair)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 32767
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRod01x.202701.json",
+  "title": "EvtRod01x",
+  "description": "Building-family event risk-object data extending evtRodGen for a building, contents, caravan, property estate, equipment, furniture or real-estate embellishments. Carries the risk address, building attributes, the creditor and the furniture sub-objects.",
+  "description_i18n": {
+    "fr": "Donnees d'objet de risque famille batiment etendant evtRodGen pour un batiment, contenu, caravane, patrimoine immobilier, materiel, mobilier ou embellissements immobiliers. Porte l'adresse du risque, les attributs du batiment, le creancier et les sous-objets mobilier.",
+    "nl": "Risico-objectgegevens gebouwfamilie die evtRodGen uitbreiden voor een gebouw, inhoud, caravan, vastgoed, materieel, meubilair of vastgoedverfraaiingen. Bevat het risico-adres, gebouwattributen, de schuldeiser en de meubilair-subobjecten."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant for the building family of this claim event fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque pour la famille bâtiment de ce fragment d'événement de sinistre.",
+        "nl": "Discriminant van het risicoobjecttype voor de gebouw-familie van dit schadegevalfragment."
+      },
+      "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments" ]
+    },
+    "riskObjectIdentification": {
+      "description": "Risk object identification details (identifier, code list, name). Up to three.",
+      "description_i18n": {
+        "fr": "Détails d'identification de l'objet de risque (identifiant, liste de codes, nom). Jusqu'à trois.",
+        "nl": "Identificatiegegevens van het risico-object (identificator, codelijst, naam). Tot drie."
+      },
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json"
+      }
+    },
+    "isRiskAddressSameAsPolicyHolderAddress": {
+      "description": "Indicates whether the risk location address is the same as the policy holder's address.",
+      "description_i18n": {
+        "fr": "Indique si l'adresse de la localisation du risque est identique à celle du preneur d'assurance.",
+        "nl": "Geeft aan of het adres van de risicolocatie gelijk is aan het adres van de verzekeringnemer."
+      },
+      "type": "boolean"
+    },
+    "riskAddress": {
+      "description": "Address where the insured risk object is located.",
+      "description_i18n": {
+        "fr": "Adresse où se situe l'objet de risque assuré.",
+        "nl": "Adres waar het verzekerde risico-object zich bevindt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "buildingUse": {
+      "description": "Use of the building.",
+      "description_i18n": {
+        "fr": "Usage du bâtiment.",
+        "nl": "Gebruik van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingUse_V3.json"
+    },
+    "relationshipBetweenPolicyHolderAndRiskObject": {
+      "description": "Category of the policy holder in relation to the risk object.",
+      "description_i18n": {
+        "fr": "Catégorie du preneur d'assurance par rapport à l'objet de risque.",
+        "nl": "Categorie van de verzekeringnemer ten opzichte van het risico-object."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipBetweenPolicyHolderAndRiskObject_V6.json"
+    },
+    "insuredRiskUsageDescription": {
+      "description": "Free-text description of the use of the insured risk.",
+      "description_i18n": {
+        "fr": "Description en texte libre de l'usage du risque assuré.",
+        "nl": "Vrije-tekstomschrijving van het gebruik van het verzekerde risico."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "creditor": {
+      "description": "Creditor party noted on the insured building risk object.",
+      "description_i18n": {
+        "fr": "Partie créancière mentionnée sur l'objet de risque bâtiment assuré.",
+        "nl": "Schuldeiserpartij vermeld op het verzekerde gebouwrisicoobject."
+      },
+      "$ref": "#/$defs/PartyCreditor"
+    },
+    "guarantees": {
+      "description": "Guarantees (ICD) applicable to this risk-object block. At least one.",
+      "description_i18n": {
+        "fr": "Garanties (ICD) applicables a ce bloc objet de risque. Au moins une.",
+        "nl": "Waarborgen (ICD) van toepassing op dit risico-objectblok. Ten minste een."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Guarantee"
+      }
+    },
+    "householdContent": {
+      "description": "Subsidiary risk objects describing furniture and household effects insured within the building. Each entry covers one furniture and effects sub-object.",
+      "description_i18n": {
+        "fr": "Sous-objets de risque décrivant le mobilier et les effets mobiliers assurés au sein du bâtiment. Chaque entrée couvre un sous-objet mobilier et effets.",
+        "nl": "Subrisicoobjecten die het binnen het gebouw verzekerde meubilair en huisraad beschrijven. Elke vermelding dekt één sub-object meubilair en huisraad."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "subobjectIdentifier": {
+            "description": "Identifier of the furniture and effects sub-object.",
+            "description_i18n": {
+              "fr": "Identifiant du sous-objet mobilier et effets.",
+              "nl": "Identificatie van het sub-object meubilair en huisraad."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 17
+          },
+          "subobjectIdentifierDetail": {
+            "description": "Code list context and free-text name qualifying the sub-object identifier.",
+            "description_i18n": {
+              "fr": "Contexte de liste de codes et nom libre qualifiant l'identifiant du sous-objet.",
+              "nl": "Codelijstcontext en vrije naam die de identificator van het sub-object kwalificeren."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+          },
+          "furnitureCapitalUnit": {
+            "description": "Unit in which the furniture capital is expressed.",
+            "description_i18n": {
+              "fr": "Unité dans laquelle le capital mobilier est exprimé.",
+              "nl": "Eenheid waarin het meubilairkapitaal wordt uitgedrukt."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "description": "Coded furniture capital unit narrowed to the furniture capital unit code list.",
+                    "description_i18n": {
+                      "fr": "Unité de capital mobilier codée restreinte à la liste des codes d'unité de capital mobilier.",
+                      "nl": "Gecodeerde meubilairkapitaaleenheid beperkt tot de codelijst voor meubilairkapitaaleenheden."
+                    },
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/furnitureCapitalUnit_V2.json"
+                  }
+                }
+              }
+            ]
+          },
+          "maximumInsuredAmount": {
+            "description": "Maximum insured capital for this furniture and effects sub-object, with optional indexation details.",
+            "description_i18n": {
+              "fr": "Capital assuré maximum pour ce sous-objet mobilier et effets, avec détails d'indexation optionnels.",
+              "nl": "Maximaal verzekerd kapitaal voor dit sub-object meubilair en huisraad, met optionele indexatiedetails."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "PartyCreditor": {
+      "title": "PartyCreditor",
+      "description": "Creditor party of the insured building risk object — the mortgagee or pledgee whose interest is noted on the contract. Carries its own party identifications, seat identifier, official name and creditor type.",
+      "description_i18n": {
+        "fr": "Partie créancière de l'objet de risque bâtiment assuré — le créancier hypothécaire ou gagiste dont l'intérêt est mentionné au contrat. Porte ses propres identifications de partie, son identifiant de siège, sa dénomination officielle et son type de créancier.",
+        "nl": "Schuldeiserpartij van het verzekerde gebouwrisicoobject — de hypotheek- of pandhouder wiens belang op het contract is vermeld. Draagt zijn eigen partij-identificaties, vestigingsidentificatie, officiële naam en schuldeiserstype."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identifications of the creditor (up to three slots: regulator, company-specific and broker-specific).",
+          "description_i18n": {
+            "fr": "Identifications de la partie créancière (jusqu'à trois emplacements: régulateur, spécifique à la compagnie et spécifique au courtier).",
+            "nl": "Partij-identificaties van de schuldeiser (tot drie posities: regelgever, bedrijfsspecifiek en makelaarspecifiek)."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3,
+          "allOf": [
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "codeListIdentifier": {
+                    "const": "valueSpecificToTheCompany"
+                  }
+                },
+                "required": [ "codeListIdentifier" ]
+              }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "codeListIdentifier": {
+                    "const": "valueSpecificToTheBroker"
+                  }
+                },
+                "required": [ "codeListIdentifier" ]
+              }
+            }
+          ]
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identification of the creditor.",
+          "description_i18n": {
+            "fr": "Identification du siège ou de la filiale du créancier.",
+            "nl": "Vestigings- of dochteridentificatie van de schuldeiser."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the creditor.",
+          "description_i18n": {
+            "fr": "Dénomination officielle du créancier.",
+            "nl": "Officiële naam van de schuldeiser."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "creditorType": {
+          "description": "Type of creditor.",
+          "description_i18n": {
+            "fr": "Type de créancier.",
+            "nl": "Type schuldeiser."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded creditor type narrowed to the creditor code list.",
+                  "description_i18n": {
+                    "fr": "Type de créancier codé restreint à la liste des codes de créancier.",
+                    "nl": "Gecodeerd schuldeiserstype beperkt tot de schuldeisercodelijst."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/creditorType_V1.json"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Guarantee": {
+      "title": "Guarantee",
+      "description": "One guarantee (ICD) of the event risk object: its qualifier and optional free name, an optional deductible, and the covers it groups.",
+      "description_i18n": {
+        "fr": "Une garantie (ICD) de l'objet de risque de l'evenement : son qualifiant et son nom libre optionnel, une franchise optionnelle, et les couvertures qu'elle regroupe.",
+        "nl": "Een waarborg (ICD) van het gebeurtenis-risico-object: zijn kwalificator en optionele vrije naam, een optionele vrijstelling, en de dekkingen die hij groepeert."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "guaranteeType" ],
+      "properties": {
+        "guaranteeType": {
+          "description": "Guarantee type qualifier.",
+          "description_i18n": {
+            "fr": "Qualifiant du type de garantie.",
+            "nl": "Kwalificator van het waarborgtype."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json"
+        },
+        "guaranteeDetail": {
+          "description": "Optional guarantee detail: the code list identifier, the responsible agency, and the free-text guarantee name.",
+          "description_i18n": {
+            "fr": "Detail optionnel de la garantie: l'identifiant de la liste de codes, l'agence responsable et le nom libre de la garantie.",
+            "nl": "Optioneel waarborgdetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstnaam van de waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+        },
+        "formula": {
+          "description": "Rating/pricing formula (IFD) attached to this guarantee.",
+          "description_i18n": {
+            "fr": "Formule de tarification (IFD) attachée à cette garantie.",
+            "nl": "Tariferingsformule (IFD) gekoppeld aan deze waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json"
+        },
+        "deductibleAmount": {
+          "description": "Deductible borne by the insured for this guarantee, with its optional index context.",
+          "description_i18n": {
+            "fr": "Franchise a charge de l'assure pour cette garantie, avec son contexte d'indexation optionnel.",
+            "nl": "Vrijstelling ten laste van de verzekerde voor deze dekking, met haar optionele indexcontext."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "coverages": {
+          "description": "Covers (IDD) grouped within this guarantee.",
+          "description_i18n": {
+            "fr": "Couvertures (IDD) regroupees dans cette garantie.",
+            "nl": "Dekkingen (IDD) gegroepeerd binnen deze waarborg."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/coverIdentificationDetail.202701.json"
+          }
+        }
+      }
+    }
+  }
+}

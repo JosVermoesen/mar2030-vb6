@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/projectWithoutCoverAcceptanceStatus_V1.json",
+  "title": "ProjectWithoutCoverAcceptanceStatus",
+  "description": "Telebib2 code list 'ProjectWithoutCoverAcceptanceStatus' — version 1.",
+  "type": "string",
+  "enum": [ "noConsequences", "refusedByTheCompany", "refusedByTheCustomer", "underStudyWithoutCoverage", "acceptedWithoutCoverage", "acceptedIncludingChangesWithoutCoverage" ],
+  "x-enum-labels": {
+    "noConsequences": {
+      "fr": "Mise sans suite",
+      "nl": "Zonder gevolg"
+    },
+    "refusedByTheCompany": {
+      "fr": "Refus par la compagnie",
+      "nl": "Geweigerd door de maatschappij"
+    },
+    "refusedByTheCustomer": {
+      "fr": "Refus par le client",
+      "nl": "Geweigerd door de klant"
+    },
+    "underStudyWithoutCoverage": {
+      "fr": "A l'examen sans couverture",
+      "nl": "Ter studie zonder dekking"
+    },
+    "acceptedWithoutCoverage": {
+      "fr": "Acceptation sans couverture",
+      "nl": "Aanvaard zonder dekking"
+    },
+    "acceptedIncludingChangesWithoutCoverage": {
+      "fr": "Acceptation avec modification sans couverture",
+      "nl": "Aanvaard met wijziging zonder dekking"
+    }
+  }
+}

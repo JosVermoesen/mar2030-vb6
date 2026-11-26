@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingNature_V1.json",
+  "title": "BuildingNature",
+  "description": "Telebib2 code list 'BuildingNature' — version 1.",
+  "type": "string",
+  "enum": [ "tradingHouse", "factoryInBrickAndPans", "factoryWithIndustrialSheds", "farm", "skyscraper", "church", "shedInBrickAndRoofTiles", "industrialShed", "educationalInstitution", "hospital", "elderlyNursingHome", "cultureCentre", "monastery", "abbey", "hotel", "motel", "shoppingCentre", "buildingForTradeFairs", "exhibitionHall", "museum", "cinema", "theatre", "spectacleHall", "multipurposeRoom", "inflatableStructure", "barracks", "classifiedHome", "medievalWalls", "station", "conservatory", "stadium", "tentsAndMarquees", "highVoltageCabin", "buildingSiteShed", "religiousBuildingsAndStructures" ],
+  "x-enum-labels": {
+    "tradingHouse": {
+      "fr": "Maison de commerce",
+      "nl": "Handelshuis"
+    },
+    "factoryInBrickAndPans": {
+      "fr": "Usine en briques et tuiles",
+      "nl": "Fabriek in baksteen en pannen"
+    },
+    "factoryWithIndustrialSheds": {
+      "fr": "Usine à hangars industriels",
+      "nl": "Fabriek met industriële loodsen"
+    },
+    "farm": {
+      "fr": "Ferme",
+      "nl": "Boerderij"
+    },
+    "skyscraper": {
+      "fr": "Gratte-ciel",
+      "nl": "Wolkenkrabber"
+    },
+    "church": {
+      "fr": "Eglise",
+      "nl": "Kerk"
+    },
+    "shedInBrickAndRoofTiles": {
+      "fr": "Hangar en briques et tuiles",
+      "nl": "Loods in baksteen en pannen"
+    },
+    "industrialShed": {
+      "fr": "Hangar industriel",
+      "nl": "Industriële loods"
+    },
+    "educationalInstitution": {
+      "fr": "Institution d'enseignement",
+      "nl": "Onderwijsinstelling"
+    },
+    "hospital": {
+      "fr": "Hôpital",
+      "nl": "Ziekenhuis"
+    },
+    "elderlyNursingHome": {
+      "fr": "Maison de repos",
+      "nl": "Bejaardenrusthuis"
+    },
+    "cultureCentre": {
+      "fr": "Centre culturel",
+      "nl": "Cultureel centrum"
+    },
+    "monastery": {
+      "fr": "Couvent",
+      "nl": "Klooster"
+    },
+    "abbey": {
+      "fr": "Abbaye",
+      "nl": "Abdij"
+    },
+    "hotel": {
+      "fr": "Hotel",
+      "nl": "Hotel"
+    },
+    "motel": {
+      "fr": "Motel",
+      "nl": "Motel"
+    },
+    "shoppingCentre": {
+      "fr": "Centre commercial",
+      "nl": "Shoppingcenter"
+    },
+    "buildingForTradeFairs": {
+      "fr": "Bâtiment à foires commerciales",
+      "nl": "Gebouw voor handelsbeurzen"
+    },
+    "exhibitionHall": {
+      "fr": "Salle d'exposition",
+      "nl": "Tentoonstellingszaal"
+    },
+    "museum": {
+      "fr": "Musée",
+      "nl": "Museum"
+    },
+    "cinema": {
+      "fr": "Cinéma",
+      "nl": "Bioscoop"
+    },
+    "theatre": {
+      "fr": "Théatre",
+      "nl": "Theater"
+    },
+    "spectacleHall": {
+      "fr": "Salle de spectacles",
+      "nl": "Schouwspelzaal"
+    },
+    "multipurposeRoom": {
+      "fr": "Salle polyvalente",
+      "nl": "Polyvalente zaal"
+    },
+    "inflatableStructure": {
+      "fr": "Structure gonflable",
+      "nl": "Opblaasbare structuur"
+    },
+    "barracks": {
+      "fr": "Caserne",
+      "nl": "Kazerne"
+    },
+    "classifiedHome": {
+      "fr": "Demeure classée",
+      "nl": "Geklasseerde woonst"
+    },
+    "medievalWalls": {
+      "fr": "Enceinte médiévale",
+      "nl": "Middeleeuwse omwalling"
+    },
+    "station": {
+      "fr": "Gare",
+      "nl": "Station"
+    },
+    "conservatory": {
+      "fr": "Serre",
+      "nl": "Serre"
+    },
+    "stadium": {
+      "fr": "Stade",
+      "nl": "Stadion"
+    },
+    "tentsAndMarquees": {
+      "fr": "Tentes et chapiteaux",
+      "nl": "Tenten en circustenten"
+    },
+    "highVoltageCabin": {
+      "fr": "Cabine à haute tension",
+      "nl": "Hoogspanningscabine"
+    },
+    "buildingSiteShed": {
+      "fr": "Baraquement sur chantier",
+      "nl": "Werfkeet"
+    },
+    "religiousBuildingsAndStructures": {
+      "fr": "Edifice religieux",
+      "nl": "Religieus bouwwerk"
+    }
+  }
+}

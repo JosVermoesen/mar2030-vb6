@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasDriverDataAvailabilityProcesscode_V1.json",
+  "title": "SasDriverDataAvailabilityProcesscode",
+  "description": "Telebib2 code list 'SasDriverDataAvailabilityProcesscode' — version 1.",
+  "type": "string",
+  "enum": [ "driverKnown", "driverUnknown", "noDriver" ],
+  "x-enum-labels": {
+    "driverKnown": {
+      "fr": "Conducteur connu",
+      "nl": "Bestuurder bekend"
+    },
+    "driverUnknown": {
+      "fr": "Conducteur inconnu",
+      "nl": "Bestuurder onbekend"
+    },
+    "noDriver": {
+      "fr": "Sans conducteur",
+      "nl": "Zonder bestuurder"
+    }
+  }
+}

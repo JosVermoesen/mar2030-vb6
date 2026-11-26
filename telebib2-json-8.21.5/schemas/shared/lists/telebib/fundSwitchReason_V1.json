@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/fundSwitchReason_V1.json",
+  "title": "FundSwitchReason",
+  "description": "Telebib2 code list 'FundSwitchReason' — version 1.",
+  "type": "string",
+  "enum": [ "policyholder", "contractualStopLoss", "contractualProfitLocking", "contractualDripFeed", "contractualReinvestment", "contractualFundExecution" ],
+  "x-enum-labels": {
+    "policyholder": {
+      "fr": "Initiative du preneur",
+      "nl": "Initiatief verzekeringnemer"
+    },
+    "contractualStopLoss": {
+      "fr": "Contractuel - Stop Loss",
+      "nl": "Contractueel - Stop Loss"
+    },
+    "contractualProfitLocking": {
+      "fr": "Contractuel - Profit Locking",
+      "nl": "Contractueel - Profit Locking"
+    },
+    "contractualDripFeed": {
+      "fr": "Contractuel - Drip Feed",
+      "nl": "Contractueel - Drip Feed"
+    },
+    "contractualReinvestment": {
+      "fr": "Contractuel - Re-investissement",
+      "nl": "Contractueel - Herinvestering"
+    },
+    "contractualFundExecution": {
+      "fr": "Contractuel - Résiliation du fonds",
+      "nl": "Contractueel - Stopzetting fonds"
+    }
+  }
+}

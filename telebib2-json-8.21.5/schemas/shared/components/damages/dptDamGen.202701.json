@@ -1,0 +1,675 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamGen.202701.json",
+  "title": "DptDamGen",
+  "description": "Common loss/damage data for a claim (DAM generic base). Exposes the lossQualifier discriminator routing to the type-specific extension (dptDam001 material, dptDam002 bodily, dptDam003 financial/moral). Carries the damaged objects, the settlement block, and the risk objects.",
+  "description_i18n": {
+    "fr": "Donnees communes de perte/dommage pour un sinistre (base generique DAM). Expose le discriminant lossQualifier routant vers l'extension specifique (dptDam001 materiel, dptDam002 corporel, dptDam003 financier/moral). Porte les objets endommages, le bloc de reglement et les objets de risque.",
+    "nl": "Gemeenschappelijke verlies-/schadegegevens voor een schadegeval (generieke DAM-basis). Stelt de lossQualifier-discriminator ter beschikking die routeert naar de type-specifieke uitbreiding (dptDam001 materieel, dptDam002 lichamelijk, dptDam003 financieel/moreel). Bevat de beschadigde voorwerpen, het afwikkelingsblok en de risico-objecten."
+  },
+  "type": "object",
+  "properties": {
+    "lossQualifier": {
+      "description": "Discriminator selecting which typed loss/damage extension is carried. The conditional if/then chain narrows this slot to bind the appropriate family-specific extension (material, bodily, or financial/moral).",
+      "description_i18n": {
+        "fr": "Discriminant indiquant le type d'extension de perte/dommage transporte. La chaine conditionnelle if/then restreint cette valeur pour composer l'extension specifique appropriee (materiel, corporel, ou financier/moral).",
+        "nl": "Discriminator die aanduidt welke getypeerde verlies-/schade-uitbreiding wordt gedragen. De conditionele if/then-keten beperkt deze waarde om de juiste familie-specifieke uitbreiding samen te voegen (materieel, lichamelijk, of financieel/moreel)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/lossQualifier_V1.json"
+    },
+    "damagedObjects": {
+      "description": "Damaged objects involved in this loss. Each entry is a generic damaged-object payload typed by its own objectQualifier.",
+      "description_i18n": {
+        "fr": "Objets endommages impliques dans cette perte. Chaque entree est un payload d'objet endommage generique type par son propre objectQualifier.",
+        "nl": "Beschadigde voorwerpen betrokken bij dit verlies. Elke vermelding is een generieke schade-objectpayload getypeerd door zijn eigen objectQualifier."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDodGen.202701.json"
+      }
+    },
+    "settlements": {
+      "description": "Settlement details describing how the damage is paid out.",
+      "description_i18n": {
+        "fr": "Détails de règlement décrivant comment le dommage est payé.",
+        "nl": "Afwikkelingsdetails die beschrijven hoe de schade wordt uitbetaald."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Settlement"
+      }
+    },
+    "riskObjects": {
+      "description": "Risk objects involved in this loss. Each entry carries the object's make/model, situation and guarantees.",
+      "description_i18n": {
+        "fr": "Objets de risque impliques dans cette perte. Chaque entree porte la marque/modele de l'objet, sa situation et ses garanties.",
+        "nl": "Risico-objecten betrokken bij dit verlies. Elke vermelding bevat het merk/model, de ligging en de waarborgen van het object."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/RiskObject"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "lossQualifier": {
+            "const": "lossMaterial"
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDam001.202701.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "lossQualifier": {
+            "const": "lossPhysical"
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDam002.202501.json"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "lossQualifier": {
+            "enum": [ "lossFinancial", "lossMoral", "lossGeneric" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/damages/dptDam003.202501.json"
+      }
+    }
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "Settlement": {
+      "title": "Settlement",
+      "description": "Settlement block describing how a damage is paid: accounting and period dates, assessment and account references, payment nature/means/addressee codes, the paid amount and any free-text communication.",
+      "description_i18n": {
+        "fr": "Bloc de règlement décrivant le paiement d'un dommage : dates comptables et de période, références d'expertise et de compte, codes de nature/moyen/destinataire du paiement, montant payé et texte de communication libre.",
+        "nl": "Afwikkelingsblok dat beschrijft hoe een schade wordt betaald: boekhoud- en periodedatums, expertise- en rekeningreferenties, codes voor aard/middel/bestemmeling van de betaling, betaald bedrag en vrije communicatietekst."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bookingDate": {
+          "description": "Accounting date of the settlement.",
+          "description_i18n": {
+            "fr": "Date comptable du règlement.",
+            "nl": "Boekhoudkundige datum van de afwikkeling."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "periodStartDate": {
+          "description": "Start date of the period covered by the settlement.",
+          "description_i18n": {
+            "fr": "Date de début de la période couverte par le règlement.",
+            "nl": "Begindatum van de periode die door de afwikkeling wordt gedekt."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "periodEndDate": {
+          "description": "End date of the period covered by the settlement.",
+          "description_i18n": {
+            "fr": "Date de fin de la période couverte par le règlement.",
+            "nl": "Einddatum van de periode die door de afwikkeling wordt gedekt."
+          },
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "calculationNoteNumber": {
+          "description": "Reference of the assessment underlying the settlement.",
+          "description_i18n": {
+            "fr": "Référence de l'expertise sous-jacente au règlement.",
+            "nl": "Referentie van de expertise die aan de afwikkeling ten grondslag ligt."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed status value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur de statut restreinte dans ce contexte.",
+                    "nl": "Beperkte statuswaarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "producerAccountNumber": {
+          "description": "Reference of the agent's account linked to the settlement.",
+          "description_i18n": {
+            "fr": "Référence du compte de l'agent lié au règlement.",
+            "nl": "Referentie van de rekening van de agent gekoppeld aan de afwikkeling."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Narrowed status value for this context.",
+                  "description_i18n": {
+                    "fr": "Valeur de statut restreinte dans ce contexte.",
+                    "nl": "Beperkte statuswaarde in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ]
+        },
+        "paymentNature": {
+          "description": "Coded nature of the payment.",
+          "description_i18n": {
+            "fr": "Nature codée du paiement.",
+            "nl": "Gecodeerde aard van de betaling."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the nature-of-payment code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste des natures de paiement.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst van betalingsaard."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentNature_V2.json"
+                }
+              }
+            }
+          ]
+        },
+        "advanceOrBalancePayoutType": {
+          "description": "Coded indication of whether the payment is an advance or a balance.",
+          "description_i18n": {
+            "fr": "Indication codée précisant si le paiement est une avance ou un solde.",
+            "nl": "Gecodeerde aanduiding of de betaling een voorschot of een saldo is."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the advance-or-balance code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste avance-ou-solde.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst voorschot-of-saldo."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/advanceOrBalancePayoutType_V2.json"
+                }
+              }
+            }
+          ]
+        },
+        "paymentMethod": {
+          "description": "Coded means of payment used for the settlement.",
+          "description_i18n": {
+            "fr": "Moyen de paiement codé utilisé pour le règlement.",
+            "nl": "Gecodeerd betaalmiddel gebruikt voor de afwikkeling."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the means-of-payment code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste des moyens de paiement.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst van betaalmiddelen."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentMethod_V3.json"
+                }
+              }
+            }
+          ]
+        },
+        "paymentIssuerType": {
+          "description": "Coded identification of the paying party.",
+          "description_i18n": {
+            "fr": "Identification codée de la partie qui paie.",
+            "nl": "Gecodeerde identificatie van de betalende partij."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the paying-party code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste des parties payantes.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst van betalende partijen."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentIssuerType_V1.json"
+                }
+              }
+            }
+          ]
+        },
+        "recipientOfThePayment": {
+          "description": "Coded identification of the addressee of the payment.",
+          "description_i18n": {
+            "fr": "Identification codée du destinataire du paiement.",
+            "nl": "Gecodeerde identificatie van de bestemmeling van de betaling."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the addressee-of-payment code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste des destinataires du paiement.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst van bestemmelingen van de betaling."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfThePayment_V1.json"
+                }
+              }
+            }
+          ]
+        },
+        "isPaymentExecuted": {
+          "description": "Boolean indicator stating whether the payment has been carried out.",
+          "description_i18n": {
+            "fr": "Indicateur booléen précisant si le paiement a été effectué.",
+            "nl": "Booleaanse indicator die aangeeft of de betaling is uitgevoerd."
+          },
+          "type": "boolean"
+        },
+        "benefitAmount": {
+          "description": "Amount actually paid for the settlement.",
+          "description_i18n": {
+            "fr": "Montant effectivement payé pour le règlement.",
+            "nl": "Bedrag dat daadwerkelijk voor de afwikkeling is betaald."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "communicationText": {
+          "description": "Free-text communication attached to the settlement.",
+          "description_i18n": {
+            "fr": "Texte de communication libre attaché au règlement.",
+            "nl": "Vrije communicatietekst gekoppeld aan de afwikkeling."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350
+        },
+        "beneficiary": {
+          "description": "Beneficiary party of the settlement.",
+          "description_i18n": {
+            "fr": "Partie bénéficiaire du règlement.",
+            "nl": "Begunstigde partij van de afwikkeling."
+          },
+          "$ref": "#/$defs/PartyBeneficiary"
+        },
+        "paymentRecipient": {
+          "description": "Recipient-of-payment party of the settlement.",
+          "description_i18n": {
+            "fr": "Partie destinataire du paiement du règlement.",
+            "nl": "Partij die de betaling van de afwikkeling ontvangt."
+          },
+          "$ref": "#/$defs/PartyRecipientOfPayment"
+        }
+      }
+    },
+    "PartyBeneficiary": {
+      "title": "PartyBeneficiary",
+      "description": "Beneficiary party of the settlement — standalone identification block carrying its party identifications, seat identifier, official name and address, and beneficiary code.",
+      "description_i18n": {
+        "fr": "Partie bénéficiaire du règlement — bloc d'identification autonome portant ses identifications de partie, l'identifiant de siège, le nom et l'adresse officiels et le code bénéficiaire.",
+        "nl": "Begunstigde partij van de afwikkeling — zelfstandig identificatieblok met haar partij-identificaties, vestigingsidentificatie, officiële naam en adres, en begunstigdecode."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName", "officialAddress", "beneficiaryType" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identifications of the beneficiary.",
+          "description_i18n": {
+            "fr": "Identifications de la partie bénéficiaire.",
+            "nl": "Partij-identificaties van de begunstigde."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identifier of the beneficiary.",
+          "description_i18n": {
+            "fr": "Identifiant de siège ou de filiale du bénéficiaire.",
+            "nl": "Vestigings- of dochteridentificatie van de begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the beneficiary.",
+          "description_i18n": {
+            "fr": "Nom officiel du bénéficiaire.",
+            "nl": "Officiële naam van de begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the beneficiary.",
+          "description_i18n": {
+            "fr": "Adresse officielle du bénéficiaire.",
+            "nl": "Officieel adres van de begunstigde."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "beneficiaryType": {
+          "description": "Coded qualification of the beneficiary.",
+          "description_i18n": {
+            "fr": "Qualification codée du bénéficiaire.",
+            "nl": "Gecodeerde kwalificatie van de begunstigde."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the beneficiary code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste des codes bénéficiaire.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst van begunstigdecodes."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/beneficiaryType_V1.json"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "PartyRecipientOfPayment": {
+      "title": "PartyRecipientOfPayment",
+      "description": "Recipient-of-payment party of the settlement — standalone identification block carrying its party identifications, seat identifier, official name and bank account references.",
+      "description_i18n": {
+        "fr": "Partie destinataire du paiement — bloc d'identification autonome portant ses identifications de partie, l'identifiant de siège, le nom officiel et les références de compte bancaire.",
+        "nl": "Partij die de betaling ontvangt — zelfstandig identificatieblok met haar partij-identificaties, vestigingsidentificatie, officiële naam en bankrekeningreferenties."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "officialName" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identifications of the recipient of payment.",
+          "description_i18n": {
+            "fr": "Identifications de la partie destinataire du paiement.",
+            "nl": "Partij-identificaties van de ontvanger van de betaling."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identifier of the recipient of payment.",
+          "description_i18n": {
+            "fr": "Identifiant de siège ou de filiale du destinataire du paiement.",
+            "nl": "Vestigings- of dochteridentificatie van de ontvanger van de betaling."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the recipient of payment.",
+          "description_i18n": {
+            "fr": "Nom officiel du destinataire du paiement.",
+            "nl": "Officiële naam van de ontvanger van de betaling."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "bic": {
+          "description": "Bank Identifier Code of the recipient's account.",
+          "description_i18n": {
+            "fr": "Code d'identification bancaire du compte du destinataire.",
+            "nl": "Bankidentificatiecode van de rekening van de ontvanger."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "iban": {
+          "description": "International Bank Account Number of the recipient's account.",
+          "description_i18n": {
+            "fr": "Numéro de compte bancaire international du destinataire.",
+            "nl": "Internationaal bankrekeningnummer van de ontvanger."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "producerAccountNumber": {
+          "description": "Reference of the agent's account linked to the recipient.",
+          "description_i18n": {
+            "fr": "Référence du compte de l'agent lié au destinataire.",
+            "nl": "Referentie van de rekening van de agent gekoppeld aan de ontvanger."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        }
+      }
+    },
+    "RiskObject": {
+      "description": "A risk object involved in the loss, with its make/model, situation and guarantees.",
+      "description_i18n": {
+        "fr": "Un objet de risque implique dans la perte, avec sa marque/modele, sa situation et ses garanties.",
+        "nl": "Een risico-object betrokken bij het verlies, met merk/model, ligging en waarborgen."
+      },
+      "type": "object",
+      "properties": {
+        "objectQualifier": {
+          "description": "Discriminator identifying the type of risk object.",
+          "description_i18n": {
+            "fr": "Discriminant identifiant le type d'objet de risque.",
+            "nl": "Onderscheidende waarde die het type risico-object identificeert."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json"
+        },
+        "vehicleMakeModelType": {
+          "description": "Make, model and type designation of the vehicle.",
+          "description_i18n": {
+            "fr": "Marque, modele et designation de type du vehicule.",
+            "nl": "Merk, model en type-aanduiding van het voertuig."
+          },
+          "type": "object",
+          "properties": {
+            "makeName": {
+              "description": "Vehicle make (brand name).",
+              "description_i18n": {
+                "fr": "Marque du vehicule.",
+                "nl": "Merk van het voertuig."
+              },
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 35
+            },
+            "modelName": {
+              "description": "Vehicle model name.",
+              "description_i18n": {
+                "fr": "Nom du modele du vehicule.",
+                "nl": "Modelnaam van het voertuig."
+              },
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 35
+            },
+            "typeName": {
+              "description": "Vehicle type or variant designation.",
+              "description_i18n": {
+                "fr": "Designation du type ou de la variante du vehicule.",
+                "nl": "Type- of variantaanduiding van het voertuig."
+              },
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 35
+            }
+          }
+        },
+        "riskAddress": {
+          "description": "Situation (address) of the risk object.",
+          "description_i18n": {
+            "fr": "Situation (adresse) de l'objet de risque.",
+            "nl": "Ligging (adres) van het risico-object."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "guarantees": {
+          "description": "Guarantees applicable to this risk object.",
+          "description_i18n": {
+            "fr": "Garanties applicables a cet objet de risque.",
+            "nl": "Waarborgen van toepassing op dit risico-object."
+          },
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/ClaimGuarantee"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ClaimGuarantee": {
+      "description": "A guarantee/cover line of the risk object with its claim settlement amounts.",
+      "description_i18n": {
+        "fr": "Une ligne de garantie de l'objet de risque avec ses montants de reglement sinistre.",
+        "nl": "Een waarborglijn van het risico-object met de bijbehorende schaderegelingsbedragen."
+      },
+      "type": "object",
+      "properties": {
+        "guaranteeType": {
+          "description": "Discriminator identifying the guarantee.",
+          "description_i18n": {
+            "fr": "Discriminant identifiant la garantie.",
+            "nl": "Onderscheidende waarde die de waarborg identificeert."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json"
+        },
+        "guaranteeDetail": {
+          "description": "Coded guarantee detail (code list identifier, responsible agency and value).",
+          "description_i18n": {
+            "fr": "Detail code de la garantie (identifiant de liste, agence responsable et valeur).",
+            "nl": "Gecodeerd waarborgdetail (lijstidentificatie, verantwoordelijke instantie en waarde)."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+        },
+        "formula": {
+          "description": "Insurer-specific formula qualifying the guarantee.",
+          "description_i18n": {
+            "fr": "Formule propre a l'assureur qualifiant la garantie.",
+            "nl": "Verzekeraarspecifieke formule die de waarborg kwalificeert."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json"
+        },
+        "paymentNature": {
+          "description": "Coded nature of the payment.",
+          "description_i18n": {
+            "fr": "Nature codée du paiement.",
+            "nl": "Gecodeerde aard van de betaling."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+            {
+              "properties": {
+                "attributeValueCoded": {
+                  "description": "Coded value narrowed to the nature-of-payment code list.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste des natures de paiement.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst van betalingsaard."
+                  },
+                  "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentNature_V2.json"
+                }
+              }
+            }
+          ]
+        },
+        "deductibleAmount": {
+          "description": "Exemption (deductible) amount applied to the guarantee.",
+          "description_i18n": {
+            "fr": "Montant de franchise applique a la garantie.",
+            "nl": "Vrijstellingsbedrag toegepast op de waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "vatAmount": {
+          "description": "VAT amount on the guarantee.",
+          "description_i18n": {
+            "fr": "Montant de T.V.A. sur la garantie.",
+            "nl": "Btw-bedrag op de waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "benefitAmount": {
+          "description": "Amount paid for the guarantee.",
+          "description_i18n": {
+            "fr": "Montant de la prestation payee pour la garantie.",
+            "nl": "Uitbetaald bedrag voor de waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "amountToAddToBenefit": {
+          "description": "Amount to be added to the paid amount.",
+          "description_i18n": {
+            "fr": "Montant a ajouter au montant de la prestation.",
+            "nl": "Bedrag toe te voegen aan het uitbetaalde bedrag."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "amountToDeductFromBenefit": {
+          "description": "Amount to be deducted from the paid amount.",
+          "description_i18n": {
+            "fr": "Montant a deduire du montant de la prestation.",
+            "nl": "Bedrag af te trekken van het uitbetaalde bedrag."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "vatRate": {
+          "description": "VAT rate applicable to the claim.",
+          "description_i18n": {
+            "fr": "Pourcentage de T.V.A. applicable au sinistre.",
+            "nl": "Btw-tarief van toepassing op het schadegeval."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+        },
+        "claimVatRecoverabilityPercentage": {
+          "description": "Recovery percentage applied to the VAT rate for the claim.",
+          "description_i18n": {
+            "fr": "Pourcentage de recuperation applique sur le taux de T.V.A. pour le sinistre.",
+            "nl": "Recuperatiepercentage toegepast op het btw-tarief voor het schadegeval."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+        },
+        "communicationText": {
+          "description": "Free-text communication about the guarantee.",
+          "description_i18n": {
+            "fr": "Texte de communication libre sur la garantie.",
+            "nl": "Vrije communicatietekst over de waarborg."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350
+        }
+      },
+      "required": [ "guaranteeType" ],
+      "additionalProperties": false
+    }
+  },
+  "required": [ "lossQualifier" ]
+}

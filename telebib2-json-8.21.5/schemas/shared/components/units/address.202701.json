@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+  "title": "Address",
+  "description": "Generic postal address. All fields are optional; consuming schemas express mandatory fields via their own required arrays.",
+  "description_i18n": {
+    "fr": "Adresse postale générique. Tous les champs sont optionnels; les schémas consommateurs expriment les champs obligatoires via leurs propres tableaux required.",
+    "nl": "Generiek postadres. Alle velden zijn optioneel; consumerende schema's drukken verplichte velden uit via hun eigen required-arrays."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "streetName": {
+      "description": "Street name.",
+      "description_i18n": {
+        "fr": "Nom de la rue.",
+        "nl": "Straatnaam."
+      },
+      "type": "string",
+      "maxLength": 30
+    },
+    "houseNumber": {
+      "description": "House number.",
+      "description_i18n": {
+        "fr": "Numéro de maison.",
+        "nl": "Huisnummer."
+      },
+      "type": "string",
+      "maxLength": 11
+    },
+    "boxNumber": {
+      "description": "Box or apartment number.",
+      "description_i18n": {
+        "fr": "Numéro de boîte ou d'appartement.",
+        "nl": "Bus- of appartementnummer."
+      },
+      "type": "string",
+      "maxLength": 10
+    },
+    "busBoiteIndicator": {
+      "description": "Indicates whether the box number uses Belgian 'bus' notation or standard 'boîte' notation. Coded value.",
+      "description_i18n": {
+        "fr": "Indique si le numéro de boîte utilise la notation belge 'bus' ou la notation standard 'boîte'.",
+        "nl": "Geeft aan of het busnummer de Belgische 'bus'-notatie of de standaard 'boîte'-notatie gebruikt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/busBoiteIndicator_V1.json"
+    },
+    "addressExtension": {
+      "description": "Additional address information that does not fit elsewhere, e.g. building name, floor, c/o.",
+      "description_i18n": {
+        "fr": "Informations d'adresse supplémentaires, par ex. nom de bâtiment, étage, c/o.",
+        "nl": "Aanvullende adresinformatie die elders niet past, bijv. naam gebouw, verdieping, p/a."
+      },
+      "type": "string",
+      "maxLength": 35
+    },
+    "addressIdentifier": {
+      "description": "Structured address identifier issued by an official agency, e.g. BPost address code.",
+      "description_i18n": {
+        "fr": "Identifiant d'adresse structuré délivré par un organisme officiel, par ex. code adresse BPost.",
+        "nl": "Gestructureerde adresidentificator afgegeven door een officiële instantie, bijv. BPost-adrescode."
+      },
+      "type": "string",
+      "maxLength": 17
+    },
+    "addressIdentifierResponsibleAgency": {
+      "description": "Agency that issued the address identifier. Coded value.",
+      "description_i18n": {
+        "fr": "Organisme qui a délivré l'identifiant d'adresse.",
+        "nl": "Instantie die de adresidentificator heeft afgegeven."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/addressIdentifierResponsibleAgency_V1.json"
+    },
+    "postalCode": {
+      "description": "Postal code.",
+      "description_i18n": {
+        "fr": "Code postal.",
+        "nl": "Postcode."
+      },
+      "type": "string",
+      "maxLength": 10
+    },
+    "cityName": {
+      "description": "City or municipality name.",
+      "description_i18n": {
+        "fr": "Nom de la localité ou de la commune.",
+        "nl": "Naam van de gemeente of stad."
+      },
+      "type": "string",
+      "maxLength": 40
+    },
+    "countryCode": {
+      "description": "Country code. Coded value.",
+      "description_i18n": {
+        "fr": "Code pays selon la liste Telebib",
+        "nl": "Landcode uit de Telebib lijst."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/official/countryCode_V5.json"
+    },
+    "countryName": {
+      "description": "Country name in free text, used when the coded value is insufficient or unknown.",
+      "description_i18n": {
+        "fr": "Nom du pays en texte libre, utilisé lorsque la valeur codée est insuffisante ou inconnue.",
+        "nl": "Naam van het land in vrije tekst, gebruikt wanneer de gecodeerde waarde onvoldoende of onbekend is."
+      },
+      "type": "string",
+      "maxLength": 35
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/cover.202701.json",
+  "title": "Cover",
+  "description": "Cover or derogation attached to a policy. Contains one or more cover identification entries, each carrying a cover qualifier qualified by a code list.",
+  "description_i18n": {
+    "fr": "Couverture ou dérogation attachée à une police. Contient une ou plusieurs entrées d'identification de couverture, chacune portant un qualificateur de couverture qualifié par une liste de codes.",
+    "nl": "Dekking of derogatie gekoppeld aan een polis. Bevat een of meer dekking-identificatie-vermeldingen, elk met een dekkingskwalificator gekwalificeerd door een codelijst."
+  },
+  "type": "object",
+  "properties": {
+    "coverIdentification": {
+      "description": "Cover identification entries. Each entry carries a cover qualifier and an optional cover name.",
+      "description_i18n": {
+        "fr": "Entrées d'identification de la couverture. Chaque entrée porte un qualificateur de couverture et un nom de couverture optionnel.",
+        "nl": "Dekking-identificatie-vermeldingen. Elke vermelding draagt een dekkingskwalificator en een optionele dekkingsnaam."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/coverIdentificationDetail.202701.json"
+      }
+    }
+  }
+}

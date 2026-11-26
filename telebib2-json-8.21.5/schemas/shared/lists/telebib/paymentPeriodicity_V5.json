@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentPeriodicity_V5.json",
+  "title": "PaymentPeriodicity",
+  "description": "Telebib2 code list 'PaymentPeriodicity' — version 5.",
+  "type": "string",
+  "enum": [ "yearly", "biannually", "quarterly", "monthly", "singlePremium", "bimestrial", "bySettlement", "withoutPremium", "freePlannedYearly", "freePlannedBiannually", "freePlannedQuarterly", "freePlannedBimestrial", "freePlannedMonthly", "freePlannedWeekly", "freeNotPlanned" ],
+  "x-enum-labels": {
+    "yearly": {
+      "fr": "Annuel",
+      "nl": "Jaarlijks"
+    },
+    "biannually": {
+      "fr": "Semestriel",
+      "nl": "Zesmaandelijks"
+    },
+    "quarterly": {
+      "fr": "Trimestriel",
+      "nl": "Driemaandelijks"
+    },
+    "monthly": {
+      "fr": "Mensuel",
+      "nl": "Maandelijks"
+    },
+    "singlePremium": {
+      "fr": "Prime unique",
+      "nl": "Enige premie"
+    },
+    "bimestrial": {
+      "fr": "Bimestriel",
+      "nl": "Tweemaandelijks"
+    },
+    "bySettlement": {
+      "fr": "Sur décompte",
+      "nl": "Op afrekening"
+    },
+    "withoutPremium": {
+      "fr": "Sans prime",
+      "nl": "Zonder premie"
+    },
+    "freePlannedYearly": {
+      "fr": "Libre planifié annuel",
+      "nl": "Vrij gepland jaarlijks"
+    },
+    "freePlannedBiannually": {
+      "fr": "Libre planifié semestriel",
+      "nl": "Vrij gepland zesmaandelijks"
+    },
+    "freePlannedQuarterly": {
+      "fr": "Libre planifié trimestriel",
+      "nl": "Vrij gepland driemaandelijks"
+    },
+    "freePlannedBimestrial": {
+      "fr": "Libre planifié bimestriel",
+      "nl": "Vrij gepland tweemaandelijks"
+    },
+    "freePlannedMonthly": {
+      "fr": "Libre planifié mensuel",
+      "nl": "Vrij gepland maandelijks"
+    },
+    "freePlannedWeekly": {
+      "fr": "Libre planifié hebdomadaire",
+      "nl": "Vrij gepland wekelijks"
+    },
+    "freeNotPlanned": {
+      "fr": "Libre non planifié",
+      "nl": "Vrij niet gepland"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/deductibleQualifier_V1.json",
+  "title": "DeductibleQualifier",
+  "description": "Telebib2 code list 'DeductibleQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "noDeductible", "percentageOfTheAmountClaimed", "percentageOfTheAmountInsured", "agreedAmountPerClaim", "agreedAmountPerPeriod", "agreedAmountPerClaimPerObject", "agreedAmountPerPeriodPerObject", "excessPeriod", "minimalDisability", "stopLoss", "stopLossIncludingRemainingDeductible" ],
+  "x-enum-labels": {
+    "noDeductible": {
+      "fr": "Pas de franchise",
+      "nl": "Geen vrijstelling"
+    },
+    "percentageOfTheAmountClaimed": {
+      "fr": "Pourcentage du montant des dégâts",
+      "nl": "Percentage van het schadebedrag"
+    },
+    "percentageOfTheAmountInsured": {
+      "fr": "Pourcentage du montant assuré",
+      "nl": "Percentage van het verzekerde bedrag"
+    },
+    "agreedAmountPerClaim": {
+      "fr": "Montant forfaitaire par sinistre",
+      "nl": "Overeengekomen bedrag per schadegeval"
+    },
+    "agreedAmountPerPeriod": {
+      "fr": "Montant forfaitaire par période",
+      "nl": "Overeengekomen bedrag per periode"
+    },
+    "agreedAmountPerClaimPerObject": {
+      "fr": "Montant forfaitaire par sinistre par objet",
+      "nl": "Overeengekomen bedrag per schadegeval per object"
+    },
+    "agreedAmountPerPeriodPerObject": {
+      "fr": "Montant forfaitaire par période par objet",
+      "nl": "Overeengekomen bedrag per période per object"
+    },
+    "excessPeriod": {
+      "fr": "Période de carence",
+      "nl": "Eigenrisicotermijn"
+    },
+    "minimalDisability": {
+      "fr": "Invalidité minimale",
+      "nl": "Minimale invaliditeit"
+    },
+    "stopLoss": {
+      "fr": "Stop loss",
+      "nl": "Stop loss"
+    },
+    "stopLossIncludingRemainingDeductible": {
+      "fr": "Stop loss avec franchise résiduelle",
+      "nl": "Stop loss met rest-vrijstelling"
+    }
+  }
+}

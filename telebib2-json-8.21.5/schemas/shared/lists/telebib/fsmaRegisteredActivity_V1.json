@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/fsmaRegisteredActivity_V1.json",
+  "title": "FsmaRegisteredActivity",
+  "description": "Telebib2 code list 'FsmaRegisteredActivity' — version 1.",
+  "type": "string",
+  "enum": [ "intermediaryInsurance", "intermediaryBankingAndInvestments", "intermediaryInsuranceJointRegistration", "intermediaryBankingAndInvestmentsJointRegistration", "intermediaryReinsuranceJointRegistration", "intermediaryReinsurance" ],
+  "x-enum-labels": {
+    "intermediaryInsurance": {
+      "fr": "Intermédiaire en assurances",
+      "nl": "Verzekeringstussenpersoon"
+    },
+    "intermediaryBankingAndInvestments": {
+      "fr": "Intermédiaire en services bancaires et placements",
+      "nl": "Tussenpersoon in bank en beleggingsdiensten"
+    },
+    "intermediaryInsuranceJointRegistration": {
+      "fr": "Intermédiaire en assurances, par organisme centralisant",
+      "nl": "Verzekeringstussenpersoon, via centrale instelling"
+    },
+    "intermediaryBankingAndInvestmentsJointRegistration": {
+      "fr": "Intermédiaire en services bancaires et placements, par org.",
+      "nl": "Tussenpersoon in bank en beleggingsdiensten, via instelling"
+    },
+    "intermediaryReinsuranceJointRegistration": {
+      "fr": "Intermédiaire en réassurances, par organisme centralisant",
+      "nl": "Herverzekeringstussenpersoon, via centrale instelling"
+    },
+    "intermediaryReinsurance": {
+      "fr": "Intermédiaire en réassurances",
+      "nl": "Herverzekeringstussenpersoon"
+    }
+  }
+}

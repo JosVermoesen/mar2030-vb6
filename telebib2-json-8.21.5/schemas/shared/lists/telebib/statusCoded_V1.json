@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/statusCoded_V1.json",
+  "title": "StatusCoded",
+  "description": "Telebib2 code list for StatusCoded (version 1).",
+  "type": "string",
+  "enum": [ "permanent", "temporary", "old", "new" ],
+  "x-enum-labels": {
+    "permanent": {
+      "fr": "Définitif",
+      "nl": "Definitief"
+    },
+    "temporary": {
+      "fr": "Provisoire",
+      "nl": "Voorlopig"
+    },
+    "old": {
+      "fr": "Ancien",
+      "nl": "Oud"
+    },
+    "new": {
+      "fr": "Nouveau",
+      "nl": "Nieuw"
+    }
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod01x.202701.json",
+  "title": "RiskObjectROD01x",
+  "description": "ROD01x — Building and related risk object fragment (building, contents, caravan, property estate, equipment, furniture, real estate embellishments, lift, construction site). To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier in {building, contents, caravan, propertyEstate, equipment, furnitureAndHouseholdEffects, realEstateEmbellishments, lift, constructionSite}.",
+  "description_i18n": {
+    "fr": "ROD01x — Fragment d'objet de risque bâtiment et apparentés (bâtiment, contenu, caravane, patrimoine immobilier, matériel, mobilier, aménagements immobiliers, ascenseur, chantier). À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier parmi {building, contents, caravan, propertyEstate, equipment, furnitureAndHouseholdEffects, realEstateEmbellishments, lift, constructionSite}.",
+    "nl": "ROD01x — Risicoobjectfragment gebouw en aanverwante objecten (gebouw, inhoud, caravan, onroerend erfgoed, materieel, meubels, onroerendgoedversiering, lift, bouwplaats). Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier in {building, contents, caravan, propertyEstate, equipment, furnitureAndHouseholdEffects, realEstateEmbellishments, lift, constructionSite}."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. One of the building-family qualifiers for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. L'un des qualificateurs de la famille bâtiment pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Eén van de gebouw-familie kwalificatoren voor dit fragment."
+      },
+      "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments", "lift", "constructionSite" ]
+    },
+    "isRiskAddressSameAsPolicyHolderAddress": {
+      "description": "Indicates whether the risk address is the same as the policy holder's address.",
+      "description_i18n": {
+        "fr": "Indique si l'adresse du risque est identique à celle du preneur d'assurance.",
+        "nl": "Geeft aan of het risicoAdres gelijk is aan het adres van de verzekeringnemer."
+      },
+      "type": "boolean"
+    },
+    "constructionYear": {
+      "description": "Year of construction of the building or structure.",
+      "description_i18n": {
+        "fr": "Année de construction du bâtiment ou de la structure.",
+        "nl": "Bouwjaar van het gebouw of de constructie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/year"
+    },
+    "provisionalDeliveryDate": {
+      "description": "Provisional delivery date of the building or structure.",
+      "description_i18n": {
+        "fr": "Date de livraison provisoire du bâtiment ou de la structure.",
+        "nl": "Voorlopige leveringsdatum van het gebouw of de constructie."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "buildingUse": {
+      "description": "Usage type of the building.",
+      "description_i18n": {
+        "fr": "Type d'utilisation du bâtiment.",
+        "nl": "Gebruikstype van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingUse_V3.json"
+    },
+    "buildingPurpose": {
+      "description": "Construction usage or purpose of the building.",
+      "description_i18n": {
+        "fr": "Destination ou usage de la construction.",
+        "nl": "Bestemming of gebruik van de constructie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingPurpose_V1.json"
+    },
+    "buildingNature": {
+      "description": "Nature or category of the construction.",
+      "description_i18n": {
+        "fr": "Nature ou catégorie de la construction.",
+        "nl": "Aard of categorie van de constructie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingNature_V1.json"
+    },
+    "naceBel2025Code": {
+      "description": "NACE-BEL 2025 activity codes applicable to this risk object. Up to 5 values.",
+      "description_i18n": {
+        "fr": "Codes d'activité NACE-BEL 2025 applicables à cet objet de risque. Jusqu'à 5 valeurs.",
+        "nl": "NACE-BEL 2025-activiteitscodes van toepassing op dit risicoobject. Tot 5 waarden."
+      },
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+      }
+    },
+    "relationshipBetweenPolicyHolderAndRiskObject": {
+      "description": "Category of the policy holder in relation to the risk object.",
+      "description_i18n": {
+        "fr": "Catégorie du preneur d'assurance par rapport à l'objet de risque.",
+        "nl": "Categorie van de verzekeringnemer ten opzichte van het risicoobject."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipBetweenPolicyHolderAndRiskObject_V6.json"
+    },
+    "valuationSystem": {
+      "description": "Building valuation system or method applied.",
+      "description_i18n": {
+        "fr": "Système ou méthode d'évaluation du bâtiment appliqué.",
+        "nl": "Waarderingssysteem of -methode toegepast voor het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/valuationSystem_V8.json"
+    },
+    "dwellingType": {
+      "description": "Type of dwelling.",
+      "description_i18n": {
+        "fr": "Type d'habitation.",
+        "nl": "Type woning."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/dwellingType_V7.json"
+    },
+    "dwellingTypeDetail": {
+      "description": "Detailed sub-type of dwelling.",
+      "description_i18n": {
+        "fr": "Sous-type détaillé d'habitation.",
+        "nl": "Gedetailleerd subtype woning."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/dwellingTypeDetail_V4.json"
+    },
+    "residenceType": {
+      "description": "Residence type or occupancy status of the building.",
+      "description_i18n": {
+        "fr": "Type de résidence ou statut d'occupation du bâtiment.",
+        "nl": "Verblijftype of bewoningstatus van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/residenceType_V1.json"
+    },
+    "constructionType": {
+      "description": "Construction method or material type of the building.",
+      "description_i18n": {
+        "fr": "Mode de construction ou type de matériau du bâtiment.",
+        "nl": "Bouwwijze of materiaaltype van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/constructionType_V2.json"
+    },
+    "prefabType": {
+      "description": "Prefabrication type or category of the building.",
+      "description_i18n": {
+        "fr": "Type ou catégorie de préfabrication du bâtiment.",
+        "nl": "Prefabricagetype of -categorie van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/prefabType_V1.json"
+    },
+    "roofCoveringType": {
+      "description": "Roof covering material or type.",
+      "description_i18n": {
+        "fr": "Matériau ou type de couverture de toiture.",
+        "nl": "Dakbedekkingsmateriaal of -type."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/roofCoveringType_V3.json"
+    },
+    "roofCoveringTypeDetail": {
+      "description": "Detailed sub-type of the roof covering.",
+      "description_i18n": {
+        "fr": "Sous-type détaillé de la couverture de toiture.",
+        "nl": "Gedetailleerd subtype van de dakbedekking."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/roofCoveringTypeDetail_V1.json"
+    },
+    "adjacencyType": {
+      "description": "Type of contiguity or adjacency of the building.",
+      "description_i18n": {
+        "fr": "Type de contigüité ou de mitoyenneté du bâtiment.",
+        "nl": "Type aaneengesloten bebouwing of aangrenzend gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/adjacencyType_V5.json"
+    },
+    "protectionAndTheftPreventionTypes": {
+      "description": "Alarm and theft-prevention system recognition types (UPEA classification). Up to 6 values.",
+      "description_i18n": {
+        "fr": "Types de reconnaissance de systèmes d'alarme et de prévention du vol (classification UPEA). Jusqu'à 6 valeurs.",
+        "nl": "Erkenningstypen voor alarm- en diefstalbeveiligingssystemen (UPEA-classificatie). Tot 6 waarden."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/protectionAndTheftPreventionTypes_V4.json"
+    },
+    "occupancyDegree": {
+      "description": "Degree of occupancy of the building.",
+      "description_i18n": {
+        "fr": "Degré d'occupation du bâtiment.",
+        "nl": "Bezettingsgraad van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/occupancyDegree_V4.json"
+    },
+    "waiverOfRecourseType": {
+      "description": "Waiver of recourse (appeal dropped) type applicable to this risk object.",
+      "description_i18n": {
+        "fr": "Type d'abandon de recours applicable à cet objet de risque.",
+        "nl": "Type van afstand van verhaal van toepassing op dit risicoobject."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/waiverOfRecourseType_V5.json"
+    },
+    "isUnderConstruction": {
+      "description": "Indicates whether the building is under construction.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est en construction.",
+        "nl": "Geeft aan of het gebouw in aanbouw is."
+      },
+      "type": "boolean"
+    },
+    "isPrefabDwelling": {
+      "description": "Indicates whether the dwelling is prefabricated.",
+      "description_i18n": {
+        "fr": "Indique si l'habitation est préfabriquée.",
+        "nl": "Geeft aan of de woning geprefabriceerd is."
+      },
+      "type": "boolean"
+    },
+    "isEquivalentToNewBuild": {
+      "description": "Indicates whether the building is considered equivalent to a new construction.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est considéré comme équivalent à une construction neuve.",
+        "nl": "Geeft aan of het gebouw als gelijkwaardig aan nieuwbouw wordt beschouwd."
+      },
+      "type": "boolean"
+    },
+    "hasAdjacentBuilding": {
+      "description": "Indicates whether the building has an adjacent building.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est contigu à un autre bâtiment.",
+        "nl": "Geeft aan of het gebouw een aangrenzend gebouw heeft."
+      },
+      "type": "boolean"
+    },
+    "hasMultipleApartments": {
+      "description": "Indicates whether the building contains several apartments.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment comporte plusieurs appartements.",
+        "nl": "Geeft aan of het gebouw meerdere appartementen bevat."
+      },
+      "type": "boolean"
+    },
+    "hasSignage": {
+      "description": "Indicates whether a neon light or signage is present on the building.",
+      "description_i18n": {
+        "fr": "Indique si une enseigne lumineuse ou une signalétique est présente sur le bâtiment.",
+        "nl": "Geeft aan of er een neonlicht of bewegwijzering aanwezig is op het gebouw."
+      },
+      "type": "boolean"
+    },
+    "isMadeOfCombustibleMaterials": {
+      "description": "Indicates whether the building is made of combustible materials.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est constitué de matériaux combustibles.",
+        "nl": "Geeft aan of het gebouw is opgetrokken uit brandbare materialen."
+      },
+      "type": "boolean"
+    },
+    "hasCombustibleLoadBearingElements": {
+      "description": "Indicates whether the building has load-bearing elements made of combustible materials.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment comporte des éléments porteurs en matériaux combustibles.",
+        "nl": "Geeft aan of het gebouw draagconstructie-elementen heeft gemaakt van brandbare materialen."
+      },
+      "type": "boolean"
+    },
+    "hasIntrusionProtectionSystem": {
+      "description": "Indicates whether the building has a burglary or intrusion protection system.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est équipé d'un système de protection contre le vol ou l'intrusion.",
+        "nl": "Geeft aan of het gebouw een inbraak- of indringingsbeveiligingssysteem heeft."
+      },
+      "type": "boolean"
+    },
+    "hasFireProtectionSystem": {
+      "description": "Indicates whether the building has a fire protection system.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est équipé d'un système de protection incendie.",
+        "nl": "Geeft aan of het gebouw een brandbeveiliging heeft."
+      },
+      "type": "boolean"
+    },
+    "hasAntenna": {
+      "description": "Indicates whether the building has an antenna.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment est équipé d'une antenne.",
+        "nl": "Geeft aan of het gebouw een antenne heeft."
+      },
+      "type": "boolean"
+    },
+    "hasPlatformMadeOfCombustibleMaterials": {
+      "description": "Indicates whether the building has a platform or terrace made of combustible materials.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment comporte une plate-forme ou une terrasse en matériaux combustibles.",
+        "nl": "Geeft aan of het gebouw een platform of terras heeft van brandbaar materiaal."
+      },
+      "type": "boolean"
+    },
+    "hasVehicleIncluded": {
+      "description": "Indicates whether a vehicle is included or incorporated in this risk object.",
+      "description_i18n": {
+        "fr": "Indique si un véhicule est inclus ou incorporé dans cet objet de risque.",
+        "nl": "Geeft aan of een voertuig is opgenomen of verwerkt in dit risicoobject."
+      },
+      "type": "boolean"
+    },
+    "hasResidentCaretaker": {
+      "description": "Indicates whether the building has a resident caretaker.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment dispose d'un gardien résidant.",
+        "nl": "Geeft aan of het gebouw een inwonende conciërge heeft."
+      },
+      "type": "boolean"
+    },
+    "isApartmentAboveGroundFloor": {
+      "description": "Indicates whether the apartment is located above the ground floor.",
+      "description_i18n": {
+        "fr": "Indique si l'appartement est situé au-dessus du rez-de-chaussée.",
+        "nl": "Geeft aan of het appartement zich boven de begane grond bevindt."
+      },
+      "type": "boolean"
+    },
+    "hasBasementsGaragesOrOutsideBuildings": {
+      "description": "Indicates whether the building has cellars, outbuildings or garages.",
+      "description_i18n": {
+        "fr": "Indique si le bâtiment dispose de caves, annexes ou garages.",
+        "nl": "Geeft aan of het gebouw kelders, bijgebouwen of garages heeft."
+      },
+      "type": "boolean"
+    },
+    "signageValue": {
+      "description": "Insured value of neon signs or signage on the building.",
+      "description_i18n": {
+        "fr": "Valeur assurée des enseignes lumineuses sur le bâtiment.",
+        "nl": "Verzekerde waarde van neonreclames op het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "windowPanesValue": {
+      "description": "Insured value of window glass on the building.",
+      "description_i18n": {
+        "fr": "Valeur assurée des vitres du bâtiment.",
+        "nl": "Verzekerde waarde van de ramen van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "valuationFormResult": {
+      "description": "Result amount from the valuation calculation table.",
+      "description_i18n": {
+        "fr": "Montant résultat du tableau de calcul d'évaluation.",
+        "nl": "Resultaatbedrag van de waarderingsberekeningstafel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "maximumValuePerObject": {
+      "description": "Maximum insured value per individual object.",
+      "description_i18n": {
+        "fr": "Valeur maximale assurée par objet individuel.",
+        "nl": "Maximale verzekerde waarde per afzonderlijk object."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "numberOfApartments": {
+      "description": "Number of apartments in the building.",
+      "description_i18n": {
+        "fr": "Nombre d'appartements dans le bâtiment.",
+        "nl": "Aantal appartementen in het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfLevels": {
+      "description": "Number of floors or levels in the building.",
+      "description_i18n": {
+        "fr": "Nombre d'étages ou de niveaux du bâtiment.",
+        "nl": "Aantal verdiepingen of niveaus van het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "signageSizeInM2": {
+      "description": "Total surface area of signage on the building in square metres.",
+      "description_i18n": {
+        "fr": "Surface totale des enseignes sur le bâtiment en mètres carrés.",
+        "nl": "Totale oppervlakte van bewegwijzering op het gebouw in vierkante meter."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "numberOfSpaces": {
+      "description": "Number of parking spaces or places.",
+      "description_i18n": {
+        "fr": "Nombre de places de parking ou d'emplacements.",
+        "nl": "Aantal parkeerplaatsen of plaatsen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfLifts": {
+      "description": "Number of lifts or elevators in the building.",
+      "description_i18n": {
+        "fr": "Nombre d'ascenseurs dans le bâtiment.",
+        "nl": "Aantal liften in het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "numberOfHoistingDevices": {
+      "description": "Number of hoisting devices or cranes in the building.",
+      "description_i18n": {
+        "fr": "Nombre de dispositifs de levage ou de grues dans le bâtiment.",
+        "nl": "Aantal hijstoestellen of kranen in het gebouw."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "surfaceAreaGlassRoofInM2": {
+      "description": "Surface area of glass roof panels in square metres.",
+      "description_i18n": {
+        "fr": "Surface des panneaux de toiture en verre en mètres carrés.",
+        "nl": "Oppervlakte van glazen dakpanelen in vierkante meter."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "totalSurfaceAreaInM2": {
+      "description": "Total surface area of the risk object in square metres.",
+      "description_i18n": {
+        "fr": "Surface totale de l'objet de risque en mètres carrés.",
+        "nl": "Totale oppervlakte van het risicoobject in vierkante meter."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "distanceBetweenBuildingsInM": {
+      "description": "Distance between this building and adjacent buildings in metres.",
+      "description_i18n": {
+        "fr": "Distance entre ce bâtiment et les bâtiments adjacents en mètres.",
+        "nl": "Afstand tussen dit gebouw en aangrenzende gebouwen in meter."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+    },
+    "maximumNightsPerYearAbsent": {
+      "description": "Maximum number of nights per year the building may be uninhabited.",
+      "description_i18n": {
+        "fr": "Nombre maximum de nuits par an pendant lesquelles le bâtiment peut être inoccupé.",
+        "nl": "Maximaal aantal nachten per jaar dat het gebouw onbewoond mag zijn."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "maximumConsecutiveNightsAbsent": {
+      "description": "Maximum number of consecutive nights the building may be uninhabited.",
+      "description_i18n": {
+        "fr": "Nombre maximum de nuits consécutives pendant lesquelles le bâtiment peut être inoccupé.",
+        "nl": "Maximaal aantal opeenvolgende nachten dat het gebouw onbewoond mag zijn."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "combustibleMaterialsPercentage": {
+      "description": "Percentage of combustible materials in the building structure.",
+      "description_i18n": {
+        "fr": "Pourcentage de matériaux combustibles dans la structure du bâtiment.",
+        "nl": "Percentage brandbare materialen in de gebouwconstructie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "hasPreventiveMeasuresTakenForTheBuilding": {
+      "description": "Declaration: yes/no answer to whether security or renovation preventive measures have been taken. If true, renovatedComponents may optionally list the measures. If false, renovatedComponents must be absent.",
+      "description_i18n": {
+        "fr": "Déclaration: réponse oui/non à la question de savoir si des mesures préventives de sécurité ou de rénovation ont été prises. Si vrai, renovatedComponents peut lister les mesures. Si faux, renovatedComponents doit être absent.",
+        "nl": "Verklaring: ja/nee-antwoord op de vraag of beveiligings- of renovatie-preventieve maatregelen zijn genomen. Als waar, kan renovatedComponents de maatregelen opsommen. Als onwaar, mag renovatedComponents niet aanwezig zijn."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "description": "Yes/no answer to the preventive measures declaration.",
+          "description_i18n": {
+            "fr": "Réponse oui/non à la déclaration de mesures préventives.",
+            "nl": "Ja/nee-antwoord op de verklaring van preventieve maatregelen."
+          },
+          "type": "boolean"
+        },
+        "renovatedComponents": {
+          "description": "List of renovated components. Only valid when answer is true; must be absent when answer is false.",
+          "description_i18n": {
+            "fr": "Liste des composants rénovés. Valide uniquement si la réponse est vraie; doit être absent si la réponse est fausse.",
+            "nl": "Lijst van gerenoveerde onderdelen. Alleen geldig als het antwoord waar is; mag niet aanwezig zijn als het antwoord onwaar is."
+          },
+          "type": "array",
+          "items": {
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json" },
+              {
+                "properties": {
+                  "responseValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/renovatedComponents_V1.json"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "if": {
+        "required": [ "answer" ],
+        "properties": {
+          "answer": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "renovatedComponents": false
+        }
+      }
+    },
+    "syndic": {
+      "description": "Syndic (building manager) party for this risk object.",
+      "description_i18n": {
+        "fr": "Partie syndic (gestionnaire d'immeuble) pour cet objet de risque.",
+        "nl": "Syndicus (gebouwbeheerder) partij voor dit risicoobject."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "officialName": {
+          "description": "Official name of the syndic.",
+          "description_i18n": {
+            "fr": "Nom officiel du syndic.",
+            "nl": "Officiële naam van de syndicus."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        },
+        "officialAddress": {
+          "description": "Official address of the syndic.",
+          "description_i18n": {
+            "fr": "Adresse officielle du syndic.",
+            "nl": "Officieel adres van de syndicus."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "KBO/BCE company registration number of the syndic.",
+          "description_i18n": {
+            "fr": "Numéro d'entreprise KBO/BCE du syndic.",
+            "nl": "KBO/BCE-ondernemingsnummer van de syndicus."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the syndic.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement du syndic.",
+            "nl": "Vestigingseenheidsnummer van de syndicus."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal Entity Identifier (LEI) reference of the syndic.",
+          "description_i18n": {
+            "fr": "Référence de l'identifiant d'entité légale (LEI) du syndic.",
+            "nl": "Legal Entity Identifier (LEI) referentie van de syndicus."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        },
+        "fileReference": {
+          "description": "File reference for the syndic.",
+          "description_i18n": {
+            "fr": "Référence de dossier du syndic.",
+            "nl": "Dossiernummer van de syndicus."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+        }
+      }
+    },
+    "executedWork": {
+      "description": "Subsidiary risk objects describing construction or renovation work delivered at this location. Each entry covers one work-delivery item.",
+      "description_i18n": {
+        "fr": "Sous-objets de risque décrivant les travaux de construction ou de rénovation livrés sur ce site. Chaque entrée couvre un livrable de travaux.",
+        "nl": "Subrisicoobjecten die de op deze locatie geleverde bouw- of renovatiewerken beschrijven. Elke vermelding dekt één werkleveringsitem."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "riskAddress": {
+            "description": "Address of the construction or renovation site.",
+            "description_i18n": {
+              "fr": "Adresse du chantier de construction ou de rénovation.",
+              "nl": "Adres van de bouw- of renovatieplaats."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "signatureDate": {
+            "description": "Date of signature of the construction contract.",
+            "description_i18n": {
+              "fr": "Date de signature du contrat de construction.",
+              "nl": "Datum van ondertekening van de bouwovereenkomst."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "buildingPermitDate": {
+            "description": "Date of the planning permit for the works.",
+            "description_i18n": {
+              "fr": "Date du permis de construire pour les travaux.",
+              "nl": "Datum van de stedenbouwkundige vergunning voor de werken."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "constructionStartDate": {
+            "description": "Start date of the construction or renovation works.",
+            "description_i18n": {
+              "fr": "Date de début des travaux de construction ou de rénovation.",
+              "nl": "Startdatum van de bouw- of renovatiewerken."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "finalHandoverDate": {
+            "description": "Final delivery date of the construction or renovation works.",
+            "description_i18n": {
+              "fr": "Date de livraison finale des travaux de construction ou de rénovation.",
+              "nl": "Einddatum van oplevering van de bouw- of renovatiewerken."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "tenYearCertificateType": {
+            "description": "Ten-year construction liability certificate type.",
+            "description_i18n": {
+              "fr": "Type de certificat de responsabilité décennale de construction.",
+              "nl": "Type tienjarige bouwverantwoordelijkheidscertificaat."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/tenYearCertificateType_V1.json"
+                  }
+                }
+              }
+            ]
+          },
+          "natureOfWorksCarriedOut": {
+            "description": "Nature or type of the construction or renovation works carried out. Up to 5 values.",
+            "description_i18n": {
+              "fr": "Nature ou type des travaux de construction ou de rénovation effectués. Jusqu'à 5 valeurs.",
+              "nl": "Aard of type van de uitgevoerde bouw- of renovatiewerken. Tot 5 waarden."
+            },
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "allOf": [
+                { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+                {
+                  "properties": {
+                    "attributeValueCoded": {
+                      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfWorksCarriedOut_V2.json"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "isBuildingPrimarilyResidential": {
+            "description": "Indicates whether 50% or more of the building surface is intended for individual occupation.",
+            "description_i18n": {
+              "fr": "Indique si 50% ou plus de la surface du bâtiment est destinée à une occupation individuelle.",
+              "nl": "Geeft aan of 50% of meer van het gebouwoppervlak bestemd is voor individuele bewoning."
+            },
+            "type": "boolean"
+          },
+          "estimatedAmountExcludingVat": {
+            "description": "Estimated amount of the works excluding VAT.",
+            "description_i18n": {
+              "fr": "Montant estimé des travaux hors TVA.",
+              "nl": "Geraamd bedrag van de werken exclusief btw."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+          },
+          "constructionWorkTypeDescription": {
+            "description": "Free-text description of the nature of the work performed.",
+            "description_i18n": {
+              "fr": "Description libre de la nature des travaux effectués.",
+              "nl": "Vrije-tekstbeschrijving van de aard van de uitgevoerde werken."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 350
+          },
+          "cadastralReference": {
+            "description": "Cadastral references for the real estate where works are performed.",
+            "description_i18n": {
+              "fr": "Références cadastrales du bien immobilier où les travaux sont réalisés.",
+              "nl": "Kadastrale referenties van het onroerend goed waar de werken worden uitgevoerd."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 350
+          },
+          "buildingPermitReference": {
+            "description": "Reference text of the planning permit for the works.",
+            "description_i18n": {
+              "fr": "Texte de référence du permis de construire pour les travaux.",
+              "nl": "Referentietekst van de stedenbouwkundige vergunning voor de werken."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 350
+          },
+          "architect": {
+            "description": "Architect party responsible for the construction or renovation works.",
+            "description_i18n": {
+              "fr": "Partie architecte responsable des travaux de construction ou de rénovation.",
+              "nl": "Architectenpartij verantwoordelijk voor de bouw- of renovatiewerken."
+            },
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "architectRegistrationNumber": {
+                "description": "Registration number reference of the architect.",
+                "description_i18n": {
+                  "fr": "Référence du numéro d'inscription de l'architecte.",
+                  "nl": "Inschrijvingsnummerreferentie van de architect."
+                },
+                "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

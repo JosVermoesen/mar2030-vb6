@@ -1,0 +1,108 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ACME CORP.",
+    "senderUserAddress": "123456"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER A"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "partyDescription_ExchangeUnit",
+      "exchangeUnitActionCoded": "operationalBrokerDescriptionSend",
+      "exchangeUnitTypeVersionNumber": "1",
+      "exchangeUnitIssuingFormat": "json",
+      "senderExchangeUnitIdentifier": "M9101-2026-001",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M9101",
+        "exchangeUnitBusinessContentDescriptionVersion": 3,
+        "domain": "noDomainSpecified",
+        "partyQualifier": "correspondent",
+        "partyIdentification": [
+          {
+            "partyIdentifier": "0498765432",
+            "codeListIdentifier": "valueSpecificToTheFsma"
+          }
+        ],
+        "seatSubsidiaryIdentifier": {
+          "seatSubsidiaryIdentifier": "X",
+          "codeListIdentifier": "telebibCmpValue",
+          "codeListResponsibleAgencyCoded": "X"
+        },
+        "officialName": {
+          "lastName": "Dupont & Associés SPRL",
+          "firstName": [
+            "X"
+          ],
+          "nameExtension": "X",
+          "title": "mister",
+          "codeListIdentifier": "telebibCmpValue",
+          "codeListResponsibleAgencyCoded": "X",
+          "titleName": "X"
+        },
+        "officialAddress": {
+          "streetName": "Avenue Louise",
+          "houseNumber": "149",
+          "boxNumber": "X",
+          "busBoiteIndicator": "bus",
+          "addressExtension": "X",
+          "addressIdentifier": "X",
+          "addressIdentifierResponsibleAgency": "dedale",
+          "postalCode": "1050",
+          "cityName": "Bruxelles",
+          "countryCode": "GS",
+          "countryName": "X"
+        },
+        "as1DeaffiliationDate": "2026-01-15",
+        "as1TrainingDate": "2012-06-15",
+        "as2JoinDate": "2015-03-01",
+        "as2OperationalDate": "2015-04-01",
+        "as2DeaffiliationDate": "2026-01-15",
+        "portimaConnectionNumber": {
+          "referenceContent": "ASSURNET-2026-123456",
+          "statusCoded": "permanent"
+        },
+        "kboBceNumber": {
+          "referenceContent": "0412.345.678",
+          "statusCoded": "permanent"
+        },
+        "establishmentUnitNumber": {
+          "referenceContent": "2.412.345.678",
+          "statusCoded": "permanent"
+        },
+        "legalEntityIdentifierReference": {
+          "referenceContent": "X",
+          "statusCoded": "permanent"
+        },
+        "privatePhoneNumber": "+32 2 123 45 67",
+        "communicationLanguage": "french",
+        "communicationText": "Courtier spécialisé en assurances vie et non-vie pour particuliers et PME.",
+        "relatedCorrespondent": {
+          "partyIdentification": [
+            {
+              "partyIdentifier": "CORR-001",
+              "codeListIdentifier": "sectoralExchangeIdPortima"
+            }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "officialName": {
+            "lastName": "Martin",
+            "firstName": [
+              "Sophie"
+            ],
+            "nameExtension": "X",
+            "title": "mister",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "titleName": "X"
+          }
+        }
+      }
+    }
+  ]
+}

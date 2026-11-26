@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/propulsionType_V2.json",
+  "title": "PropulsionType",
+  "description": "Telebib2 code list 'PropulsionType' — version 2.",
+  "type": "string",
+  "enum": [ "frontTraction", "rearTraction", "fourByFour", "chain", "belt", "cardan" ],
+  "x-enum-labels": {
+    "frontTraction": {
+      "fr": "Traction",
+      "nl": "Voorwielaandrijving"
+    },
+    "rearTraction": {
+      "fr": "Propulsion",
+      "nl": "Achterwielaandrijving"
+    },
+    "fourByFour": {
+      "fr": "4 Roues motrices",
+      "nl": "4 Wielaandrijving"
+    },
+    "chain": {
+      "fr": "Chaine",
+      "nl": "Ketting"
+    },
+    "belt": {
+      "fr": "Courroie",
+      "nl": "Riem"
+    },
+    "cardan": {
+      "fr": "Cardan",
+      "nl": "Cardan"
+    }
+  }
+}

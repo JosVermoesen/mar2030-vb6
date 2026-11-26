@@ -1,0 +1,29 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "claimFile_ExchangeUnit",
+   "exchangeUnitActionCoded": "claimConsultation",
+   "exchangeUnitTypeVersionNumber": "1",
+   "senderExchangeUnitIdentifier": "EvCDonClaim-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "ECLAFILN",
+    "exchangeUnitBusinessContentDescriptionVersion": 4,
+    "domain": "noDomainSpecified"
+   }
+  }
+ ]
+}

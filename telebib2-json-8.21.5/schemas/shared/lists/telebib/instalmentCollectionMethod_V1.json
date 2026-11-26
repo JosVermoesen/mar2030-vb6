@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/instalmentCollectionMethod_V1.json",
+  "title": "InstalmentCollectionMethod",
+  "description": "Telebib2 code list 'InstalmentCollectionMethod' — version 1.",
+  "type": "string",
+  "enum": [ "company", "intermediary", "litigation" ],
+  "x-enum-labels": {
+    "company": {
+      "fr": "Compagnie",
+      "nl": "Maatschappij"
+    },
+    "intermediary": {
+      "fr": "Producteur",
+      "nl": "Producent"
+    },
+    "litigation": {
+      "fr": "Contentieux",
+      "nl": "Betwiste zaken"
+    }
+  }
+}

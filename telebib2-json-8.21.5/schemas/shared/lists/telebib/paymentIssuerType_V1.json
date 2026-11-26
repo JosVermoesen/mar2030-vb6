@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/paymentIssuerType_V1.json",
+  "title": "PaymentIssuerType",
+  "description": "Telebib2 code list 'PaymentIssuerType' — version 1.",
+  "type": "string",
+  "enum": [ "insurerPolicygholder", "brokerForInsurerByBrkrAccount", "brokerForAdversaryInsurerByBrkrAccount", "brokerForInsurerByBancaccount", "brokerForAdversaryInsurerByBancaccount", "insurerCounterparty", "insurerCounterparty_7", "otherInsurerPolicygholder", "otherInterveningParty" ],
+  "x-enum-labels": {
+    "insurerPolicygholder": {
+      "fr": "Assureur du preneur",
+      "nl": "Verzekeraar verz.nemer"
+    },
+    "brokerForInsurerByBrkrAccount": {
+      "fr": "Courtier pour cpte cie via cpte agt",
+      "nl": "Makelaar voor rek.verz. Via rek.prod."
+    },
+    "brokerForAdversaryInsurerByBrkrAccount": {
+      "fr": "Courtier pour cpte cie p adv via cpte agt",
+      "nl": "Makelaar voor rek.verz. t.part. Via rek.prod."
+    },
+    "brokerForInsurerByBancaccount": {
+      "fr": "Courtier pour cpte cie via cpte banc",
+      "nl": "Makelaar voor rek.verz. via bankrek."
+    },
+    "brokerForAdversaryInsurerByBancaccount": {
+      "fr": "Courtier pour cpte cie p adv via cpte banc",
+      "nl": "Makelaar voor rek.verz. t.part. via bankrek."
+    },
+    "insurerCounterparty": {
+      "fr": "Assureur partie adverse",
+      "nl": "Verzekeraar tegenpartij"
+    },
+    "insurerCounterparty_7": {
+      "fr": "Assureur victime",
+      "nl": "Verzekeraar slachtoffer"
+    },
+    "otherInsurerPolicygholder": {
+      "fr": "Autre assureur du preneur",
+      "nl": "Andere verzekeraar verz.nemer"
+    },
+    "otherInterveningParty": {
+      "fr": "Autre intervenant",
+      "nl": "Andere betrokkene"
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/documentQualifier_V1.json",
+  "title": "DocumentQualifier",
+  "description": "Telebib2 code list 'DocumentQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "relatedPolicy", "replacedPolicy", "driverLicense", "greenCard", "registrationCard", "customerRecordLegal", "groupPolicy", "membershipCard", "identityCard", "report", "estimate", "invoice", "policyTakeOver", "mortgageLoanFile", "europeanAccidentNotificationDocument", "gameLicence", "inspectionReport", "deathCertificate", "claimsCertificate", "protectiveMeasuresCertificate", "creditAddendumAsOfTheCreditor", "licencePlateCancellationMessage", "familyComposition", "employeesComposition", "policyOrAmendment", "applicationForRegistration", "obligationOfInformation", "directDebitSepaForm", "salaryNote", "valuationGrid", "valuationGridOrAssessmentReport", "clientCommunication", "insurerCommunication", "intermediaryAmendmentNotice", "offer", "picture", "sourceOfAssetsProof", "proposalFrom", "medicalQuestionnaire", "dischargeNotePartialOrFinal", "turnoverYearlyReport", "cancellationAdvice", "articlesOfAssociation", "ratingAdvice", "_80PercentRulingCalculus", "commercialProgram", "certificateOfNavigability", "medicalStandardReportPlaMotor", "vatCertificate", "letterFromMedicalDoctor", "noteFromMedicalDoctor", "disclaimantNotice", "costDeclaration", "informationAboutDriverEmployed", "noticeOfADiversityOfInterests", "claimClosureCommunication", "noticeOfIndemnificationOfOppositeParty", "noticeOfRefusalOfClaim", "servingNoticeUponTheParty", "authorizationUponTheWreck", "inquiryFormRegardingVat", "noticeOfProportionalityApplied", "medicalCertificate", "claimNotification", "assignmentMedical", "calculationNote", "noticeOfRecourseDemand", "accountingSlip", "intermediaryAccountStatement", "thirdPartyCommunication", "statementsOfWitnesses", "assessmentReport", "medicalFees", "proposalForAFriendlySolution", "fundingCertificate", "terminationLetter", "acquittanceRenewalNotice", "confirmationReplacementVehicleMax24Hrs", "questionsAndResultFinancial", "taxCertificate", "proofOfLife", "policyTakingOver", "summonsCourtSession", "intermediationAgreementBrokerAndInsurer", "termsAndConditions", "annualReview", "pre-contractualInformationOnInsurer", "insuranceCertificate", "aeornauticalLicence", "nauticalLicence", "legalResidency", "finalBeneficiariesStatement", "fatcaQuestionnaire", "exclusivityMandate", "appraisalMandate", "vehicleIdentificationReport", "informationSheetGpc", "registerOfficeDocument", "groupInsuranceRulesOfProcedure", "settlement", "paymentToThirdpartyNotice", "compensationToInsuredNotice", "certificateOfCompulsoryInsurance", "oppositePartyCommunication", "tenYearsLiabilityByCompany", "tenYearsLiabilityByBuilding", "explicitAgreementPensionSavings2ndVariant", "gdprInfo", "courtDocument", "antiMoneyLaundringDocument", "applicationForPartialSurrender", "applicationForAdvanceOnLifeCapital", "bankDetailsAndIdentity", "productOversightGovernance", "rentalAgreement", "invitationFreeInvestment", "registeredMailUnpaidPremium", "movementsAndStateLifeInvestments", "pOIInsurid", "consentFormClaim", "preventionPlan", "powerOfAttorney", "socialContributionsPaymentNotice", "sRDOccupationalAccidents", "basicSalary", "supplementaryPensionInformationSheet", "managmentRegulations", "keyInformationDocument", "insuranceProductInformationDocument", "sustainabilityInfoSheet", "financialInfoSheet", "infoSheet2ndPillar", "infoSheetDeathInsurance", "solidarityRegulation" ],
+  "x-enum-labels": {
+    "relatedPolicy": {
+      "fr": "Police connexe",
+      "nl": "Connexe polis"
+    },
+    "replacedPolicy": {
+      "fr": "Police remplacée",
+      "nl": "Vervangen polis"
+    },
+    "driverLicense": {
+      "fr": "Permis de conduire",
+      "nl": "Rijbewijs"
+    },
+    "greenCard": {
+      "fr": "Carte d'assurance automobile (carte verte)",
+      "nl": "Verzekeringsbewijs rijtuig (groene kaart)"
+    },
+    "registrationCard": {
+      "fr": "Certificat d'immatriculation",
+      "nl": "Kentekenbewijs"
+    },
+    "customerRecordLegal": {
+      "fr": "Fiche client légale",
+      "nl": "Klantenfiche - wettelijke"
+    },
+    "groupPolicy": {
+      "fr": "Package (de polices)",
+      "nl": "(Polis)package"
+    },
+    "membershipCard": {
+      "fr": "Carte de membre",
+      "nl": "Lidkaart"
+    },
+    "identityCard": {
+      "fr": "Carte d'identité",
+      "nl": "Identiteitskaart"
+    },
+    "report": {
+      "fr": "Procès-verbal",
+      "nl": "Proces-verbaal"
+    },
+    "estimate": {
+      "fr": "Devis",
+      "nl": "Bestek"
+    },
+    "invoice": {
+      "fr": "Facture",
+      "nl": "Factuur"
+    },
+    "policyTakeOver": {
+      "fr": "Police reprise",
+      "nl": "Overgenomen polis"
+    },
+    "mortgageLoanFile": {
+      "fr": "Dossier prêt hypothécaire",
+      "nl": "Dossier hypothecaire lening"
+    },
+    "europeanAccidentNotificationDocument": {
+      "fr": "Constat Européen d'Accident",
+      "nl": "Europees Aanrijdingsformulier"
+    },
+    "gameLicence": {
+      "fr": "Permis de chasse",
+      "nl": "Jachtakte"
+    },
+    "inspectionReport": {
+      "fr": "Rapport d'évaluation (prévention)",
+      "nl": "Inspectieverslag (preventie)"
+    },
+    "deathCertificate": {
+      "fr": "Acte de décès",
+      "nl": "Overlijdensakte"
+    },
+    "claimsCertificate": {
+      "fr": "Attestation de sinistralité",
+      "nl": "Attest schadeverleden"
+    },
+    "protectiveMeasuresCertificate": {
+      "fr": "Attestation mesures de protection",
+      "nl": "Attest beschermingsmaatregelen"
+    },
+    "creditAddendumAsOfTheCreditor": {
+      "fr": "Avenant de créance (du créancier)",
+      "nl": "Bijvoegsel schuldvordering (vanwege de schuldeiser)"
+    },
+    "licencePlateCancellationMessage": {
+      "fr": "Avis de radiation plaque",
+      "nl": "Bericht van schrapping nummerplaat"
+    },
+    "familyComposition": {
+      "fr": "Composition du ménage",
+      "nl": "Gezinssamenstelling"
+    },
+    "employeesComposition": {
+      "fr": "Composition du personnel",
+      "nl": "Personeelssamenstelling"
+    },
+    "policyOrAmendment": {
+      "fr": "Police ou avenant",
+      "nl": "Polis of bijvoegsel"
+    },
+    "applicationForRegistration": {
+      "fr": "Demande d'immatriculation",
+      "nl": "Inschrijvingsaanvraag"
+    },
+    "obligationOfInformation": {
+      "fr": "Fiche d'intermédiation",
+      "nl": "Bemiddelingsfiche"
+    },
+    "directDebitSepaForm": {
+      "fr": "Domiciliation - formulaire SEPA",
+      "nl": "Domiciliëring - SEPA formulier"
+    },
+    "salaryNote": {
+      "fr": "Fiche de salaire",
+      "nl": "Salarisfiche"
+    },
+    "valuationGrid": {
+      "fr": "Grille d'évaluation",
+      "nl": "Evaluatierooster"
+    },
+    "valuationGridOrAssessmentReport": {
+      "fr": "Grille VAL ou expertise",
+      "nl": "VAL-evaluatierooster of expertise"
+    },
+    "clientCommunication": {
+      "fr": "Communication client",
+      "nl": "Communicatie klant"
+    },
+    "insurerCommunication": {
+      "fr": "Communication assureur",
+      "nl": "Communicatie verzekeraar"
+    },
+    "intermediaryAmendmentNotice": {
+      "fr": "Avis de changement d'intermédiaire",
+      "nl": "Bericht van wijziging van tussenpersoon"
+    },
+    "offer": {
+      "fr": "Offre",
+      "nl": "Offerte"
+    },
+    "picture": {
+      "fr": "Photo(s)",
+      "nl": "Foto(s)"
+    },
+    "sourceOfAssetsProof": {
+      "fr": "Preuve d'origine des fonds",
+      "nl": "Bewijs van bron van fondsen"
+    },
+    "proposalFrom": {
+      "fr": "Proposition",
+      "nl": "Voorstel"
+    },
+    "medicalQuestionnaire": {
+      "fr": "Questionnaire médical",
+      "nl": "Medische vragenlijst"
+    },
+    "dischargeNotePartialOrFinal": {
+      "fr": "Quittance de règlement ou d'avance",
+      "nl": "Regelings- of voorschotkwijting"
+    },
+    "turnoverYearlyReport": {
+      "fr": "Déclaration en vue de régularisation",
+      "nl": "Aangifte regulariseerbare polis"
+    },
+    "cancellationAdvice": {
+      "fr": "Renon",
+      "nl": "Opzeg (verzekeraar)"
+    },
+    "articlesOfAssociation": {
+      "fr": "Statuts",
+      "nl": "Statuten"
+    },
+    "ratingAdvice": {
+      "fr": "Tarification",
+      "nl": "Tarificatie"
+    },
+    "_80PercentRulingCalculus": {
+      "fr": "Calcul règle 80%",
+      "nl": "Berekening 80% regel"
+    },
+    "commercialProgram": {
+      "fr": "Programme commercial",
+      "nl": "Commercieel programma"
+    },
+    "certificateOfNavigability": {
+      "fr": "Certificat de navigation",
+      "nl": "Certificaat voor de vaart"
+    },
+    "medicalStandardReportPlaMotor": {
+      "fr": "Rapport-type médical ADC - Auto",
+      "nl": "Medisch type-verslag OGR - Auto"
+    },
+    "vatCertificate": {
+      "fr": "Attestation TVA",
+      "nl": "BTW attest"
+    },
+    "letterFromMedicalDoctor": {
+      "fr": "Lettre du médecin",
+      "nl": "Brief van arts"
+    },
+    "noteFromMedicalDoctor": {
+      "fr": "Note du médecin",
+      "nl": "Nota van arts"
+    },
+    "disclaimantNotice": {
+      "fr": "Désistement plainte",
+      "nl": "Klachtafstand"
+    },
+    "costDeclaration": {
+      "fr": "Déclaration frais",
+      "nl": "Aangifte kosten"
+    },
+    "informationAboutDriverEmployed": {
+      "fr": "Informations sur conducteur-employé",
+      "nl": "Inlichtingen over bestuurder-in-opdracht"
+    },
+    "noticeOfADiversityOfInterests": {
+      "fr": "Avis d'intérêts divergents",
+      "nl": "Bericht van uiteenlopende belangen"
+    },
+    "claimClosureCommunication": {
+      "fr": "Communication clôture",
+      "nl": "Communicatie afsluiting schade"
+    },
+    "noticeOfIndemnificationOfOppositeParty": {
+      "fr": "Avis d'indemnisation de la partie adverse",
+      "nl": "Bericht schadeloosstelling tegenpartij"
+    },
+    "noticeOfRefusalOfClaim": {
+      "fr": "Avis de refus de sinistre",
+      "nl": "Bericht van weigering schade"
+    },
+    "servingNoticeUponTheParty": {
+      "fr": "Mise en demeure",
+      "nl": "Ingebrekestelling"
+    },
+    "authorizationUponTheWreck": {
+      "fr": "Procuration d'épave",
+      "nl": "Wrakafstand"
+    },
+    "inquiryFormRegardingVat": {
+      "fr": "Questionnaire TVA",
+      "nl": "Vragenlijst BTW"
+    },
+    "noticeOfProportionalityApplied": {
+      "fr": "Avis d'application de la règle proportionnelle",
+      "nl": "Bericht van toepassing evenredigheidsregel"
+    },
+    "medicalCertificate": {
+      "fr": "Certificat médical",
+      "nl": "Medisch getuigschrift"
+    },
+    "claimNotification": {
+      "fr": "Déclaration de sinistre",
+      "nl": "Aangifte schadegeval"
+    },
+    "assignmentMedical": {
+      "fr": "Mission - médicale",
+      "nl": "Opdracht - medische"
+    },
+    "calculationNote": {
+      "fr": "Note de calcul",
+      "nl": "Berekeningsnota"
+    },
+    "noticeOfRecourseDemand": {
+      "fr": "Avis du recours exigible",
+      "nl": "Bericht intentie regres"
+    },
+    "accountingSlip": {
+      "fr": "Bordereau de quittance",
+      "nl": "Kwijtingborderel"
+    },
+    "intermediaryAccountStatement": {
+      "fr": "Relevé du compte producteur",
+      "nl": "Uittreksel producentenrekening"
+    },
+    "thirdPartyCommunication": {
+      "fr": "Communication tiers",
+      "nl": "Communicatie derde"
+    },
+    "statementsOfWitnesses": {
+      "fr": "Déclarations des témoins",
+      "nl": "Verklaringen van getuigen"
+    },
+    "assessmentReport": {
+      "fr": "PV d'expertise",
+      "nl": "PV expertise"
+    },
+    "medicalFees": {
+      "fr": "Honoraires médicaux",
+      "nl": "Medische honoraria"
+    },
+    "proposalForAFriendlySolution": {
+      "fr": "Proposition d'arrangement à l'amiable",
+      "nl": "Voorstel tot minnelijke schikking"
+    },
+    "fundingCertificate": {
+      "fr": "Avenant de financement/leasing",
+      "nl": "Financierings/Leasing-bijvoegsel"
+    },
+    "terminationLetter": {
+      "fr": "Lettre de renon",
+      "nl": "Opzegbrief (verzekerde)"
+    },
+    "acquittanceRenewalNotice": {
+      "fr": "Avis d'échéance",
+      "nl": "Vervaldagbericht"
+    },
+    "confirmationReplacementVehicleMax24Hrs": {
+      "fr": "Confirmation remplacement temporaire de véhicule 24hr max.",
+      "nl": "Bevestiging vervanging voertuig max. 24 hr."
+    },
+    "questionsAndResultFinancial": {
+      "fr": "Questionnaire et bulletin financier",
+      "nl": "Vragenlijst en financieel overzicht"
+    },
+    "taxCertificate": {
+      "fr": "Attestation fiscale",
+      "nl": "Fiscaal attest"
+    },
+    "proofOfLife": {
+      "fr": "Certificat de vie",
+      "nl": "Bewijs van leven"
+    },
+    "policyTakingOver": {
+      "fr": "Police reprenante",
+      "nl": "Overnemende polis"
+    },
+    "summonsCourtSession": {
+      "fr": "Citation - Audience",
+      "nl": "Dagvaarding - Zitting"
+    },
+    "intermediationAgreementBrokerAndInsurer": {
+      "fr": "Convention d'intermédiation courtier - assureur",
+      "nl": "Bemiddelingsovereenkomst makelaar - verzekeraar"
+    },
+    "termsAndConditions": {
+      "fr": "Conditions Générales",
+      "nl": "Algemene Voorwaarden"
+    },
+    "annualReview": {
+      "fr": "Etat annuel",
+      "nl": "Jaarlijkse staat"
+    },
+    "pre-contractualInformationOnInsurer": {
+      "fr": "Information précontractuelle assureur",
+      "nl": "Pre-contractuele informatie verzekeraar"
+    },
+    "insuranceCertificate": {
+      "fr": "Attestation d'assurance (non obligatoire)",
+      "nl": "Attest van (niet verplichte) verzekering"
+    },
+    "aeornauticalLicence": {
+      "fr": "Permis de navigation aérienne",
+      "nl": "Luchtvaartbewijs"
+    },
+    "nauticalLicence": {
+      "fr": "Permis de navigation",
+      "nl": "Vaarbewijs"
+    },
+    "legalResidency": {
+      "fr": "Titre de séjour",
+      "nl": "Verblijfstitel"
+    },
+    "finalBeneficiariesStatement": {
+      "fr": "Déclaration bénéficiaires effectifs",
+      "nl": "Verklaring uiteindelijke begunstigden"
+    },
+    "fatcaQuestionnaire": {
+      "fr": "Questionnaire FATCA",
+      "nl": "FATCA vragenlijst"
+    },
+    "exclusivityMandate": {
+      "fr": "Mandat d'exclusivité",
+      "nl": "Exclusief mandaat"
+    },
+    "appraisalMandate": {
+      "fr": "Mandat d'étude",
+      "nl": "Studiemandaat"
+    },
+    "vehicleIdentificationReport": {
+      "fr": "Document de bord",
+      "nl": "Boord-document"
+    },
+    "informationSheetGpc": {
+      "fr": "Fiche informative ECP",
+      "nl": "Informatiefiche CPT"
+    },
+    "registerOfficeDocument": {
+      "fr": "Document d'état civil",
+      "nl": "Document vanwege burgerlijke stand"
+    },
+    "groupInsuranceRulesOfProcedure": {
+      "fr": "Règlement intérieur d’assurance collective",
+      "nl": "Reglement groepsverzekering"
+    },
+    "settlement": {
+      "fr": "Transaction",
+      "nl": "Dading"
+    },
+    "paymentToThirdpartyNotice": {
+      "fr": "Avis paiement à une partie tierce",
+      "nl": "Bericht betaling aan derde"
+    },
+    "compensationToInsuredNotice": {
+      "fr": "Avis indemnisation assuré",
+      "nl": "Bericht schadeloosstelling verzekerde"
+    },
+    "certificateOfCompulsoryInsurance": {
+      "fr": "Attestation d'assurance (obligatoire)",
+      "nl": "Attest (verplichte) verzekering"
+    },
+    "oppositePartyCommunication": {
+      "fr": "Communication partie adverse",
+      "nl": "Communicatie tegenpartij"
+    },
+    "tenYearsLiabilityByCompany": {
+      "fr": "Attestation RC Décennale Prestataire",
+      "nl": "Attest Tienjarige BA Onderneming"
+    },
+    "tenYearsLiabilityByBuilding": {
+      "fr": "Attestation RC Décennale immeuble",
+      "nl": "Attest Tienjarige BA Gebouw"
+    },
+    "explicitAgreementPensionSavings2ndVariant": {
+      "fr": "Accord explicite épargne-pension 2ième variante",
+      "nl": "Expliciet akkoord duaal pensioensparen"
+    },
+    "gdprInfo": {
+      "fr": "Information GDPR",
+      "nl": "GDPR informatie"
+    },
+    "courtDocument": {
+      "fr": "Document judiciaire",
+      "nl": "Juridisch document"
+    },
+    "antiMoneyLaundringDocument": {
+      "fr": "Formulaire anti-blanchiment",
+      "nl": "Anti-witwas formulier"
+    },
+    "applicationForPartialSurrender": {
+      "fr": "Demande rachat partiel",
+      "nl": "Aanvraag gedeeltelijke afkoop"
+    },
+    "applicationForAdvanceOnLifeCapital": {
+      "fr": "Demande d'avance (capital vie)",
+      "nl": "Aanvraag voorschot (kapitaal leven)"
+    },
+    "bankDetailsAndIdentity": {
+      "fr": "Relevé d'identité bancaire",
+      "nl": "Opgave bankgegevens en identiteit"
+    },
+    "productOversightGovernance": {
+      "fr": "Product Oversight Governance",
+      "nl": "Product Oversight Governance"
+    },
+    "rentalAgreement": {
+      "fr": "Bail",
+      "nl": "Huurovereenkomst"
+    },
+    "invitationFreeInvestment": {
+      "fr": "Appel prime versement libre",
+      "nl": "Uitnodiging vrije premie"
+    },
+    "registeredMailUnpaidPremium": {
+      "fr": "Mise en demeure - prime impayée",
+      "nl": "Ingebrekestelling - onbetaalde premie"
+    },
+    "movementsAndStateLifeInvestments": {
+      "fr": "Mouvements et état - Vie-Investissements",
+      "nl": "Bewegingen en toestand - Leven-Beleggingen"
+    },
+    "pOIInsurid": {
+      "fr": "POI - InsurID",
+      "nl": "POI - InsurID"
+    },
+    "consentFormClaim": {
+      "fr": "Formulaire consentement - sinistre",
+      "nl": "Formulier toestemming - schade"
+    },
+    "preventionPlan": {
+      "fr": "Plan de prévention",
+      "nl": "Preventieplan"
+    },
+    "powerOfAttorney": {
+      "fr": "Mandat de gestion",
+      "nl": "Beheersvolmacht"
+    },
+    "socialContributionsPaymentNotice": {
+      "fr": "Avis de paiement de cotisations sociales",
+      "nl": "Betalingsbericht sociale bijdragen"
+    },
+    "sRDOccupationalAccidents": {
+      "fr": "DRS Accidents du travail",
+      "nl": "ASR Arbeidsongevallen"
+    },
+    "basicSalary": {
+      "fr": "Salaire de base (SABALO)",
+      "nl": "Basisloon (SABALO)"
+    },
+    "supplementaryPensionInformationSheet": {
+      "fr": "Document d’information pension complémentaire",
+      "nl": "Informatiedocument aanvullend pensioen"
+    },
+    "managmentRegulations": {
+      "fr": "Règlement de gestion",
+      "nl": "Beheersreglement"
+    },
+    "keyInformationDocument": {
+      "fr": "DIC (Document d'informations clés)",
+      "nl": "EID (Essentiële-informatiedocument)"
+    },
+    "insuranceProductInformationDocument": {
+      "fr": "DIPA (Document d'information de produit d'assurance)",
+      "nl": "IPID (Informatiedocument over het verzekeringsproduct)"
+    },
+    "sustainabilityInfoSheet": {
+      "fr": "Fiche info durabilité",
+      "nl": "Infofiche duurzaamheid"
+    },
+    "financialInfoSheet": {
+      "fr": "Fiche info financière",
+      "nl": "Financiële infofiche"
+    },
+    "infoSheet2ndPillar": {
+      "fr": "Fiche info 2e pilier",
+      "nl": "Infofiche 2de pijler"
+    },
+    "infoSheetDeathInsurance": {
+      "fr": "Fiche info assurance décès",
+      "nl": "Infofiche overlijdensverzekeringen"
+    },
+    "solidarityRegulation": {
+      "fr": "Règlement de Solidarité",
+      "nl": "Solidariteitsreglement"
+    }
+
+  }
+}

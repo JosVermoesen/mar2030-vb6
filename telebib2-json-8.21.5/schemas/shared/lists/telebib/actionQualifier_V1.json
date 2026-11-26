@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/actionQualifier_V1.json",
+  "title": "ActionQualifier",
+  "description": "Telebib2 code list 'ActionQualifier' — version 1. Identifies the type of management action conveyed in a message (e.g. quotation request, rating, bulk sending).",
+  "description_i18n": {
+    "fr": "Liste de codes Telebib2 « ActionQualifier » — version 1. Identifie le type d'acte de gestion porté par le message.",
+    "nl": "Telebib2-codelijst 'ActionQualifier' — versie 1. Identificeert het type beheersdaad dat door het bericht wordt gedragen."
+  },
+  "type": "string",
+  "enum": [ "managementAct", "requestForBids", "bid", "localizationOfAVehicle", "rating", "informativeToIntermediary", "dischargeNoteCancellation", "bulkSending", "actionGeneric" ],
+  "x-enum-labels": {
+    "managementAct": {
+      "fr": "Acte de gestion",
+      "nl": "Beheerstap"
+    },
+    "requestForBids": {
+      "fr": "Appel d'offres",
+      "nl": "Aanvraag van offertes"
+    },
+    "bid": {
+      "fr": "Offre",
+      "nl": "Offerte (Bod)"
+    },
+    "localizationOfAVehicle": {
+      "fr": "Localisation d'un véhicule",
+      "nl": "Localisering voertuig"
+    },
+    "rating": {
+      "fr": "Tarification",
+      "nl": "Tarifering"
+    },
+    "informativeToIntermediary": {
+      "fr": "Pour information du producteur",
+      "nl": "Informatief - aan producent"
+    },
+    "dischargeNoteCancellation": {
+      "fr": "Annulation quittance",
+      "nl": "Annulering kwijting"
+    },
+    "bulkSending": {
+      "fr": "Envoi de masse",
+      "nl": "Massaverzending"
+    },
+    "actionGeneric": {
+      "fr": "Action",
+      "nl": "Actie"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationNetMonthlyIncome_V1.json",
+  "title": "FinancialSituationNetMonthlyIncome",
+  "description": "Telebib2 code list 'FinancialSituationNetMonthlyIncome' — version 1.",
+  "type": "string",
+  "enum": [ "lessThan1500Eur", "from1500UpTo3000Eur", "from3000UpTo5000Eur", "_5000EurAndMore" ],
+  "x-enum-labels": {
+    "lessThan1500Eur": {
+      "fr": "Moins de 1.500 EUR",
+      "nl": "Minder dan 1.500 EUR"
+    },
+    "from1500UpTo3000Eur": {
+      "fr": "De 1.500 jusque 3.000 EUR",
+      "nl": "Van 1.500 tot 3.000 EUR"
+    },
+    "from3000UpTo5000Eur": {
+      "fr": "De 3.000 jusque 5.000 EUR",
+      "nl": "Van 3.000 tot 5.000 EUR"
+    },
+    "_5000EurAndMore": {
+      "fr": "5.000 EUR ou plus",
+      "nl": "5.000 EUR of meer"
+    }
+  }
+}

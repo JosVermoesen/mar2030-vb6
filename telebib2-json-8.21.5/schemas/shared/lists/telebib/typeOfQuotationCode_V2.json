@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfQuotationCode_V2.json",
+  "title": "TypeOfQuotationCode",
+  "description": "Telebib2 code list 'TypeOfQuotationCode' — version 2.",
+  "type": "string",
+  "enum": [ "newBusinessRating", "endorsementRating", "takeOverRating", "ratingMultiple" ],
+  "x-enum-labels": {
+    "newBusinessRating": {
+      "fr": "Tarification nouvelle affaire",
+      "nl": "Tarifering nieuwe zaak"
+    },
+    "endorsementRating": {
+      "fr": "Tarification en vue d'avenant",
+      "nl": "Tarifering voor bijvoegsel"
+    },
+    "takeOverRating": {
+      "fr": "Tarification en vue de reprise",
+      "nl": "Tarifering voor overname"
+    },
+    "ratingMultiple": {
+      "fr": "Tarification - multiples",
+      "nl": "Tarifering - meerdere"
+    }
+  }
+}

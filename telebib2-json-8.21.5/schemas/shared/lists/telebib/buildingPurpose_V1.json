@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/buildingPurpose_V1.json",
+  "title": "BuildingPurpose",
+  "description": "Telebib2 code list 'BuildingPurpose' — version 1.",
+  "type": "string",
+  "enum": [ "tradingHouse", "gym", "swimmingpool", "tradeGallery", "buildingForTradeFairs", "exhibitionHall", "communityHall", "laboratory", "spectacleHall", "multipurposeRoom", "horseRidingCenterOrStud", "factory", "stables", "communityBuilding", "toBeBrokenDown", "notUsed_empty", "heatingDryingOrLaundryRoom", "educationOrtraining", "nursingCenter", "workshop", "offices", "garageBox", "warehouse", "warehouseAndOffices", "shed", "barn" ],
+  "x-enum-labels": {
+    "tradingHouse": {
+      "fr": "Maison de commerce",
+      "nl": "Handelshuis"
+    },
+    "gym": {
+      "fr": "Salle de sports",
+      "nl": "Sportzaal"
+    },
+    "swimmingpool": {
+      "fr": "Piscine",
+      "nl": "Zwembad"
+    },
+    "tradeGallery": {
+      "fr": "Galerie commerciale",
+      "nl": "Handelsgalerij"
+    },
+    "buildingForTradeFairs": {
+      "fr": "Bâtiment à foires commerciales",
+      "nl": "Gebouw voor handelsbeurzen"
+    },
+    "exhibitionHall": {
+      "fr": "Salle d'exposition",
+      "nl": "Tentoonstellingszaal"
+    },
+    "communityHall": {
+      "fr": "Centre de culte",
+      "nl": "Gemeenschapszaal"
+    },
+    "laboratory": {
+      "fr": "Laboratoire",
+      "nl": "Laboratorium"
+    },
+    "spectacleHall": {
+      "fr": "Salle de spectacles",
+      "nl": "Schouwspelzaal"
+    },
+    "multipurposeRoom": {
+      "fr": "Salle polyvalente",
+      "nl": "Polyvalente zaal"
+    },
+    "horseRidingCenterOrStud": {
+      "fr": "Manège/haras",
+      "nl": "Manège/stoeterij"
+    },
+    "factory": {
+      "fr": "Usine",
+      "nl": "Fabriek"
+    },
+    "stables": {
+      "fr": "Etables",
+      "nl": "Stallingen"
+    },
+    "communityBuilding": {
+      "fr": "Bâtiment à usage associatif",
+      "nl": "Gemeenschapsgebouw"
+    },
+    "toBeBrokenDown": {
+      "fr": "A détruire",
+      "nl": "Af te breken"
+    },
+    "notUsed_empty": {
+      "fr": "Inoccupé",
+      "nl": "Niet gebruikt (leeg)"
+    },
+    "heatingDryingOrLaundryRoom": {
+      "fr": "Chaufferie/Sécherie/Buanderie",
+      "nl": "Opwarmings-, droog- of wasplaats"
+    },
+    "educationOrtraining": {
+      "fr": "Enseignement/formation",
+      "nl": "Onderwijs/opleiding"
+    },
+    "nursingCenter": {
+      "fr": "Centre de soins",
+      "nl": "Verzorgingscentrum"
+    },
+    "workshop": {
+      "fr": "Atelier de travail",
+      "nl": "Werkplaats"
+    },
+    "offices": {
+      "fr": "Bureaux",
+      "nl": "Burelen"
+    },
+    "garageBox": {
+      "fr": "Box ... garage",
+      "nl": "Garagebox"
+    },
+    "warehouse": {
+      "fr": "Entrepôt",
+      "nl": "Magazijn"
+    },
+    "warehouseAndOffices": {
+      "fr": "Entrepôt et bureaux",
+      "nl": "Magazijn en burelen"
+    },
+    "shed": {
+      "fr": "Hangar",
+      "nl": "Loods"
+    },
+    "barn": {
+      "fr": "Grange",
+      "nl": "Schuur"
+    }
+  }
+}

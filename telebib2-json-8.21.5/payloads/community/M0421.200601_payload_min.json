@@ -1,0 +1,32 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ASSUREUR ALPHA SA"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "ASSUREUR BETA SA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "request_ExchangeUnit",
+      "exchangeUnitActionCoded": "requestClaimsCertificate",
+      "exchangeUnitTypeVersionNumber": "1",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0421",
+        "exchangeUnitBusinessContentDescriptionVersion": 1,
+        "domain": "noDomainSpecified",
+        "sendingCompany": {
+          "fileReference": {
+            "referenceContent": "DOSSIER-2026-A-4471"
+          }
+        },
+        "receivingCompany": {
+          "policyReference": {
+            "referenceContent": "POL-AUTO-998877"
+          }
+        }
+      }
+    }
+  ]
+}

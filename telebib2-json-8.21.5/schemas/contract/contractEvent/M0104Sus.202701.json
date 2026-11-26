@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/contract/contractEvent/M0104Sus.202701.json",
+  "title": "M0104Sus — Avenant de suspension",
+  "description": "Telebib2 suspension endorsement message — issued by the insurer to notify the intermediary that a contract has been suspended. Carries the policy reference, the date and motive of suspension, the parties involved and acceptance state.",
+  "description_i18n": {
+    "fr": "Avenant de suspension Telebib2 — émis par la compagnie pour notifier le courtier de la suspension d'un contrat. Porte la référence de police, la date et le motif de suspension, les parties impliquées et l'état d'acceptation.",
+    "nl": "Telebib2-schorsingsbijvoegsel — uitgegeven door de maatschappij om de makelaar te informeren dat een contract is geschorst. Bevat de polisreferentie, de datum en het motief van schorsing, de betrokken partijen en de aanvaardingsstatus."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "properties": {
+    "exchangeUnitBusinessContentDescription": {
+      "description": "MIG identifier. Always 'M0104Sus' for this schema.",
+      "description_i18n": {
+        "fr": "Identifiant du MIG. Toujours 'M0104Sus' pour ce schéma.",
+        "nl": "MIG-identificator. Altijd 'M0104Sus' voor dit schema."
+      },
+      "type": "string",
+      "const": "M0104Sus"
+    },
+    "exchangeUnitBusinessContentDescriptionVersion": {
+      "description": "MIG version. Always 8 for this schema (release 202701).",
+      "description_i18n": {
+        "fr": "Version du MIG. Toujours 8 pour ce schéma (version 202701).",
+        "nl": "MIG-versie. Altijd 8 voor dit schema (uitgave 202701)."
+      },
+      "type": "integer",
+      "const": 8
+    },
+    "domain": {
+      "description": "Business domain of the message.",
+      "description_i18n": {
+        "fr": "Domaine métier du message.",
+        "nl": "Bedrijfsdomein van het bericht."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+    },
+    "documentNature": {
+      "description": "Coded indicator describing the nature of the message (suspension endorsement context).",
+      "description_i18n": {
+        "fr": "Indicateur codé décrivant la nature du message (contexte avenant de suspension).",
+        "nl": "Gecodeerde indicator die de aard van het bericht beschrijft (context schorsingsaanhangsel)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/documentNature_V7.json"
+    },
+    "isInfraAnnualTerminationApplicable": {
+      "description": "Indicator stating whether infra-annual (off-anniversary) termination of the suspended contract is applicable. The coded value is required; an optional qualifiedValue exposes the code list metadata and free-text value.",
+      "description_i18n": {
+        "fr": "Indicateur précisant si la résiliation infra-annuelle (hors échéance principale) du contrat suspendu est applicable. La valeur codée est requise; une qualifiedValue optionnelle expose les métadonnées de la liste de codes et une valeur libre.",
+        "nl": "Indicator die aangeeft of opzegging zonder jaarlijkse vervaldag van het geschorste contract van toepassing is. De gecodeerde waarde is vereist; een optionele qualifiedValue ontsluit de codelijstmetadata en een vrije-tekstwaarde."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json" },
+        {
+          "properties": {
+            "processingIndicatorValueCoded": {
+              "description": "Coded value narrowed to the specific process indicator code list for this segment.",
+              "description_i18n": {
+                "fr": "Valeur codée restreinte à la liste de codes de l'indicateur de processus spécifique à ce segment.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst voor de specifieke procesindicator van dit segment."
+              },
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    "suspensionDate": {
+      "description": "Suspension date.",
+      "description_i18n": {
+        "fr": "Date de suspension.",
+        "nl": "Datum schorsing."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "policyReference": {
+      "description": "Policy number.",
+      "description_i18n": {
+        "fr": "Numéro de police.",
+        "nl": "Polisnummer."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "endorsementReference": {
+      "description": "Endorsement number.",
+      "description_i18n": {
+        "fr": "Numéro d'avenant.",
+        "nl": "Nummer bijvoegsel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "messageGuid": {
+      "description": "Message GUID.",
+      "description_i18n": {
+        "fr": "GUID du message.",
+        "nl": "GUID van bericht."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "suspensionReason": {
+      "description": "Suspension motive. The coded value is required; an optional attribute composite exposes the code list metadata and free-text value.",
+      "description_i18n": {
+        "fr": "Motif de suspension. La valeur codée est requise; un composite attribut optionnel expose les métadonnées de la liste de codes et une valeur libre.",
+        "nl": "Schorsingsreden. De gecodeerde waarde is vereist; een optioneel attribuutcomposiet ontsluit de codelijstmetadata en een vrije-tekstwaarde."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the specific attribute code list for this segment.",
+              "description_i18n": {
+                "fr": "Valeur codée restreinte à la liste de codes de l'attribut spécifique à ce segment.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst voor het specifieke attribuut van dit segment."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/suspensionReason_V3.json"
+            }
+          }
+        }
+      ]
+    },
+    "cancellationOrigin": {
+      "description": "Origin of the termination, cancellation, suspension or repossession. The coded value is required; an optional attribute composite exposes the code list metadata and free-text value.",
+      "description_i18n": {
+        "fr": "Origine de la résiliation, annulation, suspension ou dépossession. La valeur codée est requise; un composite attribut optionnel expose les métadonnées de la liste de codes et une valeur libre.",
+        "nl": "Oorsprong opzeg, schrapping, schorsing of ontheffing. De gecodeerde waarde is vereist; een optioneel attribuutcomposiet ontsluit de codelijstmetadata en een vrije-tekstwaarde."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the specific attribute code list for this segment.",
+              "description_i18n": {
+                "fr": "Valeur codée restreinte à la liste de codes de l'attribut spécifique à ce segment.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst voor het specifieke attribuut van dit segment."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/cancellationOrigin_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "acceptanceStatus": {
+      "description": "State of acceptance code. The coded value is required; an optional attribute composite exposes the code list metadata and free-text value.",
+      "description_i18n": {
+        "fr": "État de l'acceptation. La valeur codée est requise; un composite attribut optionnel expose les métadonnées de la liste de codes et une valeur libre.",
+        "nl": "Status aanvaarding. De gecodeerde waarde is vereist; een optioneel attribuutcomposiet ontsluit de codelijstmetadata en een vrije-tekstwaarde."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "description": "Coded value narrowed to the specific attribute code list for this segment.",
+              "description_i18n": {
+                "fr": "Valeur codée restreinte à la liste de codes de l'attribut spécifique à ce segment.",
+                "nl": "Gecodeerde waarde beperkt tot de codelijst voor het specifieke attribuut van dit segment."
+              },
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/acceptanceStatus_V2.json"
+            }
+          }
+        }
+      ]
+    },
+    "numberOfEnclosedDocuments": {
+      "description": "Number of documents attached.",
+      "description_i18n": {
+        "fr": "Nombre de documents joints.",
+        "nl": "Aantal bijgesloten documenten."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "premiumInvoiceCancellation": {
+      "description": "List of discharge-note cancellation actions: each entry pairs the cancellation processcode with the reference of a cancelled premium notification.",
+      "description_i18n": {
+        "fr": "Liste d'actions d'annulation de quittance: chaque entrée associe le code processus d'annulation à la référence d'une quittance annulée.",
+        "nl": "Lijst van kwijting-annulatieacties: elke ingang koppelt de annulatieprocescode aan de referentie van een geannuleerde premiekwijting."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/ActionDischargeNoteCancellation"
+      }
+    },
+    "insurer": {
+      "description": "Insurer of the suspended contract.",
+      "description_i18n": {
+        "fr": "Assureur du contrat suspendu.",
+        "nl": "Verzekeraar van het geschorste contract."
+      },
+      "$ref": "#/$defs/Insurer"
+    },
+    "intermediary": {
+      "description": "Intermediary (broker) of the suspended contract.",
+      "description_i18n": {
+        "fr": "Intermédiaire (courtier) du contrat suspendu.",
+        "nl": "Tussenpersoon (makelaar) van het geschorste contract."
+      },
+      "$ref": "#/$defs/Intermediary"
+    }
+  },
+  "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion", "documentNature", "isInfraAnnualTerminationApplicable", "suspensionDate", "policyReference", "endorsementReference", "insurer", "intermediary", "domain" ],
+  "$defs": {
+    "ActionDischargeNoteCancellation": {
+      "title": "ActionDischargeNoteCancellation",
+      "description": "Action block requesting the cancellation of a discharge note (premium notification): carries the cancellation processcode and the reference of the cancelled discharge note.",
+      "description_i18n": {
+        "fr": "Bloc action demandant l'annulation d'une quittance de prime: porte le code processus d'annulation et la référence de la quittance annulée.",
+        "nl": "Actieblok dat de annulatie van een premiekwijting aanvraagt: bevat de annulatieprocescode en de referentie van de geannuleerde kwijting."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "isCancelledPremiumInvoiceToBeReturned", "cancelledPremiumInvoiceNumber" ],
+      "properties": {
+        "isCancelledPremiumInvoiceToBeReturned": {
+          "description": "Indicator stating whether the cancelled discharge note has to be returned. The coded value is required; an optional qualifiedValue exposes the code list metadata and free-text value.",
+          "description_i18n": {
+            "fr": "Indicateur précisant si la quittance annulée doit être retournée. La valeur codée est requise; une qualifiedValue optionnelle expose les métadonnées de la liste de codes et une valeur libre.",
+            "nl": "Indicator die aangeeft of de geannuleerde kwijting teruggezonden moet worden. De gecodeerde waarde is vereist; een optionele qualifiedValue ontsluit de codelijstmetadata en een vrije-tekstwaarde."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json" },
+            {
+              "properties": {
+                "processingIndicatorValueCoded": {
+                  "description": "Coded value narrowed to the specific process indicator code list for this segment.",
+                  "description_i18n": {
+                    "fr": "Valeur codée restreinte à la liste de codes de l'indicateur de processus spécifique à ce segment.",
+                    "nl": "Gecodeerde waarde beperkt tot de codelijst voor de specifieke procesindicator van dit segment."
+                  },
+                  "type": "boolean"
+                }
+              }
+            }
+          ]
+        },
+        "cancelledPremiumInvoiceNumber": {
+          "description": "Reference of the discharge note (premium notification) that is being cancelled.",
+          "description_i18n": {
+            "fr": "Référence de la quittance de prime annulée.",
+            "nl": "Referentie van de geannuleerde premiekwijting."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        }
+      }
+    },
+    "Insurer": {
+      "title": "Insurer",
+      "description": "Insurer block. Identifies the insurance company that underwrote the contract being suspended, with its FSMA-registered identification entries, an optional seat or subsidiary identifier, and ancillary references (KBO/BCE number, establishment unit number, legal-entity identifier).",
+      "description_i18n": {
+        "fr": "Bloc assureur. Identifie la compagnie d'assurances qui a souscrit le contrat suspendu, avec ses entrées d'identification enregistrées à la FSMA, un identifiant optionnel de siège ou de filiale, ainsi que des références annexes (numéro BCE, numéro d'unité d'établissement, identifiant d'entité juridique).",
+        "nl": "Verzekeraarblok. Identificeert de verzekeringsmaatschappij die het geschorste contract heeft onderschreven, met haar bij de FSMA geregistreerde identificatievermeldingen, een optionele zetel- of filiaalidentificator, en aanvullende referenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit)."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "partyIdentification" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the insurer. At least one entry must use the FSMA identification scheme.",
+          "description_i18n": {
+            "fr": "Entrées d'identification de l'assureur. Au moins une entrée doit utiliser le schéma d'identification FSMA.",
+            "nl": "Identificatievermeldingen van de verzekeraar. Ten minste één vermelding moet het FSMA-identificatieschema gebruiken."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "contains": {
+            "type": "object",
+            "properties": {
+              "codeListIdentifier": {
+                "const": "valueSpecificToTheFsma",
+                "description": "Narrowed value for this context (see referenced base schema for full description).",
+                "description_i18n": {
+                  "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+                  "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+                }
+              }
+            },
+            "required": [ "codeListIdentifier" ]
+          },
+          "maxItems": 3,
+          "minItems": 1
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the insurer.",
+          "description_i18n": {
+            "fr": "Identifiant du siège ou de la filiale de l'assureur.",
+            "nl": "Identificator van de zetel of het filiaal van de verzekeraar."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the insurer.",
+          "description_i18n": {
+            "fr": "Numéro de la Banque-Carrefour des Entreprises (BCE) de l'assureur.",
+            "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de verzekeraar."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the insurer.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement de l'assureur.",
+            "nl": "Vestigingseenheidsnummer van de verzekeraar."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal entity identifier (LEI) of the insurer.",
+          "description_i18n": {
+            "fr": "Identifiant d'entité juridique (LEI) de l'assureur.",
+            "nl": "Identificator voor juridische entiteit (LEI) van de verzekeraar."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        }
+      }
+    },
+    "Intermediary": {
+      "title": "Intermediary",
+      "description": "Intermediary (broker) block. Identifies the intermediary acting on behalf of the policyholder for the suspended contract, with its company-specific identification scheme, an optional seat or subsidiary identifier, ancillary references (KBO/BCE number, establishment unit number, legal-entity identifier, intermediary policy reference), and an embedded correspondent block holding the operational contact.",
+      "description_i18n": {
+        "fr": "Bloc intermédiaire (courtier). Identifie l'intermédiaire agissant pour le compte du preneur sur le contrat suspendu, avec son schéma d'identification propre à la compagnie, un identifiant optionnel de siège ou de filiale, des références annexes (numéro BCE, numéro d'unité d'établissement, identifiant d'entité juridique, référence de police intermédiaire) et un bloc correspondant imbriqué contenant le contact opérationnel.",
+        "nl": "Tussenpersoonblok (makelaar). Identificeert de tussenpersoon die optreedt voor de verzekeringnemer voor het geschorste contract, met zijn bedrijfsspecifieke identificatieschema, een optionele zetel- of filiaalidentificator, aanvullende referenties (KBO-nummer, vestigingseenheidsnummer, identificator voor juridische entiteit, tussenpersoonpolisreferentie) en een ingebed correspondentblok met het operationele contact."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "partyIdentification" ],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the intermediary. At least one entry must use the company-specific identification scheme.",
+          "description_i18n": {
+            "fr": "Entrées d'identification de l'intermédiaire. Au moins une entrée doit utiliser le schéma d'identification propre à la compagnie.",
+            "nl": "Identificatievermeldingen van de tussenpersoon. Ten minste één vermelding moet het bedrijfsspecifieke identificatieschema gebruiken."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "contains": {
+            "type": "object",
+            "properties": {
+              "codeListIdentifier": {
+                "const": "valueSpecificToTheCompany",
+                "description": "Narrowed value for this context (see referenced base schema for full description).",
+                "description_i18n": {
+                  "fr": "Valeur restreinte dans ce contexte (voir le schéma de base référencé pour la description complète).",
+                  "nl": "Beperkte waarde in deze context (zie het verwezen basisschema voor de volledige beschrijving)."
+                }
+              }
+            },
+            "required": [ "codeListIdentifier" ]
+          },
+          "maxItems": 3,
+          "minItems": 1
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the intermediary.",
+          "description_i18n": {
+            "fr": "Identifiant du siège ou de la filiale de l'intermédiaire.",
+            "nl": "Identificator van de zetel of het filiaal van de tussenpersoon."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "kboBceNumber": {
+          "description": "Belgian Crossroads Bank for Enterprises (KBO/BCE) number of the intermediary.",
+          "description_i18n": {
+            "fr": "Numéro de la Banque-Carrefour des Entreprises (BCE) de l'intermédiaire.",
+            "nl": "KBO-nummer (Kruispuntbank van Ondernemingen) van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "establishmentUnitNumber": {
+          "description": "Establishment unit number of the intermediary.",
+          "description_i18n": {
+            "fr": "Numéro d'unité d'établissement de l'intermédiaire.",
+            "nl": "Vestigingseenheidsnummer van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "legalEntityIdentifierReference": {
+          "description": "Legal entity identifier (LEI) of the intermediary.",
+          "description_i18n": {
+            "fr": "Identifiant d'entité juridique (LEI) de l'intermédiaire.",
+            "nl": "Identificator voor juridische entiteit (LEI) van de tussenpersoon."
+          },
+          "allOf": [
+            { "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json" },
+            {
+              "properties": {
+                "statusCoded": {
+                  "description": "Status narrowed for this context.",
+                  "description_i18n": {
+                    "fr": "Statut restreint dans ce contexte.",
+                    "nl": "Status beperkt in deze context."
+                  },
+                  "const": "permanent"
+                }
+              }
+            }
+          ],
+          "required": [ "referenceContent" ]
+        },
+        "intermediaryPolicyReference": {
+          "description": "Reference of the policy assigned by the intermediary.",
+          "description_i18n": {
+            "fr": "Référence de la police attribuée par l'intermédiaire.",
+            "nl": "Polisreferentie toegekend door de tussenpersoon."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+          "required": [ "referenceContent" ]
+        },
+        "relatedCorrespondent": {
+          "description": "Correspondent or manager designated by the intermediary; holds the operational contact details.",
+          "description_i18n": {
+            "fr": "Correspondant ou gestionnaire désigné par l'intermédiaire; contient les coordonnées opérationnelles.",
+            "nl": "Door de tussenpersoon aangeduide correspondent of beheerder; bevat de operationele contactgegevens."
+          },
+          "$ref": "#/$defs/Correspondent"
+        }
+      }
+    },
+    "Correspondent": {
+      "title": "Correspondent",
+      "description": "Correspondent block embedded in the intermediary. Identifies the operational contact (back-office or local correspondent) handling the suspended contract on behalf of the intermediary, with its identification entries, an optional seat or subsidiary identifier, and operational contact details (official name, office phone, fax, email).",
+      "description_i18n": {
+        "fr": "Bloc correspondant intégré à l'intermédiaire. Identifie le contact opérationnel (back-office ou correspondant local) qui gère le contrat suspendu pour le compte de l'intermédiaire, avec ses entrées d'identification, un identifiant optionnel de siège ou de filiale et les coordonnées opérationnelles (nom officiel, téléphone professionnel, fax, e-mail).",
+        "nl": "Correspondentblok ingebed in de tussenpersoon. Identificeert het operationele contact (back-office of lokale correspondent) dat het geschorste contract namens de tussenpersoon beheert, met zijn identificatievermeldingen, een optionele zetel- of filiaalidentificator en de operationele contactgegevens (officiële naam, kantoortelefoon, fax, e-mail)."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "partyIdentification": {
+          "description": "Party identification entries for the correspondent.",
+          "description_i18n": {
+            "fr": "Entrées d'identification du correspondant.",
+            "nl": "Identificatievermeldingen van de correspondent."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Identifier of the seat or subsidiary of the correspondent.",
+          "description_i18n": {
+            "fr": "Identifiant du siège ou de la filiale du correspondant.",
+            "nl": "Identificator van de zetel of het filiaal van de correspondent."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Official name of the correspondent.",
+          "description_i18n": {
+            "fr": "Nom officiel du correspondant.",
+            "nl": "Officiële naam van de correspondent."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+          "required": [ "firstName" ]
+        },
+        "officePhoneNumber": {
+          "description": "Office phone number of the correspondent.",
+          "description_i18n": {
+            "fr": "Numéro de téléphone du bureau du correspondant.",
+            "nl": "Kantoortelefoonnummer van de correspondent."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "faxNumber": {
+          "description": "Fax number of the correspondent.",
+          "description_i18n": {
+            "fr": "Numéro de fax du correspondant.",
+            "nl": "Faxnummer van de correspondent."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "emailAddress": {
+          "description": "Email address of the correspondent.",
+          "description_i18n": {
+            "fr": "Adresse e-mail du correspondant.",
+            "nl": "E-mailadres van de correspondent."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        }
+      }
+    }
+  }
+}

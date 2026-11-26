@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/connexityReason_V3.json",
+  "title": "ConnexityReason",
+  "description": "Telebib2 code list 'ConnexityReason' — version 3.",
+  "type": "string",
+  "enum": [ "loanFromInsurer", "numberOfVehicles", "exclusiveDriversRights", "towingOfATrailer", "parallelEvolutionOfNoClaimBonusOrsurcharge", "packagePolicy", "assistancePolicy", "familyRelation" ],
+  "x-enum-labels": {
+    "loanFromInsurer": {
+      "fr": "Prêt à la compagnie",
+      "nl": "Lening bij de maatschappij"
+    },
+    "numberOfVehicles": {
+      "fr": "Pluralité de véhicules",
+      "nl": "Pluraliteit van voertuigen"
+    },
+    "exclusiveDriversRights": {
+      "fr": "Conduite exclusive",
+      "nl": "Alleensturen"
+    },
+    "towingOfATrailer": {
+      "fr": "Tractage de remorque",
+      "nl": "Slepen van een aanhangwagen"
+    },
+    "parallelEvolutionOfNoClaimBonusOrsurcharge": {
+      "fr": "Evolution parallèle du bonus-malus",
+      "nl": "Gelijklopende evolutie van bonus-malus"
+    },
+    "packagePolicy": {
+      "fr": "Police paquet",
+      "nl": "Pakketpolis"
+    },
+    "assistancePolicy": {
+      "fr": "Police Assistance",
+      "nl": "Bijstandspolis"
+    },
+    "familyRelation": {
+      "fr": "Relation de famille",
+      "nl": "Gezinsrelatie"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/witnessType_V1.json",
+  "title": "WitnessType",
+  "description": "Telebib2 code list 'WitnessType' — version 1.",
+  "type": "string",
+  "enum": [ "direct", "indirect" ],
+  "x-enum-labels": {
+    "direct": {
+      "fr": "Direct",
+      "nl": "Direct"
+    },
+    "indirect": {
+      "fr": "Indirect",
+      "nl": "Indirect"
+    }
+  }
+}

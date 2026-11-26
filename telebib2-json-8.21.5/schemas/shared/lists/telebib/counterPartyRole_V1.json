@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/counterPartyRole_V1.json",
+  "title": "CounterPartyRole",
+  "description": "Telebib2 code list 'CounterPartyRole' — version 1.",
+  "type": "string",
+  "enum": [ "undetermined", "driver", "policyholder", "policyholderDriver", "passengerInTheInsuredVehicle", "passengerInAThirdPartyVehicle", "pedestrian", "cyclist", "realEstateDamage", "others" ],
+  "x-enum-labels": {
+    "undetermined": {
+      "fr": "Indéterminé",
+      "nl": "Onbepaald"
+    },
+    "driver": {
+      "fr": "Conducteur",
+      "nl": "Bestuurder"
+    },
+    "policyholder": {
+      "fr": "Preneur d'assurance",
+      "nl": "Verzekeringsnemer"
+    },
+    "policyholderDriver": {
+      "fr": "Preneur d'assurance-conducteur",
+      "nl": "Verzekeringnemer-bestuurder"
+    },
+    "passengerInTheInsuredVehicle": {
+      "fr": "Passager du véhicule assuré",
+      "nl": "Passagier in het verzekerde voertuig"
+    },
+    "passengerInAThirdPartyVehicle": {
+      "fr": "Passager d'un véhicule tiers",
+      "nl": "Passagier in een derde voertuig"
+    },
+    "pedestrian": {
+      "fr": "Piéton",
+      "nl": "Voetganger"
+    },
+    "cyclist": {
+      "fr": "Cycliste",
+      "nl": "Fietser"
+    },
+    "realEstateDamage": {
+      "fr": "Dégâts immobiliers",
+      "nl": "Schade aan onroerend goed"
+    },
+    "others": {
+      "fr": "Autres",
+      "nl": "Andere"
+    }
+  }
+}

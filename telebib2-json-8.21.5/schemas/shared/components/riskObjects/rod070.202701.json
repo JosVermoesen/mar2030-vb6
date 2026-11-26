@@ -1,0 +1,292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod070.202701.json",
+  "title": "RiskObjectROD070",
+  "description": "ROD070 — Group carrying out an activity (e.g. a sports club, association, group of professionals working together). Contains identification of the group and zero or more insured individuals participating in the activity. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'groupCarryingOutAnActivity'.",
+  "description_i18n": {
+    "fr": "ROD070 — Groupe exerçant une activité (club sportif, association, groupe de professionnels exerçant ensemble,...). Contient l'identification du groupe et zéro ou plusieurs personnes assurées participant à l'activité. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'groupCarryingOutAnActivity'.",
+    "nl": "ROD070 — Groep die een activiteit uitoefent (sportclub, vereniging, groep van samenwerkende professionals,...). Bevat de identificatie van de groep en nul of meer verzekerde personen die aan de activiteit deelnemen. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'groupCarryingOutAnActivity'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'groupCarryingOutAnActivity' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'groupCarryingOutAnActivity' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'groupCarryingOutAnActivity' voor dit fragment."
+      },
+      "const": "groupCarryingOutAnActivity"
+    },
+    "officialName": {
+      "description": "Official name of the group.",
+      "description_i18n": {
+        "fr": "Nom officiel du groupe.",
+        "nl": "Officiële naam van de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official address of the group.",
+      "description_i18n": {
+        "fr": "Adresse officielle du groupe.",
+        "nl": "Officieel adres van de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "kboBceNumber": {
+      "description": "Belgian KBO/BCE company registration number of the group.",
+      "description_i18n": {
+        "fr": "Numéro d'entreprise belge BCE du groupe.",
+        "nl": "Belgisch KBO-ondernemingsnummer van de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "establishmentUnitNumber": {
+      "description": "Establishment unit number identifying the physical place where the activity takes place.",
+      "description_i18n": {
+        "fr": "Numéro d'unité d'établissement identifiant le lieu physique où l'activité est exercée.",
+        "nl": "Vestigingseenheidsnummer dat de fysieke plaats identificeert waar de activiteit plaatsvindt."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "legalEntityIdentifierReference": {
+      "description": "Legal Entity Identifier (LEI) reference of the group.",
+      "description_i18n": {
+        "fr": "Référence Legal Entity Identifier (LEI) du groupe.",
+        "nl": "Legal Entity Identifier (LEI)-referentie van de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "naceBel2025Code": {
+      "description": "NACE-BEL 2025 activity codes characterising the group's activity (up to 5).",
+      "description_i18n": {
+        "fr": "Codes d'activité NACE-BEL 2025 caractérisant l'activité du groupe (jusqu'à 5).",
+        "nl": "NACE-BEL 2025 activiteitscodes die de activiteit van de groep karakteriseren (tot 5)."
+      },
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "allOf": [
+          { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+          {
+            "properties": {
+              "attributeValueCoded": {
+                "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "numberOfInsuredInGroup": {
+      "description": "Number of insured persons participating in the group activity.",
+      "description_i18n": {
+        "fr": "Nombre de personnes assurées participant à l'activité du groupe.",
+        "nl": "Aantal verzekerde personen die deelnemen aan de activiteit van de groep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "description": {
+      "description": "Free-text description of the group or its activity.",
+      "description_i18n": {
+        "fr": "Description libre du groupe ou de son activité.",
+        "nl": "Vrije-tekstbeschrijving van de groep of zijn activiteit."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "insured": {
+      "description": "List of individual insured persons participating in the group activity (0..n).",
+      "description_i18n": {
+        "fr": "Liste des personnes assurées individuellement participant à l'activité du groupe (0..n).",
+        "nl": "Lijst van individueel verzekerde personen die deelnemen aan de groepsactiviteit (0..n)."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "officialName": {
+            "description": "Official name of the insured individual.",
+            "description_i18n": {
+              "fr": "Nom officiel de la personne assurée individuellement.",
+              "nl": "Officiële naam van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+          },
+          "officialAddress": {
+            "description": "Official domicile address of the insured individual.",
+            "description_i18n": {
+              "fr": "Adresse domiciliaire officielle de la personne assurée individuellement.",
+              "nl": "Officieel domicilieadres van de individueel verzekerde persoon."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "dateOfBirth": {
+            "description": "Date of birth of the insured individual.",
+            "description_i18n": {
+              "fr": "Date de naissance de la personne assurée individuellement.",
+              "nl": "Geboortedatum van de individueel verzekerde persoon."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "authenticAddressCaptureDate": {
+            "description": "Date on which the official address was authenticated.",
+            "description_i18n": {
+              "fr": "Date à laquelle l'adresse officielle a été authentifiée.",
+              "nl": "Datum waarop het officieel adres werd geverifieerd."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "nationalRegisterNumber": {
+            "description": "National Register identification number.",
+            "description_i18n": {
+              "fr": "Numéro d'identification au Registre National.",
+              "nl": "Identificatienummer in het Rijksregister."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "privatePhoneNumber": {
+            "description": "Private telephone number.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone privé.",
+              "nl": "Privé-telefoonnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "officePhoneNumber": {
+            "description": "Office telephone number.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone professionnel.",
+              "nl": "Professioneel telefoonnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "mobilePhoneNumber": {
+            "description": "Mobile telephone number.",
+            "description_i18n": {
+              "fr": "Numéro de téléphone mobile.",
+              "nl": "Mobiel telefoonnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "faxNumber": {
+            "description": "Fax number.",
+            "description_i18n": {
+              "fr": "Numéro de fax.",
+              "nl": "Faxnummer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "emailAddress": {
+            "description": "Email address.",
+            "description_i18n": {
+              "fr": "Adresse email.",
+              "nl": "E-mailadres."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "mainOccupation": {
+            "description": "Primary occupation of the insured individual.",
+            "description_i18n": {
+              "fr": "Profession principale de la personne assurée.",
+              "nl": "Hoofdberoep van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json" },
+              {
+                "properties": {
+                  "jobQualifier": {
+                    "const": "primaryOccupation"
+                  }
+                }
+              }
+            ]
+          },
+          "communicationLanguage": {
+            "description": "Preferred communication language.",
+            "description_i18n": {
+              "fr": "Langue de communication préférée.",
+              "nl": "Voorkeurstaal voor communicatie."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+                  }
+                }
+              }
+            ]
+          },
+          "nationality": {
+            "description": "Nationality of the insured individual.",
+            "description_i18n": {
+              "fr": "Nationalité de la personne assurée.",
+              "nl": "Nationaliteit van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+                  }
+                }
+              }
+            ]
+          },
+          "sex": {
+            "description": "Gender of the insured individual.",
+            "description_i18n": {
+              "fr": "Sexe de la personne assurée.",
+              "nl": "Geslacht van de individueel verzekerde persoon."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+                  }
+                }
+              }
+            ]
+          },
+          "isEidDataCompliant": {
+            "description": "Indicates whether the eID card data is unchanged and compliant.",
+            "description_i18n": {
+              "fr": "Indique si les données de la carte eID sont inchangées et conformes.",
+              "nl": "Geeft aan of de eID-kaartgegevens ongewijzigd en conform zijn."
+            },
+            "type": "boolean"
+          },
+          "isOfficialAddressAuthentic": {
+            "description": "Indicates whether the official address has been authenticated.",
+            "description_i18n": {
+              "fr": "Indique si l'adresse officielle a été authentifiée.",
+              "nl": "Geeft aan of het officieel adres geverifieerd is."
+            },
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

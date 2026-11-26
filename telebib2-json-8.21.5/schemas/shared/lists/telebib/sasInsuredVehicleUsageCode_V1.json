@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasInsuredVehicleUsageCode_V1.json",
+  "title": "SasInsuredVehicleUsageCode",
+  "description": "Telebib2 code list 'SasInsuredVehicleUsageCode' — version 1.",
+  "type": "string",
+  "enum": [ "privateUse", "professionalUse", "mixedUse" ],
+  "x-enum-labels": {
+    "privateUse": {
+      "fr": "Usage privé",
+      "nl": "Privé gebruik"
+    },
+    "professionalUse": {
+      "fr": "Usage professionnel",
+      "nl": "Beroepsgebruik"
+    },
+    "mixedUse": {
+      "fr": "Usage mixte",
+      "nl": "Gemengd gebruik"
+    }
+  }
+}

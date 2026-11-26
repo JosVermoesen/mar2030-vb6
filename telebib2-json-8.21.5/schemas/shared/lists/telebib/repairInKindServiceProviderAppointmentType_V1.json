@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/repairInKindServiceProviderAppointmentType_V1.json",
+  "title": "RepairInKindServiceProviderAppointmentType",
+  "description": "Telebib2 code list 'RepairInKindServiceProviderAppointmentType' — version 1.",
+  "type": "string",
+  "enum": [ "designationByIntermediary", "designationByCompany" ],
+  "x-enum-labels": {
+    "designationByIntermediary": {
+      "fr": "Par l'intermédiaire",
+      "nl": "Door de tussenpersoon"
+    },
+    "designationByCompany": {
+      "fr": "Par la compagnie",
+      "nl": "Door de maatschappij"
+    }
+  }
+}

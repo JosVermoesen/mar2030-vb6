@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/occupancyDegree_V4.json",
+  "title": "OccupancyDegree",
+  "description": "Telebib2 code list 'OccupancyDegree' — version 4.",
+  "type": "string",
+  "enum": [ "regularlyOccupied", "irregularlyOccupied", "notOccupied" ],
+  "x-enum-labels": {
+    "regularlyOccupied": {
+      "fr": "Occupation régulière",
+      "nl": "Regelmatige bewoning"
+    },
+    "irregularlyOccupied": {
+      "fr": "Occupation irrégulière",
+      "nl": "Onregelmatige bewoning"
+    },
+    "notOccupied": {
+      "fr": "Pas d'occupation",
+      "nl": "Geen bewoning"
+    }
+  }
+}

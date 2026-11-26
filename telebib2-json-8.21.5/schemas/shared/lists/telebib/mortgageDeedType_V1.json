@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/mortgageDeedType_V1.json",
+  "title": "MortgageDeedType",
+  "description": "Telebib2 code list 'MortgageDeedType' — version 1.",
+  "type": "string",
+  "enum": [ "mortgageRegistration", "mortgageWarrant" ],
+  "x-enum-labels": {
+    "mortgageRegistration": {
+      "fr": "Inscription hypothécaire",
+      "nl": "Hypothecaire inschrijving"
+    },
+    "mortgageWarrant": {
+      "fr": "Mandat hypothécaire",
+      "nl": "Hypothecair mandaat"
+    }
+  }
+}

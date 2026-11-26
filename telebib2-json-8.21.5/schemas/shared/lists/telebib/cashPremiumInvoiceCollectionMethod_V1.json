@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/cashPremiumInvoiceCollectionMethod_V1.json",
+  "title": "CashPremiumInvoiceCollectionMethod",
+  "description": "Telebib2 code list 'CashPremiumInvoiceCollectionMethod' — version 1.",
+  "type": "string",
+  "enum": [ "company", "intermediary" ],
+  "x-enum-labels": {
+    "company": {
+      "fr": "Compagnie",
+      "nl": "Maatschappij"
+    },
+    "intermediary": {
+      "fr": "Producteur",
+      "nl": "Producent"
+    }
+  }
+}

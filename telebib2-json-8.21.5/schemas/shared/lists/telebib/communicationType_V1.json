@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationType_V1.json",
+  "title": "CommunicationType",
+  "description": "Telebib2 code list 'CommunicationType' — version 1.",
+  "type": "string",
+  "enum": [ "situationPostChanges", "changesOnly" ],
+  "x-enum-labels": {
+    "situationPostChanges": {
+      "fr": "Situation après changements",
+      "nl": "Situatie na wijzigingen"
+    },
+    "changesOnly": {
+      "fr": "Modifications uniquement",
+      "nl": "Enkel de wijzigingen"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudePreferences_V1.json",
+  "title": "RiskAttitudePreferences",
+  "description": "Telebib2 code list 'RiskAttitudePreferences' — version 1.",
+  "type": "string",
+  "enum": [ "capitalPreservationBeforeReturn", "limitedRisks", "riskAndReturnInBalance", "maximumYield" ],
+  "x-enum-labels": {
+    "capitalPreservationBeforeReturn": {
+      "fr": "Conservation du capital avant rendement",
+      "nl": "Kapitaalbehoud voor rendement"
+    },
+    "limitedRisks": {
+      "fr": "Risques limités",
+      "nl": "Beperkte risico's"
+    },
+    "riskAndReturnInBalance": {
+      "fr": "Rendement et risques balancés",
+      "nl": "Rendement en risico in balans"
+    },
+    "maximumYield": {
+      "fr": "Rendement maximal",
+      "nl": "Maximaal rendement"
+    }
+  }
+}

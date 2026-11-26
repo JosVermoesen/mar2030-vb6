@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/licences/aeronauticalLicence.202701.json",
+ "title": "AeronauticalLicence",
+ "description": "Aeronautical licence document. Extends licence with the list of aviation vehicle categories granted.",
+ "description_i18n": {
+  "fr": "Permis aéronautique. Étend licence avec les catégories de véhicules aéronautiques accordées.",
+  "nl": "Luchtvaartuigbewijs. Breidt vergunning uit met de toegekende luchtvaartvoertuigcategorieën."
+ },
+ "allOf": [
+  {
+   "$ref": "https://json.telebib2.org/schemas/shared/components/licences/licence.202701.json"
+  },
+  {
+   "type": "object",
+   "properties": {
+    "aviationLicenceCategories": {
+     "description": "List of aviation licence categories granted by this document.",
+     "description_i18n": {
+      "fr": "Liste des catégories de permis aéronautiques accordées par ce document.",
+      "nl": "Lijst van luchtvaartvergunningscategorieën toegekend door dit document."
+     },
+     "type": "array",
+     "items": {
+      "type": "object",
+      "unevaluatedProperties": false,
+      "properties": {
+       "hasOneOrMoreAviationLicenceCategories": {
+        "description": "Declaration indicating whether an aviation licence is held for this category.",
+        "description_i18n": {
+         "fr": "Déclaration indiquant si un permis de navigation aérienne est détenu pour cette catégorie.",
+         "nl": "Verklaring die aangeeft of een luchtvaartbewijs voor deze categorie wordt gehouden."
+        },
+        "type": "boolean"
+       },
+       "validityStartDate": {
+        "description": "Start date of validity for this aviation licence category.",
+        "description_i18n": {
+         "fr": "Date de début de validité de cette catégorie de permis aéronautique.",
+         "nl": "Begindatum van geldigheid voor deze luchtvaartvergunningscategorie."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "validityEndDate": {
+        "description": "Expiry date of this aviation licence category.",
+        "description_i18n": {
+         "fr": "Date d'expiration de cette catégorie de permis aéronautique.",
+         "nl": "Vervaldatum van deze luchtvaartvergunningscategorie."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "aviationLicenceCategory": {
+        "description": "Aviation vehicle licence category code.",
+        "description_i18n": {
+         "fr": "Code de catégorie de permis pour véhicule aéronautique.",
+         "nl": "Code van de vergunningscategorie voor luchtvaartvoertuig."
+        },
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/aviationLicenceCategory_V1.json"
+       }
+      }
+     }
+    },
+    "documentQualifier": {
+     "const": "aeornauticalLicence",
+     "description": "Document type fixed to 'aeornauticalLicence' at this usage site.",
+     "description_i18n": {
+      "fr": "Type de document fixé à « aeornauticalLicence » (Permis de navigation aérienne) pour cet usage.",
+      "nl": "Documenttype vast op 'aeornauticalLicence' (Luchtvaartbewijs) op deze gebruikssite."
+     }
+    }
+   }
+  }
+ ],
+ "unevaluatedProperties": false
+}

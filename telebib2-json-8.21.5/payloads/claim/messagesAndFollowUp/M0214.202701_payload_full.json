@@ -1,0 +1,342 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M0214-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0214",
+        "exchangeUnitBusinessContentDescriptionVersion": 8,
+        "domain": "noDomainSpecified",
+        "policyType": "travelPolicies",
+        "product": {
+          "productCode": "TRAV",
+          "productIdentifier": {
+            "codeListIdentifier": "valueSpecificToTheCompany",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "Travel Comfort Plus"
+          }
+        },
+        "managedBy": {
+          "attributeValueCoded": "company",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "fileOpeningOrReopeningDate": "2025-03-14",
+        "fileClosureDate": "2026-01-15",
+        "eventDateTime": "2025-03-10T09:30:00+01:00",
+        "claimReference": {
+          "referenceContent": "CLM-2025-004871",
+          "statusCoded": "permanent"
+        },
+        "policyReference": {
+          "referenceContent": "POL-77124-08",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "9f1c2b34-5d6e-47a8-90bc-1122334455aa",
+          "statusCoded": "permanent"
+        },
+        "fileStatus": "ongoing",
+        "numberOfEnclosedDocuments": 3,
+        "actionGeneric": [
+          { "managementActionScheduledDate": "2025-03-17", "isActionExecuted": true, "description": "Acknowledgement of the claim sent to the policyholder." },
+          { "managementActionScheduledDate": "2025-03-25", "isActionExecuted": false, "description": "Expert appointment scheduled for damage assessment." },
+          { "managementActionScheduledDate": "2025-04-08", "isActionExecuted": false, "description": "Follow-up call planned with the repair-in-kind provider." }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0404483367",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "fileTrackingURL": "https://insurer.example.be/claims/CLM-2025-004871",
+          "relatedCorrespondent": {
+            "officialName": {
+              "lastName": "Janssens",
+              "firstName": [ "Marie", "Louise" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "+32 2 123 45 67",
+            "faxNumber": "X",
+            "emailAddress": "claims@insurer.example.be"
+          }
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0567890123",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "BRK-POL-3391",
+            "statusCoded": "permanent"
+          },
+          "intermediaryClaimReference": {
+            "referenceContent": "BRK-CLM-2025-117",
+            "statusCoded": "permanent"
+          },
+          "relatedCorrespondent": {
+            "officialName": {
+              "lastName": "X",
+              "firstName": [ "X" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "X",
+            "faxNumber": "X",
+            "emailAddress": "X"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dupont",
+            "firstName": [ "Jean" ],
+            "nameExtension": "X",
+            "title": "mister",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "titleName": "X"
+          },
+          "relatedDeclarant": {
+            "partyIdentification": [
+              { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+            ],
+            "seatSubsidiaryIdentifier": {
+              "seatSubsidiaryIdentifier": "X",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X"
+            },
+            "officialName": {
+              "lastName": "Dupont",
+              "firstName": [ "Jean", "Pierre" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officialAddress": {
+              "streetName": "X",
+              "houseNumber": "X",
+              "boxNumber": "X",
+              "busBoiteIndicator": "bus",
+              "addressExtension": "X",
+              "addressIdentifier": "X",
+              "addressIdentifierResponsibleAgency": "dedale",
+              "postalCode": "X",
+              "cityName": "X",
+              "countryCode": "GS",
+              "countryName": "X"
+            },
+            "claimFileReference": {
+              "referenceContent": "X",
+              "statusCoded": "permanent"
+            },
+            "kboBceNumber": {
+              "referenceContent": "X",
+              "statusCoded": "permanent"
+            },
+            "establishmentUnitNumber": {
+              "referenceContent": "X",
+              "statusCoded": "permanent"
+            },
+            "legalEntityIdentifierReference": {
+              "referenceContent": "X",
+              "statusCoded": "permanent"
+            },
+            "privatePhoneNumber": "X",
+            "officePhoneNumber": "X",
+            "mobilePhoneNumber": "X",
+            "emailAddress": "jean.dupont@example.be",
+            "communicationLanguage": "french",
+            "relationshipToPolicyHolder": "fatherMother"
+          }
+        },
+        "claimsHandler": {
+          "partyIdentification": [
+            { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "officialName": {
+            "lastName": "Claims Department Brussels",
+            "firstName": [ "X" ],
+            "nameExtension": "X",
+            "title": "mister",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "titleName": "X"
+          },
+          "officialAddress": {
+            "streetName": "X",
+            "houseNumber": "X",
+            "boxNumber": "X",
+            "busBoiteIndicator": "bus",
+            "addressExtension": "X",
+            "addressIdentifier": "X",
+            "addressIdentifierResponsibleAgency": "dedale",
+            "postalCode": "X",
+            "cityName": "X",
+            "countryCode": "GS",
+            "countryName": "X"
+          },
+          "claimFileReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "kboBceNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "officePhoneNumber": "+32 2 987 65 43",
+          "fileTrackingURL": "X",
+          "relatedCorrespondent": {
+            "officialName": {
+              "lastName": "X",
+              "firstName": [ "X" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "X",
+            "faxNumber": "X",
+            "emailAddress": "X"
+          }
+        },
+        "repairInKindServiceProvider": {
+          "partyIdentification": [
+            { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "officialName": {
+            "lastName": "RepairCo Belgium",
+            "firstName": [ "X" ],
+            "nameExtension": "X",
+            "title": "mister",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "titleName": "X"
+          },
+          "officialAddress": {
+            "streetName": "X",
+            "houseNumber": "X",
+            "boxNumber": "X",
+            "busBoiteIndicator": "bus",
+            "addressExtension": "X",
+            "addressIdentifier": "X",
+            "addressIdentifierResponsibleAgency": "dedale",
+            "postalCode": "X",
+            "cityName": "X",
+            "countryCode": "GS",
+            "countryName": "X"
+          },
+          "claimFileReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "kboBceNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "officePhoneNumber": "+32 9 555 11 22",
+          "fileTrackingURL": "X",
+          "relatedCorrespondent": {
+            "officialName": {
+              "lastName": "X",
+              "firstName": [ "X" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "X",
+            "faxNumber": "X",
+            "emailAddress": "X"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/protectionAndTheftPreventionTypes_V4.json",
+  "title": "ProtectionAndTheftPreventionTypes",
+  "description": "Telebib2 code list 'ProtectionAndTheftPreventionTypes' — version 4.",
+  "type": "string",
+  "enum": [ "alarmRecognised", "incertAlarmSystemLevel03", "incertAlarmSystemLevel04", "securityService", "perimeterDetection", "fences", "exteriorTrellis", "onOroffControl", "alarmNotRecognised", "burglaryResistantDoorBosecCertified", "connectionWithARecognisedSurveillanceCentre", "burglaryResistingDoorNonBosecCertified", "incertAlarmSystemLevel01", "incertAlarmSystemLevel02" ],
+  "x-enum-labels": {
+    "alarmRecognised": {
+      "fr": "Alarme agréée",
+      "nl": "Alarm erkend"
+    },
+    "incertAlarmSystemLevel03": {
+      "fr": "Alarme Incert grade 03",
+      "nl": "Incert alarm Graad 03"
+    },
+    "incertAlarmSystemLevel04": {
+      "fr": "Alarme Incert grade 04",
+      "nl": "Incert alarm Graad 04"
+    },
+    "securityService": {
+      "fr": "Service de gardiennage",
+      "nl": "Bewakingsdienst"
+    },
+    "perimeterDetection": {
+      "fr": "Détection périphérique",
+      "nl": "Omgevingsdetectie"
+    },
+    "fences": {
+      "fr": "Clôtures",
+      "nl": "Omheiningen"
+    },
+    "exteriorTrellis": {
+      "fr": "Barreaux extérieurs",
+      "nl": "Extern traliewerk"
+    },
+    "onOroffControl": {
+      "fr": "Contrôle ON/OFF",
+      "nl": "ON/OFF Controle"
+    },
+    "alarmNotRecognised": {
+      "fr": "Alarme non agréée",
+      "nl": "Alarm niet erkend"
+    },
+    "burglaryResistantDoorBosecCertified": {
+      "fr": "Porte anti-effraction certifiée BOSEC",
+      "nl": "Inbraakwerende deur goedgekeurd BOSEC"
+    },
+    "connectionWithARecognisedSurveillanceCentre": {
+      "fr": "Liaison à centrale agréée",
+      "nl": "Verbinding met erkende bewakingscentrale"
+    },
+    "burglaryResistingDoorNonBosecCertified": {
+      "fr": "Porte anti-effraction non certifiée BOSEC",
+      "nl": "Inbraakwerende deur zonder BOSEC goedkeuring"
+    },
+    "incertAlarmSystemLevel01": {
+      "fr": "Alarme Incert grade 01",
+      "nl": "Incert alarm Graad 01"
+    },
+    "incertAlarmSystemLevel02": {
+      "fr": "Alarme Incert grade 02",
+      "nl": "Incert alarm Graad 02"
+    }
+  }
+}

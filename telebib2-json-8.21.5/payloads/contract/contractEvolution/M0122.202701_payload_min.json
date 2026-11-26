@@ -1,0 +1,76 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0122",
+        "exchangeUnitBusinessContentDescriptionVersion": 19,
+        "domain": "noDomainSpecified",
+        "documentNature": {
+          "processingIndicatorValueCoded": "endorsement"
+        },
+        "changeType": {
+          "processingIndicatorValueCoded": "singlePremiumCashedIn"
+        },
+        "communicationType": {
+          "processingIndicatorValueCoded": "situationPostChanges"
+        },
+        "mainRenewalDateInMonthDay": "06-01",
+        "inceptionDate": "2020-06-01",
+        "policyReference": {
+          "referenceContent": "POL-UL-2026-7788"
+        },
+        "endorsementReference": {
+          "referenceContent": "END-UL-2026-0001"
+        },
+        "policyStatus": "valid",
+        "policyUpdateReason": "Versement complementaire planifie sur le contrat Universal Life suite a la demande du preneur.",
+        "generalConditionsClause": [
+          {
+            "generalConditionsReference": {
+              "referenceContent": "CG-UL-2024-V1"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-887766", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dupont",
+            "firstName": [ "Jean" ]
+          },
+          "officialAddress": {
+            "streetName": "Rue de la Loi",
+            "houseNumber": "16",
+            "postalCode": "1000",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        },
+        "riskObjects": [
+          { "objectQualifier": "personIndividual" }
+        ]
+      }
+    }
+  ]
+}

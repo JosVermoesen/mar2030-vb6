@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/whiteCollarRiskClass_V1.json",
+  "title": "WhiteCollarRiskClass",
+  "description": "Telebib2 code list 'WhiteCollarRiskClass' — version 1.",
+  "type": "string",
+  "enum": [ "employeeWithoutDisplacements", "employeeWithOccasionalCommandsOutsideTheCompany", "employeeWithRegularCommandsOutsideTheCompany", "representativeTravelingStaffMessenger", "employeeManualWorkDone", "homeWorkingClerk", "nursingStaff", "salesmanOrWoman", "footballerPaidSportsman", "footballerNotSubjectCeilingPlus", "footballerNotSubjectCeilingMinus", "otherSportsmanThanFootballer" ],
+  "x-enum-labels": {
+    "employeeWithoutDisplacements": {
+      "fr": "Employés sans déplacement",
+      "nl": "Bediende zonder verplaatsingen"
+    },
+    "employeeWithOccasionalCommandsOutsideTheCompany": {
+      "fr": "Employés avec missions extérieures occasionnelles",
+      "nl": "Bediende met occasionele opdrachten buiten de onderneming"
+    },
+    "employeeWithRegularCommandsOutsideTheCompany": {
+      "fr": "Employés avec missions extérieures fréquentes",
+      "nl": "Bediende met regelmatige opdrachten buiten de onderneming"
+    },
+    "representativeTravelingStaffMessenger": {
+      "fr": "Représentants ou itinérants, coursiers",
+      "nl": "Vertegenwoordiger, reizend personeel, loopjongen"
+    },
+    "employeeManualWorkDone": {
+      "fr": "Employés avec travaux manuels et/ou contremaîtres",
+      "nl": "Bediende die manueel werk verricht"
+    },
+    "homeWorkingClerk": {
+      "fr": "Employés travaillant à domicile",
+      "nl": "Thuiswerkende bediende"
+    },
+    "nursingStaff": {
+      "fr": "Personnel soignant",
+      "nl": "Verplegend personeel"
+    },
+    "salesmanOrWoman": {
+      "fr": "Vendeurs / vendeuses",
+      "nl": "Verkoper"
+    },
+    "footballerPaidSportsman": {
+      "fr": "Joueurs de football - sportifs rémunérés",
+      "nl": "Voetballer - betaalde sportbeoefenaar"
+    },
+    "footballerNotSubjectCeilingPlus": {
+      "fr": "Joueurs de football - non assujettis - plafond plus",
+      "nl": "Voetballer - niet onderworpen - plafond plus"
+    },
+    "footballerNotSubjectCeilingMinus": {
+      "fr": "Joueurs de football - non assujettis - plafond min",
+      "nl": "Voetballer - niet onderworpen - plafond min"
+    },
+    "otherSportsmanThanFootballer": {
+      "fr": "Autres sportifs que les joueurs de football",
+      "nl": "Andere sportbeoefenaar dan voetballer"
+    }
+  }
+}

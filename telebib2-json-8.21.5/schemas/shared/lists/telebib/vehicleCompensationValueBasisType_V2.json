@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleCompensationValueBasisType_V2.json",
+  "title": "VehicleCompensationValueBasisType",
+  "description": "Telebib2 code list 'VehicleCompensationValueBasisType' — version 2.",
+  "type": "string",
+  "enum": [ "actualValue", "conventionalValue", "accontingValue" ],
+  "x-enum-labels": {
+    "actualValue": {
+      "fr": "Valeur réelle",
+      "nl": "Werkelijke waarde"
+    },
+    "conventionalValue": {
+      "fr": "Valeur négociée",
+      "nl": "Overeengekomen waarde"
+    },
+    "accontingValue": {
+      "fr": "Valeur comptable",
+      "nl": "Boekhoudkundige waarde"
+    }
+  }
+}

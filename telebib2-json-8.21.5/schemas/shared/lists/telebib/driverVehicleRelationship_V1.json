@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/driverVehicleRelationship_V1.json",
+  "title": "DriverVehicleRelationship",
+  "description": "Telebib2 code list 'DriverVehicleRelationship' — version 1.",
+  "type": "string",
+  "enum": [ "employee", "owner", "familyRelated", "friend", "garage" ],
+  "x-enum-labels": {
+    "employee": {
+      "fr": "Employé",
+      "nl": "Werknemer"
+    },
+    "owner": {
+      "fr": "Propriétaire",
+      "nl": "Eigenaar"
+    },
+    "familyRelated": {
+      "fr": "Relation de famille",
+      "nl": "Verwante"
+    },
+    "friend": {
+      "fr": "Relation amicale",
+      "nl": "Bevriend"
+    },
+    "garage": {
+      "fr": "Garagiste",
+      "nl": "Garagehouder"
+    }
+  }
+}

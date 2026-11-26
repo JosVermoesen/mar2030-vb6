@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/msbCodeBrokerOrigin_V6.json",
+  "title": "MsbCodeBrokerOrigin",
+  "description": "Telebib2 code list 'MsbCodeBrokerOrigin' — version 6.",
+  "type": "string",
+  "enum": [ "weSendBankAccountForReimbursement", "weSendVatNumberOfOurCustomer", "weSendRecoverableVatPercentage", "weSendDamagesReferenceOfTheIntermediary", "weSendPoliceReportReferenceNumber", "weSendClaimedAmountOrProvision", "weSendCibArrangement", "weSendGarageRepairer", "weSendFollowingDocumentsEtc", "toForwardUsCopyNoticeOfLoss", "toForwardUsCopieExpertiseReport", "toForwardUsWitnessStatement", "toForwardUsRepairInvoice", "toForwardUsCompensationnoteAsCalculated", "toForwardUsFollowingDocumentsEtc", "toForwardUsYourSuccessiveActions", "toForwardUsYourFileCompletely_digital", "letUsKnowYourSettlementViewsQuestionmark", "letUsKnowCurrentStateOfTheFileQuestionmark", "letUsKnowSequelToOurMessageOfEtc", "letUsKnowChancesOnRecourseQuestionmark", "letUsKnowChanceOnArrangementViaKfkQuestionmark", "letUsKnowWhatDamageItConcernsQuestionmarkEtc", "estimationAndDamageMissionGivenToAssessorEtc", "estimationAndDamageAssessorIdentityQuestionmark", "estimationAndDamageAgreementWithDamageAmountQuestionmark", "estimationAndDamageYourExpensesAmountIsQuestionmark", "estimationAndDamageInsuredCompensatedByCounterparty", "estimationAndDamageResultOfYourInvestigationQuestionmark", "estimationAndDamageAssessmentAmount1And2Etc", "liabilityInsuredSeemsLiableBecauseOfEtc", "liabilityInsuredSeemsNotLiableBecauseOfEtc", "liabilityInsuredDoesNotAgreeWithCompensation", "liabilityInsuredDoesAgree", "liabilityWhatSupportsTheLiabilityQuestionmark", "legalActionSequelToJudicialInvestigationQuestionmark", "legalActionExaminingCriminalBundleQuestionmark", "legalActionRenunciationSentToPublicProsecutorQuestionmark", "legalActionWhichLawyerIsInstructedQuestionmark", "legalActionFileSentToEtc", "legalActionRegistrationDateOnRollQuestionmark", "legalActionCaseToBeHeardOnEtc", "legalActionCustomerPresentAtAppearanceQuestionmark", "legalActionResultAJudgmentOrDecisionQuestionmark", "othersConsiderFileAsHandled", "othersVehicleLocatedAtEtc", "miscellaneousFreeText" ],
+  "x-enum-labels": {
+    "weSendBankAccountForReimbursement": {
+      "fr": "NOUS TRANSMETTONS : le compte bancaire pour l'indemnisation",
+      "nl": "WIJ ZENDEN : de bankrekening waarop te vergoeden"
+    },
+    "weSendVatNumberOfOurCustomer": {
+      "fr": "NOUS TRANSMETTONS : le no TVA du client",
+      "nl": "WIJ ZENDEN : het BTW nummer van onze klant"
+    },
+    "weSendRecoverableVatPercentage": {
+      "fr": "NOUS TRANSMETTONS : le pourcentage de récupération TVA",
+      "nl": "WIJ ZENDEN : het percentage recupereerbare BTW"
+    },
+    "weSendDamagesReferenceOfTheIntermediary": {
+      "fr": "NOUS TRANSMETTONS : référence sinistre du producteur",
+      "nl": "WIJ ZENDEN : referte schadegeval tussenpersoon"
+    },
+    "weSendPoliceReportReferenceNumber": {
+      "fr": "NOUS TRANSMETTONS : le no du PV de police",
+      "nl": "WIJ ZENDEN : het nr van het Proces-Verbaal van de politie"
+    },
+    "weSendClaimedAmountOrProvision": {
+      "fr": "NOUS TRANSMETTONS : demande en dommages-intérêts/Provision",
+      "nl": "WIJ ZENDEN : schade-eis / provisie"
+    },
+    "weSendCibArrangement": {
+      "fr": "NOUS TRANSMETTONS : règlement CIB",
+      "nl": "WIJ ZENDEN : schade-eis / CIB-regeling"
+    },
+    "weSendGarageRepairer": {
+      "fr": "NOUS TRANSMETTONS : le garage, le réparateur",
+      "nl": "WIJ ZENDEN : de garage, de hersteller"
+    },
+    "weSendFollowingDocumentsEtc": {
+      "fr": "NOUS TRANSMETTONS : documents mentionnés ...",
+      "nl": "WIJ ZENDEN : volgende documenten ..."
+    },
+    "toForwardUsCopyNoticeOfLoss": {
+      "fr": "NOUS TRANSMETTRE : Copie déclaration accident",
+      "nl": "ONS DOEN TOEKOMEN : Copie schadeaangifte"
+    },
+    "toForwardUsCopieExpertiseReport": {
+      "fr": "NOUS TRANSMETTRE : Copie proces verbal d'expertise",
+      "nl": "ONS DOEN TOEKOMEN : Copie expertiseverslag"
+    },
+    "toForwardUsWitnessStatement": {
+      "fr": "NOUS TRANSMETTRE : Déposition des témoins",
+      "nl": "ONS DOEN TOEKOMEN : Getuigenverklaring"
+    },
+    "toForwardUsRepairInvoice": {
+      "fr": "NOUS TRANSMETTRE : Facture des réparations en retour",
+      "nl": "ONS DOEN TOEKOMEN : Herstellingsfactuur"
+    },
+    "toForwardUsCompensationnoteAsCalculated": {
+      "fr": "NOUS TRANSMETTRE : Quitt. d'indemnité selon decompte ...",
+      "nl": "ONS DOEN TOEKOMEN : Vergoedingskwt. volgens berekening ..."
+    },
+    "toForwardUsFollowingDocumentsEtc": {
+      "fr": "NOUS TRANSMETTRE : Documents mentionnés ...",
+      "nl": "ONS DOEN TOEKOMEN : Volgende documenten ..."
+    },
+    "toForwardUsYourSuccessiveActions": {
+      "fr": "NOUS TRANSMETTRE : Votre suivi des actions",
+      "nl": "ONS DOEN TOEKOMEN : Uw opeenvolgende acties"
+    },
+    "toForwardUsYourFileCompletely_digital": {
+      "fr": "NOUS TRANSMETTRE : Votre dossier (informatisé) complet",
+      "nl": "ONS DOEN TOEKOMEN : Uw volledig (digitaal) dossier"
+    },
+    "letUsKnowYourSettlementViewsQuestionmark": {
+      "fr": "NOUS FAIRE CONNAITRE : Vos intentions de règlement ?",
+      "nl": "ONS LATEN KENNEN : Uw regelingsinzichten?"
+    },
+    "letUsKnowCurrentStateOfTheFileQuestionmark": {
+      "fr": "NOUS FAIRE CONNAITRE : Situation actuelle du dossier ?",
+      "nl": "ONS LATEN KENNEN : Huidige stand van het dossier?"
+    },
+    "letUsKnowSequelToOurMessageOfEtc": {
+      "fr": "NOUS FAIRE CONNAITRE : Suite réservée à notre lettre du ...",
+      "nl": "ONS LATEN KENNEN : Gevolg aan ons bericht van ..."
+    },
+    "letUsKnowChancesOnRecourseQuestionmark": {
+      "fr": "NOUS FAIRE CONNAITRE : Les chances du recours ?",
+      "nl": "ONS LATEN KENNEN : Kansen van verhaal?"
+    },
+    "letUsKnowChanceOnArrangementViaKfkQuestionmark": {
+      "fr": "NOUS FAIRE CONNAITRE : Si dossier peut être réglé en RDR ?",
+      "nl": "ONS LATEN KENNEN : Kans op regeling via RDR?"
+    },
+    "letUsKnowWhatDamageItConcernsQuestionmarkEtc": {
+      "fr": "NOUS FAIRE CONNAITRE : De quel dossier s'agit-il ? ...",
+      "nl": "ONS LATEN KENNEN : Welk schadegeval het betreft? ..."
+    },
+    "estimationAndDamageMissionGivenToAssessorEtc": {
+      "fr": "EXPERTISES ET DOMMAGES : Nous avons chargé l'expert ...",
+      "nl": "SCHATTING EN SCHADE : Opdracht gegeven aan expert ..."
+    },
+    "estimationAndDamageAssessorIdentityQuestionmark": {
+      "fr": "EXPERTISES ET DOMMAGES : L'identité de l'expert ?",
+      "nl": "SCHATTING EN SCHADE : Identiteit expert?"
+    },
+    "estimationAndDamageAgreementWithDamageAmountQuestionmark": {
+      "fr": "EXPERTISES ET DOMMAGES : D'accord sur le devis ?",
+      "nl": "SCHATTING EN SCHADE : Akkoord met bedrag schadebestek?"
+    },
+    "estimationAndDamageYourExpensesAmountIsQuestionmark": {
+      "fr": "EXPERTISES ET DOMMAGES : Le montant de vos debours ?",
+      "nl": "SCHATTING EN SCHADE : Welk is bedrag van uw uitgaven?"
+    },
+    "estimationAndDamageInsuredCompensatedByCounterparty": {
+      "fr": "EXPERTISES ET DOMMAGES : L'assuré a été indemnisé de ...",
+      "nl": "SCHATTING EN SCHADE : Verz. werd door t.p. vergoed met ..."
+    },
+    "estimationAndDamageResultOfYourInvestigationQuestionmark": {
+      "fr": "EXPERTISES ET DOMMAGES : Les conclusions de votre enquête ?",
+      "nl": "SCHATTING EN SCHADE : Uitslag van uw onderzoek?"
+    },
+    "estimationAndDamageAssessmentAmount1And2Etc": {
+      "fr": "EXPERTISES ET DOMMAGES : Eval. expert montant 1 et 2 ...",
+      "nl": "SCHATTING EN SCHADE : Expertschatting bedrag 1 en 2 ..."
+    },
+    "liabilityInsuredSeemsLiableBecauseOfEtc": {
+      "fr": "RESPONSABILITE : Resp. assuré paraît engagée ...",
+      "nl": "AANSPRAKELIJKHEID : Verz. lijkt aanspr. wegens ..."
+    },
+    "liabilityInsuredSeemsNotLiableBecauseOfEtc": {
+      "fr": "RESPONSABILITE : Resp. assuré ne semble pas engagée ...",
+      "nl": "AANSPRAKELIJKHEID : Verz. lijkt niet aanspr. wegens ..."
+    },
+    "liabilityInsuredDoesNotAgreeWithCompensation": {
+      "fr": "RESPONSABILITE : Assuré s'oppose a l'indemnisation du tiers",
+      "nl": "AANSPRAKELIJKHEID : Verzet verz. tegen schadeloosst."
+    },
+    "liabilityInsuredDoesAgree": {
+      "fr": "RESPONSABILITE : Assuré est d'accord sur la proposition",
+      "nl": "AANSPRAKELIJKHEID : Verzekerde is akkoord"
+    },
+    "liabilityWhatSupportsTheLiabilityQuestionmark": {
+      "fr": "RESPONSABILITE : Resp. basée sur quels éléments ?",
+      "nl": "AANSPRAKELIJKHEID : Waarop steunt aansprakelijkheid?"
+    },
+    "legalActionSequelToJudicialInvestigationQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : La suite réservée à l'info juridique ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Gevolg aan gerecht. onderzoek?"
+    },
+    "legalActionExaminingCriminalBundleQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : Connaissance du dossier repressif ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Kennisname strafbundel?"
+    },
+    "legalActionRenunciationSentToPublicProsecutorQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : désistement de plainte transmis ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Klachtafst. verzonden aan parket?"
+    },
+    "legalActionWhichLawyerIsInstructedQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : Quel est l'avocat chargé ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Welke advokaat is gelast?"
+    },
+    "legalActionFileSentToEtc": {
+      "fr": "SUITES JUDICIAIRES : Avons remis l'affaire à l'avocat ...",
+      "nl": "GERECHTELIJKE GEVOLGEN : Dossier verstuurd aan ..."
+    },
+    "legalActionRegistrationDateOnRollQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : Date de fixation au rôle ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Datum inschrijving op rol?"
+    },
+    "legalActionCaseToBeHeardOnEtc": {
+      "fr": "SUITES JUDICIAIRES : Affaire fixée en justice le ...",
+      "nl": "GERECHTELIJKE GEVOLGEN : Zaak komt voor op ..."
+    },
+    "legalActionCustomerPresentAtAppearanceQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : Présence du client à l'audience ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Klant aanwezig op zitting?"
+    },
+    "legalActionResultAJudgmentOrDecisionQuestionmark": {
+      "fr": "SUITES JUDICIAIRES : Résultat du jugement ou l'arrêt ?",
+      "nl": "GERECHTELIJKE GEVOLGEN : Resultaat vonnis of arrest?"
+    },
+    "othersConsiderFileAsHandled": {
+      "fr": "DIVERS : Considérons l'affaire comme terminée",
+      "nl": "ALLERLEI : Beschouwen dossier als afgehandeld"
+    },
+    "othersVehicleLocatedAtEtc": {
+      "fr": "DIVERS : Voiture visible à ...",
+      "nl": "ALLERLEI : Voertuig bevindt zich ..."
+    },
+    "miscellaneousFreeText": {
+      "fr": "DIVERS : -- TEXTE LIBRE -- TEXTE LIBRE -- ...",
+      "nl": "ALLERLEI : -- VRIJE TEKST --  VRIJE TEKST -- ..."
+    }
+  }
+}

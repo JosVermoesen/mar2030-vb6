@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/isVehicleImmobilised_V1.json",
+  "title": "IsVehicleImmobilised",
+  "description": "Telebib2 code list 'IsVehicleImmobilised' — version 1.",
+  "type": "string",
+  "enum": [ "yes", "no", "yes_3" ],
+  "x-enum-labels": {
+    "yes": {
+      "fr": "Oui - chez le réparateur",
+      "nl": "Ja - bij de hersteller"
+    },
+    "no": {
+      "fr": "Non",
+      "nl": "Nee"
+    },
+    "yes_3": {
+      "fr": "Oui - ailleurs",
+      "nl": "Ja - elders"
+    }
+  }
+}

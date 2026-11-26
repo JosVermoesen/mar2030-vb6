@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleUsageAtAccident_V1.json",
+  "title": "VehicleUsageAtAccident",
+  "description": "Telebib2 code list 'VehicleUsageAtAccident' — version 1.",
+  "type": "string",
+  "enum": [ "privateUsage", "onTheRoadToFromWork", "atTheWork" ],
+  "x-enum-labels": {
+    "privateUsage": {
+      "fr": "Usage privé",
+      "nl": "Privé gebruik"
+    },
+    "onTheRoadToFromWork": {
+      "fr": "Sur le chemin du travail",
+      "nl": "Op weg naar/van het werk"
+    },
+    "atTheWork": {
+      "fr": "Sur le travail",
+      "nl": "Op het werk"
+    }
+  }
+}

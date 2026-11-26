@@ -1,0 +1,46 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "insurerA.telebib2.be"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "insurerB.telebib2.be"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "contract_ExchangeUnit",
+   "exchangeUnitActionCoded": "claimClaimsCertificateThePartAboutTheClaim",
+   "exchangeUnitTypeVersionNumber": "1",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0213",
+    "exchangeUnitBusinessContentDescriptionVersion": 2,
+    "domain": "motor",
+    "sasClaimFileStatus": "notClosed",
+    "sasDriverLiability": "shared",
+    "isSasClaimAlreadyTakenIntoAccount": true,
+    "vulnerableRoadUsersPaidAmount": "1234.56",
+    "actualCompensationPaid": "8750.00",
+    "event": {
+     "eventDateTime": "2025-09-18T14:30:00",
+     "motorisedVehicle": {
+      "objectQualifier": "tractorVehicle",
+      "sasDriverDataAvailability": {
+       "processingIndicatorValueCoded": "driverKnown"
+      },
+      "divVehicleTypeCode": "AC",
+      "driver": {
+       "officialName": {
+        "lastName": "Dubois",
+        "firstName": [
+         "Marie"
+        ]
+       },
+       "dateOfBirth": "1985-06-15"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

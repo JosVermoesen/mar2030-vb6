@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/goodsIntendedUsageType_V1.json",
+  "title": "GoodsIntendedUsageType",
+  "description": "Telebib2 code list 'GoodsIntendedUsageType' — version 1.",
+  "type": "string",
+  "enum": [ "professionalUse", "privateUse", "mixedUse" ],
+  "x-enum-labels": {
+    "professionalUse": {
+      "fr": "Usage professionnel",
+      "nl": "Beroepsgebruik"
+    },
+    "privateUse": {
+      "fr": "Usage privé",
+      "nl": "Privé-gebruik"
+    },
+    "mixedUse": {
+      "fr": "Usage mixte",
+      "nl": "Gemengd gebruik"
+    }
+  }
+}

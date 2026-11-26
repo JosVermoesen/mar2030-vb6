@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/dwellingTypeDetail_V4.json",
+  "title": "DwellingTypeDetail",
+  "description": "Telebib2 code list 'DwellingTypeDetail' — version 4.",
+  "type": "string",
+  "enum": [ "villa", "bulgaria", "villaAndOutbuildings", "buildingWithCommercialPremises", "room", "fortress", "buildingWithoutCommercialPremises", "garage", "castle", "caravanNonResidential", "container", "tinyHouse", "otherLightHousing", "formerIndustrialBuilding", "caravanResidential", "studentAccomodation", "chalet" ],
+  "x-enum-labels": {
+    "villa": {
+      "fr": "Villa",
+      "nl": "Villa"
+    },
+    "bulgaria": {
+      "fr": "Bungalow",
+      "nl": "Bungalow"
+    },
+    "villaAndOutbuildings": {
+      "fr": "Villa et extensions",
+      "nl": "Villa en bijgebouwen"
+    },
+    "buildingWithCommercialPremises": {
+      "fr": "Building avec commerces",
+      "nl": "Building met handelspand"
+    },
+    "room": {
+      "fr": "Chambre",
+      "nl": "Kamer"
+    },
+    "fortress": {
+      "fr": "Forteresse",
+      "nl": "Burcht"
+    },
+    "buildingWithoutCommercialPremises": {
+      "fr": "Building sans commerce",
+      "nl": "Building zonder handelspand"
+    },
+    "garage": {
+      "fr": "Garage",
+      "nl": "Garage"
+    },
+    "castle": {
+      "fr": "Château",
+      "nl": "Kasteel"
+    },
+    "caravanNonResidential": {
+      "fr": "Caravane non-résidentielle",
+      "nl": "Caravan niet-residentieel"
+    },
+    "container": {
+      "fr": "Maison-Container",
+      "nl": "Container-Woning"
+    },
+    "tinyHouse": {
+      "fr": "Tiny house",
+      "nl": "Tiny house"
+    },
+    "otherLightHousing": {
+      "fr": "Autre habitat léger",
+      "nl": "Andere lichte woning"
+    },
+    "formerIndustrialBuilding": {
+      "fr": "Ancien bâtiment industriel (d'exploitation)",
+      "nl": "Gewezen bedrijfsgebouw"
+    },
+    "caravanResidential": {
+      "fr": "Caravane résidentielle",
+      "nl": "Wooncaravan"
+    },
+    "studentAccomodation": {
+      "fr": "Kot d'étudiant",
+      "nl": "Studentenkot"
+    },
+    "chalet": {
+      "fr": "Chalet",
+      "nl": "Chalet"
+    }
+  }
+}

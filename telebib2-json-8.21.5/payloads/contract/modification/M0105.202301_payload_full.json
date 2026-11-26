@@ -1,0 +1,164 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV",
+    "senderUserAddress": "0405765668",
+    "senderTypeCoded": "sendingCompany"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA",
+    "recipientUserAddress": "12345",
+    "recipientTypeCoded": "receivingBroker"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "senderExchangeUnitIdentifier": "M0105-EXCH-001",
+      "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0105",
+        "exchangeUnitBusinessContentDescriptionVersion": 7,
+        "domain": "noDomainSpecified",
+        "isInformationalContractForRiskCoverageManagement": true,
+        "policyReference": {
+          "referenceContent": "POL-2026-007788",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "7f1d9c2a-3b4e-4f6a-9c8d-1e2f3a4b5c6d",
+          "statusCoded": "permanent"
+        },
+        "instalmentCollectionMethod": "intermediary",
+        "cashPremiumInvoiceCollectionMethod": "intermediary",
+        "interimPremiumInvoiceCollectionMethod": "company",
+        "clientFacingCollectionMethod": {
+          "attributeValueCoded": "directDebit",
+          "attributeDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "numberOfEnclosedDocuments": 2,
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0405.764.064",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          }
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-987654", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0876.543.210",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "INT-POL-67890",
+            "statusCoded": "permanent"
+          },
+          "relatedCorrespondent": {
+            "partyIdentification": [
+              { "partyIdentifier": "X", "codeListIdentifier": "telebibCmpValue", "codeListResponsibleAgencyCoded": "X" }
+            ],
+            "seatSubsidiaryIdentifier": {
+              "seatSubsidiaryIdentifier": "X",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X"
+            },
+            "officialName": {
+              "lastName": "Dupont",
+              "firstName": [ "Marie" ],
+              "nameExtension": "X",
+              "title": "mister",
+              "codeListIdentifier": "telebibCmpValue",
+              "codeListResponsibleAgencyCoded": "X",
+              "titleName": "X"
+            },
+            "officePhoneNumber": "+32 2 555 12 34",
+            "faxNumber": "X",
+            "emailAddress": "marie.dupont@brokerage.be"
+          }
+        },
+        "mainPolicyHolder": {
+          "policyholderPolicyReference": {
+            "referenceContent": "PH-POL-2026-007788",
+            "statusCoded": "permanent"
+          },
+          "bankAccountNumber": {
+            "referenceContent": "001-2345678-90",
+            "statusCoded": "permanent"
+          },
+          "bic": {
+            "referenceContent": "GEBABEBB",
+            "statusCoded": "permanent"
+          },
+          "iban": {
+            "referenceContent": "BE68539007547034",
+            "statusCoded": "permanent"
+          }
+        },
+        "additionalPolicyHolder": {
+          "partyIdentification": [
+            { "partyIdentifier": "PH-ADD-456", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "policyholderPolicyReference": {
+            "referenceContent": "PH-POL-2026-007789",
+            "statusCoded": "permanent"
+          },
+          "bankAccountNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "bic": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "iban": {
+            "referenceContent": "BE71096123456769",
+            "statusCoded": "permanent"
+          }
+        }
+      }
+    }
+  ]
+}

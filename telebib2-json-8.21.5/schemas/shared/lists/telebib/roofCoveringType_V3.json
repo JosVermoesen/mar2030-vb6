@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/roofCoveringType_V3.json",
+  "title": "RoofCoveringType",
+  "description": "Telebib2 code list 'RoofCoveringType' — version 3.",
+  "type": "string",
+  "enum": [ "traditionalWithNonFlammableSeparation", "thatchedWithNonFlammableSeparation", "traditionalWithFlammableSeparation", "thatchedWithFlammableSeparation" ],
+  "x-enum-labels": {
+    "traditionalWithNonFlammableSeparation": {
+      "fr": "Traditionnelle avec séparation non-combustible",
+      "nl": "Traditioneel op onbrandbare scheiding"
+    },
+    "thatchedWithNonFlammableSeparation": {
+      "fr": "Chaume avec séparation non-combustible",
+      "nl": "Riet op onbrandbare scheiding"
+    },
+    "traditionalWithFlammableSeparation": {
+      "fr": "Traditionnelle avec séparation combustible",
+      "nl": "Traditioneel met brandbare scheiding"
+    },
+    "thatchedWithFlammableSeparation": {
+      "fr": "Chaume avec séparation combustible",
+      "nl": "Riet met brandbare scheiding"
+    }
+  }
+}

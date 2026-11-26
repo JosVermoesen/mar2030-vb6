@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/licences/nauticalLicence.202701.json",
+ "title": "NauticalLicence",
+ "description": "Nautical licence document. Extends licence with the list of nautical vehicle categories granted.",
+ "description_i18n": {
+  "fr": "Permis nautique. Étend licence avec les catégories de véhicules nautiques accordées.",
+  "nl": "Nautisch rijbewijs. Breidt vergunning uit met de toegekende nautische voertuigcategorieën."
+ },
+ "allOf": [
+  {
+   "$ref": "https://json.telebib2.org/schemas/shared/components/licences/licence.202701.json"
+  },
+  {
+   "type": "object",
+   "properties": {
+    "nauticalLicenceCategories": {
+     "description": "List of nautical licence categories granted by this document.",
+     "description_i18n": {
+      "fr": "Liste des catégories de permis nautiques accordées par ce document.",
+      "nl": "Lijst van nautische vergunningscategorieën toegekend door dit document."
+     },
+     "type": "array",
+     "items": {
+      "type": "object",
+      "unevaluatedProperties": false,
+      "properties": {
+       "hasOneOrMoreNauticalLicenceCategories": {
+        "description": "Declaration indicating whether a nautical licence is held for this category.",
+        "description_i18n": {
+         "fr": "Déclaration indiquant si un permis de navigation est détenu pour cette catégorie.",
+         "nl": "Verklaring die aangeeft of een vaarbewijs voor deze categorie wordt gehouden."
+        },
+        "type": "boolean"
+       },
+       "validityStartDate": {
+        "description": "Start date of validity for this nautical licence category.",
+        "description_i18n": {
+         "fr": "Date de début de validité de cette catégorie de permis nautique.",
+         "nl": "Begindatum van geldigheid voor deze nautische vergunningscategorie."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "validityEndDate": {
+        "description": "Expiry date of this nautical licence category.",
+        "description_i18n": {
+         "fr": "Date d'expiration de cette catégorie de permis nautique.",
+         "nl": "Vervaldatum van deze nautische vergunningscategorie."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "nauticalLicenceCategory": {
+        "description": "Nautical vehicle licence category code.",
+        "description_i18n": {
+         "fr": "Code de catégorie de permis pour véhicule nautique.",
+         "nl": "Code van de vergunningscategorie voor nautisch voertuig."
+        },
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nauticalLicenceCategory_V1.json"
+       }
+      }
+     }
+    },
+    "documentQualifier": {
+     "const": "nauticalLicence",
+     "description": "Document type fixed to 'nauticalLicence' at this usage site.",
+     "description_i18n": {
+      "fr": "Type de document fixé à « nauticalLicence » (Permis de navigation) pour cet usage.",
+      "nl": "Documenttype vast op 'nauticalLicence' (Vaarbewijs) op deze gebruikssite."
+     }
+    }
+   }
+  }
+ ],
+ "unevaluatedProperties": false
+}

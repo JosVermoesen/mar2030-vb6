@@ -1,0 +1,431 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/subGuarantee.202701.json",
+  "title": "SubGuarantee",
+  "description": "Sub-guarantee block. Contains the sub-guarantee type qualifier (discriminant) and common guarantee data from ISDGen. Identical to the guarantee block except it carries no action process codes and cannot nest further sub-guarantees.",
+  "description_i18n": {
+    "fr": "Bloc de sous-garantie (groupe ISD). Contient le qualificateur de type de sous-garantie (discriminant) et les données communes de garantie issues d'ISDGen. Identique au bloc de garantie, à l'exception des codes de traitement d'action et de l'absence de sous-garanties imbriquées.",
+    "nl": "Subgarantieblok (ISD-groep). Bevat de subgarantietype-kwalificator (discriminant) en de gemeenschappelijke garantiegegevens uit ISDGen. Identiek aan het garantieblok, behalve dat het geen verwerkingscodes voor acties bevat en geen verdere subgaranties kan nesten."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "required": [ "guaranteeType" ],
+  "properties": {
+    "guaranteeType": {
+      "description": "Sub-guarantee type qualifier. Acts as the discriminant for range-specific schema dispatch.",
+      "description_i18n": {
+        "fr": "Qualificateur de type de sous-garantie. Sert de discriminant pour le dispatch vers le schéma spécifique à la plage.",
+        "nl": "Subgarantietype-kwalificator. Dient als discriminant voor de bereikspecifieke schema-dispatch."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json"
+    },
+    "formula": {
+      "description": "Formula associated with this sub-guarantee. Carries the formula type qualifier, an optional code list identification, and the free-text formula name.",
+      "description_i18n": {
+        "fr": "Formule associée à cette sous-garantie. Porte le qualificateur de type de formule, une identification de liste de codes optionnelle et le nom libre de la formule.",
+        "nl": "Formule gekoppeld aan deze subgarantie. Draagt de formule-type-kwalificator, een optionele codelijstidentificatie en de vrije tekstnaam van de formule."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json"
+    },
+    "inceptionDate": {
+      "description": "Date on which this sub-guarantee comes into force.",
+      "description_i18n": {
+        "fr": "Date d'entrée en vigueur de cette sous-garantie.",
+        "nl": "Ingangsdatum van deze subgarantie."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "expiryDate": {
+      "description": "Date on which this sub-guarantee expires.",
+      "description_i18n": {
+        "fr": "Date d'expiration de cette sous-garantie.",
+        "nl": "Vervaldatum van deze subgarantie."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "firstCommissionDate": {
+      "description": "Date of the first commission payment for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Date du premier paiement de commission.",
+        "nl": "Datum van de eerste commissiebetaling."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lastCommissionDate": {
+      "description": "Date of the last commission payment for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Date du dernier paiement de commission.",
+        "nl": "Datum van de laatste commissiebetaling."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "fsmaNumber": {
+      "description": "FSMA regulatory reference applicable to this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Référence réglementaire FSMA applicable à cette sous-garantie.",
+        "nl": "FSMA-regelgevingsreferentie van toepassing op deze subgarantie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "fsmaBranchCode": {
+      "description": "FSMA branch code associated with this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Code de branche FSMA associé à cette sous-garantie.",
+        "nl": "FSMA-branchecode gekoppeld aan deze subgarantie."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/official/fsmaBranchCode_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "taxDeductibilityType": {
+      "description": "Tax deductibility code applicable to this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Code de déductibilité fiscale applicable à cette sous-garantie.",
+        "nl": "Fiscale aftrekbaarheidscode van toepassing op deze subgarantie."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/taxDeductibilityType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "isResponseToCommercialAction": {
+      "description": "Indicates whether this sub-guarantee is a response to a commercial action.",
+      "description_i18n": {
+        "fr": "Indique si cette sous-garantie est une réponse à une action commerciale.",
+        "nl": "Geeft aan of deze subgarantie een reactie is op een commerciële actie."
+      },
+      "type": "boolean"
+    },
+    "maximumInsuredAmount": {
+      "description": "Maximum insured capital amount for this sub-guarantee, with optional indexation details.",
+      "description_i18n": {
+        "fr": "Montant maximum assuré pour cette sous-garantie, avec indexation optionnelle.",
+        "nl": "Maximaal verzekerd kapitaalbedrag voor deze subgarantie, met optionele indexatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "capitalChangeAmount": {
+      "description": "Capital change amount for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant de modification de capital.",
+        "nl": "Kapitaalwijzigingsbedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "capitalPerObject": {
+      "description": "Insured capital amount per object.",
+      "description_i18n": {
+        "fr": "Montant du capital assuré par objet.",
+        "nl": "Verzekerd kapitaalbedrag per object."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "technicalOrPurePremium": {
+      "description": "Base premium amount for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant de la prime de base.",
+        "nl": "Basispremie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "technicalCosts": {
+      "description": "Technical expenses amount charged on this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant des frais techniques.",
+        "nl": "Bedrag van de technische kosten."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "motorLiabilityMarketingCosts": {
+      "description": "Commercialisation expenses for motor liability applicable to this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Frais de commercialisation RC auto.",
+        "nl": "Commercialisatiekosten motorrijtuigaansprakelijkheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "premiumDiscount": {
+      "description": "Discount applied to the premium amount for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Remise appliquée au montant de la prime.",
+        "nl": "Korting op het premiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "minimumPremium": {
+      "description": "Minimum premium amount applicable to this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant minimal de prime.",
+        "nl": "Minimaal premiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "netPremium": {
+      "description": "Net premium amount due for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant de la prime nette due.",
+        "nl": "Verschuldigde nettopremie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "commission": {
+      "description": "Commission amount applicable to this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant de commission.",
+        "nl": "Commissiebedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "costs": {
+      "description": "Cost amount charged on this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant des coûts.",
+        "nl": "Kostenbedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "charges": {
+      "description": "Charges amount applicable to this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant des charges.",
+        "nl": "Lastenbedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "chargesAndCosts": {
+      "description": "Combined charges and costs amount for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant combiné des charges et coûts.",
+        "nl": "Gecombineerd lasten- en kostenbedrag."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "otherCostsAddedToNetPremium": {
+      "description": "Other costs to be added to the net premium for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Autres coûts à ajouter à la prime nette.",
+        "nl": "Andere kosten toe te voegen aan de nettopremie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "instalmentSurcharge": {
+      "description": "Splitting costs amount charged on this sub-guarantee.",
+      "description_i18n": {
+        "fr": "Montant des frais de fractionnement.",
+        "nl": "Splitsingskosten."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "estimatedAcquisitionCostsNonMotorGuarantees": {
+      "description": "Estimated acquisition costs for non-vehicle liability.",
+      "description_i18n": {
+        "fr": "Coûts d'acquisition estimés RC non-auto.",
+        "nl": "Geschatte verwervingskosten niet-voertuigaansprakelijkheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "estimatedAdministrationCostsNonMotorGuarantees": {
+      "description": "Estimated administration costs for non-vehicle liability.",
+      "description_i18n": {
+        "fr": "Coûts d'administration estimés RC non-auto.",
+        "nl": "Geschatte beheerkosten niet-voertuigaansprakelijkheid."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "premiumRate": {
+      "description": "Premium rate expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Taux de prime.",
+        "nl": "Premietarief."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "commissionRate": {
+      "description": "Commission rate expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Taux de commission.",
+        "nl": "Commissiepercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "chargesRate": {
+      "description": "Charges rate expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Taux de charges.",
+        "nl": "Lastenpercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "costsRate": {
+      "description": "Costs rate expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Taux de coûts.",
+        "nl": "Kostenpercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "chargesAndCostsRate": {
+      "description": "Combined costs and charges rate expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Taux combiné coûts et charges.",
+        "nl": "Gecombineerd kosten- en lastenpercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "commercialDiscountPercentage": {
+      "description": "Commercial discount rate expressed as a percentage.",
+      "description_i18n": {
+        "fr": "Taux de remise commerciale.",
+        "nl": "Commercieel kortingspercentage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "underwritingIndex": {
+      "description": "Index applied at subscription time.",
+      "description_i18n": {
+        "fr": "Index appliqué lors de la souscription.",
+        "nl": "Index toegepast bij onderschrijving."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/subscriptionIndex.202701.json"
+    },
+    "guaranteeSpecificName": {
+      "description": "Free-text name identifying this sub-guarantee instance.",
+      "description_i18n": {
+        "fr": "Nom libre identifiant cette instance de sous-garantie.",
+        "nl": "Vrije tekstnaam die deze subgarantie-instantie identificeert."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "productSheetUrl": {
+      "description": "URL pointing to the product description document for this sub-guarantee.",
+      "description_i18n": {
+        "fr": "URL du document de description du produit.",
+        "nl": "URL van het productbeschrijvingsdocument."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "generalConditionsClause": {
+      "description": "General clause block carrying the general conditions reference and optional texts.",
+      "description_i18n": {
+        "fr": "Bloc de clause générale.",
+        "nl": "Algemeen clausuleblok."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/clauses/clauseGeneral.202701.json"
+    },
+    "specialClause": {
+      "description": "Special clause block carrying clause and particular conditions references.",
+      "description_i18n": {
+        "fr": "Bloc de clause spéciale.",
+        "nl": "Bijzonder clausuleblok."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/clauses/clauseSpecial.202701.json"
+    },
+    "textualClause": {
+      "description": "Literal clause block carrying the clause title and full text.",
+      "description_i18n": {
+        "fr": "Bloc de clause littérale.",
+        "nl": "Letterlijk clausuleblok."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/clauses/clauseLiteral.202701.json"
+    },
+    "deductibles": {
+      "description": "Deductible blocks associated with this sub-guarantee (repeatable).",
+      "description_i18n": {
+        "fr": "Blocs de franchise associés à cette sous-garantie (répétable).",
+        "nl": "Vrijstellingsblokken gekoppeld aan deze subgarantie (herhaalbaar)."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/deductible.202701.json"
+      }
+    }
+  },
+  "if": {
+    "required": [ "guaranteeType" ],
+    "properties": {
+      "guaranteeType": {
+        "enum": [ "lifeInsurance", "lifeAndDeathInsuranceMixed", "temporaryDeath", "debtBalance", "funeralInsurance", "lifetimeInsurance", "antenuptial", "additionalCovers", "acra", "acrh", "familyAc", "aiirPremium", "aiirAllowance", "aiirAdvance", "equalizationAdditionalPensionSchemesForSelfEmployed", "aiirCapital", "aiirFixedCosts", "acraDisablement", "dependence", "youngstersAdditional", "insuranceCoupon" ]
+      }
+    }
+  },
+  "then": {
+    "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee1xx.202701.json"
+  },
+  "else": {
+    "if": {
+      "required": [ "guaranteeType" ],
+      "properties": {
+        "guaranteeType": {
+          "enum": [ "generalAccidents", "privateAccidents", "death", "permanentDisability", "temporaryDisability", "preOrPostsurgeryExpenses", "hospitalExpenses", "fixedCostsAllowance", "sickness", "ambulatoryMedicalExpenses", "seriousIllnessTreatmentExpenses", "medicalExpenses", "dentalTreatmentExpenses", "dailyHospitalizationAllowance", "careInsurance", "antesubscriptionAgreement", "assault", "searchAndSaveCosts", "repatriationAndFuneralExpenses", "adaptationsAndAidsExpenses", "plasticSurgery", "funeralExpenses", "guaranteedIncome", "lossOfPilotLicence" ]
+        }
+      }
+    },
+    "then": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee2xx.202401.json"
+    },
+    "else": {
+      "if": {
+        "required": [ "guaranteeType" ],
+        "properties": {
+          "guaranteeType": {
+            "enum": [ "generalFire", "fireOnly", "stormAndHailAndHeavySnow", "electricity", "strikesAndRiots", "earthquake", "naturalCalamitySpecific", "naturalCalamityRatingOffice", "neighbourlyRecourse", "additionalGuanranteesInFire", "burns", "waterDamage", "inundationAndFlood", "smokeDamage", "sprinklerLeakage", "temperatureFluctuation", "glassBreakage", "theft", "transportsOfValuables", "valuablesAccomodatedInHomeOwnedSafe", "valuablesAccomodatedInSafeAtBank", "valuablesOutsideSafe", "valuablesInCashRegister", "valuablesAccomodatedByAppointed", "theftOfValuables", "burglaryDamages", "cLGoods", "dependenceOnSuppliers", "guaranteedSalaryOperationalLosses", "indirectLosses", "economicalCommercialLoss", "attacksAndTerrorism", "attacksAndWorkConflicts", "exploitationLoss", "vandalismAndMalevolence", "realEstateDamages", "personalEstateDamages", "contactWithVehicles", "parkedVehicles", "vehiclesEverywhere", "assessmentExpenses", "assessmentCostsOnLossOfProfits" ]
+          }
+        }
+      },
+      "then": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee3xx.202401.json"
+      },
+      "else": {
+        "if": {
+          "required": [ "guaranteeType" ],
+          "properties": {
+            "guaranteeType": {
+              "enum": [ "cLMotor", "legalProtectionInMotor", "insolvencyOfThirdParties", "occupants", "driver", "totalComprehensiveInsurance", "ownAcidentalDamage", "partialComprehensiveInsurance", "fireInMotor", "theftInMotor", "windscreenInMotor", "naturalDisasterInMotor", "repatriation", "deprivationLossOfUse", "collisionWithWildAnimals", "vandalismInMotor", "civilLiabilityFunctioning" ]
+            }
+          }
+        },
+        "then": {
+          "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee5xx.202501.json"
+        },
+        "else": {
+          "if": {
+            "required": [ "guaranteeType" ],
+            "properties": {
+              "guaranteeType": {
+                "enum": [ "workRelatedAccidents", "workRoute", "labourRisk", "collectiveAccidents", "workRouteExtraLaw", "labourRiskSurplus", "personalAccident", "guaranteedSalary", "guaranteedIncome", "excedent", "householdStaff", "medicalCheckUp", "health" ]
+              }
+            }
+          },
+          "then": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/guarantee6xx.201501.json"
+          }
+        }
+      }
+    }
+  }
+}

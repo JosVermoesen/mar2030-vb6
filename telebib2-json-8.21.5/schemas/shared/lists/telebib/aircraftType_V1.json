@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/aircraftType_V1.json",
+  "title": "AircraftType",
+  "description": "Telebib2 code list 'AircraftType' — version 1.",
+  "type": "string",
+  "enum": [ "airplane", "glider", "helicopter", "balloon", "mla", "drone", "modelAeroplane", "kite" ],
+  "x-enum-labels": {
+    "airplane": {
+      "fr": "Avion",
+      "nl": "Vliegtuig"
+    },
+    "glider": {
+      "fr": "Planeur",
+      "nl": "Zweefvliegtuig"
+    },
+    "helicopter": {
+      "fr": "Hélicoptère",
+      "nl": "Helikopter"
+    },
+    "balloon": {
+      "fr": "Montgolfière",
+      "nl": "Luchtballon"
+    },
+    "mla": {
+      "fr": "ULM",
+      "nl": "ULM"
+    },
+    "drone": {
+      "fr": "Drone",
+      "nl": "Drone"
+    },
+    "modelAeroplane": {
+      "fr": "Avion modèle réduit",
+      "nl": "Modelvliegtuig"
+    },
+    "kite": {
+      "fr": "Cerf-volant",
+      "nl": "Vlieger"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0119",
+        "exchangeUnitBusinessContentDescriptionVersion": 21,
+        "domain": "noDomainSpecified",
+        "isInfraAnnualTerminationApplicable": {
+          "processingIndicatorValueCoded": true
+        },
+        "policyType": "individualLife_branch21",
+        "mainRenewalDateInMonthDay": "06-15",
+        "inceptionDate": "2026-06-15",
+        "policyReference": {
+          "referenceContent": "POL-2026-001234"
+        },
+        "policyStatus": "validFrom1stPaymentOnwards",
+        "paymentPeriodicity": "quarterly",
+        "instalmentCollectionMethod": "intermediary",
+        "cashPremiumInvoiceCollectionMethod": "intermediary",
+        "generalConditionsClause": [
+          {
+            "generalConditionsReference": {
+              "referenceContent": "CG-HAB-2026-V1"
+            }
+          }
+        ],
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-987654", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Janssens",
+            "firstName": [ "Luc" ]
+          },
+          "officialAddress": {
+            "streetName": "Rue de la Loi",
+            "houseNumber": "16",
+            "postalCode": "1000",
+            "cityName": "Bruxelles",
+            "countryCode": "B"
+          },
+          "naturalOrLegalPersonCode": "naturalPerson",
+          "communicationLanguage": "french"
+        },
+        "riskObjects": [
+          { "objectQualifier": "building" }
+        ]
+      }
+    }
+  ]
+}

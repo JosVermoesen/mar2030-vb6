@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/financialSituationMovableProperty_V1.json",
+  "title": "FinancialSituationMovableProperty",
+  "description": "Telebib2 code list 'FinancialSituationMovableProperty' — version 1.",
+  "type": "string",
+  "enum": [ "lessThan12500Eur", "from12500UpTo50000Eur", "from50000UpTo125000Eur", "from125000UpTo250000Eur", "_250000EurAndMore" ],
+  "x-enum-labels": {
+    "lessThan12500Eur": {
+      "fr": "Moins de 12.500 EUR",
+      "nl": "Minder dan 12.500 EUR"
+    },
+    "from12500UpTo50000Eur": {
+      "fr": "De 12.500 jusque 50.000 EUR",
+      "nl": "Van 12.500 tot 50.000 EUR"
+    },
+    "from50000UpTo125000Eur": {
+      "fr": "De 50.000 jusque 125.000 EUR",
+      "nl": "Van 50.000 tot 125.000 EUR"
+    },
+    "from125000UpTo250000Eur": {
+      "fr": "De 125.000 jusque 250.000 EUR",
+      "nl": "Van 125.000 tot 250.000 EUR"
+    },
+    "_250000EurAndMore": {
+      "fr": "250.000 EUR ou plus",
+      "nl": "250.000 EUR of meer"
+    }
+  }
+}

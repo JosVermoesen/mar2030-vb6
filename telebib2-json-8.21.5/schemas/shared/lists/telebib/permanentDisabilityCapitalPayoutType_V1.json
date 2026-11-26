@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/permanentDisabilityCapitalPayoutType_V1.json",
+  "title": "PermanentDisabilityCapitalPayoutType",
+  "description": "Telebib2 code list 'PermanentDisabilityCapitalPayoutType' — version 1.",
+  "type": "string",
+  "enum": [ "progressive", "nonProgressive" ],
+  "x-enum-labels": {
+    "progressive": {
+      "fr": "Progressive",
+      "nl": "Progressieve"
+    },
+    "nonProgressive": {
+      "fr": "Non-progressive",
+      "nl": "Niet-progressieve"
+    }
+  }
+}

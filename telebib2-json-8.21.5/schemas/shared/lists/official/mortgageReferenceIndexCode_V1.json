@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/official/mortgageReferenceIndexCode_V1.json",
+  "title": "MortgageReferenceIndexCode",
+  "description": "Telebib2 code list 'MortgageReferenceIndexCode' — version 1.",
+  "type": "string",
+  "oneOf": [
+    { "const": "A", "title": "Index A - Treasury bond 12 months" },
+    { "const": "B", "title": "Index B - Linear Bond - 2 years" },
+    { "const": "C", "title": "Index C - Linear Bond - 3 years" },
+    { "const": "D", "title": "Index D - Linear Bond - 4 years" },
+    { "const": "E", "title": "Index E - Linear Bond - 5 years" },
+    { "const": "F", "title": "Index F - Linear Bond - 6 years" },
+    { "const": "G", "title": "Index G - Linear Bond - 7 years" },
+    { "const": "H", "title": "Index H - Linear Bond - 8 years" },
+    { "const": "I", "title": "Index I - Linear Bond - 9 years" },
+    { "const": "J", "title": "Index J - Linear Bond - 10 years" }
+  ]
+}

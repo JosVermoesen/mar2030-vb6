@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/sectorAgreement_V4.json",
+  "title": "SectorAgreement",
+  "description": "Telebib2 code list 'SectorAgreement' — version 4.",
+  "type": "string",
+  "enum": [ "vehicleCollision", "motorLiabilityOrClOperations", "declarationOfCommitmentChainCollisions", "innocentVictims", "kfkAssessment", "article99ConfluenceOfContracts", "agreementMilitary", "agreement681Storm", "agreementTermination", "agreementOwnerTenant", "agreementWaterDamage", "agreementWaterDamageAfterPropertyPurchase", "agreementMilitary2021" ],
+  "x-enum-labels": {
+    "vehicleCollision": {
+      "fr": "Convention Heurt de véhicules",
+      "nl": "Conventie Aanrijding door Voertuigen"
+    },
+    "motorLiabilityOrClOperations": {
+      "fr": "Convention RC Auto / RC Exploitation",
+      "nl": "Conventie BA Auto / BA uitbating"
+    },
+    "declarationOfCommitmentChainCollisions": {
+      "fr": "Convention Carambolages",
+      "nl": "Conventie Kettingbotsingen"
+    },
+    "innocentVictims": {
+      "fr": "Convention Victimes innocentes",
+      "nl": "Conventie Onschuldige Slachtoffers"
+    },
+    "kfkAssessment": {
+      "fr": "Convention RDR et expertise",
+      "nl": "Conventie RDR en expertise"
+    },
+    "article99ConfluenceOfContracts": {
+      "fr": "Convention Article 99 - Concours d'assurances",
+      "nl": "Conventie Artikel 99 - Samenloop van contracten"
+    },
+    "agreementMilitary": {
+      "fr": "Convention Militaire 2006",
+      "nl": "Conventie Militairen 2006"
+    },
+    "agreement681Storm": {
+      "fr": "Convention 681 Tempête",
+      "nl": "Overeenkomst 681 Storm"
+    },
+    "agreementTermination": {
+      "fr": "Convention Renon",
+      "nl": "Conventie Opzeg"
+    },
+    "agreementOwnerTenant": {
+      "fr": "Convention propriétaire - locataire",
+      "nl": "Conventie Eigenaar - Huurder"
+    },
+    "agreementWaterDamage": {
+      "fr": "Convention Dégâts d'eau",
+      "nl": "Conventie Waterschade"
+    },
+    "agreementWaterDamageAfterPropertyPurchase": {
+      "fr": "Convention Dégâts d’eau après achat immobilier",
+      "nl": "Conventie Waterschade na koop onroerend goed"
+    },
+    "agreementMilitary2021": {
+      "fr": "Convention Militaire 2021",
+      "nl": "Conventie Militairen 2021"
+    }
+  }
+}

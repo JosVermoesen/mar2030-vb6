@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/segmentationCriterion_V1.json",
+  "title": "SegmentationCriterion",
+  "description": "Telebib2 code list 'SegmentationCriterion' — version 1. Coded indication of the segmentation criterion valid for a policy or commercial programme.",
+  "description_i18n": {
+    "fr": "Liste de codes Telebib2 « SegmentationCriterionCode » — version 1. Indication codée du critère de segmentation valable pour une police ou un programme commercial.",
+    "nl": "Telebib2-codelijst 'SegmentationCriterionCode' — versie 1. Gecodeerde aanduiding van het segmenteringscriterium dat geldig is voor een polis of commercieel programma."
+  },
+  "type": "string",
+  "minLength": 1,
+  "maxLength": 17
+}

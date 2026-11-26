@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod030.202701.json",
+  "title": "RiskObjectROD030",
+  "description": "ROD030 — Individual Person risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'personIndividual'.",
+  "description_i18n": {
+    "fr": "ROD030 — Fragment d'objet de risque personne individuelle. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'personIndividual'.",
+    "nl": "ROD030 — Risicoobjectfragment individuele persoon. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'personIndividual'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'personIndividual' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'personIndividual' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'personIndividual' voor dit fragment."
+      },
+      "const": "personIndividual"
+    },
+    "officialName": {
+      "description": "Official name of the insured person.",
+      "description_i18n": {
+        "fr": "Nom officiel de la personne assurée.",
+        "nl": "Officiële naam van de verzekerde persoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official domicile address of the insured person.",
+      "description_i18n": {
+        "fr": "Adresse domiciliaire officielle de la personne assurée.",
+        "nl": "Officieel domicilieadres van de verzekerde persoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+    },
+    "dateOfBirth": {
+      "description": "Date of birth of the insured person.",
+      "description_i18n": {
+        "fr": "Date de naissance de la personne assurée.",
+        "nl": "Geboortedatum van de verzekerde persoon."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "authenticAddressCaptureDate": {
+      "description": "Date on which the official address was authenticated.",
+      "description_i18n": {
+        "fr": "Date à laquelle l'adresse officielle a été authentifiée.",
+        "nl": "Datum waarop het officieel adres werd geverifieerd."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nationalRegisterNumber": {
+      "description": "National Register identification number.",
+      "description_i18n": {
+        "fr": "Numéro d'identification au Registre National.",
+        "nl": "Identificatienummer in het Rijksregister."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "inamiRizivNumber": {
+      "description": "INAMI/RIZIV healthcare provider reference number.",
+      "description_i18n": {
+        "fr": "Numéro de référence prestataire de soins INAMI/RIZIV.",
+        "nl": "INAMI/RIZIV referentienummer van de zorgverlener."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "privatePhoneNumber": {
+      "description": "Private telephone number.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone privé.",
+        "nl": "Privé-telefoonnummer."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "officePhoneNumber": {
+      "description": "Office telephone number.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone professionnel.",
+        "nl": "Professioneel telefoonnummer."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "mobilePhoneNumber": {
+      "description": "Mobile telephone number.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone mobile.",
+        "nl": "Mobiel telefoonnummer."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "faxNumber": {
+      "description": "Fax number.",
+      "description_i18n": {
+        "fr": "Numéro de fax.",
+        "nl": "Faxnummer."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "emailAddress": {
+      "description": "Email address.",
+      "description_i18n": {
+        "fr": "Adresse email.",
+        "nl": "E-mailadres."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "mainOccupation": {
+      "description": "Primary occupation of the insured person.",
+      "description_i18n": {
+        "fr": "Profession principale de la personne assurée.",
+        "nl": "Hoofdberoep van de verzekerde persoon."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json" },
+        {
+          "properties": {
+            "jobQualifier": {
+              "const": "primaryOccupation"
+            }
+          }
+        }
+      ]
+    },
+    "sex": {
+      "description": "Gender of the insured person.",
+      "description_i18n": {
+        "fr": "Sexe de la personne assurée.",
+        "nl": "Geslacht van de verzekerde persoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+    },
+    "maritalStatus": {
+      "description": "Marital / civil status of the insured person.",
+      "description_i18n": {
+        "fr": "État civil de la personne assurée.",
+        "nl": "Burgerlijke staat van de verzekerde persoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/maritalStatus_V5.json"
+    },
+    "motherTongueLanguage": {
+      "description": "Mother tongue / preferred communication language.",
+      "description_i18n": {
+        "fr": "Langue maternelle / langue de communication préférée.",
+        "nl": "Moedertaal / voorkeurstaal voor communicatie."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/motherTongueLanguage_V3.json"
+    },
+    "socialStatus": {
+      "description": "Social status of the insured person.",
+      "description_i18n": {
+        "fr": "Statut social de la personne assurée.",
+        "nl": "Sociale status van de verzekerde persoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/socialStatus_V6.json"
+    },
+    "smokerType": {
+      "description": "Smoker profile of the insured person.",
+      "description_i18n": {
+        "fr": "Profil fumeur de la personne assurée.",
+        "nl": "Rookprofiel van de verzekerde persoon."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/smokerType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "isEidDataCompliant": {
+      "description": "Indicates whether the eID card data is unchanged and compliant.",
+      "description_i18n": {
+        "fr": "Indique si les données de la carte eID sont inchangées et conformes.",
+        "nl": "Geeft aan of de eID-kaartgegevens ongewijzigd en conform zijn."
+      },
+      "type": "boolean"
+    },
+    "isOfficialAddressAuthentic": {
+      "description": "Indicates whether the official address has been authenticated.",
+      "description_i18n": {
+        "fr": "Indique si l'adresse officielle a été authentifiée.",
+        "nl": "Geeft aan of het officieel adres geverifieerd is."
+      },
+      "type": "boolean"
+    },
+    "isLivingAlone": {
+      "description": "Indicates whether the person lives alone.",
+      "description_i18n": {
+        "fr": "Indique si la personne vit seule.",
+        "nl": "Geeft aan of de persoon alleen woont."
+      },
+      "type": "boolean"
+    },
+    "isPoliticallyExposedPerson": {
+      "description": "Indicates whether the person is a Politically Exposed Person (PEP).",
+      "description_i18n": {
+        "fr": "Indique si la personne est une Personne Politiquement Exposée (PPE).",
+        "nl": "Geeft aan of de persoon een politiek blootgesteld persoon (PEP) is."
+      },
+      "type": "boolean"
+    },
+    "description": {
+      "description": "Free-text description or remarks about the insured person.",
+      "description_i18n": {
+        "fr": "Description libre ou remarques concernant la personne assurée.",
+        "nl": "Vrije-tekstbeschrijving of opmerkingen over de verzekerde persoon."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

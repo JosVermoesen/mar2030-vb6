@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/sasDriverLiabilityCode_V1.json",
+  "title": "SasDriverLiabilityCode",
+  "description": "Telebib2 code list 'SasDriverLiabilityCode' — version 1.",
+  "type": "string",
+  "enum": [ "proven", "shared", "notShown", "notYetDetermined" ],
+  "x-enum-labels": {
+    "proven": {
+      "fr": "Engagée",
+      "nl": "Aangetoond"
+    },
+    "shared": {
+      "fr": "Partagée",
+      "nl": "Verdeeld"
+    },
+    "notShown": {
+      "fr": "Non engagée",
+      "nl": "Niet aangetoond"
+    },
+    "notYetDetermined": {
+      "fr": "Non encore déterminée",
+      "nl": "Nog niet bepaald"
+    }
+  }
+}

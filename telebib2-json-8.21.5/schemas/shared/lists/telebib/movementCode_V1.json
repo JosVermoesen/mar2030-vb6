@@ -1,0 +1,31 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/movementCode_V1.json",
+ "title": "MovementCode",
+ "description": "Telebib2 code list 'MovementCode' — version 1.",
+ "type": "string",
+ "enum": [
+  "noModification",
+  "change",
+  "riskAdded",
+  "removalRisk"
+ ],
+ "x-enum-labels": {
+  "noModification": {
+   "fr": "Pas de modification",
+   "nl": "Geen wijziging"
+  },
+  "change": {
+   "fr": "Modification",
+   "nl": "Wijziging"
+  },
+  "riskAdded": {
+   "fr": "Ajout du risque",
+   "nl": "Toevoeging risico"
+  },
+  "removalRisk": {
+   "fr": "Suppression du risque",
+   "nl": "Verwijdering risico"
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/guarantees/fund.202701.json",
+  "title": "Fund",
+  "description": "Investment fund block within a life guarantee. Carries the fund type qualifier, identification references, financial attributes, monetary values, quantities, rates, and descriptive texts.",
+  "description_i18n": {
+    "fr": "Bloc de fonds d'investissement (groupe FND) dans une garantie vie. Porte le qualificateur de type de fonds, les références d'identification, les attributs financiers, les valeurs monétaires, les quantités, les taux et les textes descriptifs.",
+    "nl": "Beleggingsfondsblok (FND-groep) binnen een levensgarantie. Draagt de fondstypekwalificator, identificatiereferenties, financiële attributen, monetaire waarden, hoeveelheden, tarieven en beschrijvende teksten."
+  },
+  "type": "object",
+  "properties": {
+    "fundQualifier": {
+      "description": "Fund type qualifier.",
+      "description_i18n": {
+        "fr": "Qualificateur de type de fonds.",
+        "nl": "Fondstypekwalificator."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3
+    },
+    "inventoryValueDate": {
+      "description": "Date of the fund inventory valuation.",
+      "description_i18n": {
+        "fr": "Date de valorisation de l'inventaire du fonds.",
+        "nl": "Datum van de fondsinventariswaardebepaling."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lastWithdrawalDate": {
+      "description": "Date of the last withdrawal from this fund.",
+      "description_i18n": {
+        "fr": "Date du dernier retrait de ce fonds.",
+        "nl": "Datum van de laatste onttrekking uit dit fonds."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lastDepositDate": {
+      "description": "Date of the last deposit into this fund.",
+      "description_i18n": {
+        "fr": "Date du dernier versement dans ce fonds.",
+        "nl": "Datum van de laatste storting in dit fonds."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "depositPeriodicity": {
+      "description": "Periodicity of deposits into this fund.",
+      "description_i18n": {
+        "fr": "Périodicité des versements dans ce fonds.",
+        "nl": "Periodiciteit van stortingen in dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "withdrawalPeriodicity": {
+      "description": "Periodicity of withdrawals from this fund.",
+      "description_i18n": {
+        "fr": "Périodicité des retraits de ce fonds.",
+        "nl": "Periodiciteit van onttrekkingen uit dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+    },
+    "withdrawalMainDueDateInMonthDay": {
+      "description": "Main renewal month and day for withdrawals.",
+      "description_i18n": {
+        "fr": "Mois et jour de renouvellement principal des retraits.",
+        "nl": "Hoofdvernieuwingsmaand en -dag voor onttrekkingen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/monthDay"
+    },
+    "isinCode": {
+      "description": "ISIN code of the fund.",
+      "description_i18n": {
+        "fr": "Code ISIN du fonds.",
+        "nl": "ISIN-code van het fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "insurerFundReference": {
+      "description": "Company-internal reference for this fund.",
+      "description_i18n": {
+        "fr": "Référence interne de la compagnie pour ce fonds.",
+        "nl": "Interne maatschappijreferentie voor dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "stopLossTargetFundIsinCode": {
+      "description": "ISIN of the stop-loss target fund.",
+      "description_i18n": {
+        "fr": "ISIN du fonds cible stop-loss.",
+        "nl": "ISIN van het stop-loss doelfonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "profitLockingTargetFundIsinCode": {
+      "description": "ISIN of the profit-locking target fund.",
+      "description_i18n": {
+        "fr": "ISIN du fonds cible de verrouillage des bénéfices.",
+        "nl": "ISIN van het winstborging-doelfonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "stopLossTargetFundInsurerReference": {
+      "description": "Company reference of the stop-loss target fund.",
+      "description_i18n": {
+        "fr": "Référence compagnie du fonds cible stop-loss.",
+        "nl": "Maatschappijreferentie van het stop-loss doelfonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "profitLockingTargetFundInsurerReference": {
+      "description": "Company reference of the profit-locking target fund.",
+      "description_i18n": {
+        "fr": "Référence compagnie du fonds cible de verrouillage des bénéfices.",
+        "nl": "Maatschappijreferentie van het winstborging-doelfonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "dripFeedTargetFundIsinCode": {
+      "description": "ISIN of the drip-feed target fund.",
+      "description_i18n": {
+        "fr": "ISIN du fonds cible drip-feed.",
+        "nl": "ISIN van het drip-feed doelfonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "dripFeedTargetFundInsurerReference": {
+      "description": "Company reference of the drip-feed target fund.",
+      "description_i18n": {
+        "fr": "Référence compagnie du fonds cible drip-feed.",
+        "nl": "Maatschappijreferentie van het drip-feed doelfonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "investmentOrigin": {
+      "description": "Origin of investment code for this fund.",
+      "description_i18n": {
+        "fr": "Code d'origine de l'investissement pour ce fonds.",
+        "nl": "Herkomstcode van de belegging voor dit fonds."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/investmentOrigin_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "stopLossProtection": {
+      "description": "Stop-loss mechanism code for this fund.",
+      "description_i18n": {
+        "fr": "Code de mécanisme stop-loss pour ce fonds.",
+        "nl": "Stop-loss-mechanismecode voor dit fonds."
+      },
+      "type": "boolean"
+    },
+    "stopLossWithReinvestment": {
+      "description": "Stop-loss reinvestment code for this fund.",
+      "description_i18n": {
+        "fr": "Code de réinvestissement stop-loss pour ce fonds.",
+        "nl": "Stop-loss herinvesteringscode voor dit fonds."
+      },
+      "type": "boolean"
+    },
+    "profitLocking": {
+      "description": "Profit-locking mechanism code for this fund.",
+      "description_i18n": {
+        "fr": "Code de mécanisme de verrouillage des bénéfices pour ce fonds.",
+        "nl": "Winstborgingsmechanismecode voor dit fonds."
+      },
+      "type": "boolean"
+    },
+    "dripFeedFund": {
+      "description": "Drip-feed mechanism code for this fund.",
+      "description_i18n": {
+        "fr": "Code de mécanisme drip-feed pour ce fonds.",
+        "nl": "Drip-feed-mechanismecode voor dit fonds."
+      },
+      "type": "boolean"
+    },
+    "riskLabelCode": {
+      "description": "Risk label code for this fund (risk class scale).",
+      "description_i18n": {
+        "fr": "Code d'étiquette de risque pour ce fonds (échelle de classes de risque).",
+        "nl": "Risicolabelcode voor dit fonds (risicoklasseschaal)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/official/riskLabelCode_V2.json"
+    },
+    "unitValueAtInventoryDate": {
+      "description": "Unit value of the fund at inventory date.",
+      "description_i18n": {
+        "fr": "Valeur unitaire du fonds à la date d'inventaire.",
+        "nl": "Eenheidswaarde van het fonds op de inventarisdatum."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "grossDepositAmount": {
+      "description": "Gross amount deposited into this fund.",
+      "description_i18n": {
+        "fr": "Montant brut déposé dans ce fonds.",
+        "nl": "Bruto gestort bedrag in dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "netDepositAmount": {
+      "description": "Net amount deposited into this fund.",
+      "description_i18n": {
+        "fr": "Montant net déposé dans ce fonds.",
+        "nl": "Netto gestort bedrag in dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedGrossDepositAmount": {
+      "description": "Amount planned for future deposit into this fund.",
+      "description_i18n": {
+        "fr": "Montant planifié pour dépôt futur dans ce fonds.",
+        "nl": "Gepland bedrag voor toekomstige storting in dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedNetDepositAmount": {
+      "description": "Net amount planned for future deposit into this fund.",
+      "description_i18n": {
+        "fr": "Montant net planifié pour dépôt futur dans ce fonds.",
+        "nl": "Netto gepland bedrag voor toekomstige storting in dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedGrossWithdrawalAmount": {
+      "description": "Amount planned for future withdrawal from this fund.",
+      "description_i18n": {
+        "fr": "Montant planifié pour retrait futur de ce fonds.",
+        "nl": "Gepland bedrag voor toekomstige onttrekking uit dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "plannedNetWithdrawalAmount": {
+      "description": "Net amount planned for future withdrawal from this fund.",
+      "description_i18n": {
+        "fr": "Montant net planifié pour retrait futur de ce fonds.",
+        "nl": "Netto gepland bedrag voor toekomstige onttrekking uit dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "valueAtInventoryDate": {
+      "description": "Total fund value as of the inventory date.",
+      "description_i18n": {
+        "fr": "Valeur totale du fonds à la date d'inventaire.",
+        "nl": "Totale fondswaarde op de inventarisdatum."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "numberOfFundUnits": {
+      "description": "Number of units held in this fund.",
+      "description_i18n": {
+        "fr": "Nombre d'unités détenues dans ce fonds.",
+        "nl": "Aantal eenheden aangehouden in dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    },
+    "initialDepositEntryFeeRate": {
+      "description": "Boarding fee rate applied to the initial deposit.",
+      "description_i18n": {
+        "fr": "Taux de frais d'entrée appliqué au dépôt initial.",
+        "nl": "Instaptarief toegepast op de initiële storting."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "additionalDepositEntryFeeRate": {
+      "description": "Boarding fee rate applied to additional deposits.",
+      "description_i18n": {
+        "fr": "Taux de frais d'entrée appliqué aux dépôts supplémentaires.",
+        "nl": "Instaptarief toegepast op aanvullende stortingen."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "netInvestmentPercentage": {
+      "description": "Net investment rate for this fund.",
+      "description_i18n": {
+        "fr": "Taux d'investissement net pour ce fonds.",
+        "nl": "Netto beleggingstariefpercentage voor dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "reinvestmentPercentage": {
+      "description": "Reinvestment rate for this fund.",
+      "description_i18n": {
+        "fr": "Taux de réinvestissement pour ce fonds.",
+        "nl": "Herbeggingstariefpercentage voor dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "managementCostsPercentage": {
+      "description": "Annual management fee rate for this fund.",
+      "description_i18n": {
+        "fr": "Taux de frais de gestion annuels pour ce fonds.",
+        "nl": "Jaarlijks beheervergoedingspercentage voor dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "exitChargesPercentage": {
+      "description": "Exit fee rate applicable to this fund.",
+      "description_i18n": {
+        "fr": "Taux de frais de sortie applicable à ce fonds.",
+        "nl": "Uitstaptariefpercentage van toepassing op dit fonds."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    },
+    "fundName": {
+      "description": "Free-text name of the fund.",
+      "description_i18n": {
+        "fr": "Nom libre du fonds.",
+        "nl": "Vrije tekstnaam van het fonds."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "generalConditionsUrl": {
+      "description": "URL pointing to the general clauses document for this fund.",
+      "description_i18n": {
+        "fr": "URL pointant vers le document des clauses générales pour ce fonds.",
+        "nl": "URL die verwijst naar het algemene clausuledocument voor dit fonds."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "productSheetUrl": {
+      "description": "URL pointing to the product description document for this fund.",
+      "description_i18n": {
+        "fr": "URL pointant vers le document de description du produit pour ce fonds.",
+        "nl": "URL die verwijst naar het productbeschrijvingsdocument voor dit fonds."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "financialProfiling": {
+      "description": "Financial profiling code for this fund.",
+      "description_i18n": {
+        "fr": "Code de profilage financier de ce fonds.",
+        "nl": "Financieel profielcode van dit fonds."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/financialProfiling_V1.json"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

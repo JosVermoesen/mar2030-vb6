@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/animalType_V2.json",
+  "title": "AnimalType",
+  "description": "Telebib2 code list 'AnimalType' — version 2.",
+  "type": "string",
+  "enum": [ "dog", "cat", "horse", "rabbit", "parrot" ],
+  "x-enum-labels": {
+    "dog": {
+      "fr": "Chien",
+      "nl": "Hond"
+    },
+    "cat": {
+      "fr": "Chat",
+      "nl": "Kat"
+    },
+    "horse": {
+      "fr": "Cheval",
+      "nl": "Paard"
+    },
+    "rabbit": {
+      "fr": "Lapin",
+      "nl": "Konijn"
+    },
+    "parrot": {
+      "fr": "Perroquet",
+      "nl": "Papegaai"
+    }
+  }
+}

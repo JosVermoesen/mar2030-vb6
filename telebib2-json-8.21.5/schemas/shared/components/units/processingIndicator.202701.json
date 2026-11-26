@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/processingIndicator.202701.json",
+  "title": "ProcessingIndicator",
+  "description": "Processing indicator. Carries a coded indicator value and an optional code list qualification (identifier, responsible agency, and free-text value).",
+  "description_i18n": {
+    "fr": "Indicateur de traitement. Porte une valeur codée de l'indicateur et une qualification optionnelle de liste de codes (identifiant, agence responsable et valeur libre).",
+    "nl": "Verwerkingsindicator. Draagt een gecodeerde indicatorwaarde en een optionele codelijstkwalificatie (identifier, verantwoordelijke instantie en vrije tekstwaarde)."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "processingIndicatorValueCoded": {
+      "description": "Coded value of the processing indicator. String for code list entries, or boolean for Yes/No-only declarations. May be further constrained to a specific list at the usage site via allOf.",
+      "description_i18n": {
+        "fr": "Valeur codée de l'indicateur de traitement. Chaîne pour les entrées de liste de codes, ou booléen pour les déclarations Oui/Non uniquement. Peut être contrainte à une liste spécifique au site d'utilisation via allOf.",
+        "nl": "Gecodeerde waarde van de verwerkingsindicator. Tekenreeks voor codelijst-entries, of booleaan voor enkel Ja/Nee-verklaringen. Kan via allOf op de gebruikslocatie verder worden beperkt tot een specifieke lijst."
+      },
+      "anyOf": [
+        { "type": "string", "minLength": 1, "maxLength": 250 },
+        { "type": "boolean" }
+      ]
+    },
+    "processingIndicatorDetail": {
+      "description": "Optional processing indicator detail: the code list identifier, the responsible agency, and the free-text indicator value.",
+      "description_i18n": {
+        "fr": "Détail optionnel de l'indicateur de traitement: l'identifiant de la liste de codes, l'agence responsable et la valeur libre de l'indicateur.",
+        "nl": "Optioneel verwerkingsindicatordetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstwaarde van de indicator."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    }
+  },
+  "required": [ "processingIndicatorValueCoded" ]
+}

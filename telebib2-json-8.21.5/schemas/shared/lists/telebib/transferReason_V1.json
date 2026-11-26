@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/transferReason_V1.json",
+  "title": "TransferReason",
+  "description": "Telebib2 code list 'TransferReason' — version 1.",
+  "type": "string",
+  "enum": [ "death", "separation", "transfer" ],
+  "x-enum-labels": {
+    "death": {
+      "fr": "Décès",
+      "nl": "Overlijden"
+    },
+    "separation": {
+      "fr": "Séparation",
+      "nl": "Scheiding"
+    },
+    "transfer": {
+      "fr": "Transfert",
+      "nl": "Overdracht"
+    }
+  }
+}

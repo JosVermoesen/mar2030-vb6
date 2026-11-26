@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json",
+  "title": "ObjectQualifier",
+  "description": "Telebib2 code list 'ObjectQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "tractorVehicle", "trailer", "vessel", "fleet", "nonMotorisedVehicle", "aircraft", "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments", "terrain", "personIndividual", "groupOfPersonsFamily", "groupOfPersonsWorkers", "groupOfPersonsOfficeWorkers", "groupOfPersonsPrivateOrPublicInstitutions", "groupOfPersonsCollective", "groupOfPersonsAllEmployees", "personCarryingOutAnActivity", "familyPrivate", "groupCarryingOutAnActivity", "demonstration", "animal", "objectThing", "accessoriesAudioMultimediaOther", "trip", "machinesAndAppliances", "constructionMachineryAndNonRegisteredVehicles", "lift", "goods", "harvest", "fundsAndShares", "loan", "constructionSite", "vehiclesOfTheFamily", "branch26", "undefinedObject" ],
+  "x-enum-labels": {
+    "tractorVehicle": {
+      "fr": "Véhicule automoteur",
+      "nl": "Motorvoertuig"
+    },
+    "trailer": {
+      "fr": "Remorque",
+      "nl": "Aanhangwagen"
+    },
+    "vessel": {
+      "fr": "Engin nautique",
+      "nl": "Vaartuig"
+    },
+    "fleet": {
+      "fr": "Flotte",
+      "nl": "Vloot"
+    },
+    "nonMotorisedVehicle": {
+      "fr": "Véhicule(s) non automoteur(s)",
+      "nl": "Niet-gemotoriseerd(e) voertuig(en)"
+    },
+    "aircraft": {
+      "fr": "Engin(s) aérien(s)",
+      "nl": "Luchtvaartuig(en)"
+    },
+    "building": {
+      "fr": "Bâtiment",
+      "nl": "Gebouw"
+    },
+    "contents": {
+      "fr": "Contenu",
+      "nl": "Inhoud"
+    },
+    "caravan": {
+      "fr": "Caravane - Roulotte (résidentielle)",
+      "nl": "Woonwagen - stacaravan (residentieel)"
+    },
+    "propertyEstate": {
+      "fr": "Patrimoine immobilier",
+      "nl": "Onroerend patrimonium"
+    },
+    "equipment": {
+      "fr": "Matériel",
+      "nl": "Materieel"
+    },
+    "furnitureAndHouseholdEffects": {
+      "fr": "Mobilier (toujours privé)",
+      "nl": "Inboedel"
+    },
+    "realEstateEmbellishments": {
+      "fr": "Aménagements immobiliers",
+      "nl": "Onroerende verfraaiingen"
+    },
+    "terrain": {
+      "fr": "Terrain",
+      "nl": "Terrein"
+    },
+    "personIndividual": {
+      "fr": "Personne (individu)",
+      "nl": "Persoon (individu)"
+    },
+    "groupOfPersonsFamily": {
+      "fr": "Groupe de personnes - famille",
+      "nl": "Groep personen - gezin"
+    },
+    "groupOfPersonsWorkers": {
+      "fr": "Groupe de personnes - Ouvriers",
+      "nl": "Groep personen - Arbeiders"
+    },
+    "groupOfPersonsOfficeWorkers": {
+      "fr": "Groupe de personnes - Employés",
+      "nl": "Groep personen - Bedienden"
+    },
+    "groupOfPersonsPrivateOrPublicInstitutions": {
+      "fr": "Groupe de personnes - Entreprises privées et publiques",
+      "nl": "Groep personen - Privé- en openbare bedrijven"
+    },
+    "groupOfPersonsCollective": {
+      "fr": "Groupe de personnes (collectif)",
+      "nl": "Groep personen (collectief)"
+    },
+    "groupOfPersonsAllEmployees": {
+      "fr": "Groupe de personnes - Salariés",
+      "nl": "Groep personen - Werknemers"
+    },
+    "personCarryingOutAnActivity": {
+      "fr": "Activité exercée",
+      "nl": "Uitgeoefende activiteit"
+    },
+    "familyPrivate": {
+      "fr": "Famille (vie privée)",
+      "nl": "Gezin (privé leven)"
+    },
+    "groupCarryingOutAnActivity": {
+      "fr": "Groupement associatif (exécution d'une activité)",
+      "nl": "Verenigingsgroepering (uitoefenen van een activiteit)"
+    },
+    "demonstration": {
+      "fr": "Manifestation, événement",
+      "nl": "Manifestatie, evenement"
+    },
+    "animal": {
+      "fr": "Animal",
+      "nl": "Dier"
+    },
+    "objectThing": {
+      "fr": "Objet (chose)",
+      "nl": "Voorwerp"
+    },
+    "accessoriesAudioMultimediaOther": {
+      "fr": "Accessoires (installation audio, multimédia, ...)",
+      "nl": "Accessoires (installatie audio, multimedia, ...)"
+    },
+    "trip": {
+      "fr": "Voyage",
+      "nl": "Reis"
+    },
+    "machinesAndAppliances": {
+      "fr": "Machines et appareils",
+      "nl": "Machines en toestellen"
+    },
+    "constructionMachineryAndNonRegisteredVehicles": {
+      "fr": "Engin(s) chantier et véh(s) automoteur(s) non immatriculé(s)",
+      "nl": "Werfmateriaal en niet-ingeschreven gemotoriseerde vtgn"
+    },
+    "lift": {
+      "fr": "Ascenseur",
+      "nl": "Lift"
+    },
+    "goods": {
+      "fr": "Marchandises",
+      "nl": "Koopwaar"
+    },
+    "harvest": {
+      "fr": "Culture/récolte",
+      "nl": "Teelt/oogst"
+    },
+    "fundsAndShares": {
+      "fr": "Fonds et Valeurs",
+      "nl": "Fondsen en Waarden"
+    },
+    "loan": {
+      "fr": "Prêt",
+      "nl": "Lening"
+    },
+    "constructionSite": {
+      "fr": "Chantier",
+      "nl": "Werf"
+    },
+    "vehiclesOfTheFamily": {
+      "fr": "Véhicules de la famille",
+      "nl": "Voertuigen van het gezin"
+    },
+    "branch26": {
+      "fr": "Branche 26",
+      "nl": "Tak 26"
+    },
+    "undefinedObject": {
+      "fr": "Objet de risque",
+      "nl": "Risico-object"
+    }
+  }
+}

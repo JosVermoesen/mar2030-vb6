@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod110.202001.json",
+  "title": "RiskObjectROD110",
+  "description": "ROD110 — Trip risk object fragment (travel insurance: leisure or business trip with start and end dates, travel category, number of travellers, free description). To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'trip'.",
+  "description_i18n": {
+    "fr": "ROD110 — Fragment d'objet de risque voyage (assurance voyage: loisirs ou affaires, dates de début et de fin, catégorie de voyage, nombre de voyageurs, description libre). À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'trip'.",
+    "nl": "ROD110 — Risicoobjectfragment reis (reisverzekering: vrije tijd of zaken, begin- en einddatum, reiscategorie, aantal reizigers, vrije beschrijving). Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'trip'."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk object type discriminant. Fixed to 'trip' for this fragment.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque. Fixé à 'trip' pour ce fragment.",
+        "nl": "Discriminant van het risicoobjecttype. Vast op 'trip' voor dit fragment."
+      },
+      "const": "trip"
+    },
+    "periodStartDate": {
+      "description": "Start date of the trip.",
+      "description_i18n": {
+        "fr": "Date de début du voyage.",
+        "nl": "Begindatum van de reis."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "periodEndDate": {
+      "description": "End date of the trip.",
+      "description_i18n": {
+        "fr": "Date de fin du voyage.",
+        "nl": "Einddatum van de reis."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "travelTransportType": {
+      "description": "Type of trip (leisure, business, study, other categories from the standard Telebib trip code list).",
+      "description_i18n": {
+        "fr": "Type de voyage (loisirs, affaires, études, autres catégories issues de la liste standard Telebib).",
+        "nl": "Type reis (vrije tijd, zaken, studie, andere categorieën uit de standaard Telebib-lijst)."
+      },
+      "allOf": [
+        { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+        {
+          "properties": {
+            "attributeValueCoded": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/travelTransportType_V1.json"
+            }
+          }
+        }
+      ]
+    },
+    "numberOfTravellers": {
+      "description": "Number of travellers covered by the trip insurance.",
+      "description_i18n": {
+        "fr": "Nombre de voyageurs couverts par l'assurance voyage.",
+        "nl": "Aantal reizigers gedekt door de reisverzekering."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+    },
+    "description": {
+      "description": "Free-text description of the trip (destination, purpose, itinerary highlights,...).",
+      "description_i18n": {
+        "fr": "Description libre du voyage (destination, but, points marquants de l'itinéraire,...).",
+        "nl": "Vrije-tekstbeschrijving van de reis (bestemming, doel, hoogtepunten van de reisroute,...)."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

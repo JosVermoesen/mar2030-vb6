@@ -1,0 +1,360 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV",
+  "senderUserAddress": "0405765668",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA",
+  "recipientUserAddress": "12345",
+  "recipientTypeCoded": "receivingBroker"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "senderExchangeUnitIdentifier": "M0308-EXCH-001",
+   "exchangeUnitIssueDateTime": "2026-04-30T09:15:00",
+   "exchangeUnitIssuingFormat": "json",
+   "exchangeUnitIssuingApplication": "PRENOT-ENGINE",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0308",
+    "exchangeUnitBusinessContentDescriptionVersion": 6,
+    "domain": "noDomainSpecified",
+    "bookingDate": "2026-04-30",
+    "mainRenewalDateInMonthDay": "06-15",
+    "policyReference": {
+     "referenceContent": "POL-2026-001234",
+     "statusCoded": "permanent"
+    },
+    "policyGroupingReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "fleetNumber": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "assuraliaPolicyReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "companyPremiumInvoiceNumber": {
+     "referenceContent": "QC-2026-0099",
+     "statusCoded": "permanent"
+    },
+    "paymentReference": {
+     "referenceContent": "PAY-2026-0099",
+     "statusCoded": "permanent"
+    },
+    "sepaPaymentReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "messageGuid": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "globalLocationNumber": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "procurementOnlineOrderReference": {
+     "referenceContent": "X",
+     "statusCoded": "permanent"
+    },
+    "premiumInvoiceCollectionMethod": "company",
+    "currencyCode": "euro",
+    "paymentPeriodicity": "yearly",
+    "premiumInvoiceType": "settlementPayable",
+    "statementType": "statementAsCalculated",
+    "communicationText": "Premium notification — discharge note for policy POL-2026-001234",
+    "communicationNonLegal": "Thank you for your trust.",
+    "technicalActionUrl": "X",
+    "documentUrl": "https://example.invalid/documents/qc-2026-0099.pdf",
+    "infraAnnualTerminationText": "X",
+    "isPremiumInvoiceWithConditionsImpact": {
+     "processingIndicatorValueCoded": "yesWithLegalDisclaimer",
+     "processingIndicatorDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "isInfraAnnualTerminationApplicable": {
+     "processingIndicatorValueCoded": false,
+     "processingIndicatorDetail": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "policyType": "fireSirResidential_simpleRisks",
+    "product": {
+     "productCode": "X",
+     "productIdentifier": {
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "X"
+     }
+    },
+    "distributionChannelType": [
+     {
+      "attributeValueCoded": "email"
+     }
+    ],
+    "technicalOrPurePremium": {
+     "amount": "450.00",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "technicalCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "motorLiabilityMarketingCosts": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "netFractionalPremium": {
+     "amount": "410.50",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "netPremiumFractioned": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "otherCostsAddedToNetPremium": {
+     "amount": "1",
+     "indexTypeCoded": "none",
+     "indexAppliedValue": "1.0",
+     "indexBaseValue": "1.0"
+    },
+    "instalmentSurcharge": "5.25",
+    "costs": "12.50",
+    "charges": "7.75",
+    "premiumInvoiceCosts": "1",
+    "totalToBePaid": "478.50",
+    "estimatedAcquisitionCostsNonMotorGuarantees": "1",
+    "estimatedAdministrationCostsNonMotorGuarantees": "1",
+    "commission": "45.00",
+    "taxDeductibleLifePremiumPortion": "1",
+    "surrenderValuePreviousYearEnd": "1",
+    "numberOfEnclosedDocuments": 1,
+    "generalConditionsClause": [
+     {
+      "clauseIdentifier": "GC-2026-Q2-01",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "ACME",
+      "generalConditionsReference": {
+       "referenceContent": "CG-AUTO-V12"
+      },
+      "generalConditionsUrl": "https://example.com/conditions-generales/auto-v12.pdf",
+      "clauseTitle": "Conditions générales Auto — édition 2026",
+      "productSheetUrl": "https://example.com/produits/auto-comprehensive.pdf"
+     },
+     {
+      "clauseIdentifier": "GC-2026-Q2-02",
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "generalConditionsReference": {
+       "referenceContent": "CG-IPID-V3"
+      },
+      "clauseTitle": "Document d'information sur le produit d'assurance (IPID)"
+     }
+    ],
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "012345",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "BRK-9087",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0123.456.789",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "intermediaryPolicyReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "relatedSubAgent": {
+      "partyIdentification": [
+       {
+        "partyIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       }
+      ],
+      "seatSubsidiaryIdentifier": {
+       "seatSubsidiaryIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X"
+      },
+      "kboBceNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "establishmentUnitNumber": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "legalEntityIdentifierReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "intermediaryPolicyReference": {
+       "referenceContent": "X",
+       "statusCoded": "permanent"
+      },
+      "commission": "1",
+      "totalAcquisitionCommission": "1"
+     }
+    },
+    "mainPolicyHolder": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "HOLDER-7777",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "officialName": {
+      "lastName": "Dupont",
+      "firstName": [
+       "Jean",
+       "Pierre"
+      ],
+      "nameExtension": "X",
+      "title": "mister",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X",
+      "titleName": "X"
+     },
+     "billingAddress": {
+      "streetName": "X",
+      "houseNumber": "X",
+      "boxNumber": "X",
+      "busBoiteIndicator": "bus",
+      "addressExtension": "X",
+      "addressIdentifier": "X",
+      "addressIdentifierResponsibleAgency": "dedale",
+      "postalCode": "X",
+      "cityName": "X",
+      "countryCode": "GS",
+      "countryName": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "billingEmailAddress": "jean.dupont@example.invalid",
+     "communicationLanguage": "french"
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0987",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "INS-001",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ],
+     "seatSubsidiaryIdentifier": {
+      "seatSubsidiaryIdentifier": "X",
+      "codeListIdentifier": "telebibCmpValue",
+      "codeListResponsibleAgencyCoded": "X"
+     },
+     "kboBceNumber": {
+      "referenceContent": "0400.111.222",
+      "statusCoded": "permanent"
+     },
+     "establishmentUnitNumber": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "bic": {
+      "referenceContent": "GKCCBEBB",
+      "statusCoded": "permanent"
+     },
+     "iban": {
+      "referenceContent": "BE68539007547034",
+      "statusCoded": "permanent"
+     },
+     "legalEntityIdentifierReference": {
+      "referenceContent": "X",
+      "statusCoded": "permanent"
+     },
+     "coInsuranceCompanyType": "coInsuranceLeadingCompany"
+    },
+    "periodEntries": [
+     {
+      "periodQualifier": "insuredPeriod",
+      "periodStartDate": "2026-01-01",
+      "periodEndDate": "2026-12-31",
+      "riskObjects": [
+       {
+        "objectQualifier": "building"
+       }
+      ]
+     }
+    ],
+    "premiumInvoiceCancellation": {
+     "isCancelledPremiumInvoiceToBeReturned": {
+      "processingIndicatorValueCoded": true,
+      "processingIndicatorDetail": {
+       "codeListIdentifier": "telebibCmpValue",
+       "codeListResponsibleAgencyCoded": "X",
+       "value": "X"
+      }
+     },
+     "cancelledPremiumInvoiceNumber": {
+      "referenceContent": "QC-2025-0042",
+      "statusCoded": "permanent"
+     }
+    }
+   }
+  }
+ ]
+}

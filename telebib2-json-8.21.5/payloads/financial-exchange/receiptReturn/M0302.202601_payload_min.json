@@ -1,0 +1,53 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "COURTIER SPRL"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "ASSUREUR NV"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationBrb",
+   "exchangeUnitTypeVersionNumber": "6",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0302",
+    "exchangeUnitBusinessContentDescriptionVersion": 6,
+    "domain": "noDomainSpecified",
+    "brbOperation": "aModificationHasBeenMade",
+    "companyPremiumInvoiceNumber": {
+     "referenceContent": "AVP-2026-0042"
+    },
+    "policyReference": {
+     "referenceContent": "POL-998877-00"
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "012345A",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      },
+      {
+       "partyIdentifier": "BRK-77001",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      },
+      {
+       "partyIdentifier": "GBO-55002",
+       "codeListIdentifier": "exchangeCardIdGboServices"
+      }
+     ]
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "INS-0044",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

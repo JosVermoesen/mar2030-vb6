@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/applicationReturnCode_V1.json",
+  "title": "ApplicationReturnCode",
+  "description": "Telebib2 code list 'ApplicationReturnCode' — version 1.",
+  "type": "string",
+  "enum": [ "okForComputerAndAcceptedByInsurance", "okForComputer", "majorErrorRequiringACorrectionByIssuer", "authorisationProblem-NoAnswerToCorrespondent" ],
+  "x-enum-labels": {
+    "okForComputerAndAcceptedByInsurance": {
+      "fr": "OK au point de vue informatique et assurance",
+      "nl": "OK voor informatica en verzekeringstechnisch aanvaard"
+    },
+    "okForComputer": {
+      "fr": "OK au point de vue informatique",
+      "nl": "OK voor informatica"
+    },
+    "majorErrorRequiringACorrectionByIssuer": {
+      "fr": "Rejeté par destinataire: correction par émetteur nécessaire",
+      "nl": "Ontvangst geweigerd: verbetering door verzender vereist."
+    },
+    "authorisationProblem-NoAnswerToCorrespondent": {
+      "fr": "Problème d'autorisation - pas de réponse au correspondant",
+      "nl": "Autorisatieprobleem - geen antwoord aan de correspondent"
+    }
+  }
+}

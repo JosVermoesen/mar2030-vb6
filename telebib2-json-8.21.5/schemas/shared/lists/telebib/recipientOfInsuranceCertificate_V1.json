@@ -1,0 +1,36 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/recipientOfInsuranceCertificate_V1.json",
+ "title": "RecipientOfInsuranceCertificate",
+ "description": "Telebib2 code list 'RecipientOfInsuranceCertificate' — version 1.",
+ "type": "string",
+ "enum": [
+  "notApplicable",
+  "policyholder_term",
+  "usualDriver_term",
+  "policyholder_cashAndTerm",
+  "usualDriver_cashAndTerm"
+ ],
+ "x-enum-labels": {
+  "notApplicable": {
+   "fr": "Sans objet",
+   "nl": "Niet van toepassing"
+  },
+  "policyholder_term": {
+   "fr": "Preneur  (terme)",
+   "nl": "Verzekeringsnemer (termijn)"
+  },
+  "usualDriver_term": {
+   "fr": "Conducteur habituel (terme)",
+   "nl": "Gebruikelijke bestuurder (termijn)"
+  },
+  "policyholder_cashAndTerm": {
+   "fr": "Preneur (comptant et terme)",
+   "nl": "Verzekeringsnemer (contant en termijn)"
+  },
+  "usualDriver_cashAndTerm": {
+   "fr": "Conducteur habituel (comptant et terme)",
+   "nl": "Gebruikelijke bestuurder (contant en termijn)"
+  }
+ }
+}

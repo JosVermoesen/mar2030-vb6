@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/sourceOfFunds_V2.json",
+  "title": "SourceOfFunds",
+  "description": "Telebib2 code list 'SourceOfFunds' — version 2.",
+  "type": "string",
+  "enum": ["professionalIncome", "saleOf_movable_Property", "saleOfRealEstate", "aLegacy", "aDonation"],
+  "x-enum-labels": {
+    "professionalIncome": { "fr": "Salaire - revenus professionnels", "nl": "Salaris - beroepsmatig inkomen" },
+    "saleOf_movable_Property": { "fr": "Vente mobilière", "nl": "Roerende verkoop" },
+    "saleOfRealEstate": { "fr": "Vente de bien immobilier", "nl": "Onroerende verkoop" },
+    "aLegacy": { "fr": "Héritage", "nl": "Erfenis" },
+    "aDonation": { "fr": "Un don", "nl": "Een schenking" }
+  }
+}

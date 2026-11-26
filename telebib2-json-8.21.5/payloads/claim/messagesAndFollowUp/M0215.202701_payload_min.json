@@ -1,0 +1,54 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0215",
+    "exchangeUnitBusinessContentDescriptionVersion": 6,
+    "domain": "noDomainSpecified",
+    "claimReference": {
+     "referenceContent": "SIN-2026-0004821"
+    },
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheCompany",
+       "codeListResponsibleAgencyCoded": "TB2"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0123",
+       "codeListIdentifier": "valueSpecificToTheCompany",
+       "codeListResponsibleAgencyCoded": "TB2"
+      }
+     ],
+     "intermediaryClaimReference": {
+      "referenceContent": "BRK-2026-77123"
+     }
+    },
+    "claimants": {
+     "damages": {
+      "lossQualifier": "lossMaterial",
+      "damagedObjects": {
+       "objectQualifier": "tractorVehicle"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

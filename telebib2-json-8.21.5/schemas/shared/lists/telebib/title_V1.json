@@ -1,0 +1,262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/title_V1.json",
+  "title": "Title",
+  "description": "Telebib2 code list for TitleCoded (version 1).",
+  "type": "string",
+  "enum": [ "mister", "madam", "miss", "misterAndMadam", "misters", "ladies", "sir", "baron", "baroness", "viscount", "viscountess", "count", "countess", "duke", "duchess", "monsignor", "theReverendFather", "reverendSister", "reverendFather", "heirs", "succession", "youngLadies", "captain", "colonel", "general", "prince", "engineer", "master", "doctor", "notary", "children", "drAndMrs", "drAndMr", "institutions", "family", "co-owners", "widow", "professor", "professorDoctor", "lawyers", "experts", "association", "consorts", "to", "toThe", "ladiesOld", "toTheManagementOf", "toTheMembersOf", "curator", "curators", "toTheStaffOf", "temporaryAssociation", "toTheAdministrationOf", "toThePresidentOf", "hisExcellency", "youngGentleman", "sirAndMiss", "hisMajesty", "princess", "marquis", "marquise", "esquire", "lady" ],
+  "x-enum-labels": {
+    "mister": {
+      "fr": "Monsieur",
+      "nl": "De heer"
+    },
+    "madam": {
+      "fr": "Madame",
+      "nl": "Mevrouw"
+    },
+    "miss": {
+      "fr": "Mademoiselle",
+      "nl": "Mejuffrouw"
+    },
+    "misterAndMadam": {
+      "fr": "Monsieur et Madame",
+      "nl": "De heer en mevrouw"
+    },
+    "misters": {
+      "fr": "Messieurs",
+      "nl": "De heren"
+    },
+    "ladies": {
+      "fr": "Mesdames",
+      "nl": "Dames"
+    },
+    "sir": {
+      "fr": "Chevalier",
+      "nl": "Ridder"
+    },
+    "baron": {
+      "fr": "Baron",
+      "nl": "Baron"
+    },
+    "baroness": {
+      "fr": "Baronne",
+      "nl": "Barones"
+    },
+    "viscount": {
+      "fr": "Vicomte",
+      "nl": "Burggraaf"
+    },
+    "viscountess": {
+      "fr": "Vicomtesse",
+      "nl": "Burggravin"
+    },
+    "count": {
+      "fr": "Comte",
+      "nl": "Graaf"
+    },
+    "countess": {
+      "fr": "Comtesse",
+      "nl": "Gravin"
+    },
+    "duke": {
+      "fr": "Duc",
+      "nl": "Hertog"
+    },
+    "duchess": {
+      "fr": "Duchesse",
+      "nl": "Hertogin"
+    },
+    "monsignor": {
+      "fr": "Monseigneur",
+      "nl": "Monseigneur"
+    },
+    "theReverendFather": {
+      "fr": "Monsieur l'Abbé",
+      "nl": "Eerwaarde Heer"
+    },
+    "reverendSister": {
+      "fr": "Révérende Soeur",
+      "nl": "Eerwaarde Zuster"
+    },
+    "reverendFather": {
+      "fr": "Révérend Père",
+      "nl": "Eerwaarde Pater"
+    },
+    "heirs": {
+      "fr": "Les Héritiers",
+      "nl": "Erfgenamen"
+    },
+    "succession": {
+      "fr": "Succession",
+      "nl": "Nalatenschap"
+    },
+    "youngLadies": {
+      "fr": "Mesdemoiselles",
+      "nl": "Mejuffrouwen"
+    },
+    "captain": {
+      "fr": "Commandant",
+      "nl": "Commandant"
+    },
+    "colonel": {
+      "fr": "Colonel",
+      "nl": "Kolonel"
+    },
+    "general": {
+      "fr": "Général",
+      "nl": "Generaal"
+    },
+    "prince": {
+      "fr": "Prince",
+      "nl": "Prins"
+    },
+    "engineer": {
+      "fr": "Ingénieur",
+      "nl": "Ingenieur"
+    },
+    "master": {
+      "fr": "Maître",
+      "nl": "Meester"
+    },
+    "doctor": {
+      "fr": "Docteur",
+      "nl": "Dokter"
+    },
+    "notary": {
+      "fr": "Notaire",
+      "nl": "Notaris"
+    },
+    "children": {
+      "fr": "Enfants",
+      "nl": "Kinderen"
+    },
+    "drAndMrs": {
+      "fr": "Docteur et Madame",
+      "nl": "Dokter en mevrouw"
+    },
+    "drAndMr": {
+      "fr": "Docteur et Monsieur",
+      "nl": "Dokter en mijnheer"
+    },
+    "institutions": {
+      "fr": "Etablissements",
+      "nl": "Firma"
+    },
+    "family": {
+      "fr": "Famille",
+      "nl": "Familie"
+    },
+    "co-owners": {
+      "fr": "Copropriétaires",
+      "nl": "Medeëigenaars"
+    },
+    "widow": {
+      "fr": "Veuve",
+      "nl": "Weduwe"
+    },
+    "professor": {
+      "fr": "Professeur",
+      "nl": "Professor"
+    },
+    "professorDoctor": {
+      "fr": "Professeur Docteur",
+      "nl": "Professor Doctor"
+    },
+    "lawyers": {
+      "fr": "Avocats",
+      "nl": "Advocaten"
+    },
+    "experts": {
+      "fr": "Experts",
+      "nl": "Experten"
+    },
+    "association": {
+      "fr": "Association",
+      "nl": "Vereniging"
+    },
+    "consorts": {
+      "fr": "Consorts",
+      "nl": "Konsoorten"
+    },
+    "to": {
+      "fr": "A",
+      "nl": "Aan"
+    },
+    "toThe": {
+      "fr": "Aux",
+      "nl": "Aan de"
+    },
+    "ladiesOld": {
+      "fr": "Mesdames",
+      "nl": "Mevrouwen"
+    },
+    "toTheManagementOf": {
+      "fr": "A la direction de",
+      "nl": "Aan de directie van"
+    },
+    "toTheMembersOf": {
+      "fr": "Aux membres de",
+      "nl": "Aan de leden van"
+    },
+    "curator": {
+      "fr": "Curateur",
+      "nl": "Curator"
+    },
+    "curators": {
+      "fr": "Curateurs",
+      "nl": "Curatoren"
+    },
+    "toTheStaffOf": {
+      "fr": "Au personnel de",
+      "nl": "Aan het personeel van"
+    },
+    "temporaryAssociation": {
+      "fr": "Association Temporaire",
+      "nl": "Tijdelijke Vereniging"
+    },
+    "toTheAdministrationOf": {
+      "fr": "A l'administration de",
+      "nl": "Aan het bestuur van"
+    },
+    "toThePresidentOf": {
+      "fr": "Au président de",
+      "nl": "Aan de voorzitter van"
+    },
+    "hisExcellency": {
+      "fr": "Son Excellence",
+      "nl": "Zijn Excellentie"
+    },
+    "youngGentleman": {
+      "fr": "Jeune homme",
+      "nl": "Jongeheer"
+    },
+    "sirAndMiss": {
+      "fr": "Monsieur et Mademoiselle",
+      "nl": "Mijnheer en mejuffrouw"
+    },
+    "hisMajesty": {
+      "fr": "Sa Majesté",
+      "nl": "Zijne Majesteit"
+    },
+    "princess": {
+      "fr": "Princesse",
+      "nl": "Prinses"
+    },
+    "marquis": {
+      "fr": "Marquis",
+      "nl": "Markies"
+    },
+    "marquise": {
+      "fr": "Marquise",
+      "nl": "Markiezin"
+    },
+    "esquire": {
+      "fr": "Ecuyer",
+      "nl": "Jonkheer"
+    },
+    "lady": {
+      "fr": "Dame",
+      "nl": "Jonkvrouw"
+    }
+  }
+}

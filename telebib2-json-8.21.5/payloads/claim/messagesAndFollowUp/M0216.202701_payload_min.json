@@ -1,0 +1,63 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0216",
+        "exchangeUnitBusinessContentDescriptionVersion": 5,
+        "domain": "motor",
+        "policyType": "tourismAndBusinessMixedUsage",
+        "eventDateTime": "2026-03-15",
+        "submissionSentToInsurerDate": "2026-03-18",
+        "claimReference": {
+          "referenceContent": "SIN-2026-008812"
+        },
+        "policyReference": {
+          "referenceContent": "POL-44781920"
+        },
+        "managedBy": "company",
+        "fileStatus": "ongoing",
+        "liabilityOrProbableLiability": "insuredProbablyResponsible",
+        "vehicleOnDeclaration": "vehicleA",
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0405764064", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "104578", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ],
+          "intermediaryClaimReference": {
+            "referenceContent": "BRK-CLM-7781"
+          }
+        },
+        "mainPolicyHolder": {
+          "officialName": {
+            "lastName": "Dubois"
+          }
+        },
+        "roadTrafficAccident": {
+          "eventDateTime": "2026-03-15T08:45:00+01:00",
+          "motorisedVehicle": [
+            {
+              "vehicleOnDeclaration": {
+                "attributeValueCoded": "vehicleA"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

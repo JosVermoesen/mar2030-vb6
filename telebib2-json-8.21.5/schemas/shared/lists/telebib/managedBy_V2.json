@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/managedBy_V2.json",
+  "title": "ManagedBy",
+  "description": "Telebib2 code list 'ManagedBy' — version 2.",
+  "type": "string",
+  "enum": [ "broker", "company", "theBrokerByDelegation" ],
+  "x-enum-labels": {
+    "broker": {
+      "fr": "Courtier",
+      "nl": "Makelaar"
+    },
+    "company": {
+      "fr": "Compagnie",
+      "nl": "Maatschappij"
+    },
+    "theBrokerByDelegation": {
+      "fr": "Le courtier délégataire",
+      "nl": "De makelaar in delegatie"
+    }
+  }
+}

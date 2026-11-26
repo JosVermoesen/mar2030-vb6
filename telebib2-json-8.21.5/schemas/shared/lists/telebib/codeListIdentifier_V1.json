@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json",
+  "title": "CodeListIdentifier",
+  "description": "Telebib2 code list for CodeListIdentifier (version 1).",
+  "type": "string",
+  "enum": [
+    "telebibCmpValue",
+    "valueSpecificToTheCompany",
+    "valueSpecificToTheBroker",
+    "listOfExternalValues",
+    "valueSpecificToThePolicyholder",
+    "valueSpecificToTheFsma",
+    "exchangeCardIdGboServices",
+    "sectoralExchangeIdPortima",
+    "providerExchangeIdSireus",
+    "telebibValue",
+    "newNoClaimsBonusScale",
+    "oldNoClaimsBonusScale"
+  ],
+  "x-enum-labels": {
+    "telebibCmpValue": { "fr": "Valeur TELEBIB - CMP", "nl": "Waarde TELEBIB - GCP" },
+    "valueSpecificToTheCompany": { "fr": "Valeur spécifique à la compagnie", "nl": "Maatschappijspecifieke waarde" },
+    "valueSpecificToTheBroker": { "fr": "Valeur spécifique au courtier", "nl": "Makelaarsspecifieke waarde" },
+    "listOfExternalValues": { "fr": "Liste de valeurs externe", "nl": "Externe waardenlijst" },
+    "valueSpecificToThePolicyholder": {
+      "fr": "Valeur spécifique au preneur",
+      "nl": "Waarde eigen aan de verzekeringnemer"
+    },
+    "valueSpecificToTheFsma": { "fr": "Valeur spécifique au FSMA", "nl": "Waarde eigen aan de FSMA" },
+    "exchangeCardIdGboServices": {
+      "fr": "Code carte échange - GBO Services",
+      "nl": "Code uitwisselingskaart - GBO Services"
+    },
+    "sectoralExchangeIdPortima": {
+      "fr": "Identifiant échange sectoriel - Portima",
+      "nl": "Sectorale uitwisselingsID - Portima"
+    },
+    "providerExchangeIdSireus": {
+      "fr": "Identifiant échange provider - Sireus",
+      "nl": "Provider uitwisselingsID - Sireus"
+    },
+    "telebibValue": { "fr": "Valeur TB2 alternative", "nl": "Alternatieve waarde TB2" },
+    "newNoClaimsBonusScale": { "fr": "Nouvelle échelle bonus/malus", "nl": "Nieuwe schaal bonus/malus" },
+    "oldNoClaimsBonusScale": { "fr": "Ancienne échelle bonus/malus", "nl": "Oude schaal bonus/malus" }
+  }
+}

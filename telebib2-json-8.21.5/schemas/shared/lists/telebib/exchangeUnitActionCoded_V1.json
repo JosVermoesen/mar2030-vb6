@@ -1,0 +1,878 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/exchangeUnitActionCoded_V1.json",
+  "title": "ExchangeUnitActionCoded",
+  "description": "Telebib2 code list 'ExchangeUnitActionCoded' — version 1.",
+  "type": "string",
+  "enum": [ "contractConsultation", "contractRequestForQuotation", "contractNewBusiness", "contractEndorsement", "contractAdministrativeChange", "contractEndorsementChangeOfIntermediary", "contractQuotation", "contractPolicyImage", "contractAdministration", "contractProject", "contractNewBusinessRe-opened", "contractUpdateInsurerIniciated", "contractCustomerAction", "contractProductionMessageFromBroker", "contractProductionMessageFromInsurer", "productionMessageFromBrokerAsideFromAContract", "productionMessageFromInsurerAsideFromAContract", "contractConsultationByTheCustomer", "contractSuspensionRenunciationCancellation", "contractRatingOfficeToInsurer", "contractGreenCardInfoToFcgaDetail", "contractGreenCardInfoToFcgaTotal", "contractGreenCardInfoReturnedInCaseOfError", "contractGreenCardReturnedInCaseOfDisagreement", "contractFcgaGreenCardAnswer", "contractResponseOnTheRequestForInformationVro", "contractReturnFollowingRegistrationAtVehRegOffice", "contractNoClaimsBonusCertificate", "contractClaimsCertificateContractPart", "contractRatingclassRetrieval", "contractRequestForQuotationMultiInsurersCe", "contractRequestForQuotationMultiInsurersApi", "claimConsultation", "claimAdministrativeOpening", "claimMessageOriginatedByBroker", "claimSettlementNotice", "claimAcknowledgementOfReceipt", "claimFileClosure", "claimMessageOriginatedByInsurer", "claimConsultationBeforeMessage", "claimManagement", "claimAssessorAppointment", "claimAssessmentReportByCompany", "claimMessageBetweenCompanies", "claimClaimsCertificateThePartAboutTheClaim", "claimsClaimActionsSequence", "claimVatInfoForm", "claimEuropeanVehicleAccidentForm", "claimDeclaration", "claimMessageDiscover", "premiumNotificationConsultation", "premiumNotificationBrb", "premiumNotificationDrq", "premiumNotificationDispatching", "premiumNotificationExchange80", "premiumNotificationPaymentOverdue", "premiumNotificationExpectedCommissionAnnulment", "premiumAssessmentNotificationDispatching", "requestListOfPolicies", "requestListOfClaims", "requestListOfPremiumNotices", "requestResponseRecordOnRequest", "requestAdjustmentOfPolicyholderInformation", "requestRequestForPartyInformation", "requestDataOfCurrentAccount", "requestNoClaimsBonusCertificates", "requestClaimsCertificate", "requestRequestForInfoFromFcga", "requestRequestForInformationVro", "assessmentDesignationOfTheAssessor", "assessmentReport", "assessmentPrintableReport", "assessmentErrorMessage", "summaryEqualization", "summaryBonusLoading", "summaryCheckingTotalsPrenotFiles", "summaryCheckingTotalsCurracFiles", "summaryTotalNumberOfGreenCardsToFcga", "summaryCheckingTotalsKnockforknockCompany2Assuralia", "summaryCheckingTotalsKnockforknockAssuralia2Company", "yealryListToTheArchitectsOrder", "quarterlyListToTheOrderOfArchitects", "yealryListToTheBoardOfSurveyorsExperts", "quarterlyListToTheBoardOfSurveyorsExperts", "currentAccount", "bordereau", "currentAccountConsultation", "currentAccountBalanceConsultation", "claimsClearingRequestForRefundKnockForKnock", "claimsClearingDebitCreditMessageKnockForKnock", "claimsClearingCopyOfRequestForReimbursementKfk", "claimsClearingErrorInRequestForRefund", "fraudPreventionUploadRsr", "fraudPreventionReturnRsr", "fraudPreventionUploadBr", "fraudPreventionReturnBr", "rdrEplPostboxContentRequest", "rdrEplClaimDeclarationToPlatform", "rdrEplClaimDeclarationToInsurer", "rdrEplClaimDeclarationToInsurerError", "rdrEplClaimDeclarationToInsurerOpponent", "rdrEplClaimDeclarationResponseToPlatform", "rdrEplClaimDeclarationResponseToInsurerOpponent", "rdrEplClaimDeclarationResponseToInsurerOpponentError", "rdrEplClaimDeclarationResponseToInsurer", "rdrEplProofNotInsuredToPlatform", "rdrEplProofNotInsuredToInsurerOpponent", "rdrEplProofNotInsuredToInsurerOpponentError", "rdrEplProofNotInsuredToInsurer", "rdrEplProofInsuredResponseToPlatform", "rdrEplProofInsuredResponseToInsurer", "rdrEplProofInsuredResponseToInsurerError", "rdrEplProofInsuredResponseToInsurerOpponent", "rdrEplInformexInfoToPlatform", "rdrEplInformexInfoToInsurer", "rdrEplInformexInfoToInsurerError", "rdrEplInformexInfoToInsurerOpponent", "rdrEplReAssessmentRequestToPlatform", "rdrEplReAssessmentRequestToInsurerA", "rdrEplReAssessmentRequestToInsurerAError", "rdrEplReAssessmentRequestToInsurerB", "rdrEplReAssessmentRequestResponseToPlatform", "rdrEplReAssessmentRequestResponseToInsurerB", "rdrEplReAssessmentRequestResponseToInsurerBError", "rdrEplReAssessmentRequestResponseToInsurerA", "rdrEplInquiryRequestToPlatform", "rdrEplInquiryRequestToInsurerA", "rdrEplInquiryRequestToInsurerAError", "rdrEplInquiryRequestToInsurerB", "rdrEplInquiryRequestResponseToPlatform", "rdrEplInquiryRequestResponseToInsurerB", "rdrEplInquiryRequestResponseToInsurerBError", "rdrEplInquiryRequestResponseToInsurerA", "rdrEplLiabilityRequestToPlatform", "rdrEplLiabilityRequestToInsurerA", "rdrEplLiabilityRequestToInsurerAError", "rdrEplLiabilityRequestToInsurerB", "rdrEplLiabilityRequestResponseToPlatform", "rdrEplLiabilityRequestResponseToInsurerB", "rdrEplLiabilityRequestResponseToInsurerBError", "rdrEplLiabilityRequestResponseToInsurerA", "rdrEplReimbursementRequestToPlatform", "rdrEplReimbursementRequestToInsurer", "rdrEplReimbursementRequestToInsurerError", "rdrEplReimbursementRequestToInsurerOpponent", "rdrEplReconciliationRequestToPlatform", "rdrEplReconciliationRequestToInsurerA", "rdrEplReconciliationRequestToInsurerAError", "rdrEplReconciliationRequestToInsurerB", "rdrEplReconciliationReminderToInsurer", "rdrEplDisputeSettlementResponseToPlatform", "rdrEplDisputeSettlementResponseToInsurerB", "rdrEplDisputeSettlementResponseToInsurerBError", "rdrEplDisputeSettlementResponseToInsurerA", "rdrEplDisputeRequestToPlatform", "rdrEplDisputeRequestToInsurerA", "rdrEplDisputeRequestToInsurerAError", "rdrEplDisputeRequestToInsurerB", "rdrEplRequestUnansweredToPlatform", "rdrEplRequestUnansweredToInsurerA", "rdrEplRequestUnansweredToInsurerAError", "rdrEplRequestUnansweredToInsurerB", "rdrEplSentenceToPlatform", "rdrEplSentenceToBureau", "rdrEplSentenceToBureauError", "rdrEplSentenceToInsurer", "rdrEplFreeMessageToPlatform", "rdrEplFreeMessageToInsurerA", "rdrEplFreeMessageToInsurerAError", "rdrEplFreeMessageToInsurerB", "rdrEplTechnicalFailure", "vehicleDescriptionUpload", "operationalBrokerDescriptionSend", "partyDescriptionConfirmationAssessor", "partyDescriptionNewOrUpdate", "partyDescriptionAgentAccountData", "partyDescriptionCustomerCrmData", "partyDescriptionCustomerSalesLeadData", "portfolioNumberingChange", "financialProductMortgage", "financialServices", "financialServicesPersonalFinancialPlanning", "financialProductFinancialPlanning", "financialProductPensionIndicator", "freeFormatMessageStandardDocument", "freeFormatMessageFreeText", "freeFormatMessageCoded", "freeFormatMessageInformex", "technicalOperations", "techOpCommunicationOfCompanyApplications", "techOpCommunicationOfSpecificities", "techOpBrokerEntryPoint", "techOpBmsBepOnly", "techOpPrintedDocuments", "techOpVehicleRegistration", "technicalObjectEnclosedDocument", "technicalObjectZoomitEIinvoicingSent", "technicalObjectZoomitOptInStatus", "technicalObjectZoomitDeliveryReport", "generalInformationAndMiscellaneousOperations", "statisticsConsultation", "extranetProAccess", "clientPortfolio", "wcfRequestOfIdentification", "wcfRequestOfContract", "wcfRequestOfAttestation", "wcfDrsScript1", "wcfDrsScript3", "wcfAcknowledgementOfReceipt", "wcfRequestPrefixError", "wcfRequestSpecificError", "wcfPrimula", "wcfRequestClaim", "wcfRequestOfBaseSalary", "wcfDrsGetDocuments", "wcfBaseSalaryGetDocuments", "objectThingType)" ],
+  "x-enum-labels": {
+    "contractConsultation": {
+      "fr": "Contrat, consultation",
+      "nl": "Contract, raadpleging"
+    },
+    "contractRequestForQuotation": {
+      "fr": "Contrat, demande de tarification",
+      "nl": "Contract, aanvraag tarifering"
+    },
+    "contractNewBusiness": {
+      "fr": "Contrat, nouvelle affaire",
+      "nl": "Contract, nieuwe zaak"
+    },
+    "contractEndorsement": {
+      "fr": "Contrat, avenant",
+      "nl": "Contract, bijvoegsel"
+    },
+    "contractAdministrativeChange": {
+      "fr": "Contrat, modification administrative",
+      "nl": "Contract, administratieve wijziging"
+    },
+    "contractEndorsementChangeOfIntermediary": {
+      "fr": "Contrat, avenant, avis au producteur dépossédé",
+      "nl": "Contract, bijvoegsel, bericht aan ontheven producent"
+    },
+    "contractQuotation": {
+      "fr": "Contrat, tarification",
+      "nl": "Contract, tarifering"
+    },
+    "contractPolicyImage": {
+      "fr": "Contrat, image de police (relevé de portefeuille)",
+      "nl": "Contract, polisbeeld (portefeuilleoverzicht)"
+    },
+    "contractAdministration": {
+      "fr": "Contrat, gestion",
+      "nl": "Contract, beheer"
+    },
+    "contractProject": {
+      "fr": "Contrat, projet",
+      "nl": "Contract, project"
+    },
+    "contractNewBusinessRe-opened": {
+      "fr": "Contrat, nouvelle affaire recommencée",
+      "nl": "Contract, herneming nieuwe zaak"
+    },
+    "contractUpdateInsurerIniciated": {
+      "fr": "Contrat, actualisation communiquée par l'assureur",
+      "nl": "Contract, actualisatie gecommuniceerd door de verzekeraar"
+    },
+    "contractCustomerAction": {
+      "fr": "Contrat, versement Universal Life",
+      "nl": "Contract, Universal Life storting"
+    },
+    "contractProductionMessageFromBroker": {
+      "fr": "Contrat, Message Production origine producteur",
+      "nl": "Contract, ProductieBericht oorsprong producent"
+    },
+    "contractProductionMessageFromInsurer": {
+      "fr": "Contrat, Message Production origine assureur",
+      "nl": "Contract, ProductieBericht oorsprong verzekeraar"
+    },
+    "productionMessageFromBrokerAsideFromAContract": {
+      "fr": "Message Production origine producteur, hors contrat",
+      "nl": "ProductieBericht oorsprong producent, buiten contract"
+    },
+    "productionMessageFromInsurerAsideFromAContract": {
+      "fr": "Message Production origine assureur, hors contrat",
+      "nl": "ProductieBericht oorsprong Verzekeraar, buiten contract"
+    },
+    "contractConsultationByTheCustomer": {
+      "fr": "Contrat, consultation par le client",
+      "nl": "Contract, consultatie door de klant"
+    },
+    "contractSuspensionRenunciationCancellation": {
+      "fr": "Contrat, suspension / renon / annulation",
+      "nl": "Contract, opschorting / opzeg / annulering"
+    },
+    "contractRatingOfficeToInsurer": {
+      "fr": "Contrat, Bureau de Tarification à l'assureur",
+      "nl": "Contract, Tariferingsbureau aan verzekeraar"
+    },
+    "contractGreenCardInfoToFcgaDetail": {
+      "fr": "Contrat, alimentation Veridass",
+      "nl": "Contract, aanlevering Veridass"
+    },
+    "contractGreenCardInfoToFcgaTotal": {
+      "fr": "Contrat, transmission données carte verte au FCGA, total",
+      "nl": "Contract, sturen gegevens groene kaart naar GMWF, totaal"
+    },
+    "contractGreenCardInfoReturnedInCaseOfError": {
+      "fr": "Contrat, retour données carte verte en cas d'erreur",
+      "nl": "Contract, retour gegevens groene kaart igv fout"
+    },
+    "contractGreenCardReturnedInCaseOfDisagreement": {
+      "fr": "Contrat, retour carte verte en cas de discordance",
+      "nl": "Contract, retour gegevens groene kaart igv afwijking"
+    },
+    "contractFcgaGreenCardAnswer": {
+      "fr": "Contrat, réponse carte verte par FCGA",
+      "nl": "Contract, antwoord groene kaart door GMWF"
+    },
+    "contractResponseOnTheRequestForInformationVro": {
+      "fr": "Contrat, réponse à la demande de renseignements DIV",
+      "nl": "Contract, antwoord op de aanvraag voor inlichtingen DIV"
+    },
+    "contractReturnFollowingRegistrationAtVehRegOffice": {
+      "fr": "Contrat, Message retour de la DIV (après immatriculation)",
+      "nl": "Contract, Retourbericht van de DIV (na inschrijving)"
+    },
+    "contractNoClaimsBonusCertificate": {
+      "fr": "Contrat, attestation bonus/malus",
+      "nl": "Contract, bonus/malusattest"
+    },
+    "contractClaimsCertificateContractPart": {
+      "fr": "Contrat, Attestation de sinistre - partie contrat",
+      "nl": "Contract, Schadeattest - gedeelte contract"
+    },
+    "contractRatingclassRetrieval": {
+      "fr": "Contrat, relèvement classe tarifaire",
+      "nl": "Contract, ophalen tariefklasse"
+    },
+    "contractRequestForQuotationMultiInsurersCe": {
+      "fr": "Contrat, demande tarification multi-assureurs - ec",
+      "nl": "Contract, aanvraag tarifering multi-verzekeraars - uc"
+    },
+    "contractRequestForQuotationMultiInsurersApi": {
+      "fr": "Contrat, demande tarification multi-assureurs - api",
+      "nl": "Contract, aanvraag tarifering multi-verzekeraars - api"
+    },
+    "claimConsultation": {
+      "fr": "Sinistre, consultation",
+      "nl": "Schadegeval, raadpleging"
+    },
+    "claimAdministrativeOpening": {
+      "fr": "Sinistre, ouverture administrative",
+      "nl": "Schadegeval, administratieve opening"
+    },
+    "claimMessageOriginatedByBroker": {
+      "fr": "Sinistre, Message origine producteur",
+      "nl": "Schadegeval, Bericht oorsprong producent"
+    },
+    "claimSettlementNotice": {
+      "fr": "Sinistre, avis de règlement",
+      "nl": "Schadegeval, bericht van regeling"
+    },
+    "claimAcknowledgementOfReceipt": {
+      "fr": "Sinistre, accusé de réception",
+      "nl": "Schadegeval, ontvangstmelding"
+    },
+    "claimFileClosure": {
+      "fr": "Sinistre, clôture du dossier",
+      "nl": "Schadegeval, sluiting dossier"
+    },
+    "claimMessageOriginatedByInsurer": {
+      "fr": "Sinistre, Message origine assureur",
+      "nl": "Schadegeval, Bericht oorsprong verzekeraar"
+    },
+    "claimConsultationBeforeMessage": {
+      "fr": "Sinistre, consultation avant Message",
+      "nl": "Schadegeval, raadpleging voor Bericht"
+    },
+    "claimManagement": {
+      "fr": "Sinistre, gestion",
+      "nl": "Schadegeval, beheer"
+    },
+    "claimAssessorAppointment": {
+      "fr": "Sinistre, désignation expert",
+      "nl": "Schadegeval, aanduiding expert"
+    },
+    "claimAssessmentReportByCompany": {
+      "fr": "Sinistre, PV d'expertise (origine compagnie )",
+      "nl": "Schadegeval, expertiseverslag (oorsprong maatschappij)"
+    },
+    "claimMessageBetweenCompanies": {
+      "fr": "Sinistre, Message ( Intercompagnie )",
+      "nl": "Schadegeval, Bericht (Intermaatschappij)"
+    },
+    "claimClaimsCertificateThePartAboutTheClaim": {
+      "fr": "Sinistre, Attestation de sinistre - partie sinistre",
+      "nl": "Schadegeval, Schadeattest - gedeelte schadegeval"
+    },
+    "claimsClaimActionsSequence": {
+      "fr": "Sinistre, suivi des actes de gestion",
+      "nl": "Schadegeval, opvolging beheersdaden"
+    },
+    "claimVatInfoForm": {
+      "fr": "Sinistre, questionnaire TVA",
+      "nl": "Schadegeval, inlichtingenformulier BTW"
+    },
+    "claimEuropeanVehicleAccidentForm": {
+      "fr": "Sinistre, Constat Européen d'Accident",
+      "nl": "Schadegeval, Europees aanrijdingsformulier"
+    },
+    "claimDeclaration": {
+      "fr": "Sinistre, déclaration",
+      "nl": "Schadegeval, aangifte"
+    },
+    "claimMessageDiscover": {
+      "fr": "Sinistre, mouvement DISCOVER",
+      "nl": "Schadegeval, beweging DISCOVER"
+    },
+    "premiumNotificationConsultation": {
+      "fr": "Quittance, consultation",
+      "nl": "Kwijting, raadpleging"
+    },
+    "premiumNotificationBrb": {
+      "fr": "Quittance, BRB",
+      "nl": "Kwijting, BRB"
+    },
+    "premiumNotificationDrq": {
+      "fr": "Quittance, DRQ",
+      "nl": "Kwijting, ATK"
+    },
+    "premiumNotificationDispatching": {
+      "fr": "Quittance, envoi type 2",
+      "nl": "Kwijting, zending type 2"
+    },
+    "premiumNotificationExchange80": {
+      "fr": "Quittance, envoi type 1",
+      "nl": "Kwijting, zending type1"
+    },
+    "premiumNotificationPaymentOverdue": {
+      "fr": "Quittance, avis de retard de payement",
+      "nl": "Kwijting, bericht van betalingsachterstand"
+    },
+    "premiumNotificationExpectedCommissionAnnulment": {
+      "fr": "Quittance, annulation commission en attente",
+      "nl": "Kwijting, annulatie commissie in afwachting"
+    },
+    "premiumAssessmentNotificationDispatching": {
+      "fr": "Quittance de décompte, envoi type 2",
+      "nl": "Kwijting van afrekening, zending type 2"
+    },
+    "requestListOfPolicies": {
+      "fr": "Demande, liste de polices",
+      "nl": "Vraag, lijst polissen"
+    },
+    "requestListOfClaims": {
+      "fr": "Demande, liste de sinistres",
+      "nl": "Vraag, lijst schadegevallen"
+    },
+    "requestListOfPremiumNotices": {
+      "fr": "Demande, liste de quittances",
+      "nl": "Vraag, lijst kwijtingen"
+    },
+    "requestResponseRecordOnRequest": {
+      "fr": "Demande, bloc retour (sur demande)",
+      "nl": "Vraag, antwoordrecord (op aanvraag)"
+    },
+    "requestAdjustmentOfPolicyholderInformation": {
+      "fr": "Demande, modification des renseignements preneur",
+      "nl": "Vraag, wijziging van gegevens verzekeringsnemer"
+    },
+    "requestRequestForPartyInformation": {
+      "fr": "Demande, demande de renseignements d'une personne",
+      "nl": "Vraag, vraag persoonsgegevens"
+    },
+    "requestDataOfCurrentAccount": {
+      "fr": "Demande, données compte agent",
+      "nl": "Vraag, gegevens agentenrekening"
+    },
+    "requestNoClaimsBonusCertificates": {
+      "fr": "Demande, attestations B/M",
+      "nl": "Vraag, B/M-attesten"
+    },
+    "requestClaimsCertificate": {
+      "fr": "Demande, attestation de sinistres",
+      "nl": "Vraag, schadeattest"
+    },
+    "requestRequestForInfoFromFcga": {
+      "fr": "Demande, demande pour information au FCGA",
+      "nl": "Vraag, aanvraag voor informatie aan GMWF"
+    },
+    "requestRequestForInformationVro": {
+      "fr": "Demande, demande de renseignements DIV",
+      "nl": "Vraag, aanvraag voor inlichtingen DIV"
+    },
+    "assessmentDesignationOfTheAssessor": {
+      "fr": "Expertise, désignation expert",
+      "nl": "Expertise, aanduiden expert"
+    },
+    "assessmentReport": {
+      "fr": "Expertise, rapport",
+      "nl": "Expertise, rapport"
+    },
+    "assessmentPrintableReport": {
+      "fr": "Expertise, rapport imprimable",
+      "nl": "Expertise, afdrukbaar rapport"
+    },
+    "assessmentErrorMessage": {
+      "fr": "Expertise, message d' erreur",
+      "nl": "Expertise, foutbericht"
+    },
+    "summaryEqualization": {
+      "fr": "Récapitulation, Péréquation",
+      "nl": "Samenvatting, perequatie"
+    },
+    "summaryBonusLoading": {
+      "fr": "Récapitulation, Participation bénéficiaire",
+      "nl": "Samenvatting, winstdeelneming"
+    },
+    "summaryCheckingTotalsPrenotFiles": {
+      "fr": "Récapitulation, totaux de contrôle fichier(s) PRENOTs",
+      "nl": "Samenvatting, controletotalen PRENOTbestand(en)"
+    },
+    "summaryCheckingTotalsCurracFiles": {
+      "fr": "Récapitulation, totaux de contrôle fichier(s) CURRAC",
+      "nl": "Samenvatting, controletotalen CURRACbestand(en)"
+    },
+    "summaryTotalNumberOfGreenCardsToFcga": {
+      "fr": "Récapitulation, totaux cartes verte au FCGA",
+      "nl": "Samenvatting, totalen groene kaarten aan GMWF"
+    },
+    "summaryCheckingTotalsKnockforknockCompany2Assuralia": {
+      "fr": "Récapitulation, totaux de contrôle R.D.R. (Compagnie=>Assur)",
+      "nl": "Samenvatting, controletotalen RDR (Maatschappij=>Assuralia)"
+    },
+    "summaryCheckingTotalsKnockforknockAssuralia2Company": {
+      "fr": "Récapitulation, totaux de contrôle R.D.R. (Assur=>Compagnie)",
+      "nl": "Samenvatting, controletotalen RDR (Assuralia=>Maatschappij)"
+    },
+    "yealryListToTheArchitectsOrder": {
+      "fr": "Liste annuelle à l'Ordre des architectes",
+      "nl": "Jaarlijkse lijst aan de Orde van architecten"
+    },
+    "quarterlyListToTheOrderOfArchitects": {
+      "fr": "Liste trimestrielle à l'Ordre des architectes",
+      "nl": "Driemaandelijkse lijst aan de Orde van architecten"
+    },
+    "yealryListToTheBoardOfSurveyorsExperts": {
+      "fr": "Liste annuelle au Conseil des géomètres-experts",
+      "nl": "Jaarlijkse lijst aan de Raad van landmeters-experten"
+    },
+    "quarterlyListToTheBoardOfSurveyorsExperts": {
+      "fr": "Liste trimestrielle au Conseil des géomètres-experts",
+      "nl": "Driemaandelijkse lijst aan de Raad van landmeters-experten"
+    },
+    "currentAccount": {
+      "fr": "Extrait de compte, envoi",
+      "nl": "Rekeninguittreksel, zending"
+    },
+    "bordereau": {
+      "fr": "Bordereau",
+      "nl": "Borderel"
+    },
+    "currentAccountConsultation": {
+      "fr": "Extrait de compte, consultation",
+      "nl": "Rekeninguittreksel, raadpleging"
+    },
+    "currentAccountBalanceConsultation": {
+      "fr": "Extrait de compte, consultation solde",
+      "nl": "Rekeninguittreksel, raadpleging saldo"
+    },
+    "claimsClearingRequestForRefundKnockForKnock": {
+      "fr": "Règlement de sinistre, demande de remboursement R.D.R.",
+      "nl": "Schaderegeling, aanvraag tot terugbetaling RDR"
+    },
+    "claimsClearingDebitCreditMessageKnockForKnock": {
+      "fr": "Règlement de sinistre, avis de débit/crédit R.D.R.",
+      "nl": "Schaderegeling, debet-/creditbericht RDR"
+    },
+    "claimsClearingCopyOfRequestForReimbursementKfk": {
+      "fr": "Règlement de sinistre, copie demande de remboursement RDR",
+      "nl": "Schaderegeling, kopie van aanvraag tot terugbetaling RDR"
+    },
+    "claimsClearingErrorInRequestForRefund": {
+      "fr": "Règlement de sinistre, retour demande de rembours. en erreur",
+      "nl": "Schaderegeling, foutmelding aanvraag tot terugbetaling RDR"
+    },
+    "fraudPreventionUploadRsr": {
+      "fr": "Prévention fraude, envoi R.S.R.",
+      "nl": "Fraudepreventie, versturen R.S.R."
+    },
+    "fraudPreventionReturnRsr": {
+      "fr": "Prévention fraude, renvoi R.S.R.",
+      "nl": "Fraudepreventie, terugsturen R.S.R."
+    },
+    "fraudPreventionUploadBr": {
+      "fr": "Prévention fraude, envoi B.R.",
+      "nl": "Fraudepreventie, versturen B.R."
+    },
+    "fraudPreventionReturnBr": {
+      "fr": "Prévention fraude, renvoi B.R.",
+      "nl": "Fraudepreventie, terugsturen B.R."
+    },
+    "rdrEplPostboxContentRequest": {
+      "fr": "e-pl RDR, demande relevé boîte aux lettres",
+      "nl": "RDR e-pl, aanvraag inhoud postbus"
+    },
+    "rdrEplClaimDeclarationToPlatform": {
+      "fr": "e-pl RDR, avis de sinistre, envers plateforme",
+      "nl": "RDR e-pl, schadeaangifte, aan platform"
+    },
+    "rdrEplClaimDeclarationToInsurer": {
+      "fr": "e-pl RDR, avis de sinistre, envers assureur",
+      "nl": "RDR e-pl, schadeaangifte, aan verzekeraar"
+    },
+    "rdrEplClaimDeclarationToInsurerError": {
+      "fr": "e-pl RDR, avis de sinistre, envers assureur, erreur",
+      "nl": "RDR e-pl, schadeaangifte, aan verzekeraar, fout"
+    },
+    "rdrEplClaimDeclarationToInsurerOpponent": {
+      "fr": "e-pl RDR, avis de sinistre, envers assureur-adversaire",
+      "nl": "RDR e-pl, schadeaangifte, aan verzekeraar-tegenpartij"
+    },
+    "rdrEplClaimDeclarationResponseToPlatform": {
+      "fr": "e-pl RDR, avis de sinistre, réponse, envers plateforme",
+      "nl": "RDR e-pl, schadeaangifte, antwoord, aan platform"
+    },
+    "rdrEplClaimDeclarationResponseToInsurerOpponent": {
+      "fr": "e-pl RDR, avis de sinistre, réponse, envers assureur-adv",
+      "nl": "RDR e-pl, schadeaangifte, antwoord, aan verzekeraar-tegenp"
+    },
+    "rdrEplClaimDeclarationResponseToInsurerOpponentError": {
+      "fr": "e-pl RDR, avis de sinistre, réponse, envers ass-adv, erreur",
+      "nl": "RDR e-pl, schadeaangifte, antwoord, aan verz-tegenp, fout"
+    },
+    "rdrEplClaimDeclarationResponseToInsurer": {
+      "fr": "e-pl RDR, avis de sinistre, réponse, envers assureur",
+      "nl": "RDR e-pl, schadeaangifte, antwoord, aan verzekeraar"
+    },
+    "rdrEplProofNotInsuredToPlatform": {
+      "fr": "e-pl RDR, preuve non-assurance, envers plateforme",
+      "nl": "RDR e-pl, bewijs onverzekerd, aan platform"
+    },
+    "rdrEplProofNotInsuredToInsurerOpponent": {
+      "fr": "e-pl RDR, preuve non-assurance, envers assureur-adv",
+      "nl": "RDR e-pl, bewijs onverzekerd, aan verz-tegenp"
+    },
+    "rdrEplProofNotInsuredToInsurerOpponentError": {
+      "fr": "e-pl RDR, preuve non-assurance, envers ass-adv, erreur",
+      "nl": "RDR e-pl, bewijs onverzekerd, aan verz-tegenp, fout"
+    },
+    "rdrEplProofNotInsuredToInsurer": {
+      "fr": "e-pl RDR, preuve non-assurance, envers assureur",
+      "nl": "RDR e-pl, bewijs onverzekerd, aan verzekeraar"
+    },
+    "rdrEplProofInsuredResponseToPlatform": {
+      "fr": "e-pl RDR, preuve assurance réponse, envers plateforme",
+      "nl": "RDR e-pl, bewijs verzekerd antwoord, aan platform"
+    },
+    "rdrEplProofInsuredResponseToInsurer": {
+      "fr": "e-pl RDR, preuve assurance, envers assureur",
+      "nl": "RDR e-pl, bewijs verzekerd, aan verzekeraar"
+    },
+    "rdrEplProofInsuredResponseToInsurerError": {
+      "fr": "e-pl RDR, preuve assurance, envers assureur, erreur",
+      "nl": "RDR e-pl, bewijs verzekerd, aan verzekeraar, fout"
+    },
+    "rdrEplProofInsuredResponseToInsurerOpponent": {
+      "fr": "e-pl RDR, preuve assurance, envers assureur-adversaire",
+      "nl": "RDR e-pl, bewijs verzekerd, aan verzekeraar-tegenpartij"
+    },
+    "rdrEplInformexInfoToPlatform": {
+      "fr": "e-pl RDR, info Informex, envers plateforme",
+      "nl": "RDR e-pl, Informex info, aan platform"
+    },
+    "rdrEplInformexInfoToInsurer": {
+      "fr": "e-pl RDR, info Informex, envers assureur",
+      "nl": "RDR e-pl, Informex info, aan verzekeraar"
+    },
+    "rdrEplInformexInfoToInsurerError": {
+      "fr": "e-pl RDR, info Informex, envers assureur, erreur",
+      "nl": "RDR e-pl, Informex info, aan verzekeraar, fout"
+    },
+    "rdrEplInformexInfoToInsurerOpponent": {
+      "fr": "e-pl RDR, info Informex, envers assureur-adversaire",
+      "nl": "RDR e-pl, Informex info, aan verzekeraar-tegenpartij"
+    },
+    "rdrEplReAssessmentRequestToPlatform": {
+      "fr": "e-pl RDR, demande contre-experstise, envers plateforme",
+      "nl": "RDR e-pl, verzoek tegenexpertise, aan platform"
+    },
+    "rdrEplReAssessmentRequestToInsurerA": {
+      "fr": "e-pl RDR, demande contre-expertise, envers assureur-A",
+      "nl": "RDR e-pl, verzoek tegenexpertise, aan verzekeraar-A"
+    },
+    "rdrEplReAssessmentRequestToInsurerAError": {
+      "fr": "e-pl RDR, demande contre-expertise, envers ass-A, erreur",
+      "nl": "RDR e-pl, verzoek tegenexpertise, aan verzekeraar-A, fout"
+    },
+    "rdrEplReAssessmentRequestToInsurerB": {
+      "fr": "e-pl RDR, demande contre-expertise, envers assureur-B",
+      "nl": "RDR e-pl, verzoek tegenexpertise, aan verzekeraar-B"
+    },
+    "rdrEplReAssessmentRequestResponseToPlatform": {
+      "fr": "e-pl RDR, réponse demande contre-exp, envers plateforme",
+      "nl": "RDR e-pl, antwoord verzoek tegenexpertise, aan platform"
+    },
+    "rdrEplReAssessmentRequestResponseToInsurerB": {
+      "fr": "e-pl RDR, réponse demande contre-exp, envers assureur-B",
+      "nl": "RDR e-pl, antwoord verzoek tegenexpertise, aan verzekeraar-B"
+    },
+    "rdrEplReAssessmentRequestResponseToInsurerBError": {
+      "fr": "e-pl RDR, réponse demande contre-exp, envers ass-B, erreur",
+      "nl": "RDR e-pl, antwoord verzoek tegenexpertise, aan verz-B, fout"
+    },
+    "rdrEplReAssessmentRequestResponseToInsurerA": {
+      "fr": "e-pl RDR, réponse demande contre-exp, envers assureur-A",
+      "nl": "RDR e-pl, antwoord verzoek tegenexpertise, aan verzekeraar-A"
+    },
+    "rdrEplInquiryRequestToPlatform": {
+      "fr": "e-pl RDR, demande enquête, envers plateforme",
+      "nl": "RDR e-pl, verzoek onderzoek, aan platform"
+    },
+    "rdrEplInquiryRequestToInsurerA": {
+      "fr": "e-pl RDR, demande enquête, envers assureur-A",
+      "nl": "RDR e-pl, verzoek onderzoek, aan verzekeraar-A"
+    },
+    "rdrEplInquiryRequestToInsurerAError": {
+      "fr": "e-pl RDR, demande enquête, envers assureur-A, erreur",
+      "nl": "RDR e-pl, verzoek onderzoek, aan verzekeraar-A, fout"
+    },
+    "rdrEplInquiryRequestToInsurerB": {
+      "fr": "e-pl RDR, demande enquête, envers assureur-B",
+      "nl": "RDR e-pl, verzoek onderzoek, aan verzekeraar-B"
+    },
+    "rdrEplInquiryRequestResponseToPlatform": {
+      "fr": "e-pl RDR, réponse demande enquête, envers plateforme",
+      "nl": "RDR e-pl, antwoord verzoek onderzoek, aan platform"
+    },
+    "rdrEplInquiryRequestResponseToInsurerB": {
+      "fr": "e-pl RDR, réponse demande enquête, envers assureur-B",
+      "nl": "RDR e-pl, antwoord verzoek onderzoek, aan verzekeraar-B"
+    },
+    "rdrEplInquiryRequestResponseToInsurerBError": {
+      "fr": "e-pl RDR, réponse demande enquête, envers assureur-B, erreur",
+      "nl": "RDR e-pl, antwoord verzoek onderzoek, aan verz-B, fout"
+    },
+    "rdrEplInquiryRequestResponseToInsurerA": {
+      "fr": "e-pl RDR, réponse demande enquête, envers assureur-A",
+      "nl": "RDR e-pl, antwoord verzoek onderzoek, aan verzekeraar-A"
+    },
+    "rdrEplLiabilityRequestToPlatform": {
+      "fr": "e-pl RDR, demande responsabilité, envers plateforme",
+      "nl": "RDR e-pl, verzoek aansprakelijkheid, aan platform"
+    },
+    "rdrEplLiabilityRequestToInsurerA": {
+      "fr": "e-pl RDR, demande responsabilité, envers assureur-A",
+      "nl": "RDR e-pl, verzoek aansprakelijkheid, aan verzekeraar-A"
+    },
+    "rdrEplLiabilityRequestToInsurerAError": {
+      "fr": "e-pl RDR, demande responsabilité, envers assureur-A, erreur",
+      "nl": "RDR e-pl, verzoek aansprakelijkheid, aan verzekeraar-A, fout"
+    },
+    "rdrEplLiabilityRequestToInsurerB": {
+      "fr": "e-pl RDR, demande responsabilité, envers assureur-B",
+      "nl": "RDR e-pl, verzoek aansprakelijkheid, aan verzekeraar-B"
+    },
+    "rdrEplLiabilityRequestResponseToPlatform": {
+      "fr": "e-pl RDR, réponse demande responsabilité, envers plateforme",
+      "nl": "RDR e-pl, antwoord verzoek aansprakelijkheid, aan platform"
+    },
+    "rdrEplLiabilityRequestResponseToInsurerB": {
+      "fr": "e-pl RDR, réponse demande responsabilité, envers assureur-B",
+      "nl": "RDR e-pl, antwoord verzoek aansprakelijkheid, aan verz-B"
+    },
+    "rdrEplLiabilityRequestResponseToInsurerBError": {
+      "fr": "e-pl RDR, réponse demande responsab, envers ass-B, erreur",
+      "nl": "RDR e-pl, antwoord verzoek aansprakelijkh, aan verz-B, fout"
+    },
+    "rdrEplLiabilityRequestResponseToInsurerA": {
+      "fr": "e-pl RDR, réponse demande responsabilité, envers assureur-A",
+      "nl": "RDR e-pl, antwoord verzoek aansprakelijkheid, aan verz-A"
+    },
+    "rdrEplReimbursementRequestToPlatform": {
+      "fr": "e-pl RDR, demande remboursement, envers plateforme",
+      "nl": "RDR e-pl, verzoek terugbetaling, aan platform"
+    },
+    "rdrEplReimbursementRequestToInsurer": {
+      "fr": "e-pl RDR, demande remboursement, envers assureur",
+      "nl": "RDR e-pl, verzoek terugbetaling, aan verzekeraar"
+    },
+    "rdrEplReimbursementRequestToInsurerError": {
+      "fr": "e-pl RDR, demande remboursement, envers assureur, erreur",
+      "nl": "RDR e-pl, verzoek terugbetaling, aan verzekeraar, fout"
+    },
+    "rdrEplReimbursementRequestToInsurerOpponent": {
+      "fr": "e-pl RDR, demande remboursement, envers assureur-adversaire",
+      "nl": "RDR e-pl, verzoek terugbetaling, aan verzekeraar-tegenpartij"
+    },
+    "rdrEplReconciliationRequestToPlatform": {
+      "fr": "e-pl RDR, demande conciliation, envers plateforme",
+      "nl": "RDR e-pl, verzoek verzoening, aan platform"
+    },
+    "rdrEplReconciliationRequestToInsurerA": {
+      "fr": "e-pl RDR, demande conciliation, envers assureur-A",
+      "nl": "RDR e-pl, verzoek verzoening, aan verzekeraar-A"
+    },
+    "rdrEplReconciliationRequestToInsurerAError": {
+      "fr": "e-pl RDR, demande conciliation, envers assureur-A, erreur",
+      "nl": "RDR e-pl, verzoek verzoening, aan verzekeraar-A, fout"
+    },
+    "rdrEplReconciliationRequestToInsurerB": {
+      "fr": "e-pl RDR, demande conciliation, envers assureur-B",
+      "nl": "RDR e-pl, verzoek verzoening, aan verzekeraar-B"
+    },
+    "rdrEplReconciliationReminderToInsurer": {
+      "fr": "e-pl RDR, rappel conciliation, envers assureur",
+      "nl": "RDR e-pl, herinnering verzoening, aan verzekeraar"
+    },
+    "rdrEplDisputeSettlementResponseToPlatform": {
+      "fr": "e-pl RDR, réponse règlement litige, envers plateforme",
+      "nl": "RDR e-pl, antwoord regeling betwisting, aan platform"
+    },
+    "rdrEplDisputeSettlementResponseToInsurerB": {
+      "fr": "e-pl RDR, réponse règlement litige, envers assureur-B",
+      "nl": "RDR e-pl, antwoord regeling betwisting, aan verz-B"
+    },
+    "rdrEplDisputeSettlementResponseToInsurerBError": {
+      "fr": "e-pl RDR, réponse règlement litige, envers ass-B, erreur",
+      "nl": "RDR e-pl, antwoord regeling betwisting, aan verz-B, fout"
+    },
+    "rdrEplDisputeSettlementResponseToInsurerA": {
+      "fr": "e-pl RDR, réponse règlement litige, envers assureur-A",
+      "nl": "RDR e-pl, antwoord regeling betwisting, aan verz-A"
+    },
+    "rdrEplDisputeRequestToPlatform": {
+      "fr": "e-pl RDR, introduction litige, envers plateforme",
+      "nl": "RDR e-pl, indiening betwisting, aan platform"
+    },
+    "rdrEplDisputeRequestToInsurerA": {
+      "fr": "e-pl RDR, introduction litige, envers assureur-A",
+      "nl": "RDR e-pl, indiening betwisting, aan verzekeraar-A"
+    },
+    "rdrEplDisputeRequestToInsurerAError": {
+      "fr": "e-pl RDR, introduction litige, envers assureur-A, erreur",
+      "nl": "RDR e-pl, indiening betwisting, aan verzekeraar-A, fout"
+    },
+    "rdrEplDisputeRequestToInsurerB": {
+      "fr": "e-pl RDR, introduction litige, envers assureur-B",
+      "nl": "RDR e-pl, indiening betwisting, aan verzekeraar-B"
+    },
+    "rdrEplRequestUnansweredToPlatform": {
+      "fr": "e-pl RDR, demande sans suite, envers plateforme",
+      "nl": "RDR e-pl, verzoek zonder gevolg, aan platform"
+    },
+    "rdrEplRequestUnansweredToInsurerA": {
+      "fr": "e-pl RDR, demande sans suite, envers assureur-A",
+      "nl": "RDR e-pl, verzoek zonder gevolg, aan verzekeraar-A"
+    },
+    "rdrEplRequestUnansweredToInsurerAError": {
+      "fr": "e-pl RDR, demande sans suite, envers assureur-A, erreur",
+      "nl": "RDR e-pl, verzoek zonder gevolg, aan verzekeraar-A, fout"
+    },
+    "rdrEplRequestUnansweredToInsurerB": {
+      "fr": "e-pl RDR, demande sans suite, envers assureur-B",
+      "nl": "RDR e-pl, verzoek zonder gevolg, aan verzekeraar-B"
+    },
+    "rdrEplSentenceToPlatform": {
+      "fr": "e-pl RDR, sentence, envers plateforme",
+      "nl": "RDR e-pl, uitspraak, aan platform"
+    },
+    "rdrEplSentenceToBureau": {
+      "fr": "e-pl RDR, sentence, envers Bureau",
+      "nl": "RDR e-pl, uitspraak, aan Bureau"
+    },
+    "rdrEplSentenceToBureauError": {
+      "fr": "e-pl RDR, sentence, envers Bureau, erreur",
+      "nl": "RDR e-pl, uitspraak, aan Bureau, fout"
+    },
+    "rdrEplSentenceToInsurer": {
+      "fr": "e-pl RDR, sentence, envers assureur",
+      "nl": "RDR e-pl, uitspraak, aan verzekeraar"
+    },
+    "rdrEplFreeMessageToPlatform": {
+      "fr": "e-pl RDR, message libre, envers plateforme",
+      "nl": "RDR e-pl, vrije boodschap, aan platform"
+    },
+    "rdrEplFreeMessageToInsurerA": {
+      "fr": "e-pl RDR, message libre, envers assureur-A",
+      "nl": "RDR e-pl, vrije boodschap, aan verzekeraar-A"
+    },
+    "rdrEplFreeMessageToInsurerAError": {
+      "fr": "e-pl RDR, message libre, envers assureur-A, erreur",
+      "nl": "RDR e-pl, vrije boodschap, aan verzekeraar-A, fout"
+    },
+    "rdrEplFreeMessageToInsurerB": {
+      "fr": "e-pl RDR, message libre, envers assureur-B",
+      "nl": "RDR e-pl, vrije boodschap, aan verzekeraar-B"
+    },
+    "rdrEplTechnicalFailure": {
+      "fr": "e-pl RDR, erreur technique",
+      "nl": "RDR e-pl, technisch probleem"
+    },
+    "vehicleDescriptionUpload": {
+      "fr": "Description de véhicule, chargement",
+      "nl": "Beschrijving voertuig, laden"
+    },
+    "operationalBrokerDescriptionSend": {
+      "fr": "Description d'un courtier opérationnel, envoi",
+      "nl": "Beschrijving operationele makelaar, zending"
+    },
+    "partyDescriptionConfirmationAssessor": {
+      "fr": "Description d'un intervenant, agrément expert",
+      "nl": "Beschrijving betrokkene, goedkeuren expert"
+    },
+    "partyDescriptionNewOrUpdate": {
+      "fr": "Données intervenant, mise à jour",
+      "nl": "Persoonsgegevens, aanlevering"
+    },
+    "partyDescriptionAgentAccountData": {
+      "fr": "Description d'un intervenant, renvoi données compte agent",
+      "nl": "Beschrijving betrokkene, gegevens agentenrekening"
+    },
+    "partyDescriptionCustomerCrmData": {
+      "fr": "Description d'un intervenant, envoi données CRM",
+      "nl": "Beschrijving betrokkene, zending CRM gegevens"
+    },
+    "partyDescriptionCustomerSalesLeadData": {
+      "fr": "Description d'un intervenant, envoi données Sales Lead",
+      "nl": "Beschrijving betrokkene, zending Sales Lead gegevens"
+    },
+    "portfolioNumberingChange": {
+      "fr": "Renumérotation portefeuille",
+      "nl": "Hernummering portefeuille"
+    },
+    "financialProductMortgage": {
+      "fr": "Produit financier, Prêt Hypothécaire",
+      "nl": "Financieel product, Hypothecaire Lening"
+    },
+    "financialServices": {
+      "fr": "Services financiers",
+      "nl": "Financiële diensten"
+    },
+    "financialServicesPersonalFinancialPlanning": {
+      "fr": "Services financiers, PFP (Plan Financier Personnalisé)",
+      "nl": "Financiële diensten, GFP (Gepersonaliseerd Financieel Plan)"
+    },
+    "financialProductFinancialPlanning": {
+      "fr": "Produit financier, Planning Financier",
+      "nl": "Financieel product, Financiële Planning"
+    },
+    "financialProductPensionIndicator": {
+      "fr": "Produit financier, Module Pension",
+      "nl": "Financieel product, Pensioenwijzer"
+    },
+    "freeFormatMessageStandardDocument": {
+      "fr": "Message à contenu libre (document standard)",
+      "nl": "Vrij bericht (standaard document)"
+    },
+    "freeFormatMessageFreeText": {
+      "fr": "Message à contenu libre (texte libre)",
+      "nl": "Vrij bericht (vrije tekst)"
+    },
+    "freeFormatMessageCoded": {
+      "fr": "Message à contenu libre (codé)",
+      "nl": "Vrij bericht (gekodeerd bericht)"
+    },
+    "freeFormatMessageInformex": {
+      "fr": "Message à contenu libre (experts- applic.informex)",
+      "nl": "Vrij bericht (experten Informex)"
+    },
+    "technicalOperations": {
+      "fr": "Opérations techniques",
+      "nl": "Technische operaties"
+    },
+    "techOpCommunicationOfCompanyApplications": {
+      "fr": "OT, Communication de requêtes d'origine compagnie",
+      "nl": "TO, Communicatie van toepassingen maatschappij"
+    },
+    "techOpCommunicationOfSpecificities": {
+      "fr": "OT, Communication des spécificités",
+      "nl": "TO, Communicatie van \"specificiteiten\""
+    },
+    "techOpBrokerEntryPoint": {
+      "fr": "OT, Broker Entry Point",
+      "nl": "TO, Broker Entry Point"
+    },
+    "techOpBmsBepOnly": {
+      "fr": "OT, BMS BEP only",
+      "nl": "TO, BMS BEP only"
+    },
+    "techOpPrintedDocuments": {
+      "fr": "OT, Impression de pièces",
+      "nl": "TO, Afdrukken van stukken"
+    },
+    "techOpVehicleRegistration": {
+      "fr": "OT, Immatriculation d'un véhicule",
+      "nl": "TO, Inschrijving voertuig"
+    },
+    "technicalObjectEnclosedDocument": {
+      "fr": "Objet Technique, document annexé",
+      "nl": "Technisch object, bijgevoegd document"
+    },
+    "technicalObjectZoomitEIinvoicingSent": {
+      "fr": "OT - Zoomit - envoi E-invoicing",
+      "nl": "TO - Zoomit - verzending E-invoicing"
+    },
+    "technicalObjectZoomitOptInStatus": {
+      "fr": "OT - Zoomit - statut Opt-in",
+      "nl": "TO - Zoomit - Opt-in status"
+    },
+    "technicalObjectZoomitDeliveryReport": {
+      "fr": "OT - Zoomit - rapport de livraison",
+      "nl": "TO - Zoomit - afleveringsrapport"
+    },
+    "generalInformationAndMiscellaneousOperations": {
+      "fr": "Informations générales & Opérations diverses",
+      "nl": "Algemene informaties & Diverse operaties"
+    },
+    "statisticsConsultation": {
+      "fr": "Consultation statistiques",
+      "nl": "Raadpleging statistieken"
+    },
+    "extranetProAccess": {
+      "fr": "Accès extranet-pro",
+      "nl": "Activering extranet-pro"
+    },
+    "clientPortfolio": {
+      "fr": "Portefeuille client",
+      "nl": "Portefeuille klant"
+    },
+    "wcfRequestOfIdentification": {
+      "fr": "Fedris - Flux NISS",
+      "nl": "Fedris - INSZ-stromen"
+    },
+    "wcfRequestOfContract": {
+      "fr": "Fedris - Flux Contrat",
+      "nl": "Fedris - Contract-stromen"
+    },
+    "wcfRequestOfAttestation": {
+      "fr": "Fedris - Flux Paiement",
+      "nl": "Fedris - Betaling-stromen"
+    },
+    "wcfDrsScript1": {
+      "fr": "Fedris - DRS AT - Scénario 1",
+      "nl": "Fedris - ASR AO - Scenario 1"
+    },
+    "wcfDrsScript3": {
+      "fr": "Fedris - DRS AT - Scénario 3",
+      "nl": "Fedris - ASR AO - Scenario 3"
+    },
+    "wcfAcknowledgementOfReceipt": {
+      "fr": "Fedris - Flux Accusé de réception",
+      "nl": "Fedris - Ontvangstmelding-stroom"
+    },
+    "wcfRequestPrefixError": {
+      "fr": "Fedris - Flux Erreur préfixe",
+      "nl": "Fedris - Prefixfout-stroom"
+    },
+    "wcfRequestSpecificError": {
+      "fr": "Fedris - Flux Erreur particulière",
+      "nl": "Fedris - \"Bijzondere fout\"-stroom"
+    },
+    "wcfPrimula": {
+      "fr": "Fedris - PRIMULA",
+      "nl": "Fedris - PRIMULA"
+    },
+    "wcfRequestClaim": {
+      "fr": "Fedris - Flux Sinistre",
+      "nl": "Fedris - Schadegeval-stromen"
+    },
+    "wcfRequestOfBaseSalary": {
+      "fr": "Fedris - Flux SABALO",
+      "nl": "Fedris - SABALO-stroom"
+    },
+    "wcfDrsGetDocuments": {
+      "fr": "Fedris - DRS AT - Récupération documents",
+      "nl": "Fedris - ASR AO - Ophaling documenten"
+    },
+    "wcfBaseSalaryGetDocuments": {
+      "fr": "Fedris - Flux SABALO - Récupération documents",
+      "nl": "Fedris - SABALO-stroom - Ophaling documenten"
+    },
+    "objectThingType)": {
+      "fr": "Produit non lié à l'assurance, action à définition externe",
+      "nl": "Niet-verzekeringsproduct, extern gedefinieerde actie"
+    }
+  }
+}

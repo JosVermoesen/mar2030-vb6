@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/waiverOfRecourseType_V5.json",
+  "title": "WaiverOfRecourseType",
+  "description": "Telebib2 code list 'WaiverOfRecourseType' — version 5.",
+  "type": "string",
+  "enum": [ "ownerVersusTenantOrOccupant", "commonInterests", "relativesAndInLawsInDirectLineUpToTheThirdDegree", "thePersonsLinkdeToTheInsuredInstitution", "studentsAccommodatedInYourHouse", "policyholderAgainstEntrepreneur", "depositorAgainstRetentionHolder", "tenantOrOccupantVersusOwner", "policyholderAgainstHisCustomers", "tenantVersusSubtenant", "subtenantVersusTenant", "ownerVersusTenantOrOccupantAndClients", "tenantOrOccupantVersusOwnerAndClients", "tenantVersusSubtenantAndClients", "subtenantVersusTenantAndClients" ],
+  "x-enum-labels": {
+    "ownerVersusTenantOrOccupant": {
+      "fr": "Propriétaire contre locataire ou occupant",
+      "nl": "Eigenaar tegen huurder of gebruiker"
+    },
+    "commonInterests": {
+      "fr": "Communauté d'intérêts",
+      "nl": "Gemeenschappelijke belangen"
+    },
+    "relativesAndInLawsInDirectLineUpToTheThirdDegree": {
+      "fr": "Parents et alliés en ligne directe jusqu'au troisième degré",
+      "nl": "Bloed- en aanverwanten in de rechte lijn tot in de 3de graad"
+    },
+    "thePersonsLinkdeToTheInsuredInstitution": {
+      "fr": "Les personnes qui sont liées à l'institution assurée",
+      "nl": "Personen welke verbonden zijn aan de vezekerde instelling"
+    },
+    "studentsAccommodatedInYourHouse": {
+      "fr": "Etudiants qui logent dans votre habitation",
+      "nl": "Studenten die gehuisvest zijn in uw woning"
+    },
+    "policyholderAgainstEntrepreneur": {
+      "fr": "Preneur contre entrepreneur",
+      "nl": "Verzekeringsnemer tegen ondernemer"
+    },
+    "depositorAgainstRetentionHolder": {
+      "fr": "Déposant contre dépositaire",
+      "nl": "Bewaargever tegen bewaarhouder"
+    },
+    "tenantOrOccupantVersusOwner": {
+      "fr": "Locataire ou occupant contre propriétaire",
+      "nl": "Huurder of gebruiker tegen eigenaar"
+    },
+    "policyholderAgainstHisCustomers": {
+      "fr": "Preneur contre ses clients",
+      "nl": "Verzekeringsnemer tegen zijn klanten"
+    },
+    "tenantVersusSubtenant": {
+      "fr": "Locataire contre sous-locataire",
+      "nl": "Huurder tegen onderhuurder"
+    },
+    "subtenantVersusTenant": {
+      "fr": "Sous-locataire contre locataire",
+      "nl": "Onderhuurder tegen huurder"
+    },
+    "ownerVersusTenantOrOccupantAndClients": {
+      "fr": "Propriétaire contre locataire ou occupant et ses clients",
+      "nl": "Eigenaar tegen huurder of gebruiker en zijn klanten"
+    },
+    "tenantOrOccupantVersusOwnerAndClients": {
+      "fr": "Locataire ou occupant contre propriétaire et ses clients",
+      "nl": "Huurder of gebruiker tegen eigenaar en zijn klanten"
+    },
+    "tenantVersusSubtenantAndClients": {
+      "fr": "Locataire contre sous-locataire et ses clients",
+      "nl": "Huurder tegen onderhuurder en zijn klanten"
+    },
+    "subtenantVersusTenantAndClients": {
+      "fr": "Sous-locataire contre locataire et ses clients",
+      "nl": "Onderhuurder tegen huurder en zijn klanten"
+    }
+  }
+}

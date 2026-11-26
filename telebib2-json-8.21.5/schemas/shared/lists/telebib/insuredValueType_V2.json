@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/insuredValueType_V2.json",
+  "title": "InsuredValueType",
+  "description": "Telebib2 code list 'InsuredValueType' — version 2.",
+  "type": "string",
+  "enum": [ "valueWhenNew", "actualValue", "replacementValue", "salesValue", "dailyValue", "actualReconstructionValue", "actualRentalValue" ],
+  "x-enum-labels": {
+    "valueWhenNew": {
+      "fr": "Valeur à neuf",
+      "nl": "Nieuwwaarde"
+    },
+    "actualValue": {
+      "fr": "Valeur réelle",
+      "nl": "Werkelijke waarde"
+    },
+    "replacementValue": {
+      "fr": "Valeur de remplacement",
+      "nl": "Vervangingswaarde"
+    },
+    "salesValue": {
+      "fr": "Valeur de vente",
+      "nl": "Verkoopwaarde"
+    },
+    "dailyValue": {
+      "fr": "Valeur de jour",
+      "nl": "Dagwaarde"
+    },
+    "actualReconstructionValue": {
+      "fr": "Valeur de reconstruction réelle",
+      "nl": "Daadwerkelijke wederopbouwwaarde"
+    },
+    "actualRentalValue": {
+      "fr": "Valeur locative réelle",
+      "nl": "Daadwerkelijke huurwaarde"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/splittingCostsCommunicationCode_V1.json",
+  "title": "SplittingCostsCommunicationCode",
+  "description": "Telebib2 code list 'SplittingCostsCommunicationCode' — version 1.",
+  "type": "string",
+  "enum": [ "chargesAndCosts", "netPremium" ],
+  "x-enum-labels": {
+    "chargesAndCosts": {
+      "fr": "Charges et frais",
+      "nl": "Lasten en kosten"
+    },
+    "netPremium": {
+      "fr": "Prime nette",
+      "nl": "Netto premie"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/fleetType_V1.json",
+  "title": "FleetType",
+  "description": "Telebib2 code list 'FleetType' — version 1.",
+  "type": "string",
+  "enum": ["fleet", "_nonSpecified_VehiclesBelongingToOneFamily", "_specified_VehiclesBelongingToOneFamily"],
+  "x-enum-labels": {
+    "fleet": { "fr": "Flotte", "nl": "Vloot" },
+    "_nonSpecified_VehiclesBelongingToOneFamily": {
+      "fr": "Véhicules (non spécifiés) appartenant à une famille",
+      "nl": "(Niet gespecificeerde)Voertuigen die tot één familie behoren"
+    },
+    "_specified_VehiclesBelongingToOneFamily": {
+      "fr": "Véhicules (spécifiés) appartenant à une famille",
+      "nl": "(Gespecificeerde) Voertuigen die tot één familie behoren"
+    }
+  }
+}

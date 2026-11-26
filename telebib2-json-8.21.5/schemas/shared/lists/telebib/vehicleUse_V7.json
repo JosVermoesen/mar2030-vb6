@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vehicleUse_V7.json",
+  "title": "VehicleUse",
+  "description": "Telebib2 code list 'VehicleUse' — version 7.",
+  "type": "string",
+  "enum": [ "unlimitedUse", "limitedUse_privateAndWorkRoute", "allTerrain", "oldtimer", "limitedUse_privateWithoutWorkRoute", "onlyOnCommand", "mixedUse", "rentalCarShortTerm", "rentalCarLongTerm", "replacementCarOrCourtesyCar", "transportForOwnPurposes", "rentalCarTransportOwnRiskShortTerm", "rentalCarTrnasportOwnRiskLongTerm", "transportForOthers", "rentalCarTrnasportOthersRiskShortTerm", "rentalCarTrnasportOthersRiskLongTerm", "professionalTransportBus", "professionalTransportCoach", "specialServices", "privateServices_organizedTransport", "expressDeliveryServices", "systematicDeliveriesToHomeAndCompanies", "taxi", "ceremonialCar", "ambulance", "rentalWithDriver", "trialOrenduro", "motocross", "buildingSiteAndPublicHighway", "buildingSite", "rentalTourism", "rentalTransport", "drivingSchool", "miscellaneous" ],
+  "x-enum-labels": {
+    "unlimitedUse": {
+      "fr": "Usage illimité",
+      "nl": "Onbeperkt gebruik"
+    },
+    "limitedUse_privateAndWorkRoute": {
+      "fr": "Usage privé avec chemin du travail",
+      "nl": "Privégebruik met woon-werkverkeer"
+    },
+    "allTerrain": {
+      "fr": "Tous Terrains",
+      "nl": "Terreinwagen"
+    },
+    "oldtimer": {
+      "fr": "Veteran car",
+      "nl": "Veteran car"
+    },
+    "limitedUse_privateWithoutWorkRoute": {
+      "fr": "Usage privé sans chemin du travail",
+      "nl": "Privégebruik zonder woon-werkverkeer"
+    },
+    "onlyOnCommand": {
+      "fr": "Uniquement en mission",
+      "nl": "Enkel in opdracht"
+    },
+    "mixedUse": {
+      "fr": "Usage mixte",
+      "nl": "Gemengd gebruik"
+    },
+    "rentalCarShortTerm": {
+      "fr": "Voiture de location court terme",
+      "nl": "Huurwagen korte termijn"
+    },
+    "rentalCarLongTerm": {
+      "fr": "Voiture de location long terme",
+      "nl": "Huurwagen lange termijn"
+    },
+    "replacementCarOrCourtesyCar": {
+      "fr": "Véhicule de remplacement / Véhicule de rodage",
+      "nl": "Vervangauto / Inloopwagen"
+    },
+    "transportForOwnPurposes": {
+      "fr": "Transport compte propre (T.C.P.)",
+      "nl": "Vervoer eigen rekening (V.E.R.)"
+    },
+    "rentalCarTransportOwnRiskShortTerm": {
+      "fr": "Transport C.P. location court terme",
+      "nl": "Huurwagen transport E.R. korte termijn"
+    },
+    "rentalCarTrnasportOwnRiskLongTerm": {
+      "fr": "Transport C.P. location long terme",
+      "nl": "Huurwagen transport E.R. lange termijn"
+    },
+    "transportForOthers": {
+      "fr": "Transport compte d'autrui (T.C.A.)",
+      "nl": "Vervoer rekening derden (V.R.D.)"
+    },
+    "rentalCarTrnasportOthersRiskShortTerm": {
+      "fr": "Transport C.A. location court terme",
+      "nl": "Huurwagen transport R.D. korte termijn"
+    },
+    "rentalCarTrnasportOthersRiskLongTerm": {
+      "fr": "Transport C.A. location long terme",
+      "nl": "Huurwagen transport R.D. lange termijn"
+    },
+    "professionalTransportBus": {
+      "fr": "Transport professionnel bus",
+      "nl": "Professioneel vervoer Autobus"
+    },
+    "professionalTransportCoach": {
+      "fr": "Transport professionnel car",
+      "nl": "Professioneel vervoer Autocar"
+    },
+    "specialServices": {
+      "fr": "Services spéciaux d'autobus",
+      "nl": "Speciale autobusdiensten"
+    },
+    "privateServices_organizedTransport": {
+      "fr": "Propres services (transport organisé)",
+      "nl": "Eigen diensten (georganiseerd vervoer)"
+    },
+    "expressDeliveryServices": {
+      "fr": "Service de livraison exprès",
+      "nl": "Expres leveringsdiensten"
+    },
+    "systematicDeliveriesToHomeAndCompanies": {
+      "fr": "Livraison systématique à domicile et aux entreprises",
+      "nl": "Systematische leveringen aan huis en bedrijven"
+    },
+    "taxi": {
+      "fr": "Taxi",
+      "nl": "Taxi"
+    },
+    "ceremonialCar": {
+      "fr": "Voiture de cérémonie",
+      "nl": "Ceremoniewagen"
+    },
+    "ambulance": {
+      "fr": "Ambulance",
+      "nl": "Ziekenwagen"
+    },
+    "rentalWithDriver": {
+      "fr": "Location avec chauffeur",
+      "nl": "Verhuur met chauffeur"
+    },
+    "trialOrenduro": {
+      "fr": "Trial/enduro",
+      "nl": "Trial/enduro"
+    },
+    "motocross": {
+      "fr": "Motocross",
+      "nl": "Motocross"
+    },
+    "buildingSiteAndPublicHighway": {
+      "fr": "Chantier et voie publique",
+      "nl": "Werfplaats en openbare weg"
+    },
+    "buildingSite": {
+      "fr": "Chantier",
+      "nl": "Werfplaats"
+    },
+    "rentalTourism": {
+      "fr": "Location tourisme",
+      "nl": "Verhuur toerisme"
+    },
+    "rentalTransport": {
+      "fr": "Location transport",
+      "nl": "Verhuur transport"
+    },
+    "drivingSchool": {
+      "fr": "Auto-école",
+      "nl": "Rijschool"
+    },
+    "miscellaneous": {
+      "fr": "Divers",
+      "nl": "Diversen"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0202",
+    "exchangeUnitBusinessContentDescriptionVersion": 16,
+    "domain": "noDomainSpecified",
+    "policyType": "fireSirResidential_simpleRisks",
+    "submissionSentToInsurerDate": "2026-03-15",
+    "policyReference": {
+     "referenceContent": "POL-7788991"
+    },
+    "managedBy": "company",
+    "liabilityOrProbableLiability": "bothAreResponsible",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0427",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "X",
+       "codeListIdentifier": "telebibCmpValue"
+      }
+     ],
+     "intermediaryClaimReference": {
+      "referenceContent": "BRK-2026-3391"
+     }
+    },
+    "mainPolicyHolder": {
+     "officialName": {
+      "lastName": "Janssens"
+     }
+    },
+    "event": {
+     "circumstancesOfAccident": [
+      "death"
+     ],
+     "riskObjects": [
+      {
+       "objectQualifier": "building",
+       "guarantees": [
+        {
+         "guaranteeType": "mortgageLoan"
+        }
+       ]
+      }
+     ]
+    },
+    "claimants": [
+     {
+      "officialName": {
+       "lastName": "Janssens"
+      },
+      "relationshipToPolicyHolder": "fatherMother",
+      "damages": [
+       {
+        "lossQualifier": "lossMaterial"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

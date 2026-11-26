@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/outstandingBalanceType_V1.json",
+  "title": "OutstandingBalanceType",
+  "description": "Telebib2 code list 'OutstandingBalanceType' — version 1.",
+  "type": "string",
+  "enum": [ "fixedInstalments", "fixedAnnuity", "madeToMeasure" ],
+  "x-enum-labels": {
+    "fixedInstalments": {
+      "fr": "A amortissement",
+      "nl": "Vaste aflossing"
+    },
+    "fixedAnnuity": {
+      "fr": "A annuité",
+      "nl": "Annuïteiten"
+    },
+    "madeToMeasure": {
+      "fr": "Sur mesure",
+      "nl": "Op maat"
+    }
+  }
+}

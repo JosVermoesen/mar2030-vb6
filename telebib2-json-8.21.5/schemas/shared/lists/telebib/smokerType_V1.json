@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/smokerType_V1.json",
+  "title": "SmokerType",
+  "description": "Telebib2 code list 'SmokerType' — version 1.",
+  "type": "string",
+  "enum": [ "nonSmoker", "exSmoker", "smoker" ],
+  "x-enum-labels": {
+    "nonSmoker": {
+      "fr": "Non fumeur",
+      "nl": "Niet roker"
+    },
+    "exSmoker": {
+      "fr": "Ex-fumeur",
+      "nl": "Ex-roker"
+    },
+    "smoker": {
+      "fr": "Fumeur",
+      "nl": "Roker"
+    }
+  }
+}

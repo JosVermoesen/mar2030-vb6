@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/terminationReason_V6.json",
+  "title": "TerminationReason",
+  "description": "Telebib2 code list 'TerminationReason' — version 6.",
+  "type": "string",
+  "enum": [ "disappearanceOfRisk", "afterPremiumIncrease", "afterClaim", "goneAbroad", "cessationOfActivities", "deathOfPolicyholder", "nonPaymentOfPremium", "bankruptcyOfPolicyholder", "aggravationOfRisk", "deathOfTheInsured_life", "riskDiminution", "mixedUsage", "obligationWithRespectToTheOtherInsurer", "redemption_life", "replacedByAnotherPolicy", "terminated_byLeadingInsurer", "acquisitionByAnotherInsurer", "terminationAsByContract" ],
+  "x-enum-labels": {
+    "disappearanceOfRisk": {
+      "fr": "Disparition du risque",
+      "nl": "Verdwijning van risico"
+    },
+    "afterPremiumIncrease": {
+      "fr": "Après majoration de prime",
+      "nl": "Na verhoging van de premie"
+    },
+    "afterClaim": {
+      "fr": "Après sinistre",
+      "nl": "Na schadegeval"
+    },
+    "goneAbroad": {
+      "fr": "Départ étranger",
+      "nl": "Vertrek buitenland"
+    },
+    "cessationOfActivities": {
+      "fr": "Cessation d'activités",
+      "nl": "Stopzetting activiteiten"
+    },
+    "deathOfPolicyholder": {
+      "fr": "Décès du preneur d'assurance",
+      "nl": "Overlijden verzekeringsnemer"
+    },
+    "nonPaymentOfPremium": {
+      "fr": "Non paiement prime",
+      "nl": "Niet betaling premie"
+    },
+    "bankruptcyOfPolicyholder": {
+      "fr": "Faillite du preneur d'assurance",
+      "nl": "Bankroet verzekeringsnemer"
+    },
+    "aggravationOfRisk": {
+      "fr": "Aggravation du risque",
+      "nl": "Verzwaring risico"
+    },
+    "deathOfTheInsured_life": {
+      "fr": "Décès (Vie) de l’assuré",
+      "nl": "Overlijden (Leven) van de verzekerde"
+    },
+    "riskDiminution": {
+      "fr": "Diminution du risque",
+      "nl": "Vermindering van het risco"
+    },
+    "mixedUsage": {
+      "fr": "Double emploi",
+      "nl": "Dubbel gebruik"
+    },
+    "obligationWithRespectToTheOtherInsurer": {
+      "fr": "Obligation envers autre assureur",
+      "nl": "Verplichting t.o.v. andere verzekeraar"
+    },
+    "redemption_life": {
+      "fr": "Rachat (Vie)",
+      "nl": "Afkoop (Leven)"
+    },
+    "replacedByAnotherPolicy": {
+      "fr": "Remplacement par autre police",
+      "nl": "Vervanging door andere polis"
+    },
+    "terminated_byLeadingInsurer": {
+      "fr": "Renon par l’apériteur",
+      "nl": "Opzeg door de leidende verzekeraar"
+    },
+    "acquisitionByAnotherInsurer": {
+      "fr": "Reprise par une autre compagnie",
+      "nl": "Overname door een andere verzekeraar"
+    },
+    "terminationAsByContract": {
+      "fr": "Renon contractuel",
+      "nl": "Contractueel bedongen opzeg"
+    }
+  }
+}

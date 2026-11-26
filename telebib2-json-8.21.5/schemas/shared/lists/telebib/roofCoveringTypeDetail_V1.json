@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/roofCoveringTypeDetail_V1.json",
+  "title": "RoofCoveringTypeDetail",
+  "description": "Telebib2 code list 'RoofCoveringTypeDetail' — version 1.",
+  "type": "string",
+  "enum": [ "straw", "currugatedSheetInEternit", "zinc", "copper", "glass", "roofTiles", "slatesNatural", "artificialSlates", "roofingOnWood", "roofingOnSteeldeck", "roofingOnConcrete", "currugatedSheetInPlastic", "currugatedSheetInMetal" ],
+  "x-enum-labels": {
+    "straw": {
+      "fr": "Paille",
+      "nl": "Stro"
+    },
+    "currugatedSheetInEternit": {
+      "fr": "Tôle ondulée en éternit",
+      "nl": "Golfplaat in eternit"
+    },
+    "zinc": {
+      "fr": "Zinc",
+      "nl": "Zink"
+    },
+    "copper": {
+      "fr": "Cuivre",
+      "nl": "Koper"
+    },
+    "glass": {
+      "fr": "Verre",
+      "nl": "Glas"
+    },
+    "roofTiles": {
+      "fr": "Tuiles",
+      "nl": "Pannen"
+    },
+    "slatesNatural": {
+      "fr": "Ardoises naturelles",
+      "nl": "Natuurleien"
+    },
+    "artificialSlates": {
+      "fr": "Ardoises artificielles",
+      "nl": "Kunstleien"
+    },
+    "roofingOnWood": {
+      "fr": "Roofing sur bois",
+      "nl": "Roofing op hout"
+    },
+    "roofingOnSteeldeck": {
+      "fr": "Roofing sur steeldeck",
+      "nl": "Roofing op steeldeck"
+    },
+    "roofingOnConcrete": {
+      "fr": "Roofing sur béton",
+      "nl": "Roofing op beton"
+    },
+    "currugatedSheetInPlastic": {
+      "fr": "Tôle ondulée en matière synthétique",
+      "nl": "Golfplaat in kunststof"
+    },
+    "currugatedSheetInMetal": {
+      "fr": "Tôle ondulée en métal",
+      "nl": "Golfplaat in metaal"
+    }
+  }
+}

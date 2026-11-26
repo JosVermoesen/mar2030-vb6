@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/intrusionMethod_V1.json",
+  "title": "IntrusionMethod",
+  "description": "Telebib2 code list 'IntrusionMethod' — version 1.",
+  "type": "string",
+  "enum": [ "burglary", "climbing", "usingFalseKeys", "other" ],
+  "x-enum-labels": {
+    "burglary": {
+      "fr": "Effraction",
+      "nl": "Inbraak"
+    },
+    "climbing": {
+      "fr": "Escalade",
+      "nl": "Beklimmen"
+    },
+    "usingFalseKeys": {
+      "fr": "Utilisation de fausses clés",
+      "nl": "Gebruiken van valse sleutels"
+    },
+    "other": {
+      "fr": "Autre",
+      "nl": "Andere"
+    }
+  }
+}

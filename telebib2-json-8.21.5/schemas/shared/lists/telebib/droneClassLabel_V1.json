@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/droneClassLabel_V1.json",
+  "title": "DroneClassLabel",
+  "description": "Telebib2 code list 'DroneClassLabel' — version 1.",
+  "type": "string",
+  "enum": [ "c0", "c1", "c2", "c3", "c4", "c5", "c6", "nonCx250g", "nonCx25kg" ],
+  "x-enum-labels": {
+    "c0": {
+      "fr": "C0",
+      "nl": "C0"
+    },
+    "c1": {
+      "fr": "C1",
+      "nl": "C1"
+    },
+    "c2": {
+      "fr": "C2",
+      "nl": "C2"
+    },
+    "c3": {
+      "fr": "C3",
+      "nl": "C3"
+    },
+    "c4": {
+      "fr": "C4",
+      "nl": "C4"
+    },
+    "c5": {
+      "fr": "C5",
+      "nl": "C5"
+    },
+    "c6": {
+      "fr": "C6",
+      "nl": "C6"
+    },
+    "nonCx250g": {
+      "fr": "Non Cx moins 250 g",
+      "nl": "Non Cx minus 250 g"
+    },
+    "nonCx25kg": {
+      "fr": "Non Cx moins 25 kg",
+      "nl": "Non Cx minus 25 kg"
+    }
+  }
+}

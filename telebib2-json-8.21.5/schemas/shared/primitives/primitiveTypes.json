@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json",
+  "title": "Telebib Primitive Types",
+  "description": "Canonical primitive types translated from Telebib XSD (generated 2025-12-15, Telebib 8.13). XSD duplicates merged into single canonical definitions — see 'xsdSource' on each type. XSD 'totalDigits' has no direct JSON Schema equivalent; where applicable, it is documented only. transport-layer qualifier code lists (DTM format codes, etc.) are defined separately in codeLists/.",
+  "$defs": {
+    "year": {
+      "description": "Year only (YYYY), e.g. '2025'.",
+      "type": "string",
+      "pattern": "^[0-9]{4}$"
+    },
+    "yearMonth": {
+      "description": "Year and month (YYYY-MM), e.g. '2025-06'.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-(?:0[1-9]|1[0-2])$"
+    },
+    "monthDay": {
+      "description": "Month and day without year (MM-DD), e.g. '12-31'.",
+      "type": "string",
+      "pattern": "^(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01])$"
+    },
+    "decimal": {
+      "description": "Generic decimal expressed as a decimal string to preserve exact precision (totalDigits=18, fractionDigits=9; may be negative). A string is used rather than a JSON number because IEEE-754 double precision cannot represent decimal fractions exactly and no JSON Schema keyword reliably enforces a fixed number of decimals (see ADR-008). Used for computational reals: ratios, indices, multipliers, fund unit values, geographic coordinates. The pattern allows an optional sign, integer digits with no leading zeros, and up to 9 fraction digits.",
+      "description_i18n": {
+        "fr": "Décimal générique exprimé en chaîne décimale pour préserver la précision exacte (totalDigits=18, fractionDigits=9 ; peut être négatif). Une chaîne est utilisée plutôt qu'un nombre JSON car le flottant IEEE-754 ne représente pas exactement les fractions décimales et aucun mot-clé JSON Schema n'impose de façon fiable un nombre fixe de décimales (voir ADR-008). Utilisé pour les réels de calcul : ratios, indices, multiplicateurs, valeurs de parts de fonds, coordonnées géographiques. Le motif autorise un signe optionnel, des chiffres entiers sans zéro initial et jusqu'à 9 décimales.",
+        "nl": "Generiek decimaal uitgedrukt als decimale tekenreeks om de exacte precisie te behouden (totalDigits=18, fractionDigits=9; mag negatief zijn). Een tekenreeks wordt gebruikt in plaats van een JSON-getal omdat IEEE-754 dubbele precisie decimale fracties niet exact kan weergeven en geen enkel JSON Schema-sleutelwoord betrouwbaar een vast aantal decimalen afdwingt (zie ADR-008). Gebruikt voor rekenkundige reële getallen: ratio's, indexen, multiplicatoren, fondseenheidswaarden, geografische coördinaten. Het patroon staat een optioneel teken toe, gehele cijfers zonder voorloopnul en tot 9 decimalen."
+      },
+      "type": "string",
+      "pattern": "^-?(0|[1-9]\\d{0,15})(\\.\\d{1,9})?$"
+    },
+    "percentage": {
+      "description": "Rate expressed as a decimal fraction, carried as a decimal string to preserve exact precision (up to 9 fraction digits, matching the EDIFACT decimal-places qualifier; may be negative). Convention: 1.0 = 100%, 0.125 = 12.5%, -1.0 = -100%, 5.0 = 500%. A string is used rather than a JSON number because IEEE-754 double precision cannot represent decimal fractions exactly (see ADR-008). The magnitude range (formerly [-10, 10]) is not enforced in-schema and is delegated to the business layer.",
+      "description_i18n": {
+        "fr": "Taux exprimé sous forme de fraction décimale, porté en chaîne décimale pour préserver la précision exacte (jusqu'à 9 décimales, conformément au qualifiant EDIFACT de nombre de décimales ; peut être négatif). Convention : 1.0 = 100%, 0.125 = 12.5%, -1.0 = -100%, 5.0 = 500%. Une chaîne est utilisée plutôt qu'un nombre JSON car le flottant IEEE-754 ne représente pas exactement les fractions décimales (voir ADR-008). La plage de magnitude (autrefois [-10, 10]) n'est pas imposée dans le schéma et est déléguée à la couche métier.",
+        "nl": "Tarief uitgedrukt als decimale fractie, gedragen als decimale tekenreeks om de exacte precisie te behouden (tot 9 decimalen, overeenkomstig de EDIFACT-kwalificator voor het aantal decimalen; mag negatief zijn). Conventie: 1.0 = 100%, 0.125 = 12.5%, -1.0 = -100%, 5.0 = 500%. Een tekenreeks wordt gebruikt in plaats van een JSON-getal omdat IEEE-754 dubbele precisie decimale fracties niet exact kan weergeven (zie ADR-008). Het magnitudebereik (voorheen [-10, 10]) wordt niet in het schema afgedwongen en wordt aan de bedrijfslaag overgelaten."
+      },
+      "type": "string",
+      "pattern": "^-?(0|[1-9]\\d{0,15})(\\.\\d{1,9})?$"
+    },
+    "count": {
+      "description": "Non-negative integer count of discrete items (persons, vehicles, children,...). Used for quantity segments that carry only the count value (no decimal positions, no unit) — the absence of these marks the value as a pure integer count rather than a measurement with unit.",
+      "description_i18n": {
+        "fr": "Compte entier non négatif d'éléments discrets (personnes, véhicules, enfants,...). Utilisé pour les segments de quantité qui ne portent que la valeur de comptage (sans positions décimales, sans unité) — l'absence de ceux-ci indique une valeur entière de comptage et non une mesure avec unité.",
+        "nl": "Niet-negatief geheel getal voor discrete items (personen, voertuigen, kinderen,...). Gebruikt voor hoeveelheidssegmenten die alleen de tellwaarde dragen (zonder decimale posities, zonder eenheid) — de afwezigheid hiervan duidt op een gehele tellwaarde en niet op een meting met eenheid."
+      },
+      "type": "integer",
+      "minimum": 0
+    },
+    "measure": {
+      "description": "Non-negative physical measurement value with up to 2 decimal places, expressed as a decimal string to preserve exact precision. The unit (metres, square metres, kilograms,...) is conveyed by the property name or its description, NOT by the primitive itself. A string is used because the binary floating-point multipleOf:0.01 constraint spuriously rejects most legitimate 2-decimal values (see ADR-008). Use for length, width, surface area, volume, weight and similar physical measurements. For monetary values use 'amount'; for percentages use 'percentage'; for discrete counts use 'count'.",
+      "description_i18n": {
+        "fr": "Valeur de mesure physique non négative à au plus 2 décimales, exprimée en chaîne décimale pour préserver la précision exacte. L'unité (mètres, mètres carrés, kilogrammes,...) est portée par le nom de la propriété ou sa description, PAS par le primitif lui-même. Une chaîne est utilisée car la contrainte multipleOf:0.01 en flottant binaire rejette à tort la plupart des valeurs 2-décimales légitimes (voir ADR-008). À utiliser pour longueur, largeur, surface, volume, poids et autres mesures physiques. Pour des montants monétaires utiliser 'amount'; pour des pourcentages 'percentage'; pour des comptages discrets 'count'.",
+        "nl": "Niet-negatieve fysieke meetwaarde met hoogstens 2 decimalen, uitgedrukt als decimale tekenreeks om de exacte precisie te behouden. De eenheid (meter, vierkante meter, kilogram,...) wordt aangegeven door de eigenschapsnaam of zijn beschrijving, NIET door de primitive zelf. Een tekenreeks wordt gebruikt omdat de binaire drijvendekomma-beperking multipleOf:0.01 de meeste legitieme 2-decimale waarden ten onrechte verwerpt (zie ADR-008). Gebruik voor lengte, breedte, oppervlakte, volume, gewicht en andere fysieke metingen. Voor monetaire waarden gebruik 'amount'; voor percentages 'percentage'; voor discrete tellingen 'count'."
+      },
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d{0,15})(\\.\\d{1,2})?$"
+    },
+    "amount": {
+      "description": "Monetary amount, expressed as a decimal string to preserve exact precision (totalDigits=18, fractionDigits=2; may be negative). A string is used rather than a JSON number because the binary floating-point multipleOf:0.01 constraint spuriously rejects most legitimate 2-decimal values (see ADR-008). The pattern enforces an optional sign, 1-16 integer digits with no leading zeros, and 0 to 2 fraction digits (trailing zeros are not required: '51', '51.3' and '51.30' are all accepted; '051' is not).",
+      "description_i18n": {
+        "fr": "Montant monétaire, exprimé en chaîne décimale pour préserver la précision exacte (totalDigits=18, fractionDigits=2 ; peut être négatif). Une chaîne est utilisée plutôt qu'un nombre JSON car la contrainte multipleOf:0.01 en flottant binaire rejette à tort la plupart des valeurs 2-décimales légitimes (voir ADR-008). Le motif impose un signe optionnel, 1 à 16 chiffres entiers sans zéro initial, et 0 à 2 décimales (les zéros de fin ne sont pas requis : « 51 », « 51.3 » et « 51.30 » sont tous acceptés ; « 051 » ne l'est pas).",
+        "nl": "Monetair bedrag, uitgedrukt als decimale tekenreeks om de exacte precisie te behouden (totalDigits=18, fractionDigits=2; mag negatief zijn). Een tekenreeks wordt gebruikt in plaats van een JSON-getal omdat de binaire drijvendekomma-beperking multipleOf:0.01 de meeste legitieme 2-decimale waarden ten onrechte verwerpt (zie ADR-008). Het patroon legt een optioneel teken op, 1-16 gehele cijfers zonder voorloopnul, en 0 tot 2 decimalen (sluitnullen zijn niet vereist: '51', '51.3' en '51.30' worden allemaal aanvaard; '051' niet)."
+      },
+      "type": "string",
+      "pattern": "^-?(0|[1-9]\\d{0,15})(\\.\\d{1,2})?$"
+    },
+    "duration": {
+      "description": "A duration expressed as a numeric value qualified by a time unit (hours, days, months, years, etc.). Maps to transport-layer DTM segments carrying a variable-format period (format qualifier 10x).",
+      "description_i18n": {
+        "fr": "Une durée exprimée sous forme de valeur numérique qualifiée par une unité de temps (heures, jours, mois, années, etc.).",
+        "nl": "Een duur uitgedrukt als numerieke waarde gekwalificeerd door een tijdseenheid (uren, dagen, maanden, jaren, enz.)."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "description": "Numeric duration value.",
+          "description_i18n": {
+            "fr": "Valeur numérique de la durée.",
+            "nl": "Numerieke duurwaarde."
+          },
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 35
+        },
+        "durationUnit": {
+          "description": "Unit in which the duration value is expressed (hours, days, months, years, etc.).",
+          "description_i18n": {
+            "fr": "Unité dans laquelle la valeur de durée est exprimée (heures, jours, mois, années, etc.).",
+            "nl": "Eenheid waarin de duurwaarde is uitgedrukt (uren, dagen, maanden, jaren, enz.)."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/durationUnit_V1.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json",
+  "title": "Name",
+  "description": "Name and title details of a person or organisation.",
+  "description_i18n": {
+    "fr": "Détails du nom et de l'appellation d'une personne ou d'une organisation.",
+    "nl": "Naam- en titelgegevens van een persoon of organisatie."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [ "lastName" ],
+  "properties": {
+    "lastName": {
+      "description": "Last name or company name.",
+      "description_i18n": {
+        "fr": "Nom de famille ou raison sociale.",
+        "nl": "Familienaam of bedrijfsnaam."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "firstName": {
+      "description": "First name or names. Up to three values are permitted for compound first names.",
+      "description_i18n": {
+        "fr": "Prénom(s). Jusqu'à trois valeurs sont autorisées pour les prénoms composés.",
+        "nl": "Voornaam of voornamen. Tot drie waarden zijn toegestaan voor samengestelde voornamen."
+      },
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 35
+      }
+    },
+    "nameExtension": {
+      "description": "Name extension or suffix, e.g. 'Jr.', 'Sr.', 'II'.",
+      "description_i18n": {
+        "fr": "Extension ou suffixe du nom, p.ex. 'Jr.', 'Sr.', 'II'.",
+        "nl": "Naamextensie of achtervoegsel, bijv. 'Jr.', 'Sr.', 'II'."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    },
+    "title": {
+      "description": "Title code of the person.",
+      "description_i18n": {
+        "fr": "Code de titre de la personne.",
+        "nl": "Titelcode van de persoon."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/title_V1.json"
+    },
+    "codeListIdentifier": {
+      "description": "Identifies the code list used for the title.",
+      "description_i18n": {
+        "fr": "Identifie la liste de codes utilisée pour le titre.",
+        "nl": "Identificeert de codelijst die wordt gebruikt voor de titel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list referenced by codeListIdentifier.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes référencée par codeListIdentifier.",
+        "nl": "Verantwoordelijke instantie voor de codelijst waarnaar codeListIdentifier verwijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "titleName": {
+      "description": "Full title name in free text.",
+      "description_i18n": {
+        "fr": "Nom complet du titre en texte libre.",
+        "nl": "Volledige titelnaam in vrije tekst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 35
+    }
+  }
+}

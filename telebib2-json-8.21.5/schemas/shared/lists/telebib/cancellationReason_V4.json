@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/cancellationReason_V4.json",
+  "title": "CancellationReason",
+  "description": "Telebib2 code list 'CancellationReason' — version 4.",
+  "type": "string",
+  "enum": [ "commonAgreement", "policyNotInEffect", "replacedByAnotherPolicy", "mixedUsage", "contractInvalid" ],
+  "x-enum-labels": {
+    "commonAgreement": {
+      "fr": "Commun accord",
+      "nl": "Gemeen akkoord"
+    },
+    "policyNotInEffect": {
+      "fr": "Police sans effet",
+      "nl": "Polis zonder gevolg"
+    },
+    "replacedByAnotherPolicy": {
+      "fr": "Remplacement par autre police",
+      "nl": "Vervanging door andere polis"
+    },
+    "mixedUsage": {
+      "fr": "Double emploi",
+      "nl": "Dubbel gebruik"
+    },
+    "contractInvalid": {
+      "fr": "Nullité du contrat",
+      "nl": "Nietigheid contract"
+    }
+  }
+}

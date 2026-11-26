@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/creditorType_V1.json",
+  "title": "CreditorType",
+  "description": "Telebib2 code list 'CreditorType' — version 1.",
+  "type": "string",
+  "enum": [ "mortgagee", "lienor" ],
+  "x-enum-labels": {
+    "mortgagee": {
+      "fr": "Créancier hypothécaire",
+      "nl": "Hypothecaire schuldeiser"
+    },
+    "lienor": {
+      "fr": "Créancier gagiste",
+      "nl": "Pandschuldeiser"
+    }
+  }
+}

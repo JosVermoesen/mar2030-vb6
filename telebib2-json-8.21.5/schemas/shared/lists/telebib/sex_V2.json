@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json",
+  "title": "Sex",
+  "description": "Telebib2 code list 'Sex' — version 2.",
+  "type": "string",
+  "enum": [ "unknown", "masculine", "feminine", "legalPerson", "groupOfNaturalPersons" ],
+  "x-enum-labels": {
+    "unknown": {
+      "fr": "Inconnu",
+      "nl": "Onbekend"
+    },
+    "masculine": {
+      "fr": "Masculin",
+      "nl": "Mannelijk"
+    },
+    "feminine": {
+      "fr": "Féminin",
+      "nl": "Vrouwelijk"
+    },
+    "legalPerson": {
+      "fr": "Personne morale",
+      "nl": "Rechtspersoon"
+    },
+    "groupOfNaturalPersons": {
+      "fr": "Groupement de personnes physiques",
+      "nl": "Meerdere personen"
+    }
+  }
+}

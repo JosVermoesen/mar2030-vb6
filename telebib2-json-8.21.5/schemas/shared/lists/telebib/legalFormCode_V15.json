@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/legalFormCode_V15.json",
+  "title": "LegalFormCode",
+  "description": "Telebib2 code list 'LegalFormCode' — version 15.",
+  "type": "string",
+  "enum": [
+    "privateIndividual",
+    "nonProfitMakingAssociation",
+    "privateLimitedLiabilityCompany",
+    "limitedLiabilityCompany",
+    "unincorporatedAssociation",
+    "coOwnership",
+    "publicInstitution",
+    "temporary_trade_Association",
+    "coOperativeSociety",
+    "companyLimitedByShares",
+    "limitedLiabilityCoOperativeSociety",
+    "onePersonPrivateLimitedCompany",
+    "limitedPartnership",
+    "partnership",
+    "particularPartnership",
+    "unitaryPrivateCompanyWithLimitedLiabilityWithSocEnd",
+    "privateLimitedLiabilityCompanyWithSocialEnds",
+    "limitedLiabilityCompanyWithSocialEnds",
+    "unlimitedLiabilityCoOperativeSocietyWithSocEnds",
+    "partnershipWithSocialEnds",
+    "limitedPartnershipWithSocialEnds",
+    "marriageHeritage",
+    "companyLimitedBySharesWithSocialEnds",
+    "limitedLiabilityCoOperativeSocietyWithSocEnds",
+    "publicUtilityEstablishment",
+    "internationalPhilanthropicAssociation",
+    "farmingSociety",
+    "nonTradingCompany",
+    "professionalUnion",
+    "economicInterestGroup",
+    "europeanCompany",
+    "limitedLiabilityCompanyUnderPublicLaw",
+    "internationalNonProfitAssociation",
+    "mutualHealthInsuranceCompany",
+    "foundationPrivate",
+    "privateLimitedLiabilityCompanyStarter",
+    "europeanCoOperativeSociety",
+    "societyAsInCommonLaw",
+    "internalSociety",
+    "organismFinancingPensions",
+    "cooperativeSociety_olderForm_",
+    "europeanEconomicInterestGrouping",
+    "vatUnit",
+    "mutualInsuranceCompany",
+    "foreignPrivateLawAssociations",
+    "notForProfitInstitution",
+    "publicUtilityFoundation",
+    "otherPrivateLawFormWithLegalPersonality",
+    "cooperativeCompanyWithUnlimitedLiabilityToPublicLaw",
+    "cooperativeCompanyWithLimitedLiabilityToPublicLaw",
+    "nonProfitAssociation_publicLaw_",
+    "mutualAssuranceSociety_publicLaw_",
+    "montDePiete",
+    "poldersAndFloodProtectionPublicBodies",
+    "foreignOrInternationalPublicOrganizations",
+    "companyInEstablishment",
+    "civilCompanyIfoUnlimitedLiabilityPartnership",
+    "civilCompanyIfoLimitedLiabilityPartnership",
+    "civilCompanyIfoGeneralPartnership",
+    "civilCompanyIfoOrdinaryLimitedPartnership",
+    "civilCompanyIfoPartnershipLimitedByShares",
+    "civilCompanyIfoJointStockCompany",
+    "civilCompanyIfoPrivateLimitedLiabilityCompany",
+    "civilCompanyIfoAgriculturalCompany",
+    "eurEconInterestGroupingWithoutSeatBasedInBelgium",
+    "federalPublicService",
+    "federalPublicPlanningService",
+    "otherFederalServices",
+    "authoritiesInTheFlemishRegionAndTheFlemishCommunity",
+    "authoritiesOfTheWalloonRegion",
+    "authoritiesOfTheBrusselsCapitalRegion",
+    "authoritiesOfTheFrenchCommunity",
+    "authoritiesOfTheGermanSpeakingCommunity",
+    "provincialAuthorities",
+    "citiesAndMunicipalities",
+    "publicCentreForSocialWelfare_83",
+    "localPolice_84",
+    "intermunicipal_utility_Company",
+    "projectAssociation_flemishRegion_",
+    "serviceAssociation_flemishRegion_",
+    "commissionnedAssociation_flemishRegion_",
+    "autonomousMunicipal",
+    "autonomousProvincialCompany",
+    "associationOfPublicCentresForSocialWelfare",
+    "economicInterestGroupWithSocialGoal",
+    "otherFormWithASocialPurpose",
+    "companyOrAssociationWithoutLegalStatus",
+    "companyUnderForeignStatute",
+    "noLegalStatus",
+    "europeanPoliticalParty",
+    "europeanPoliticalFoundation",
+    "internationalNonProfitAssociationOfPublicLaw",
+    "rescueZone",
+    "foreignEntityWithoutBelgianEstablishmentWithVatRepr",
+    "foreignEntityWithRealEstateInBel_withLegalSt_",
+    "privateLimitedCompany",
+    "limitedPartnership_A2",
+    "privateCompanyUnderPublicLaw",
+    "limitedPartnershipOfPublicLaw",
+    "cooperativeSociety_A5",
+    "cooperativeSocietyOfPublicLaw"
+  ],
+  "x-enum-labels": {
+    "privateIndividual": { "fr": "Particulier", "nl": "Particulier" },
+    "nonProfitMakingAssociation": { "fr": "Association Sans But Lucratif", "nl": "Vereniging Zonder Winstoogmerk" },
+    "privateLimitedLiabilityCompany": {
+      "fr": "Société Privée à Responsabilité Limitée",
+      "nl": "Besloten Vennootschap met Beperkte Aansprakelijkheid"
+    },
+    "limitedLiabilityCompany": { "fr": "Société Anonyme", "nl": "Naamloze Vennootschap" },
+    "unincorporatedAssociation": { "fr": "Association de fait", "nl": "Feitelijke vereniging" },
+    "coOwnership": { "fr": "Copropriété", "nl": "Mede-eigendom" },
+    "publicInstitution": { "fr": "Institution Publique", "nl": "Openbare Instelling" },
+    "temporary_trade_Association": { "fr": "Société momentanée", "nl": "Tijdelijke (handels)vereniging" },
+    "coOperativeSociety": {
+      "fr": "Société Coopérative à Responsabilité Illimitée",
+      "nl": "Coöperative Vennootschap met Onbeperkte Aansprakelijkheid"
+    },
+    "companyLimitedByShares": {
+      "fr": "Société en Commandite par Actions",
+      "nl": "Commanditaire Vennootschap op Aandelen"
+    },
+    "limitedLiabilityCoOperativeSociety": {
+      "fr": "Société Coopérative à Responsabilité Limitée",
+      "nl": "Coöperatieve Vennootschap met Beperkte Aansprakelijkheid"
+    },
+    "onePersonPrivateLimitedCompany": {
+      "fr": "Société Privée à Responsabilité Limitée Unitaire",
+      "nl": "Eénpersoons Besloten Vennootschap met Beperkte Aanspr."
+    },
+    "limitedPartnership": { "fr": "Société en Commandite Simple", "nl": "Gewone Commanditaire Vennootschap" },
+    "partnership": { "fr": "Société en Nom Collectif", "nl": "Vennootschap onder Firma" },
+    "particularPartnership": { "fr": "Association en Participation", "nl": "Vereniging bij Wijze van Deelneming" },
+    "unitaryPrivateCompanyWithLimitedLiabilityWithSocEnd": {
+      "fr": "Société Privée à Responsabilité Limitée Unitaire à Fin. Soc.",
+      "nl": "Eenpersoonsvennootschap met Beperkte Aansprakelijkheid VSO."
+    },
+    "privateLimitedLiabilityCompanyWithSocialEnds": {
+      "fr": "Société Privée à Responsabilité Limitée à Finalité Sociale",
+      "nl": "Besloten Vennootschap met Beperkte Aansprakelijkheid V.S.O."
+    },
+    "limitedLiabilityCompanyWithSocialEnds": {
+      "fr": "Société Anonyme à Finalité Sociale",
+      "nl": "Naamloze Vennootschap V.S.O."
+    },
+    "unlimitedLiabilityCoOperativeSocietyWithSocEnds": {
+      "fr": "Société Coopérative à Responsabilité Illimitée F.S.",
+      "nl": "Coöperative Vennootschap met Onbeperkte Aansprakelijkhd VSO"
+    },
+    "partnershipWithSocialEnds": {
+      "fr": "Société en Nom Collectif à Finalité Sociale",
+      "nl": "Vereniging onder Firma V.S.O."
+    },
+    "limitedPartnershipWithSocialEnds": {
+      "fr": "Société en Commandite Simple à Finalité Sociale",
+      "nl": "Gewone Commanditaire Vennootschap V.S.O."
+    },
+    "marriageHeritage": { "fr": "Patrimoine Matrimonial", "nl": "Huwelijksvermogen" },
+    "companyLimitedBySharesWithSocialEnds": {
+      "fr": "Société en Commandite par Actions à Finalité Sociale",
+      "nl": "Commanditaire Vennootschap op Aandelen S.O."
+    },
+    "limitedLiabilityCoOperativeSocietyWithSocEnds": {
+      "fr": "Société Coopérative à Responsabilité Limitée à Finalité Soc",
+      "nl": "Coöperatieve Vennootschap met Beperkte Aansprakelijkheid SO"
+    },
+    "publicUtilityEstablishment": { "fr": "Etablissement d'Utilité Publique", "nl": "Instelling van Openbaar Nut" },
+    "internationalPhilanthropicAssociation": {
+      "fr": "Association Internationale à But Philanthropique",
+      "nl": "Internationale Vereniging met Menslievend doel"
+    },
+    "farmingSociety": { "fr": "Société Agricole", "nl": "Landbouwvennootschap" },
+    "nonTradingCompany": { "fr": "Société Civile", "nl": "Burgerlijke Vennootschap" },
+    "professionalUnion": { "fr": "Union Professionnelle", "nl": "Beroepsvereniging" },
+    "economicInterestGroup": { "fr": "Groupement d'Intérêt Economique", "nl": "Economisch Samenwerkingsverband" },
+    "europeanCompany": { "fr": "Société Européenne", "nl": "Europese vennootschap" },
+    "limitedLiabilityCompanyUnderPublicLaw": {
+      "fr": "Société Anonyme de droit public",
+      "nl": "Naamloze Vennootschap van publiek recht"
+    },
+    "internationalNonProfitAssociation": {
+      "fr": "Association Internationale Sans but Lucratif",
+      "nl": "Internationale Vereniging Zonder Winstoogmerk"
+    },
+    "mutualHealthInsuranceCompany": { "fr": "Mutuelle", "nl": "Ziekenfonds" },
+    "foundationPrivate": { "fr": "Fondation privée", "nl": "Private Stichting" },
+    "privateLimitedLiabilityCompanyStarter": {
+      "fr": "Société Privée à Responsabilité Limitée - Starter",
+      "nl": "Besloten Vennootschap met Beperkte Aansprakelijkh. - Starter"
+    },
+    "europeanCoOperativeSociety": {
+      "fr": "Société Coopérative Européenne",
+      "nl": "Coöperatieve Europese Vennootschap"
+    },
+    "societyAsInCommonLaw": { "fr": "Société de droit commun", "nl": "Maatschap" },
+    "internalSociety": { "fr": "Société interne", "nl": "Interne vennootschap" },
+    "organismFinancingPensions": {
+      "fr": "Organisme de financement de Pensions",
+      "nl": "Organisme van de financiering van Pensioenen"
+    },
+    "cooperativeSociety_olderForm_": {
+      "fr": "Société coopérative (ancien statut)",
+      "nl": "Coöperatieve Vennootschap (oudere vorm)"
+    },
+    "europeanEconomicInterestGrouping": {
+      "fr": "Groupement européen d'intérêt économique",
+      "nl": "Europees economisch samenwerkingsverband"
+    },
+    "vatUnit": { "fr": "Unité-TVA", "nl": "BTW-Eenheid" },
+    "mutualInsuranceCompany": { "fr": "Société d'assurance mutuelle", "nl": "Onderlinge verzekeringsmaatschappij" },
+    "foreignPrivateLawAssociations": {
+      "fr": "Association étrangères privées",
+      "nl": "Buitenlandse privaatrechtelijke verenigingen"
+    },
+    "notForProfitInstitution": { "fr": "Institution sans but lucratif", "nl": "Instelling zonder winstoogmerk" },
+    "publicUtilityFoundation": { "fr": "Fondation d'utilité publique", "nl": "Stichting van openbaar nut" },
+    "otherPrivateLawFormWithLegalPersonality": {
+      "fr": "Autre forme de droit privé avec personnalité juridique",
+      "nl": "Andere Privaatrechtelijke Vorm met rechtspersoonlijkheid"
+    },
+    "cooperativeCompanyWithUnlimitedLiabilityToPublicLaw": {
+      "fr": "Coopérative à resp. illimitée, de particip., de droit public",
+      "nl": "Coöperatieve venn. met onb. aansprak., deeln., publiek recht"
+    },
+    "cooperativeCompanyWithLimitedLiabilityToPublicLaw": {
+      "fr": "Coopérative à responsabilité limitée de droit public",
+      "nl": "Coöperatieve venn. met beperkte aansprak., publiek recht"
+    },
+    "nonProfitAssociation_publicLaw_": {
+      "fr": "Association sans but lucratif de droit public",
+      "nl": "Vereniging zonder winstoogmerk (Publiek recht)"
+    },
+    "mutualAssuranceSociety_publicLaw_": {
+      "fr": "Société d'assurance mutuelle (de droit public)",
+      "nl": "Onderlinge verzekeringsmaatschappij (Publiek recht)"
+    },
+    "montDePiete": { "fr": "Monts-de-Piété", "nl": "Berg van Barmhartigheid" },
+    "poldersAndFloodProtectionPublicBodies": { "fr": "Polders et wateringues", "nl": "Polders en Wateringen" },
+    "foreignOrInternationalPublicOrganizations": {
+      "fr": "Organismes publics étrangers ou internationaux",
+      "nl": "Buitenlandse of Internationale Publieke Organisaties"
+    },
+    "companyInEstablishment": { "fr": "Société en formation", "nl": "Vennootschap in oprichting" },
+    "civilCompanyIfoUnlimitedLiabilityPartnership": {
+      "fr": "Société civile sous forme de soc. coop. à resp. ill. et sol.",
+      "nl": "Burgerl. Vennootschap ovv CV met onbeperkte aanspr."
+    },
+    "civilCompanyIfoLimitedLiabilityPartnership": {
+      "fr": "Société civile sous forme de soc. coop. à resp. limité",
+      "nl": "Burgerl. Vennootschap ovv CV met beperkte aanspr."
+    },
+    "civilCompanyIfoGeneralPartnership": {
+      "fr": "Société civile sous forme de société en nom collectif",
+      "nl": "Burgerl. Vennootschap ovv Vennootschap onder firma"
+    },
+    "civilCompanyIfoOrdinaryLimitedPartnership": {
+      "fr": "Société civile sous forme de société en commandite simple",
+      "nl": "Burgerl. Vennootschap ovv Gewone Commanditaire Vennootschap"
+    },
+    "civilCompanyIfoPartnershipLimitedByShares": {
+      "fr": "Société civile sous forme de soc. en commandite par actions",
+      "nl": "Burgerl. Vennootschap ovv Commanditaire Vennootsch. op Aand."
+    },
+    "civilCompanyIfoJointStockCompany": {
+      "fr": "Société civile sous forme de société anonyme",
+      "nl": "Burgerl. Vennootschap ovv naamloze vennootschap"
+    },
+    "civilCompanyIfoPrivateLimitedLiabilityCompany": {
+      "fr": "Société civile sous forme de société privée à resp. limitée",
+      "nl": "Burgerl. Vennootschap ovv besloten vennoots. met bep. aansp."
+    },
+    "civilCompanyIfoAgriculturalCompany": {
+      "fr": "Société civile sous forme de société agricole",
+      "nl": "Burgerl. Vennootschap ovv landbouwvennootschap"
+    },
+    "eurEconInterestGroupingWithoutSeatBasedInBelgium": {
+      "fr": "Groupement europ. d'intér. écon. sans siège avec étab. belge",
+      "nl": "Europ. econ. samenwerkingsv. zonder zetel met vest. in Bel."
+    },
+    "federalPublicService": { "fr": "Service public fédéral", "nl": "Federale overheidsdienst" },
+    "federalPublicPlanningService": {
+      "fr": "Service public fédéral de programmation",
+      "nl": "Programmatorische federale overheidsdienst"
+    },
+    "otherFederalServices": { "fr": "Autres services fédéraux", "nl": "Andere federale diensten" },
+    "authoritiesInTheFlemishRegionAndTheFlemishCommunity": {
+      "fr": "Autorités de la Région flamande et de la Communauté flamande",
+      "nl": "Overheden van het Vlaams Gewest en Vlaams Gemeenschap"
+    },
+    "authoritiesOfTheWalloonRegion": {
+      "fr": "Autorités de la Région wallonne",
+      "nl": "Overheden van het Waals Gewest"
+    },
+    "authoritiesOfTheBrusselsCapitalRegion": {
+      "fr": "Autorités de la Région de Bruxelles-Capitale",
+      "nl": "Overheden van het Brussels hoofdstedelijk gewest"
+    },
+    "authoritiesOfTheFrenchCommunity": {
+      "fr": "Autorités de la Communauté française",
+      "nl": "Overheden van de Franse gemeenschap"
+    },
+    "authoritiesOfTheGermanSpeakingCommunity": {
+      "fr": "Autorités de la Communauté germanophone",
+      "nl": "Overheden van de Duitstalige Gemeenschap"
+    },
+    "provincialAuthorities": { "fr": "Autorités provinciales", "nl": "Provinciale Overheden" },
+    "citiesAndMunicipalities": { "fr": "Villes et communes", "nl": "Steden en gemeenten" },
+    "publicCentreForSocialWelfare_83": {
+      "fr": "Centre public d'Action sociale",
+      "nl": "Openbaar centrum voor maatschappelijk welzijn"
+    },
+    "localPolice_84": { "fr": "Police locale", "nl": "Lokale Politie" },
+    "intermunicipal_utility_Company": { "fr": "Intercommunale", "nl": "Intercommunale" },
+    "projectAssociation_flemishRegion_": {
+      "fr": "Association de projet (Région flamande)",
+      "nl": "Projectvereniging (Vlaams Gewest)"
+    },
+    "serviceAssociation_flemishRegion_": {
+      "fr": "Association prestataire de services (Région flamande)",
+      "nl": "Dienstverlenende vereniging (Vlaams Gewest)"
+    },
+    "commissionnedAssociation_flemishRegion_": {
+      "fr": "Association chargée de mission (Région flamande)",
+      "nl": "Opdrachthoudende vereniging (Vlaams Gewest)"
+    },
+    "autonomousMunicipal": { "fr": "Régie communale autonome", "nl": "Autonoom Gemeentebedrijf" },
+    "autonomousProvincialCompany": { "fr": "Régie provinciale autonome", "nl": "Autonoom provinciebedrijf" },
+    "associationOfPublicCentresForSocialWelfare": {
+      "fr": "Association de cpas",
+      "nl": "Vereniging van openbare centra voor maatschappelijk welzijn"
+    },
+    "economicInterestGroupWithSocialGoal": {
+      "fr": "Groupement d'intérêt économique à finalité sociale",
+      "nl": "Economisch samenwerkingsverband met sociaal oogmerk"
+    },
+    "otherFormWithASocialPurpose": {
+      "fr": "Autre forme à finalité sociale (de droit public)",
+      "nl": "Andere vorm met Sociaal Oogmerk"
+    },
+    "companyOrAssociationWithoutLegalStatus": {
+      "fr": "Société ou association sans personnalité juridique",
+      "nl": "Vennootschap of vereniging zonder rechtspersoonlijkheid"
+    },
+    "companyUnderForeignStatute": {
+      "fr": "Société sous statut étranger",
+      "nl": "Onderneming onder buitenlands statuut"
+    },
+    "noLegalStatus": { "fr": "Pas de Personnalité Juridique", "nl": "Geen Rechtspersoonlijkheid" },
+    "europeanPoliticalParty": { "fr": "Parti politique européen", "nl": "Europese politieke partij" },
+    "europeanPoliticalFoundation": { "fr": "Fondation politique européenne", "nl": "Europese politieke stichting" },
+    "internationalNonProfitAssociationOfPublicLaw": {
+      "fr": "Association internationale sans but lucratif de droit public",
+      "nl": "Internationale vereniging zonder winstoogm. van publ. recht"
+    },
+    "rescueZone": { "fr": "Zone de secours", "nl": "Hulpverleningszone" },
+    "foreignEntityWithoutBelgianEstablishmentWithVatRepr": {
+      "fr": "Entité étrangère sans établ. belge avec représ. respons. TVA",
+      "nl": "Buitenl. entiteit zonder Belg. vestig. met vertegenw. vr BTW"
+    },
+    "foreignEntityWithRealEstateInBel_withLegalSt_": {
+      "fr": "Entité étrang. avec un bien immob. en Bel. (avec pers. jur.)",
+      "nl": "Buitenl. entiteit met onr. goed in Bel. (met rechspers.heid)"
+    },
+    "privateLimitedCompany": { "fr": "Société à responsabilité limitée", "nl": "Besloten Vennootschap" },
+    "limitedPartnership_A2": { "fr": "Société en commandite", "nl": "Commanditaire Vennootschap" },
+    "privateCompanyUnderPublicLaw": {
+      "fr": "Société à responsabilité limitée de droit public",
+      "nl": "Besloten Vennootschap van publiek recht"
+    },
+    "limitedPartnershipOfPublicLaw": {
+      "fr": "Société en commandite de droit public",
+      "nl": "Commanditaire Vennootschap van publiek recht"
+    },
+    "cooperativeSociety_A5": { "fr": "Société coopérative", "nl": "Coöperatieve vennootschap" },
+    "cooperativeSocietyOfPublicLaw": {
+      "fr": "Société coopérative de droit public",
+      "nl": "Coöperatieve vennootschap van publiek recht"
+    }
+  }
+}

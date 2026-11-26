@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/conventionType_V2.json",
+  "title": "ConventionType",
+  "description": "Telebib2 code list 'ConventionType' — version 2.",
+  "type": "string",
+  "enum": [ "withoutAgreement", "agreement", "insurerInvoiced", "agreementInsurerInvoiced" ],
+  "x-enum-labels": {
+    "withoutAgreement": {
+      "fr": "Non conventionné",
+      "nl": "Zonder overeenkomst"
+    },
+    "agreement": {
+      "fr": "Conventionné",
+      "nl": "Overeenkomst"
+    },
+    "insurerInvoiced": {
+      "fr": "Tiers payant",
+      "nl": "Derde betaler"
+    },
+    "agreementInsurerInvoiced": {
+      "fr": "Conventionné et tiers payant",
+      "nl": "Overeenkomst en derde betaler"
+    }
+  }
+}

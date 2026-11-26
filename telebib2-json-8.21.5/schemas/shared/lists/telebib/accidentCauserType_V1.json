@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/accidentCauserType_V1.json",
+  "title": "AccidentCauserType",
+  "description": "Telebib2 code list 'AccidentCauserType' — version 1.",
+  "type": "string",
+  "enum": [ "thePolicyholder", "anInsured", "anAnimal", "aThingOrCase" ],
+  "x-enum-labels": {
+    "thePolicyholder": {
+      "fr": "Le preneur",
+      "nl": "De verzekeringnemer"
+    },
+    "anInsured": {
+      "fr": "Un assuré",
+      "nl": "Een verzekerde"
+    },
+    "anAnimal": {
+      "fr": "Un animal",
+      "nl": "Een dier"
+    },
+    "aThingOrCase": {
+      "fr": "Une chose",
+      "nl": "Een zaak"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json",
+  "title": "Profession",
+  "description": "Profession or occupation of a person. Carries a coded job identifier with optional code list metadata, a job category, and an optional working-time percentage.",
+  "description_i18n": {
+    "fr": "Profession ou occupation d'une personne. Porte un identifiant de profession codé avec des métadonnées de liste optionnelles, une catégorie de profession et un pourcentage optionnel de temps de travail.",
+    "nl": "Beroep of bezigheid van een persoon. Draagt een gecodeerde beroepsidentificator met optionele codelijstmetadata, een beroepscategorie en een optioneel werktijdpercentage."
+  },
+  "type": "object",
+  "properties": {
+    "jobQualifier": {
+      "description": "Type of occupation entry: primary, additional, or additional activity. Should be constrained to a const value at the call site when the transport-layer qualifier is fixed (e.g. → 'primaryOccupation'). Left as a free enum for wildcard usages.",
+      "description_i18n": {
+        "fr": "Type d'entrée de profession: principale, additionnelle ou activité additionnelle. À contraindre à une valeur const au call site quand le qualifiant transport-layer est fixe (ex. → 'primaryOccupation'). Laissé en enum libre pour les usages wildcard.",
+        "nl": "Type beroepsvermelding: hoofdberoep, bijkomend of bijkomende activiteit. Te beperken tot een const-waarde op de aanroepplaats wanneer de transport-layer-kwalificator vast is (bv. → 'primaryOccupation'). Gelaten als vrije enum voor wildcardgebruik."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/jobQualifier_V1.json"
+    },
+    "jobIdentifier": {
+      "description": "Coded occupation identifier.",
+      "description_i18n": {
+        "fr": "Identifiant codé de la profession.",
+        "nl": "Gecodeerde beroepsidentificator."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 17
+    },
+    "jobDetail": {
+      "description": "Code list metadata and free-text occupation name (code list identifier, responsible agency, free-text name).",
+      "description_i18n": {
+        "fr": "Métadonnées de liste de codes et nom libre de la profession (identifiant de liste, agence responsable, nom libre).",
+        "nl": "Codelijstmetadata en vrije-tekstnaam van het beroep (codelijstidentificator, verantwoordelijke instantie, vrije tekstnaam)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+    },
+    "jobCategoryCoded": {
+      "description": "Job category from the standard Telebib jobCategoryCoded list.",
+      "description_i18n": {
+        "fr": "Catégorie de profession issue de la liste standard Telebib jobCategoryCoded.",
+        "nl": "Beroepscategorie uit de standaard Telebib-lijst jobCategoryCoded."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/jobCategoryCoded_V1.json"
+    },
+    "percentage": {
+      "description": "Percentage of working time devoted to this occupation.",
+      "description_i18n": {
+        "fr": "Pourcentage du temps de travail consacré à cette profession.",
+        "nl": "Percentage werktijd besteed aan dit beroep."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/percentage"
+    }
+  },
+  "additionalProperties": false
+}

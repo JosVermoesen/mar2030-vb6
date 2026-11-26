@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/vesselType_V2.json",
+  "title": "VesselType",
+  "description": "Telebib2 code list 'VesselType' — version 2.",
+  "type": "string",
+  "enum": [ "amphibian", "barge", "canoeKayak", "hovercraft", "motorboatOneHull", "motorboatCatamaran", "motorboatTrimaran", "motorisedSailingBoatOneHull", "motorisedSailingCatamaran", "motorisedSailingTrimaran", "rowingBoat", "scooterJetski", "sailingBoat1Hull", "sailingCatamaran", "sailingTrimaran", "musclePoweredCraft", "seaKayak", "pontoon" ],
+  "x-enum-labels": {
+    "amphibian": {
+      "fr": "Amphibie",
+      "nl": "Amfibie"
+    },
+    "barge": {
+      "fr": "Péniche",
+      "nl": "Binnenschip"
+    },
+    "canoeKayak": {
+      "fr": "Canoë - Kayak",
+      "nl": "Kano - Kajak"
+    },
+    "hovercraft": {
+      "fr": "Aéroglisseur",
+      "nl": "Luchtkussenvaartuig"
+    },
+    "motorboatOneHull": {
+      "fr": "Bateau à moteur monocoque",
+      "nl": "Motorboot met één romp"
+    },
+    "motorboatCatamaran": {
+      "fr": "Bateau à moteur catamaran",
+      "nl": "Motorboot catamaran"
+    },
+    "motorboatTrimaran": {
+      "fr": "Bateau à moteur trimaran",
+      "nl": "Motorboot trimaran"
+    },
+    "motorisedSailingBoatOneHull": {
+      "fr": "Voilier à moteur monocoque",
+      "nl": "Motorzeilboot met één romp"
+    },
+    "motorisedSailingCatamaran": {
+      "fr": "Voilier à moteur catamaran",
+      "nl": "Motorzeilboot catamaran"
+    },
+    "motorisedSailingTrimaran": {
+      "fr": "Voilier à moteur trimaran",
+      "nl": "Motorzeilboot trimaran"
+    },
+    "rowingBoat": {
+      "fr": "Bateau à rames",
+      "nl": "Roeiboot"
+    },
+    "scooterJetski": {
+      "fr": "Véhicule nautique à moteur",
+      "nl": "Waterscooter"
+    },
+    "sailingBoat1Hull": {
+      "fr": "Voilier monocoque",
+      "nl": "Zeilboot met één romp"
+    },
+    "sailingCatamaran": {
+      "fr": "Voilier catamaran",
+      "nl": "Zeilboot catamaran"
+    },
+    "sailingTrimaran": {
+      "fr": "Voilier trimaran",
+      "nl": "Zeilboot trimaran"
+    },
+    "musclePoweredCraft": {
+      "fr": "Bateau mû par la force musculaire",
+      "nl": "Door spierkracht voortbewogen vaartuig"
+    },
+    "seaKayak": {
+      "fr": "Kayak de mer",
+      "nl": "Zeekajak"
+    },
+    "pontoon": {
+      "fr": "Ponton",
+      "nl": "Ponton"
+    }
+  }
+}

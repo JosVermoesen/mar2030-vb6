@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/ownershipType_V2.json",
+  "title": "OwnershipType",
+  "description": "Telebib2 code list 'OwnershipType' — version 2.",
+  "type": "string",
+  "enum": [ "freehold", "leasing", "renting", "forTheAccountOf" ],
+  "x-enum-labels": {
+    "freehold": {
+      "fr": "Pleine propriété",
+      "nl": "Volle eigendom"
+    },
+    "leasing": {
+      "fr": "Leasing",
+      "nl": "Leasing"
+    },
+    "renting": {
+      "fr": "Renting",
+      "nl": "Renting"
+    },
+    "forTheAccountOf": {
+      "fr": "Pour compte d'autrui",
+      "nl": "Voor rekening van"
+    }
+  }
+}

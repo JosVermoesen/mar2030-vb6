@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/riggingType_V1.json",
+  "title": "RiggingType",
+  "description": "Telebib2 code list 'RiggingType' — version 1.",
+  "type": "string",
+  "enum": [ "oneMast_mainsailOnly", "oneMast_mainsailAndForesailSloop", "oneMast_mainsailForesailAndJibCutter", "twoMasts_ketch", "twoMasts_yawl", "twoMasts_schooner" ],
+  "x-enum-labels": {
+    "oneMast_mainsailOnly": {
+      "fr": "Un mât (à taille-vent)",
+      "nl": "Eén mast (alleen grootzeil)"
+    },
+    "oneMast_mainsailAndForesailSloop": {
+      "fr": "Un mât (grand-voile et foc : Sloop)",
+      "nl": "Eén mast (grootzeil en fok : Sloeptuig)"
+    },
+    "oneMast_mainsailForesailAndJibCutter": {
+      "fr": "Un mât (grand-voile, foc et clinfoc : Cotre)",
+      "nl": "Eén mast (grootzeil, fok en kluiver : Kottertuig)"
+    },
+    "twoMasts_ketch": {
+      "fr": "Deux-mâts (Ketch)",
+      "nl": "Tweemaster (Kitstuig)"
+    },
+    "twoMasts_yawl": {
+      "fr": "Deux-mâts (Yawl)",
+      "nl": "Tweemaster (Yawltuig)"
+    },
+    "twoMasts_schooner": {
+      "fr": "Deux-mâts (Goélette)",
+      "nl": "Tweemaster (Schoenertuig)"
+    }
+  }
+}

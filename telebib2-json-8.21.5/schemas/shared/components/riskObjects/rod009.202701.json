@@ -1,0 +1,684 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/rod009.202701.json",
+ "title": "RiskObjectROD009",
+ "description": "ROD009 — Aircraft/drone risk object fragment. To be composed with riskObjectCommon via allOf. Discriminant: objectQualifier is 'aircraft'. Includes pilot party with declarations and documents.",
+ "description_i18n": {
+  "fr": "ROD009 — Fragment d'objet de risque aéronef/drone. À composer avec riskObjectCommon via allOf. Discriminant: objectQualifier vaut 'aircraft'. Inclut la partie pilote avec déclarations et documents.",
+  "nl": "ROD009 — Risicoobjectfragment luchtvaartuig/drone. Te combineren met riskObjectCommon via allOf. Discriminant: objectQualifier is 'aircraft'. Bevat pilootpartij met verklaringen en documenten."
+ },
+ "type": "object",
+ "properties": {
+  "objectQualifier": {
+   "description": "Risk object type discriminant. Fixed to 'aircraft' for this fragment.",
+   "description_i18n": {
+    "fr": "Discriminant du type d'objet de risque. Fixé à 'aircraft' pour ce fragment.",
+    "nl": "Discriminant van het risicoobjecttype. Vast op 'aircraft' voor dit fragment."
+   },
+   "const": "aircraft"
+  },
+  "makeName": {
+   "description": "Make (brand name) of the aircraft.",
+   "description_i18n": {
+    "fr": "Marque de l'aéronef.",
+    "nl": "Merk van het luchtvaartuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "modelName": {
+   "description": "Model name of the aircraft.",
+   "description_i18n": {
+    "fr": "Nom du modèle de l'aéronef.",
+    "nl": "Modelnaam van het luchtvaartuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "typeName": {
+   "description": "Type or variant designation of the aircraft.",
+   "description_i18n": {
+    "fr": "Désignation du type ou de la variante de l'aéronef.",
+    "nl": "Type- of variantaanduiding van het luchtvaartuig."
+   },
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 35
+  },
+  "aircraftRegistrationNumber": {
+   "description": "Identification mark or registration of the aircraft.",
+   "description_i18n": {
+    "fr": "Marque d'identification ou immatriculation de l'aéronef.",
+    "nl": "Identificatieteken of inschrijving van het luchtvaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+  },
+  "aircraftType": {
+   "description": "Aircraft type or classification code.",
+   "description_i18n": {
+    "fr": "Code de type ou de classification de l'aéronef.",
+    "nl": "Luchtvaartuigtype- of classificatiecode."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/aircraftType_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "droneUsageCategory": {
+   "description": "Usage category code for drones.",
+   "description_i18n": {
+    "fr": "Code de catégorie d'usage pour les drones.",
+    "nl": "Gebruikscategoriecode voor drones."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/droneUsageCategory_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "droneFlightExecutionCategory": {
+   "description": "Flight operations category code for drones.",
+   "description_i18n": {
+    "fr": "Code de catégorie d'opérations de vol pour les drones.",
+    "nl": "Vliegoperatiescategoriecode voor drones."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/droneFlightExecutionCategory_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "droneClassLabel": {
+   "description": "Identification class code for drones.",
+   "description_i18n": {
+    "fr": "Code de classe d'identification pour les drones.",
+    "nl": "Identificatieklassecode voor drones."
+   },
+   "allOf": [
+    {
+     "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json"
+    },
+    {
+     "properties": {
+      "attributeValueCoded": {
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/droneClassLabel_V1.json"
+      }
+     }
+    }
+   ]
+  },
+  "maximumTakeOffWeightInKg": {
+   "description": "Maximum take-off mass of the aircraft.",
+   "description_i18n": {
+    "fr": "Masse maximale au décollage de l'aéronef.",
+    "nl": "Maximale startmassa van het luchtvaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/measure"
+  },
+  "constructionYear": {
+   "description": "Production or construction year of the aircraft.",
+   "description_i18n": {
+    "fr": "Année de fabrication de l'aéronef.",
+    "nl": "Productiejaar van het luchtvaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/year"
+  },
+  "chassisNumber": {
+   "description": "Serial or chassis number of the aircraft.",
+   "description_i18n": {
+    "fr": "Numéro de série ou de châssis de l'aéronef.",
+    "nl": "Serie- of chassisnummer van het luchtvaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+  },
+  "numberOfSeats": {
+   "description": "Number of seats in the aircraft.",
+   "description_i18n": {
+    "fr": "Nombre de sièges dans l'aéronef.",
+    "nl": "Aantal zitplaatsen in het luchtvaartuig."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+  },
+  "driver": {
+   "description": "Pilots linked to this aircraft, including personal details, licence and declarations. Each entry covers one pilot.",
+   "description_i18n": {
+    "fr": "Pilotes liés à cet aéronef, incluant les données personnelles, le brevet et les déclarations. Chaque entrée couvre un pilote.",
+    "nl": "Piloten gekoppeld aan dit luchtvaartuig, inclusief persoonsgegevens, bewijs en verklaringen. Elke vermelding dekt één piloot."
+   },
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "officialName": {
+      "description": "Official name of the pilot.",
+      "description_i18n": {
+       "fr": "Nom officiel du pilote.",
+       "nl": "Officiële naam van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+     },
+     "officialAddress": {
+      "description": "Official address of the pilot.",
+      "description_i18n": {
+       "fr": "Adresse officielle du pilote.",
+       "nl": "Officieel adres van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+     },
+     "hasConvictions": {
+      "description": "Declaration: was the pilot ever accused or convicted. If false, convictions must be absent.",
+      "description_i18n": {
+       "fr": "Déclaration: le pilote a-t-il déjà été mis en cause ou condamné. Si faux, convictions doit être absent.",
+       "nl": "Verklaring: is de piloot ooit beticht of veroordeeld. Als onwaar, mag convictions niet aanwezig zijn."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "answer": {
+        "type": "boolean"
+       },
+       "convictions": {
+        "description": "Types of conviction. responseValueCoded carries the boolean Y/N answer; responseDetail.value carries the free-text description.",
+        "description_i18n": {
+         "fr": "Types de condamnation. responseValueCoded porte la réponse booléenne Oui/Non; responseDetail.value porte la description libre.",
+         "nl": "Types veroordeling. responseValueCoded draagt het booleaans Ja/Nee-antwoord; responseDetail.value draagt de vrije-tekstbeschrijving."
+        },
+        "type": "array",
+        "items": {
+         "allOf": [
+          {
+           "$ref": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json"
+          },
+          {
+           "properties": {
+            "responseValueCoded": {
+             "type": "boolean"
+            }
+           }
+          }
+         ]
+        }
+       }
+      },
+      "if": {
+       "required": [
+        "answer"
+       ],
+       "properties": {
+        "answer": {
+         "const": false
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "convictions": false
+       }
+      }
+     },
+     "hasDrivingLicenceBeenTerminated": {
+      "description": "Declaration: was the pilot licence ever withdrawn or suspended. If false, all detail fields must be absent.",
+      "description_i18n": {
+       "fr": "Déclaration: le brevet de pilote a-t-il déjà été retiré ou suspendu. Si faux, tous les champs de détail doivent être absents.",
+       "nl": "Verklaring: is het vliegbrevet ooit ingetrokken of geschorst. Als onwaar, mogen de detailvelden niet aanwezig zijn."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "answer": {
+        "type": "boolean"
+       },
+       "sanctions": {
+        "type": "array",
+        "items": {
+         "allOf": [
+          {
+           "$ref": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json"
+          },
+          {
+           "properties": {
+            "responseValueCoded": {
+             "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sanctions_V2.json"
+            }
+           }
+          }
+         ]
+        }
+       },
+       "periodStartDate": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "periodEndDate": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "duration": {
+        "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/duration"
+       },
+       "numberOfLicenceTerminations": {
+        "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/count"
+       }
+      },
+      "if": {
+       "required": [
+        "answer"
+       ],
+       "properties": {
+        "answer": {
+         "const": false
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "sanctions": false,
+        "periodStartDate": false,
+        "periodEndDate": false,
+        "duration": false,
+        "numberOfLicenceTerminations": false
+       }
+      }
+     },
+     "hasOngoingInvestigations": {
+      "description": "Declaration: are there any ongoing investigations.",
+      "description_i18n": {
+       "fr": "Déclaration: y a-t-il des instructions en cours.",
+       "nl": "Verklaring: zijn er lopende onderzoeken."
+      },
+      "type": "boolean"
+     },
+     "isInsuranceRefusedCancelledOrContinuedUnderConditions": {
+      "description": "Declaration: was insurance ever refused, cancelled or continued under conditions. If false, difficultyType must be absent.",
+      "description_i18n": {
+       "fr": "Déclaration: une assurance a-t-elle déjà été refusée, résiliée ou prolongée sous conditions. Si faux, difficultyType doit être absent.",
+       "nl": "Verklaring: is een verzekering ooit geweigerd, opgezegd of onder voorwaarden voortgezet. Als onwaar, mag difficultyType niet aanwezig zijn."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "answer": {
+        "type": "boolean"
+       },
+       "difficultyType": {
+        "allOf": [
+         {
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json"
+         },
+         {
+          "properties": {
+           "responseValueCoded": {
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/difficultyType_V1.json"
+           }
+          }
+         }
+        ]
+       }
+      },
+      "if": {
+       "required": [
+        "answer"
+       ],
+       "properties": {
+        "answer": {
+         "const": false
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "difficultyType": false
+       }
+      }
+     },
+     "hasPreventiveMeasuresTakenForTheDriver": {
+      "description": "Declaration: are there any security or preventive measures in place. If false, preventionMeasures must be absent.",
+      "description_i18n": {
+       "fr": "Déclaration: des mesures de sécurité ou préventives sont-elles en place. Si faux, preventionMeasures doit être absent.",
+       "nl": "Verklaring: zijn er beveiligings- of preventieve maatregelen getroffen. Als onwaar, mag preventionMeasures niet aanwezig zijn."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "answer": {
+        "type": "boolean"
+       },
+       "preventionMeasures": {
+        "type": "array",
+        "items": {
+         "allOf": [
+          {
+           "$ref": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json"
+          },
+          {
+           "properties": {
+            "responseValueCoded": {
+             "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/preventionMeasures_V1.json"
+            }
+           }
+          }
+         ]
+        }
+       }
+      },
+      "if": {
+       "required": [
+        "answer"
+       ],
+       "properties": {
+        "answer": {
+         "const": false
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "preventionMeasures": false
+       }
+      }
+     },
+     "isLiabilityClaimsInReferencePeriodDeclared": {
+      "description": "Declaration: civil liability claims during the reference period. If false, all detail fields must be absent.",
+      "description_i18n": {
+       "fr": "Déclaration: sinistres RC pendant la période de référence. Si faux, tous les champs de détail doivent être absents.",
+       "nl": "Verklaring: BA-schadegevallen tijdens de referentieperiode. Als onwaar, mogen de detailvelden niet aanwezig zijn."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "answer": {
+        "type": "boolean"
+       },
+       "claimType": {
+        "allOf": [
+         {
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/response.202701.json"
+         },
+         {
+          "properties": {
+           "responseValueCoded": {
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/claimType_V8.json"
+           }
+          }
+         }
+        ]
+       },
+       "eventDateTime": {
+        "type": "string",
+        "format": "date-time"
+       },
+       "liabilityOrProbableLiability": {
+        "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityOrProbableLiability_V2.json"
+       },
+       "circumstancesDescription": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+       }
+      },
+      "if": {
+       "required": [
+        "answer"
+       ],
+       "properties": {
+        "answer": {
+         "const": false
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "claimType": false,
+        "eventDateTime": false,
+        "liabilityOrProbableLiability": false,
+        "circumstancesDescription": false
+       }
+      }
+     },
+     "dateOfBirth": {
+      "description": "Date of birth of the pilot.",
+      "description_i18n": {
+       "fr": "Date de naissance du pilote.",
+       "nl": "Geboortedatum van de piloot."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "drivingLicenceBHeldSinceDate": {
+      "description": "Date since which the pilot holds a licence.",
+      "description_i18n": {
+       "fr": "Date depuis laquelle le pilote est titulaire d'un brevet.",
+       "nl": "Datum waarop de piloot een brevet heeft behaald."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "authenticAddressCaptureDate": {
+      "description": "Date on which the official address was authenticated.",
+      "description_i18n": {
+       "fr": "Date à laquelle l'adresse officielle a été authentifiée.",
+       "nl": "Datum waarop het officiële adres werd geauthenticeerd."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "nationalRegisterNumber": {
+      "description": "National register number of the pilot.",
+      "description_i18n": {
+       "fr": "Numéro de registre national du pilote.",
+       "nl": "Rijksregisternummer van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+     },
+     "privatePhoneNumber": {
+      "description": "Private telephone number of the pilot.",
+      "description_i18n": {
+       "fr": "Numéro de téléphone privé du pilote.",
+       "nl": "Privételefoonnummer van de piloot."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+     },
+     "faxNumber": {
+      "description": "Fax number of the pilot.",
+      "description_i18n": {
+       "fr": "Numéro de fax du pilote.",
+       "nl": "Faxnummer van de piloot."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+     },
+     "emailAddress": {
+      "description": "Email address of the pilot.",
+      "description_i18n": {
+       "fr": "Adresse e-mail du pilote.",
+       "nl": "E-mailadres van de piloot."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+     },
+     "mainOccupation": {
+      "description": "Main occupation of the pilot.",
+      "description_i18n": {
+       "fr": "Occupation principale du pilote.",
+       "nl": "Hoofdberoep van de piloot."
+      },
+      "allOf": [
+       {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/units/profession.202701.json"
+       },
+       {
+        "properties": {
+         "jobQualifier": {
+          "const": "primaryOccupation"
+         }
+        }
+       }
+      ]
+     },
+     "communicationLanguage": {
+      "description": "Communication language of the pilot.",
+      "description_i18n": {
+       "fr": "Langue de communication du pilote.",
+       "nl": "Communicatietaal van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+     },
+     "nationality": {
+      "description": "Nationality of the pilot.",
+      "description_i18n": {
+       "fr": "Nationalité du pilote.",
+       "nl": "Nationaliteit van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+     },
+     "sex": {
+      "description": "Gender of the pilot.",
+      "description_i18n": {
+       "fr": "Genre du pilote.",
+       "nl": "Geslacht van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+     },
+     "maritalStatus": {
+      "description": "Marital status of the pilot.",
+      "description_i18n": {
+       "fr": "État civil du pilote.",
+       "nl": "Burgerlijke staat van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/maritalStatus_V5.json"
+     },
+     "socialStatus": {
+      "description": "Social or professional status of the pilot.",
+      "description_i18n": {
+       "fr": "Statut social ou professionnel du pilote.",
+       "nl": "Sociale of professionele status van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/socialStatus_V6.json"
+     },
+     "reducedCapacityType": {
+      "description": "Reduced capacity type of the pilot.",
+      "description_i18n": {
+       "fr": "Type de capacité réduite du pilote.",
+       "nl": "Type verminderde rijgeschiktheid van de piloot."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/reducedCapacityType_V2.json"
+     },
+     "naceBel2025Code": {
+      "description": "NaceBel 2025 activity codes of the pilot. Up to five values.",
+      "description_i18n": {
+       "fr": "Codes d'activité NaceBel 2025 du pilote. Maximum cinq valeurs.",
+       "nl": "NaceBel 2025-activiteitscodes van de piloot. Maximaal vijf waarden."
+      },
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+       "$ref": "https://json.telebib2.org/schemas/shared/lists/official/naceBel2025Code_V1.json"
+      }
+     },
+     "isEidDataCompliant": {
+      "description": "Indicates that the eID data are unchanged since the last transmission.",
+      "description_i18n": {
+       "fr": "Indique que les données eID sont inchangées depuis la dernière transmission.",
+       "nl": "Geeft aan dat de eID-gegevens ongewijzigd zijn sinds de laatste transmissie."
+      },
+      "type": "boolean"
+     },
+     "isOfficialAddressAuthentic": {
+      "description": "Indicates that the official address has been authenticated.",
+      "description_i18n": {
+       "fr": "Indique que l'adresse officielle a été authentifiée.",
+       "nl": "Geeft aan dat het officiële adres is geauthenticeerd."
+      },
+      "type": "boolean"
+     },
+     "drivingLicence": {
+      "description": "Pilot driving licence document. Combines the document identifier and status with issue date, validity end date, document number and country code.",
+      "description_i18n": {
+       "fr": "Document brevet de pilote. Combine l'identifiant et le statut du document avec la date de délivrance, la date de fin de validité, le numéro de document et le code pays.",
+       "nl": "Vliegbewijs-document. Combineert de documentidentificator en status met uitgiftedatum, vervaldatum, documentnummer en landcode."
+      },
+      "allOf": [
+       {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/licences/licence.202701.json"
+       }
+      ],
+      "unevaluatedProperties": false
+     },
+     "identityCard": {
+      "description": "Identity card document. Combines the document identifier and status with validity start date, validity end date and document number.",
+      "description_i18n": {
+       "fr": "Document carte d'identité. Combine l'identifiant et le statut du document avec la date de début de validité, la date de fin de validité et le numéro de document.",
+       "nl": "Identiteitskaart-document. Combineert de documentidentificator en status met begindatum geldigheid, vervaldatum en documentnummer."
+      },
+      "allOf": [
+       {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+       },
+       {
+        "properties": {
+         "validityStartDate": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+         },
+         "validityEndDate": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+         },
+         "documentNumber": {
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+         },
+         "documentQualifier": {
+          "const": "identityCard",
+          "description": "Document type fixed to 'identityCard' at this usage site.",
+          "description_i18n": {
+           "fr": "Type de document fixé à « identityCard » (Carte d'identité) pour cet usage.",
+           "nl": "Documenttype vast op 'identityCard' (Identiteitskaart) op deze gebruikssite."
+          }
+         }
+        },
+        "type": "object"
+       }
+      ],
+      "unevaluatedProperties": false
+     }
+    }
+   }
+  }
+ }
+}

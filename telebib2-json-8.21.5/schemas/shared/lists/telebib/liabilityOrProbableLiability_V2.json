@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/liabilityOrProbableLiability_V2.json",
+  "title": "LiabilityOrProbableLiability",
+  "description": "Telebib2 code list 'LiabilityOrProbableLiability' — version 2.",
+  "type": "string",
+  "enum": [ "insuredIsResponsible", "oppositePartyIsResponsible", "bothAreResponsible", "insuredProbablyResponsible", "oppositePartyProbablyResponsible", "presumablySharedLiability", "notApplicable", "remainsToBeSeen" ],
+  "x-enum-labels": {
+    "insuredIsResponsible": {
+      "fr": "Assuré est responsable",
+      "nl": "Verzekerde is aansprakelijk"
+    },
+    "oppositePartyIsResponsible": {
+      "fr": "Partie adverse est responsable",
+      "nl": "Tegenpartij is aansprakelijk"
+    },
+    "bothAreResponsible": {
+      "fr": "Responsabilité partagée",
+      "nl": "Gedeelde aansprakelijkheid"
+    },
+    "insuredProbablyResponsible": {
+      "fr": "Assuré probablement responsable",
+      "nl": "Verzekerde vermoedelijk aansprakelijk"
+    },
+    "oppositePartyProbablyResponsible": {
+      "fr": "Partie adverse probablement responsable",
+      "nl": "Tegenpartij vermoedelijk aansprakelijk"
+    },
+    "presumablySharedLiability": {
+      "fr": "Probablement responsabilité partagée",
+      "nl": "Vermoedelijk gedeelde aansprakelijkheid"
+    },
+    "notApplicable": {
+      "fr": "Non applicable",
+      "nl": "Niet van toepassing"
+    },
+    "remainsToBeSeen": {
+      "fr": "Reste à établir",
+      "nl": "Nog vast te stellen"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/natureOfWorksCarriedOut_V2.json",
+  "title": "NatureOfWorksCarriedOut",
+  "description": "Telebib2 code list 'NatureOfWorksCarriedOut' — version 2.",
+  "type": "string",
+  "enum": [ "keyInHand", "brickworkNewConstruction", "structuralWorksRenovationRemodeling", "demolitionWithReconstruction", "earthworks", "foundationWorks", "placementOfCellarsOrUndergroundWorks", "strainingAndDrainageWorks", "contractorsRoofing", "galvanizingWorks", "insulationWork", "externalPlaster", "placementOfTheWindows", "externalCarpentry", "paintWorkForTheBuildingEnvelope", "workOf_re_CoverageOfTheWallsAndSlabs_outside", "waterproofingWork", "faceliftAndMarksOfTheExteriorWalls", "placementOfSolarPanelsSolarWaterHeaters", "studyAndConcept", "techniques" ],
+  "x-enum-labels": {
+    "keyInHand": {
+      "fr": "Clé sur porte",
+      "nl": "Sleutel op de deur"
+    },
+    "brickworkNewConstruction": {
+      "fr": "Gros oeuvre - Nouvelle construction",
+      "nl": "Ruwbouwwerken - Nieuwbouw"
+    },
+    "structuralWorksRenovationRemodeling": {
+      "fr": "Gros oeuvre - Rénovation- Transformation",
+      "nl": "Ruwbouwwerken - Renovatie - Verbouwing"
+    },
+    "demolitionWithReconstruction": {
+      "fr": "Démolition avec reconstruction",
+      "nl": "Afbraakwerken met wederopbouw"
+    },
+    "earthworks": {
+      "fr": "Terrassement",
+      "nl": "Grondwerken"
+    },
+    "foundationWorks": {
+      "fr": "Travaux de fondations",
+      "nl": "Funderingswerken"
+    },
+    "placementOfCellarsOrUndergroundWorks": {
+      "fr": "Installation de caves / travaux souterrains",
+      "nl": "Plaatsing van kelders / ondergrondse werken"
+    },
+    "strainingAndDrainageWorks": {
+      "fr": "Travaux d'égoutage et de drainage",
+      "nl": "Riolerings- draineerwerken"
+    },
+    "contractorsRoofing": {
+      "fr": "Travaux  de toiture",
+      "nl": "Dakwerken"
+    },
+    "galvanizingWorks": {
+      "fr": "Travaux de zinguerie",
+      "nl": "Zinkwerken"
+    },
+    "insulationWork": {
+      "fr": "Travaux d'isolation",
+      "nl": "Isolatiewerken"
+    },
+    "externalPlaster": {
+      "fr": "Crépi extérieur",
+      "nl": "Buitenpleisterwerk"
+    },
+    "placementOfTheWindows": {
+      "fr": "Placement des verrières",
+      "nl": "Plaatsen van glaspartijen"
+    },
+    "externalCarpentry": {
+      "fr": "Menuiserie extérieure",
+      "nl": "Buitenschrijnwerk"
+    },
+    "paintWorkForTheBuildingEnvelope": {
+      "fr": "Travaux de peinture pour l'enveloppe du bâtiment",
+      "nl": "Schilderwerken voor buitenschil"
+    },
+    "workOf_re_CoverageOfTheWallsAndSlabs_outside": {
+      "fr": "Travaux de (re)couvrement des murs et dalles (exterieurs)",
+      "nl": "(Her)bekledingswerken (buiten)vloer- en muren"
+    },
+    "waterproofingWork": {
+      "fr": "Travaux d’étanchéité",
+      "nl": "Waterdichtingswerken"
+    },
+    "faceliftAndMarksOfTheExteriorWalls": {
+      "fr": "Ravalement et rejointoyage des murs extérieurs",
+      "nl": "Bekleden en voegen van buitengevels"
+    },
+    "placementOfSolarPanelsSolarWaterHeaters": {
+      "fr": "Placement de panneaux solaires, chauffe-eaux solaires",
+      "nl": "Plaatsing van zonne-panelen/ -boilers"
+    },
+    "studyAndConcept": {
+      "fr": "Etude et concept",
+      "nl": "Studie en ontwerp"
+    },
+    "techniques": {
+      "fr": "Techniques",
+      "nl": "Technieken"
+    }
+  }
+}

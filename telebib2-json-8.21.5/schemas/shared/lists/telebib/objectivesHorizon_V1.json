@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/objectivesHorizon_V1.json",
+  "title": "ObjectivesHorizon",
+  "description": "Telebib2 code list 'ObjectivesHorizon' — version 1.",
+  "type": "string",
+  "enum": [ "upTo3Years", "upTo8Years", "upTo16Years", "longerThan16Years" ],
+  "x-enum-labels": {
+    "upTo3Years": {
+      "fr": "3 ans au maximum",
+      "nl": "minder dan of gelijk aan 3 jaar"
+    },
+    "upTo8Years": {
+      "fr": "8 ans au maximum",
+      "nl": "minder dan of gelijk aan 8 jaar"
+    },
+    "upTo16Years": {
+      "fr": "16 ans au maximum",
+      "nl": "minder dan of gelijk aan 16 jaar"
+    },
+    "longerThan16Years": {
+      "fr": "plus de 16 ans",
+      "nl": "langer dan 16 jaar"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/lossQualifier_V1.json",
+  "title": "LossQualifier",
+  "description": "Telebib2 code list 'LossQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "lossMaterial", "lossPhysical", "lossFinancial", "lossMoral", "lossGeneric" ],
+  "x-enum-labels": {
+    "lossMaterial": {
+      "fr": "Dommage matériel",
+      "nl": "Stoffelijke schade"
+    },
+    "lossPhysical": {
+      "fr": "Dommage corporel",
+      "nl": "Lichamelijke schade"
+    },
+    "lossFinancial": {
+      "fr": "Dommage financier",
+      "nl": "Financiële schade"
+    },
+    "lossMoral": {
+      "fr": "Dommage moral",
+      "nl": "Morele schade"
+    },
+    "lossGeneric": {
+      "fr": "Dommage non spécifié",
+      "nl": "Niet-gespecifieerde schade"
+    }
+  }
+}

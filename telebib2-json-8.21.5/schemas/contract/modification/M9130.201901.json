@@ -1,0 +1,474 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://json.telebib2.org/schemas/contract/modification/M9130.201901.json",
+ "title": "M9130 — Portfolio Renumbering Operation [201901]",
+ "description": "Operation describing a renumbering of an insurance broker's portfolio: lists impacted contracts and/or claims along with the references that change. Sent from insurer to broker.",
+ "description_i18n": {
+  "fr": "Opération décrivant une renumérotation du portefeuille d'un courtier d'assurance: liste les contrats et/ou sinistres impactés ainsi que les références qui changent. Envoyé de l'assureur au courtier.",
+  "nl": "Operatie die een hernummering van de portefeuille van een verzekeringsmakelaar beschrijft: somt de betrokken polissen en/of schadegevallen op samen met de referenties die wijzigen. Gestuurd van verzekeraar naar makelaar."
+ },
+ "type": "object",
+ "unevaluatedProperties": false,
+ "properties": {
+  "exchangeUnitBusinessContentDescription": {
+   "description": "MIG identifier. Always 'M9130' for this schema.",
+   "description_i18n": {
+    "fr": "Identifiant du MIG. Toujours 'M9130' pour ce schéma.",
+    "nl": "MIG-identificator. Altijd 'M9130' voor dit schema."
+   },
+   "type": "string",
+   "const": "M9130"
+  },
+  "exchangeUnitBusinessContentDescriptionVersion": {
+   "description": "MIG version. Always 1 for this schema (release 201901).",
+   "description_i18n": {
+    "fr": "Version du MIG. Toujours 1 pour ce schéma (version 201901).",
+    "nl": "MIG-versie. Altijd 1 voor dit schema (uitgave 201901)."
+   },
+   "type": "integer",
+   "const": 1
+  },
+  "domain": {
+   "description": "Business domain of the message.",
+   "description_i18n": {
+    "fr": "Domaine métier du message.",
+    "nl": "Bedrijfsdomein van het bericht."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+  },
+  "intermediary": {
+   "description": "Intermediary party identified by company-specific identification.",
+   "description_i18n": {
+    "fr": "Partie intermédiaire identifiée par l'identification propre à la compagnie.",
+    "nl": "Tussenpersoonpartij geïdentificeerd door bedrijfsspecifieke identificatie."
+   },
+   "$ref": "#/$defs/Intermediary"
+  },
+  "renumberingFromDate": {
+   "description": "Date from which the renumbering applies.",
+   "description_i18n": {
+    "fr": "Renumérotation applicable dès.",
+    "nl": "Hernummering vanaf."
+   },
+   "type": "string",
+   "format": "date",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "renewalManagementRenumberingFromDate": {
+   "description": "Year and month from which the renewal-management renumbering applies.",
+   "description_i18n": {
+    "fr": "Renumérotation-échéance applicable dès.",
+    "nl": "Hernummering-vervaldagbeheer vanaf."
+   },
+   "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/yearMonth"
+  },
+  "policyOrEndorsement": {
+   "description": "Policy or amendment document(s): coded document identifier, optional code list metadata and free-text name, optional status, plus reference change dates and the paired old/new policy and endorsement references for the sub-group.",
+   "description_i18n": {
+    "fr": "Document(s) de police ou d'avenant: identifiant de document codé, métadonnées optionnelles de liste de codes et nom libre, statut optionnel, ainsi que les dates de changement de référence et les paires ancienne/nouvelle de références de police et d'avenant du sous-groupe.",
+    "nl": "Polis- of bijvoegseldocument(en): gecodeerde documentidentificator, optionele codelijst-metadata en vrije-tekstnaam, optionele status, alsook de referentiewijzigingsdata en de gepaarde oude/nieuwe polis- en bijvoegselreferenties van de subgroep."
+   },
+   "type": "array",
+   "items": {
+    "allOf": [
+     {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+     },
+     {
+      "type": "object",
+      "properties": {
+       "renumberingFromDate": {
+        "description": "Date as of which the reference change applies.",
+        "description_i18n": {
+         "fr": "Date à partir de laquelle le changement de référence s'applique.",
+         "nl": "Datum vanaf wanneer de referentiewijziging van toepassing is."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "renewalManagementRenumberingFromDate": {
+        "description": "Renewal year-month as of which the reference change applies.",
+        "description_i18n": {
+         "fr": "Année-mois de renouvellement à partir duquel le changement de référence s'applique.",
+         "nl": "Hernieuwingsjaar-maand vanaf wanneer de referentiewijziging van toepassing is."
+        },
+        "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/yearMonth"
+       },
+       "policyReference": {
+        "description": "Paired old/new policy reference numbers. The first item carries the previous (old) reference, the second the current (new) reference.",
+        "description_i18n": {
+         "fr": "Références de police appariées ancienne/nouvelle. Le premier élément porte l'ancienne référence, le second la nouvelle.",
+         "nl": "Gepaarde oude/nieuwe polisreferentienummers. Het eerste element draagt de oude referentie, het tweede de nieuwe."
+        },
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+         {
+          "allOf": [
+           {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+           },
+           {
+            "properties": {
+             "statusCoded": {
+              "const": "old"
+             }
+            }
+           }
+          ]
+         },
+         {
+          "allOf": [
+           {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+           },
+           {
+            "properties": {
+             "statusCoded": {
+              "const": "new"
+             }
+            }
+           }
+          ]
+         }
+        ],
+        "items": false
+       },
+       "endorsementReference": {
+        "description": "Paired old/new endorsement reference numbers. The first item carries the previous (old) reference, the second the current (new) reference.",
+        "description_i18n": {
+         "fr": "Références d'avenant appariées ancienne/nouvelle. Le premier élément porte l'ancienne référence, le second la nouvelle.",
+         "nl": "Gepaarde oude/nieuwe bijvoegselreferentienummers. Het eerste element draagt de oude referentie, het tweede de nieuwe."
+        },
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+         {
+          "allOf": [
+           {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+           },
+           {
+            "properties": {
+             "statusCoded": {
+              "const": "old"
+             }
+            }
+           }
+          ]
+         },
+         {
+          "allOf": [
+           {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+           },
+           {
+            "properties": {
+             "statusCoded": {
+              "const": "new"
+             }
+            }
+           }
+          ]
+         }
+        ],
+        "items": false
+       },
+       "documentQualifier": {
+        "const": "policyOrAmendment",
+        "description": "Document type fixed to 'policyOrAmendment' at this usage site.",
+        "description_i18n": {
+         "fr": "Type de document fixé à « policyOrAmendment » (Police ou avenant) pour cet usage.",
+         "nl": "Documenttype vast op 'policyOrAmendment' (Polis of bijvoegsel) op deze gebruikssite."
+        }
+       }
+      }
+     }
+    ],
+    "unevaluatedProperties": false
+   }
+  },
+  "claimNotificationForm": {
+   "description": "Claim notification document(s): coded document identifier, optional code list metadata and free-text name, optional status, plus the reference change date and the paired old/new claim references for the sub-group.",
+   "description_i18n": {
+    "fr": "Document(s) de déclaration de sinistre: identifiant de document codé, métadonnées optionnelles de liste de codes et nom libre, statut optionnel, ainsi que la date de changement de référence et la paire ancienne/nouvelle de références de sinistre du sous-groupe.",
+    "nl": "Schadeaangiftedocument(en): gecodeerde documentidentificator, optionele codelijst-metadata en vrije-tekstnaam, optionele status, alsook de referentiewijzigingsdatum en de gepaarde oude/nieuwe schadereferenties van de subgroep."
+   },
+   "type": "array",
+   "items": {
+    "allOf": [
+     {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/document.202701.json"
+     },
+     {
+      "type": "object",
+      "properties": {
+       "renumberingFromDate": {
+        "description": "Date as of which the reference change applies.",
+        "description_i18n": {
+         "fr": "Date à partir de laquelle le changement de référence s'applique.",
+         "nl": "Datum vanaf wanneer de referentiewijziging van toepassing is."
+        },
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "claimReference": {
+        "description": "Paired old/new claim reference numbers. The first item carries the previous (old) reference, the second the current (new) reference.",
+        "description_i18n": {
+         "fr": "Références de sinistre appariées ancienne/nouvelle. Le premier élément porte l'ancienne référence, le second la nouvelle.",
+         "nl": "Gepaarde oude/nieuwe schadereferentienummers. Het eerste element draagt de oude referentie, het tweede de nieuwe."
+        },
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+         {
+          "allOf": [
+           {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+           },
+           {
+            "properties": {
+             "statusCoded": {
+              "const": "old"
+             }
+            }
+           }
+          ]
+         },
+         {
+          "allOf": [
+           {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+           },
+           {
+            "properties": {
+             "statusCoded": {
+              "const": "new"
+             }
+            }
+           }
+          ]
+         }
+        ],
+        "items": false
+       },
+       "documentQualifier": {
+        "const": "claimNotification",
+        "description": "Document type fixed to 'claimNotification' at this usage site.",
+        "description_i18n": {
+         "fr": "Type de document fixé à « claimNotification » (Déclaration de sinistre) pour cet usage.",
+         "nl": "Documenttype vast op 'claimNotification' (Aangifte schadegeval) op deze gebruikssite."
+        }
+       }
+      }
+     }
+    ],
+    "unevaluatedProperties": false
+   }
+  },
+  "relatedCurrentInsurer": {
+   "description": "Current insurer related party and the agent account reference held with that insurer.",
+   "description_i18n": {
+    "fr": "Partie liée assureur actuel et référence du compte agent auprès de cet assureur.",
+    "nl": "Gerelateerde partij huidige verzekeraar en de agentrekeningreferentie bij die verzekeraar."
+   },
+   "$ref": "#/$defs/CurrentInsurer"
+  },
+  "relatedPreviousInsurer": {
+   "description": "Related previous insurance agent and the agent account reference held with that agent.",
+   "description_i18n": {
+    "fr": "Agent d'assurance précédent associé et référence du compte agent auprès de cet agent.",
+    "nl": "Gerelateerde voorgaande verzekeringsagent en de agentrekeningreferentie bij die agent."
+   },
+   "$ref": "#/$defs/RelatedPreviousInsuranceAgent"
+  }
+ },
+ "required": [
+  "exchangeUnitBusinessContentDescription",
+  "exchangeUnitBusinessContentDescriptionVersion",
+  "intermediary",
+  "relatedCurrentInsurer",
+  "domain"
+ ],
+ "$defs": {
+  "Intermediary": {
+   "title": "Intermediary",
+   "description": "Intermediary party block as carried by. Holds the party identification entries and an optional seat/subsidiary identifier. The first identification entry is required to use the company-specific code list scheme.",
+   "description_i18n": {
+    "fr": "Bloc partie intermédiaire porté par. Contient les entrées d'identification de partie et un identifiant optionnel de siège/filiale. La première entrée d'identification doit utiliser le schéma de liste de codes propre à la compagnie.",
+    "nl": "Tussenpersoonpartijblok gedragen door. Bevat de partij-identificatievermeldingen en een optionele zetel-/filiaalidentificator. De eerste identificatievermelding moet het bedrijfsspecifieke codelijstschema gebruiken."
+   },
+   "type": "object",
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the intermediary. At least one entry must use the company-specific identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'intermédiaire. Au moins une entrée doit utiliser le schéma propre à la compagnie.",
+      "nl": "Identificatievermeldingen van de tussenpersoon. Ten minste één vermelding moet het bedrijfsspecifieke schema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheCompany"
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary of the intermediary.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale de l'intermédiaire.",
+      "nl": "Identificator van de zetel of het filiaal van de tussenpersoon."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    }
+   },
+   "additionalProperties": false
+  },
+  "CurrentInsurer": {
+   "title": "CurrentInsurer",
+   "description": "Current insurer block as carried by. Holds the insurer party identification, an optional seat/subsidiary identifier, and the related agent account reference.",
+   "description_i18n": {
+    "fr": "Bloc assureur actuel porté par. Contient l'identification de la partie assureur, un identifiant optionnel de siège/filiale et la référence du compte agent associée.",
+    "nl": "Huidige verzekeraarblok gedragen door. Bevat de verzekeraarpartij-identificatie, een optionele zetel-/filiaalidentificator en de gerelateerde agentrekeningreferentie."
+   },
+   "type": "object",
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the current insurer. At least one entry must use the FSMA identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'assureur actuel. Au moins une entrée doit utiliser le schéma FSMA.",
+      "nl": "Identificatievermeldingen van de huidige verzekeraar. Ten minste één vermelding moet het FSMA-schema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheFsma"
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3,
+     "minItems": 1
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary of the current insurer.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale de l'assureur actuel.",
+      "nl": "Identificator van de zetel of het filiaal van de huidige verzekeraar."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "producerAccountNumber": {
+     "description": "Agent account reference held with the current insurer. The status is fixed to the previous (old) account reference.",
+     "description_i18n": {
+      "fr": "Référence du compte agent auprès de l'assureur actuel. Le statut est fixé à l'ancienne référence de compte.",
+      "nl": "Agentrekeningreferentie bij de huidige verzekeraar. De status is vastgelegd op de vorige (oude) rekeningreferentie."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "const": "old"
+        }
+       }
+      }
+     ]
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "partyIdentification"
+   ]
+  },
+  "RelatedPreviousInsuranceAgent": {
+   "title": "RelatedPreviousInsuranceAgent",
+   "description": "Related previous insurance agent block as carried by. Holds the agent party identification, an optional seat/subsidiary identifier, and the related agent account reference.",
+   "description_i18n": {
+    "fr": "Bloc agent d'assurance précédent associé porté par. Contient l'identification de la partie agent, un identifiant optionnel de siège/filiale et la référence du compte agent associée.",
+    "nl": "Gerelateerde voorgaande verzekeringsagentblok gedragen door. Bevat de agentpartij-identificatie, een optionele zetel-/filiaalidentificator en de gerelateerde agentrekeningreferentie."
+   },
+   "type": "object",
+   "properties": {
+    "partyIdentification": {
+     "description": "Party identification entries for the related previous insurance agent. At least one entry must use the FSMA identification scheme.",
+     "description_i18n": {
+      "fr": "Entrées d'identification de l'agent d'assurance précédent. Au moins une entrée doit utiliser le schéma FSMA.",
+      "nl": "Identificatievermeldingen van de voorgaande verzekeringsagent. Ten minste één vermelding moet het FSMA-schema gebruiken."
+     },
+     "type": "array",
+     "items": {
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+     },
+     "contains": {
+      "type": "object",
+      "properties": {
+       "codeListIdentifier": {
+        "const": "valueSpecificToTheFsma"
+       }
+      },
+      "required": [
+       "codeListIdentifier"
+      ]
+     },
+     "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+     "description": "Identifier of the seat or subsidiary of the related previous insurance agent.",
+     "description_i18n": {
+      "fr": "Identifiant du siège ou de la filiale de l'agent d'assurance précédent.",
+      "nl": "Identificator van de zetel of het filiaal van de voorgaande verzekeringsagent."
+     },
+     "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "producerAccountNumber": {
+     "description": "Agent account reference held with the related previous insurance agent. The status is fixed to the previous (old) account reference.",
+     "description_i18n": {
+      "fr": "Référence du compte agent auprès de l'agent d'assurance précédent. Le statut est fixé à l'ancienne référence de compte.",
+      "nl": "Agentrekeningreferentie bij de voorgaande verzekeringsagent. De status is vastgelegd op de vorige (oude) rekeningreferentie."
+     },
+     "allOf": [
+      {
+       "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+      },
+      {
+       "properties": {
+        "statusCoded": {
+         "const": "old"
+        }
+       }
+      }
+     ]
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "producerAccountNumber"
+   ]
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/contract/intermediary/M9101.202701.json",
+  "title": "M9101 — Description d'un courtier opérationnel, envoi",
+  "description": "Operational broker description — MIG M9101, version 3 (release 202701). Content schema applied directly to the content property of a messageDataBlock routed via schemaRouter.json.",
+  "description_i18n": {
+    "fr": "Description d'un courtier opérationnel — MIG M9101, version 3 (release 202701).",
+    "nl": "Beschrijving operationele makelaar — MIG M9101, versie 3 (release 202701)."
+  },
+  "type": "object",
+  "unevaluatedProperties": false,
+  "properties": {
+    "exchangeUnitBusinessContentDescription": {
+      "type": "string",
+      "const": "M9101",
+      "description": "MIG identifier. Always 'M9101' for this schema.",
+      "description_i18n": {
+        "fr": "Identifiant du MIG. Toujours 'M9101' pour ce schéma.",
+        "nl": "MIG-identificator. Altijd 'M9101' voor dit schema."
+      }
+    },
+    "exchangeUnitBusinessContentDescriptionVersion": {
+      "type": "integer",
+      "const": 3,
+      "description": "MIG version. Always 3 for this schema (release 202701).",
+      "description_i18n": {
+        "fr": "Version du MIG. Toujours 3 pour ce schéma (version 202701).",
+        "nl": "MIG-versie. Altijd 3 voor dit schema (uitgave 202701)."
+      }
+    },
+    "domain": {
+      "description": "Business domain of the message.",
+      "description_i18n": {
+        "fr": "Domaine métier du message.",
+        "nl": "Bedrijfsdomein van het bericht."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/domainCode_V2.json"
+    },
+    "partyQualifier": {
+      "description": "Role qualifier of the described party. Fixed to 'correspondent' for this broker-description message.",
+      "description_i18n": {
+        "fr": "Qualifiant de rôle de la partie décrite. Figé à « correspondent » pour ce message de description de courtier.",
+        "nl": "Rolkwalificatie van de beschreven partij. Vast op 'correspondent' voor dit makelaarbeschrijvingsbericht."
+      },
+      "allOf": [
+        {
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/partyQualifier_V1.json"
+        },
+        {
+          "const": "correspondent"
+        }
+      ]
+    },
+    "partyIdentification": {
+      "description": "Party identification details.",
+      "description_i18n": {
+        "fr": "Détails d'identification de la partie.",
+        "nl": "Identificatiegegevens van de partij."
+      },
+      "type": "array",
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+      },
+      "maxItems": 3
+    },
+    "seatSubsidiaryIdentifier": {
+      "description": "Seat/subsidiary identifier.",
+      "description_i18n": {
+        "fr": "Identification du siège ou de la filiale de la partie.",
+        "nl": "Identificatie van de zetel of dochteronderneming van de partij."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+    },
+    "officialName": {
+      "description": "Official name of the broker.",
+      "description_i18n": {
+        "fr": "Nom officiel du courtier.",
+        "nl": "Officiële naam van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "officialAddress": {
+      "description": "Official address of the broker.",
+      "description_i18n": {
+        "fr": "Adresse officielle du courtier.",
+        "nl": "Officieel adres van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json",
+      "required": [ "countryCode", "postalCode", "streetName" ]
+    },
+    "as1DeaffiliationDate": {
+      "description": "Date on which the broker unsubscribed from the AS1 platform.",
+      "description_i18n": {
+        "fr": "Date à laquelle le courtier s'est désabonné de la plateforme AS1.",
+        "nl": "Datum waarop de makelaar zich uitschreef van het AS1-platform."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "as1TrainingDate": {
+      "description": "Date on which the broker completed the AS1 training course.",
+      "description_i18n": {
+        "fr": "Date à laquelle le courtier a suivi la formation AS1.",
+        "nl": "Datum waarop de makelaar de AS1-opleiding heeft gevolgd."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "as2JoinDate": {
+      "description": "Date on which the broker subscribed to the AS2 platform.",
+      "description_i18n": {
+        "fr": "Date à laquelle le courtier s'est inscrit à la plateforme AS2.",
+        "nl": "Datum waarop de makelaar zich inschreef op het AS2-platform."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "as2OperationalDate": {
+      "description": "Date on which the broker became operational on the AS2 platform.",
+      "description_i18n": {
+        "fr": "Date à laquelle le courtier est devenu opérationnel sur la plateforme AS2.",
+        "nl": "Datum waarop de makelaar operationeel werd op het AS2-platform."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "as2DeaffiliationDate": {
+      "description": "Date on which the broker unsubscribed from the AS2 platform.",
+      "description_i18n": {
+        "fr": "Date à laquelle le courtier s'est désabonné de la plateforme AS2.",
+        "nl": "Datum waarop de makelaar zich uitschreef van het AS2-platform."
+      },
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "portimaConnectionNumber": {
+      "description": "Assurnet registration number reference of the broker.",
+      "description_i18n": {
+        "fr": "Référence du numéro d'inscription Assurnet du courtier.",
+        "nl": "Assurnet-registratienummerreferentie van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "kboBceNumber": {
+      "description": "Enterprise number reference (KBO/BCE) of the broker.",
+      "description_i18n": {
+        "fr": "Référence du numéro d'entreprise (BCE/KBO) du courtier.",
+        "nl": "Ondernemingsnummerreferentie (KBO/BCE) van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "establishmentUnitNumber": {
+      "description": "Establishment unit number reference of the broker.",
+      "description_i18n": {
+        "fr": "Référence du numéro d'unité d'établissement du courtier.",
+        "nl": "Vestigingseenheidsnummerreferentie van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "legalEntityIdentifierReference": {
+      "description": "Legal Entity Identifier (LEI) reference of the broker.",
+      "description_i18n": {
+        "fr": "Référence Legal Entity Identifier (LEI) du courtier.",
+        "nl": "Legal Entity Identifier (LEI) referentie van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json",
+      "required": [ "referenceContent" ]
+    },
+    "privatePhoneNumber": {
+      "description": "Telephone number of the broker.",
+      "description_i18n": {
+        "fr": "Numéro de téléphone du courtier.",
+        "nl": "Telefoonnummer van de makelaar."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "communicationLanguage": {
+      "description": "Preferred communication language of the broker.",
+      "description_i18n": {
+        "fr": "Langue de communication préférée du courtier.",
+        "nl": "Voorkeurstaal voor communicatie van de makelaar."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/communicationLanguage_V3.json"
+    },
+    "communicationText": {
+      "description": "Free-text communication note about the broker.",
+      "description_i18n": {
+        "fr": "Note de communication en texte libre concernant le courtier.",
+        "nl": "Vrije tekst communicatienota over de makelaar."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "relatedCorrespondent": {
+      "description": "Correspondent or manager related to the broker.",
+      "description_i18n": {
+        "fr": "Correspondant ou gestionnaire lié au courtier.",
+        "nl": "Correspondent of beheerder verbonden aan de makelaar."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partyIdentification": {
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/parties/partyIdentificationDetail.202701.json"
+          },
+          "maxItems": 3
+        },
+        "seatSubsidiaryIdentifier": {
+          "description": "Seat or subsidiary identification of the party.",
+          "description_i18n": {
+            "fr": "Identification du siège ou de la filiale de la partie.",
+            "nl": "Identificatie van de zetel of dochteronderneming van de partij."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/parties/seatSubsidiaryIdentificationDetail.202701.json"
+        },
+        "officialName": {
+          "description": "Name of the correspondent.",
+          "description_i18n": {
+            "fr": "Nom du correspondant.",
+            "nl": "Naam van de correspondent."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+        }
+      },
+      "required": [ "officialName" ]
+    }
+  },
+  "required": [ "exchangeUnitBusinessContentDescription", "exchangeUnitBusinessContentDescriptionVersion", "partyQualifier", "officialName", "officialAddress", "as2OperationalDate", "portimaConnectionNumber", "domain" ]
+}

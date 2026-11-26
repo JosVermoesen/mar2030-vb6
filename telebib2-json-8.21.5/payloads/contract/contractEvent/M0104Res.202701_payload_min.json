@@ -1,0 +1,43 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "INSURER NV"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "BROKER BVBA"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "premiumNotification_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationDispatching",
+      "exchangeUnitTypeVersionNumber": "15",
+      "exchangeUnitIssuingFormat": "json",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0104Res",
+        "exchangeUnitBusinessContentDescriptionVersion": 9,
+        "domain": "noDomainSpecified",
+        "isInfraAnnualTerminationApplicable": {
+          "processingIndicatorValueCoded": true
+        },
+        "documentNature": "termination",
+        "terminationDate": "2026-06-30",
+        "policyReference": {
+          "referenceContent": "POL-2026-784512"
+        },
+        "endorsementReference": {
+          "referenceContent": "AVT-2026-000067"
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0123", "codeListIdentifier": "valueSpecificToTheFsma" }
+          ]
+        },
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "BRK-998877", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ]
+        }
+      }
+    }
+  ]
+}

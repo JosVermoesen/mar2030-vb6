@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/mpbCodeInsurerOrigin_V18.json",
+  "title": "MpbCodeInsurerOrigin",
+  "description": "Telebib2 code list 'MpbCodeInsurerOrigin' — version 18.",
+  "type": "string",
+  "enum": [ "freeTextEtc", "sentTaksCertificate", "sentDocument", "requestReferenceIncome", "requestCheckAfterChangeOfAddress", "requestCorrectionToBeDoneByTheBroker", "sentCertificate10yl", "sentPolicyholderAddressChange", "sentBceCompanyN°Policyholder", "crmOrLeadManagementInteractionExpected", "sentProperReportInsurer", "sentControlBodyAppointment", "sentPogDocument", "callForFreeInvestment", "bankruptcy", "adressUndeliveredVerification", "sentCustomerContactData", "sentPoiCorrectionDoneByTheCompany", "requestPoiCorrectionToBeDoneByTheBroker", "sentConfirmationOfCashbackReimbursementToTheCustomer", "sentDigitalPreferenceApplied", "sentDigitalPreferenceNotApplied" ],
+  "x-enum-labels": {
+    "freeTextEtc": {
+      "fr": "TEXTE LIBRE ...",
+      "nl": "VRIJE TEKST ..."
+    },
+    "sentTaksCertificate": {
+      "fr": "ENVOI : Attestation fiscale",
+      "nl": "ZENDING : fiscaal attest"
+    },
+    "sentDocument": {
+      "fr": "ENVOI : document",
+      "nl": "ZENDING : document"
+    },
+    "requestReferenceIncome": {
+      "fr": "DEMANDE : Revenu de référence",
+      "nl": "AANVRAAG : Referentie-inkomen"
+    },
+    "requestCheckAfterChangeOfAddress": {
+      "fr": "DEMANDE : vérification (tech.) suite au changement d'adresse",
+      "nl": "AANVRAAG : nazicht (techn.) na adreswijziging"
+    },
+    "requestCorrectionToBeDoneByTheBroker": {
+      "fr": "DEMANDE : correction à effectuer par le courtier même",
+      "nl": "AANVRAAG : verbetering door de makelaar zelf te doen"
+    },
+    "sentCertificate10yl": {
+      "fr": "Envoi : attestation RC Décennale",
+      "nl": "Zending : BA10 attest"
+    },
+    "sentPolicyholderAddressChange": {
+      "fr": "ENVOI : changement adresse preneur",
+      "nl": "ZENDING : wijziging adres verzekeringnemer"
+    },
+    "sentBceCompanyN°Policyholder": {
+      "fr": "ENVOI : BCE n° entreprise preneur",
+      "nl": "ZENDING : KBO ondernemingsn° verzekeringnemer"
+    },
+    "crmOrLeadManagementInteractionExpected": {
+      "fr": "CRM ou Lead Management - interaction demandée",
+      "nl": "CRM of Lead Management - interactie vereist"
+    },
+    "sentProperReportInsurer": {
+      "fr": "ENVOI : rapport adéquat assureur",
+      "nl": "ZENDING : deugdelijk verslag verzekeraar"
+    },
+    "sentControlBodyAppointment": {
+      "fr": "ENVOI : nomination organisme de contrôle",
+      "nl": "ZENDING : aanstelling controle-orgaan"
+    },
+    "sentPogDocument": {
+      "fr": "ENVOI : document POG",
+      "nl": "ZENDING : POG document"
+    },
+    "callForFreeInvestment": {
+      "fr": "Appel de prime-investissement",
+      "nl": "Uitnodiging vrije premie"
+    },
+    "bankruptcy": {
+      "fr": "Communication faillite preneur",
+      "nl": "Communicatie faillissement verzekeringnemer"
+    },
+    "adressUndeliveredVerification": {
+      "fr": "Demande vérification adresse après refus par bpost",
+      "nl": "Aanvraag nazicht adres v-nemer na weigering bpost"
+    },
+    "sentCustomerContactData": {
+      "fr": "ENVOI : données de contact client",
+      "nl": "ZENDING: klantcontactgegevens"
+    },
+    "sentPoiCorrectionDoneByTheCompany": {
+      "fr": "ENVOI : Correction POI effectuée par la compagnie",
+      "nl": "ZENDING: POI-correctie uitgevoerd door de maatschappij"
+    },
+    "requestPoiCorrectionToBeDoneByTheBroker": {
+      "fr": "DEMANDE : Correction POI à effectuer par le courtier",
+      "nl": "AANVRAAG: POI-correctie door de makelaar uit te voeren"
+    },
+    "sentConfirmationOfCashbackReimbursementToTheCustomer": {
+      "fr": "ENVOI : Confirmation de cashback remboursement au client",
+      "nl": "ZENDING: Bevestiging cashback terugbetaling aan de klant"
+    },
+    "sentDigitalPreferenceApplied": {
+      "fr": "ENVOI : La préférence digitale demandée a été appliquée",
+      "nl": "ZENDING: Gevraagde digitale voorkeur is uitgevoerd"
+    },
+    "sentDigitalPreferenceNotApplied": {
+      "fr": "ENVOI : La préférence digitale demandée n'a pas été appliquée",
+      "nl": "ZENDING: Gevraagde digitale voorkeur is niet uitgevoerd"
+    }
+
+  }
+}

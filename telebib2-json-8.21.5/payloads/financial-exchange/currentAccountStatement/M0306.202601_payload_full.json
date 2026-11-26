@@ -1,0 +1,126 @@
+{
+  "syntaxVersionNumber": 1,
+  "senderIdentificationDetail": {
+    "senderDomainAddress": "ASSUREUR NV",
+    "senderUserAddress": "044049"
+  },
+  "recipientIdentificationDetail": {
+    "recipientDomainAddress": "COURTIER SPRL"
+  },
+  "dataBlocks": [
+    {
+      "exchangeUnitType": "currentAccountStatement_ExchangeUnit",
+      "exchangeUnitActionCoded": "premiumNotificationPaymentOverdue",
+      "exchangeUnitTypeVersionNumber": "6",
+      "senderExchangeUnitIdentifier": "M0306-2026-001",
+      "exchangeUnitIssueDateTime": "2026-01-20T09:15:00",
+      "exchangeUnitIssuingFormat": "json",
+      "exchangeUnitIssuingApplication": "INS-BACKOFFICE",
+      "content": {
+        "exchangeUnitBusinessContentDescription": "M0306",
+        "exchangeUnitBusinessContentDescriptionVersion": 6,
+        "domain": "noDomainSpecified",
+        "brbOperation": {
+          "processingIndicatorValueCoded": "companyCollectsPresentPremiumNotification",
+          "processingIndicatorDetail": {
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "value": "X"
+          }
+        },
+        "bookingDate": "2026-01-15",
+        "periodStartDate": "2026-01-01",
+        "suspensionDate": "2026-02-28",
+        "terminationDate": "2026-03-31",
+        "companyPremiumInvoiceNumber": {
+          "referenceContent": "PN-2026-0099812",
+          "statusCoded": "permanent"
+        },
+        "policyReference": {
+          "referenceContent": "POL-7788-2024",
+          "statusCoded": "permanent"
+        },
+        "messageGuid": {
+          "referenceContent": "550e8400-e29b-41d4-a716",
+          "statusCoded": "permanent"
+        },
+        "premiumInvoiceCollectionStatus": "secondReminder",
+        "totalToBePaid": "1452.50",
+        "commission": "145.25",
+        "collectionCosts": "12.50",
+        "advanceAmount": "300.00",
+        "numberOfEnclosedDocuments": 2,
+        "technicalActionUrl": "https://insurer.example.be/files/PN-2026-0099812/pay",
+        "intermediary": {
+          "partyIdentification": [
+            { "partyIdentifier": "044049", "codeListIdentifier": "valueSpecificToTheFsma" },
+            { "partyIdentifier": "BRK-INT-77", "codeListIdentifier": "valueSpecificToTheBroker" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "0123456789",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "intermediaryPolicyReference": {
+            "referenceContent": "CRT-POL-555",
+            "statusCoded": "permanent"
+          }
+        },
+        "mainPolicyHolder": {
+          "partyIdentification": [
+            { "partyIdentifier": "PH-2024-3321", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "officialName": {
+            "lastName": "Dubois",
+            "firstName": [ "Marie", "Claire" ],
+            "nameExtension": "X",
+            "title": "mister",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X",
+            "titleName": "X"
+          },
+          "kboBceNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "establishmentUnitNumber": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          },
+          "legalEntityIdentifierReference": {
+            "referenceContent": "X",
+            "statusCoded": "permanent"
+          }
+        },
+        "insurer": {
+          "partyIdentification": [
+            { "partyIdentifier": "0049", "codeListIdentifier": "valueSpecificToTheCompany" }
+          ],
+          "seatSubsidiaryIdentifier": {
+            "seatSubsidiaryIdentifier": "X",
+            "codeListIdentifier": "telebibCmpValue",
+            "codeListResponsibleAgencyCoded": "X"
+          },
+          "coInsuranceCompanyType": "coInsuranceNonLeadingCompany"
+        }
+      }
+    }
+  ]
+}

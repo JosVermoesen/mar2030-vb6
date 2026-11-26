@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/riskAttitudeAlternativeAssets_V1.json",
+  "title": "RiskAttitudeAlternativeAssets",
+  "description": "Telebib2 code list 'RiskAttitudeAlternativeAssets' — version 1.",
+  "type": "string",
+  "enum": [ "veryDifficult", "byReducingMyExpenses", "usingOtherIncome", "noProblem" ],
+  "x-enum-labels": {
+    "veryDifficult": {
+      "fr": "Très difficilement",
+      "nl": "Erg moeilijk"
+    },
+    "byReducingMyExpenses": {
+      "fr": "En réduisant mes dépenses",
+      "nl": "Door mijn uitgaven te verlagen"
+    },
+    "usingOtherIncome": {
+      "fr": "Au moyen d'autres revenus",
+      "nl": "Met andere inkomsten"
+    },
+    "noProblem": {
+      "fr": "Aucun problème",
+      "nl": "Geen probleem"
+    }
+  }
+}

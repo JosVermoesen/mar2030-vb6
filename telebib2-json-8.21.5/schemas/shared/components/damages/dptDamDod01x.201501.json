@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/damages/dptDamDod01x.201501.json",
+  "title": "DptDamDod01x",
+  "description": "Building-family damaged-object data extending dptDamDodGen. Carries the proportional-rule and wear-and-tear amounts and the place of visit.",
+  "description_i18n": {
+    "fr": "Donnees d'objet endommage famille batiment etendant dptDamDodGen. Porte les montants de regle proportionnelle et de vetuste et le lieu de visite.",
+    "nl": "Schade-objectgegevens gebouwfamilie die dptDamDodGen uitbreiden. Bevat de bedragen evenredigheidsregel en sleet en de plaats van bezoek."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Kind of damaged object, restricted to the building family for this variant.",
+      "description_i18n": {
+        "fr": "Type d'objet endommagé, restreint à la famille bâtiment pour cette variante.",
+        "nl": "Soort beschadigd object, beperkt tot de gebouwfamilie voor deze variant."
+      },
+      "enum": [ "building", "contents", "caravan", "propertyEstate", "equipment", "furnitureAndHouseholdEffects", "realEstateEmbellishments" ]
+    },
+    "proportionalityRuleAmount": {
+      "description": "Amount resulting from the application of the proportional rule.",
+      "description_i18n": {
+        "fr": "Montant résultant de l'application de la règle proportionnelle.",
+        "nl": "Bedrag voortvloeiend uit de toepassing van de evenredigheidsregel."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "depreciationAmount": {
+      "description": "Amount deducted for wear and tear.",
+      "description_i18n": {
+        "fr": "Montant déduit pour vétusté.",
+        "nl": "Bedrag in mindering gebracht voor slijtage."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+    },
+    "inspectionLocationDescription": {
+      "description": "Free text describing the place where the on-site visit took place.",
+      "description_i18n": {
+        "fr": "Texte libre décrivant le lieu où la visite sur place a eu lieu.",
+        "nl": "Vrije tekst die de plaats beschrijft waar het plaatsbezoek heeft plaatsgevonden."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 350
+    }
+  }
+}

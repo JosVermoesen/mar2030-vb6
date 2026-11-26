@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/evtRodGen.202701.json",
+  "title": "EvtRodGen",
+  "description": "Common event risk-object data carried by a claim message. Exposes the objectQualifier discriminator used by the conditional allOf chain to merge in the appropriate range-specific extension (evtRod001 for vehicles, evtRod01x for buildings and similar). Carries the applicable guarantees (1..n), each with its optional deductible and its covers.",
+  "description_i18n": {
+    "fr": "Donnees communes d'objet de risque d'evenement portees par un message sinistre. Expose le discriminant objectQualifier utilise par la chaine conditionnelle allOf pour composer l'extension specifique (evtRod001 pour les vehicules, evtRod01x pour les batiments et assimiles). Porte les garanties applicables (1..n), chacune avec sa franchise optionnelle et ses couvertures.",
+    "nl": "Gemeenschappelijke gebeurtenis-risico-objectgegevens gedragen door een schadebericht. Stelt de objectQualifier-discriminator ter beschikking gebruikt door de conditionele allOf-keten om de juiste range-specifieke uitbreiding samen te voegen (evtRod001 voor voertuigen, evtRod01x voor gebouwen en aanverwante). Bevat de toepasselijke waarborgen (1..n), elk met zijn optionele vrijstelling en zijn dekkingen."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Discriminator selecting which typed claims event risk-object payload is carried. The conditional if/then chain narrows this slot to bind in the appropriate range-specific extension (vehicles and mobile objects, or buildings and contents).",
+      "description_i18n": {
+        "fr": "Discriminant indiquant le type de payload d'objet de risque d'evenement de sinistre transporte. La chaine conditionnelle if/then restreint cette valeur pour composer l'extension specifique de plage appropriee (vehicules et objets mobiles, ou batiments et contenu).",
+        "nl": "Discriminator die aanduidt welk getypeerd schade-event risico-object payload wordt gedragen. De conditionele if/then-keten beperkt deze waarde om de juiste range-specifieke uitbreiding samen te voegen (voertuigen en mobiele objecten, of gebouwen en inhoud)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/objectQualifier_V1.json"
+    },
+    "riskObjectIdentification": {
+      "description": "Risk object identification details (identifier, code list, name). Up to three.",
+      "description_i18n": {
+        "fr": "Détails d'identification de l'objet de risque (identifiant, liste de codes, nom). Jusqu'à trois.",
+        "nl": "Identificatiegegevens van het risico-object (identificator, codelijst, naam). Tot drie."
+      },
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/riskObjects/riskObjectIdentificationDetail.202701.json"
+      }
+    },
+    "guarantees": {
+      "description": "Guarantees (ICD) applicable to this risk-object block. At least one.",
+      "description_i18n": {
+        "fr": "Garanties (ICD) applicables a ce bloc objet de risque. Au moins une.",
+        "nl": "Waarborgen (ICD) van toepassing op dit risico-objectblok. Ten minste een."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Guarantee"
+      }
+    }
+  },
+  "unevaluatedProperties": false,
+  "$defs": {
+    "Guarantee": {
+      "title": "Guarantee",
+      "description": "One guarantee (ICD) of the event risk object: its qualifier and optional free name, an optional deductible, and the covers it groups.",
+      "description_i18n": {
+        "fr": "Une garantie (ICD) de l'objet de risque de l'evenement : son qualifiant et son nom libre optionnel, une franchise optionnelle, et les couvertures qu'elle regroupe.",
+        "nl": "Een waarborg (ICD) van het gebeurtenis-risico-object: zijn kwalificator en optionele vrije naam, een optionele vrijstelling, en de dekkingen die hij groepeert."
+      },
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "guaranteeType" ],
+      "properties": {
+        "guaranteeType": {
+          "description": "Guarantee type qualifier.",
+          "description_i18n": {
+            "fr": "Qualifiant du type de garantie.",
+            "nl": "Kwalificator van het waarborgtype."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/guaranteeType_V1.json"
+        },
+        "guaranteeDetail": {
+          "description": "Optional guarantee detail: the code list identifier, the responsible agency, and the free-text guarantee name.",
+          "description_i18n": {
+            "fr": "Detail optionnel de la garantie: l'identifiant de la liste de codes, l'agence responsable et le nom libre de la garantie.",
+            "nl": "Optioneel waarborgdetail: de codelijstidentificator, de verantwoordelijke instantie en de vrije tekstnaam van de waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json"
+        },
+        "formula": {
+          "description": "Rating/pricing formula (IFD) attached to this guarantee.",
+          "description_i18n": {
+            "fr": "Formule de tarification (IFD) attachée à cette garantie.",
+            "nl": "Tariferingsformule (IFD) gekoppeld aan deze waarborg."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/formula.202701.json"
+        },
+        "deductibleAmount": {
+          "description": "Deductible borne by the insured for this guarantee, with its optional index context.",
+          "description_i18n": {
+            "fr": "Franchise a charge de l'assure pour cette garantie, avec son contexte d'indexation optionnel.",
+            "nl": "Vrijstelling ten laste van de verzekerde voor deze dekking, met haar optionele indexcontext."
+          },
+          "$ref": "https://json.telebib2.org/schemas/shared/components/units/indexedAmount.202701.json"
+        },
+        "coverages": {
+          "description": "Covers (IDD) grouped within this guarantee.",
+          "description_i18n": {
+            "fr": "Couvertures (IDD) regroupees dans cette garantie.",
+            "nl": "Dekkingen (IDD) gegroepeerd binnen deze waarborg."
+          },
+          "type": "array",
+          "items": {
+            "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/coverIdentificationDetail.202701.json"
+          }
+        }
+      }
+    }
+  },
+  "required": [ "objectQualifier" ]
+}

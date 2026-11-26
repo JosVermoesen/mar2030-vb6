@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/subscriptionIndex.202701.json",
+  "title": "SubscriptionIndex",
+  "description": "Index applied at subscription time, carrying the index type and its applied value. Distinct from indexedAmount: this component carries no monetary amount, only the indexation reference itself.",
+  "description_i18n": {
+    "fr": "Index appliqué lors de la souscription, portant le type d'index et sa valeur appliquée. Distinct de indexedAmount: ce composant ne porte pas de montant monétaire, uniquement la référence d'indexation.",
+    "nl": "Index toegepast bij onderschrijving, met het indextype en de toegepaste waarde. Onderscheiden van indexedAmount: deze component draagt geen geldbedrag, enkel de indexatiereferentie."
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "indexTypeCoded": {
+      "description": "Type of subscription index.",
+      "description_i18n": {
+        "fr": "Type d'index de souscription.",
+        "nl": "Type onderschrijvingsindex."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/indexTypeCoded_V1.json"
+    },
+    "indexAppliedValue": {
+      "description": "Applied value of the subscription index.",
+      "description_i18n": {
+        "fr": "Valeur appliquée de l'index de souscription.",
+        "nl": "Toegepaste waarde van de onderschrijvingsindex."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/decimal"
+    }
+  }
+}

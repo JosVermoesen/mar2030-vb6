@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/parties/partyGroup.202701.json",
+  "title": "PartyGroup",
+  "description": "Properties specific to a group of natural and/or legal persons.",
+  "description_i18n": {
+    "fr": "Propriétés spécifiques à un groupe de personnes physiques et/ou morales.",
+    "nl": "Eigenschappen specifiek voor een groep van natuurlijke en/of rechtspersonen."
+  },
+  "type": "object",
+  "properties": {
+    "relatedCoPolicyHolder": {
+      "description": "Co-policyholders within the group. Each entry carries identification, name, address(es), key dates, key references, attributes and contact data of the co-policyholder.",
+      "description_i18n": {
+        "fr": "Co-preneurs d'assurance au sein du groupe. Chaque entrée porte l'identification, le nom, les adresses, les dates clés, les références clés, les attributs et les contacts du co-preneur.",
+        "nl": "Mede-verzekeringnemers binnen de groep. Elke vermelding draagt de identificatie, naam, adressen, sleuteldatums, sleutelreferenties, attributen en contactgegevens van de mede-verzekeringnemer."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "officialName": {
+            "description": "Official name of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Nom officiel du co-preneur.",
+              "nl": "Officiële naam van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+          },
+          "officialAddress": {
+            "description": "Official address of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Adresse officielle du co-preneur.",
+              "nl": "Officieel adres van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "previousAddress": {
+            "description": "Previous address of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Adresse précédente du co-preneur.",
+              "nl": "Vorig adres van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "postalAddress": {
+            "description": "Postal address of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Adresse postale du co-preneur.",
+              "nl": "Postadres van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "billingAddress": {
+            "description": "Billing address of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Adresse de facturation du co-preneur.",
+              "nl": "Factuuradres van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "dateOfBirth": {
+            "description": "Date of birth of the co-policyholder (when natural person).",
+            "description_i18n": {
+              "fr": "Date de naissance du co-preneur (si personne physique).",
+              "nl": "Geboortedatum van de mede-verzekeringnemer (indien natuurlijk persoon)."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "relocationDate": {
+            "description": "Date on which the co-policyholder relocated to the current address.",
+            "description_i18n": {
+              "fr": "Date de déménagement à l'adresse actuelle.",
+              "nl": "Verhuisdatum naar het huidige adres."
+            },
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "nationalRegisterNumber": {
+            "description": "National register number of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Numéro de registre national du co-preneur.",
+              "nl": "Rijksregisternummer van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "kboBceNumber": {
+            "description": "KBO/BCE company number of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Numéro KBO/BCE du co-preneur.",
+              "nl": "KBO/BCE-nummer van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "establishmentUnitNumber": {
+            "description": "Establishment unit number of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Numéro d'unité d'établissement du co-preneur.",
+              "nl": "Vestigingseenheidsnummer van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "legalEntityIdentifierReference": {
+            "description": "Legal Entity Identifier (LEI) of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Identifiant d'entité légale (LEI) du co-preneur.",
+              "nl": "Legal Entity Identifier (LEI) van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "naturalOrLegalPersonCode": {
+            "description": "Discriminant indicating whether the co-policyholder is a natural person, a legal person, or a group.",
+            "description_i18n": {
+              "fr": "Discriminant indiquant si le co-preneur est une personne physique, morale ou un groupe.",
+              "nl": "Discriminant die aangeeft of de mede-verzekeringnemer een natuurlijk persoon, rechtspersoon of groep is."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/naturalOrLegalPersonCode_V2.json"
+          },
+          "nationality": {
+            "description": "Nationality code(s) of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Code(s) de nationalité du co-preneur.",
+              "nl": "Nationaliteitscode(s) van de mede-verzekeringnemer."
+            },
+            "type": "array",
+            "items": {
+              "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/nationality_V12.json"
+            }
+          },
+          "sex": {
+            "description": "Gender code of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Code de genre du co-preneur.",
+              "nl": "Geslachtscode van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/sex_V2.json"
+          },
+          "maritalStatus": {
+            "description": "Marital status code of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Code d'état civil du co-preneur.",
+              "nl": "Burgerlijke-staatcode van de mede-verzekeringnemer."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/maritalStatus_V5.json"
+          },
+          "legalFormCode": {
+            "description": "Legal form code of the co-policyholder (when legal person).",
+            "description_i18n": {
+              "fr": "Code de forme juridique du co-preneur (si personne morale).",
+              "nl": "Rechtsvormcode van de mede-verzekeringnemer (indien rechtspersoon)."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/legalFormCode_V15.json"
+          },
+          "financialProfiling": {
+            "description": "Financial profiling code of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Code de profilage financier du co-preneur.",
+              "nl": "Financiële-profielcode van de mede-verzekeringnemer."
+            },
+            "allOf": [
+              { "$ref": "https://json.telebib2.org/schemas/shared/components/units/attribute.202701.json" },
+              {
+                "properties": {
+                  "attributeValueCoded": {
+                    "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/financialProfiling_V1.json"
+                  }
+                }
+              }
+            ]
+          },
+          "isOfficialAddressAuthentic": {
+            "description": "Indicates whether the official address has been authenticated.",
+            "description_i18n": {
+              "fr": "Indique si l'adresse officielle a été authentifiée.",
+              "nl": "Geeft aan of het officiële adres geauthenticeerd is."
+            },
+            "type": "boolean"
+          },
+          "foreignLegalForm": {
+            "description": "Free-text foreign legal form of the co-policyholder.",
+            "description_i18n": {
+              "fr": "Forme juridique étrangère en texte libre du co-preneur.",
+              "nl": "Buitenlandse rechtsvorm in vrije tekst van de mede-verzekeringnemer."
+            },
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          }
+        }
+      }
+    },
+    "relatedBankAccountHolder": {
+      "description": "Bank account holders related to the group. Each entry carries name, address, IBAN and BIC of the holder.",
+      "description_i18n": {
+        "fr": "Titulaires de compte bancaire liés au groupe. Chaque entrée porte le nom, l'adresse, l'IBAN et le BIC du titulaire.",
+        "nl": "Houders van de bankrekening verbonden aan de groep. Elke vermelding draagt naam, adres, IBAN en BIC van de houder."
+      },
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "officialName": {
+            "description": "Official name of the bank account holder.",
+            "description_i18n": {
+              "fr": "Nom officiel du titulaire.",
+              "nl": "Officiële naam van de houder."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+          },
+          "officialAddress": {
+            "description": "Official address of the bank account holder.",
+            "description_i18n": {
+              "fr": "Adresse officielle du titulaire.",
+              "nl": "Officieel adres van de houder."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/address.202701.json"
+          },
+          "iban": {
+            "description": "IBAN of the bank account.",
+            "description_i18n": {
+              "fr": "IBAN du compte bancaire.",
+              "nl": "IBAN van de bankrekening."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          },
+          "bic": {
+            "description": "BIC of the bank account.",
+            "description_i18n": {
+              "fr": "BIC du compte bancaire.",
+              "nl": "BIC van de bankrekening."
+            },
+            "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+          }
+        }
+      }
+    }
+  }
+}

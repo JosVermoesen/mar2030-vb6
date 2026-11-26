@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/typeOfClienteleCode_V2.json",
+  "title": "TypeOfClienteleCode",
+  "description": "Telebib2 code list 'TypeOfClienteleCode' — version 2.",
+  "type": "string",
+  "enum": [ "privateIndividuals", "companies", "professionals", "publicSector" ],
+  "x-enum-labels": {
+    "privateIndividuals": {
+      "fr": "Particuliers",
+      "nl": "Particulieren"
+    },
+    "companies": {
+      "fr": "Entreprises",
+      "nl": "Ondernemingen"
+    },
+    "professionals": {
+      "fr": "Professionnels",
+      "nl": "Professionals"
+    },
+    "publicSector": {
+      "fr": "Secteur public",
+      "nl": "Openbare sector"
+    }
+  }
+}

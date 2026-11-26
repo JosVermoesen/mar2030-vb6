@@ -1,0 +1,84 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "insurerA.telebib2.be",
+  "senderTypeCoded": "sendingCompany"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "insurerB.telebib2.be",
+  "recipientTypeCoded": "receivingCompany"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "contract_ExchangeUnit",
+   "exchangeUnitActionCoded": "claimClaimsCertificateThePartAboutTheClaim",
+   "exchangeUnitTypeVersionNumber": "1",
+   "exchangeUnitIssuingFormat": "json",
+   "senderExchangeUnitIdentifier": "M0213-2026-001",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0213",
+    "exchangeUnitBusinessContentDescriptionVersion": 2,
+    "domain": "motor",
+    "sasClaimFileStatus": "notClosed",
+    "sasDriverLiability": "shared",
+    "isSasClaimAlreadyTakenIntoAccount": true,
+    "vulnerableRoadUsersPaidAmount": "1234.56",
+    "actualCompensationPaid": "8750.00",
+    "event": {
+     "eventCode": "collision",
+     "eventDetail": {
+      "codeListIdentifier": "valueSpecificToTheCompany",
+      "codeListResponsibleAgencyCoded": "X",
+      "value": "Rear-end collision at intersection"
+     },
+     "eventDateTime": "2025-09-18T14:30:00",
+     "motorisedVehicle": {
+      "objectQualifier": "tractorVehicle",
+      "sasDriverDataAvailability": {
+       "processingIndicatorValueCoded": "driverKnown",
+       "processingIndicatorDetail": {
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "value": "X"
+       }
+      },
+      "divVehicleTypeCode": "AC",
+      "driver": {
+       "partyIdentification": [
+        {
+         "partyIdentifier": "0123456789",
+         "codeListIdentifier": "valueSpecificToTheCompany"
+        },
+        {
+         "partyIdentifier": "9876543210",
+         "codeListIdentifier": "valueSpecificToTheFsma"
+        }
+       ],
+       "seatSubsidiaryIdentifier": {
+        "seatSubsidiaryIdentifier": "X",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X"
+       },
+       "officialName": {
+        "lastName": "Dubois",
+        "firstName": [
+         "Marie",
+         "Claire"
+        ],
+        "nameExtension": "X",
+        "title": "mister",
+        "codeListIdentifier": "telebibCmpValue",
+        "codeListResponsibleAgencyCoded": "X",
+        "titleName": "X"
+       },
+       "dateOfBirth": "1985-06-15"
+      }
+     }
+    }
+   },
+   "recipientExchangeUnitIdentifier": "REF-B-0001",
+   "exchangeUnitIssueDateTime": "2025-09-18T15:00:00",
+   "exchangeUnitIssuingApplication": "ClaimSystemX"
+  }
+ ]
+}

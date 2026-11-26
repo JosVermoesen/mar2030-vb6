@@ -1,0 +1,72 @@
+{
+ "syntaxVersionNumber": 1,
+ "senderIdentificationDetail": {
+  "senderDomainAddress": "INSURER NV"
+ },
+ "recipientIdentificationDetail": {
+  "recipientDomainAddress": "BROKER BVBA"
+ },
+ "dataBlocks": [
+  {
+   "exchangeUnitType": "premiumNotification_ExchangeUnit",
+   "exchangeUnitActionCoded": "premiumNotificationDispatching",
+   "exchangeUnitTypeVersionNumber": "15",
+   "exchangeUnitIssuingFormat": "json",
+   "content": {
+    "exchangeUnitBusinessContentDescription": "M0206",
+    "exchangeUnitBusinessContentDescriptionVersion": 16,
+    "domain": "noDomainSpecified",
+    "policyType": "fireSirResidential_simpleRisks",
+    "managedBy": "company",
+    "fileClosureDate": "2027-03-15",
+    "policyReference": {
+     "referenceContent": "POL-446721"
+    },
+    "fileStatus": "closed",
+    "insurer": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "0404483367",
+       "codeListIdentifier": "valueSpecificToTheCompany"
+      }
+     ]
+    },
+    "intermediary": {
+     "partyIdentification": [
+      {
+       "partyIdentifier": "045123A",
+       "codeListIdentifier": "valueSpecificToTheFsma"
+      }
+     ]
+    },
+    "mainPolicyHolder": {
+     "officialName": {
+      "lastName": "Lefebvre"
+     }
+    },
+    "event": {
+     "riskObjects": [
+      {
+       "objectQualifier": "contents",
+       "guarantees": [
+        {
+         "guaranteeType": "mortgageLoan"
+        }
+       ]
+      }
+     ]
+    },
+    "claimants": [
+     {
+      "relationshipToPolicyHolder": "fatherMother",
+      "damages": [
+       {
+        "lossQualifier": "lossGeneric"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

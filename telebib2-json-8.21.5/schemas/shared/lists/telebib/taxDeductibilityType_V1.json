@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/taxDeductibilityType_V1.json",
+  "title": "TaxDeductibilityType",
+  "description": "Telebib2 code list 'TaxDeductibilityType' — version 1.",
+  "type": "string",
+  "enum": [ "deductible", "partiallyDeductible", "notDeductible" ],
+  "x-enum-labels": {
+    "deductible": {
+      "fr": "Déductible",
+      "nl": "Aftrekbaar"
+    },
+    "partiallyDeductible": {
+      "fr": "Partiellement déductible",
+      "nl": "Gedeeltelijk aftrekbaar"
+    },
+    "notDeductible": {
+      "fr": "Non déductible",
+      "nl": "Niet aftrekbaar"
+    }
+  }
+}

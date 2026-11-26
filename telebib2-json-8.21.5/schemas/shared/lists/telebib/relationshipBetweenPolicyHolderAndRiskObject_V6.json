@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/relationshipBetweenPolicyHolderAndRiskObject_V6.json",
+  "title": "RelationshipBetweenPolicyHolderAndRiskObject",
+  "description": "Telebib2 code list 'RelationshipBetweenPolicyHolderAndRiskObject' — version 6.",
+  "type": "string",
+  "enum": [ "owner", "fullTenant", "nonPayingOccupant", "mortgagee", "nonResidingOwner", "ownerWithoutUsufruct", "subtenant", "usufructuary", "forTheAccountOfWhomItMayConcern", "partialTenant", "coOwner", "ownerManager", "ownerNonManager", "tenantManager", "tenantNonManager", "fulltimeOccupant", "partialOccupant", "contractor", "builder", "bailee", "coTenants" ],
+  "x-enum-labels": {
+    "owner": {
+      "fr": "Propriétaire",
+      "nl": "Eigenaar"
+    },
+    "fullTenant": {
+      "fr": "Locataire total",
+      "nl": "Totale huurder"
+    },
+    "nonPayingOccupant": {
+      "fr": "Occupant à titre gratuit",
+      "nl": "Gratis gebruiker"
+    },
+    "mortgagee": {
+      "fr": "Créancier hypothécaire",
+      "nl": "Hypothecair schuldeiser"
+    },
+    "nonResidingOwner": {
+      "fr": "Propriétaire non-résident",
+      "nl": "Niet-inwonend eigenaar"
+    },
+    "ownerWithoutUsufruct": {
+      "fr": "Nu-propriétaire",
+      "nl": "Naakte eigenaar"
+    },
+    "subtenant": {
+      "fr": "Sous-locataire",
+      "nl": "Onderhuurder"
+    },
+    "usufructuary": {
+      "fr": "Usufruitier",
+      "nl": "Vruchtgebruiker"
+    },
+    "forTheAccountOfWhomItMayConcern": {
+      "fr": "Pour compte de qui il appartient",
+      "nl": "Voor rekening van wie het behoort"
+    },
+    "partialTenant": {
+      "fr": "Locataire partiel",
+      "nl": "Gedeeltelijke huurder"
+    },
+    "coOwner": {
+      "fr": "Co-propriétaire",
+      "nl": "Mede-eigenaar"
+    },
+    "ownerManager": {
+      "fr": "Propriétaire - exploitant",
+      "nl": "Eigenaar - uitbater"
+    },
+    "ownerNonManager": {
+      "fr": "Propriétaire - non-exploitant",
+      "nl": "Eigenaar - niet-uitbater"
+    },
+    "tenantManager": {
+      "fr": "Locataire - exploitant",
+      "nl": "Huurder - uitbater"
+    },
+    "tenantNonManager": {
+      "fr": "Locataire - non-exploitant",
+      "nl": "Huurder - niet-uitbater"
+    },
+    "fulltimeOccupant": {
+      "fr": "Occupant total",
+      "nl": "Totale gebruiker"
+    },
+    "partialOccupant": {
+      "fr": "Occupant partiel",
+      "nl": "Gedeeltelijke gebruiker"
+    },
+    "contractor": {
+      "fr": "Entrepreneur",
+      "nl": "Aannemer"
+    },
+    "builder": {
+      "fr": "Maître d'ouvrage",
+      "nl": "Bouwheer"
+    },
+    "bailee": {
+      "fr": "Dépositaire",
+      "nl": "Bewaarder"
+    },
+    "coTenants": {
+      "fr": "Colocataires",
+      "nl": "Medehuurders"
+    }
+  }
+}

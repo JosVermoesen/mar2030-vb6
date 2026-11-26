@@ -1,0 +1,684 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/circumstancesOfAccident_V5.json",
+  "title": "CircumstancesOfAccident",
+  "description": "Telebib2 code list 'CircumstancesOfAccident' — version 5.",
+  "type": "string",
+  "enum": [
+    "death",
+    "airplane",
+    "combatSport",
+    "equitation",
+    "gymnasticsAndTrackAndField",
+    "football",
+    "skiing",
+    "diving",
+    "mountaineering",
+    "speleology",
+    "boat",
+    "basketball",
+    "sports_accidents",
+    "sickness",
+    "trafficAccident",
+    "spill",
+    "electricityShortCircuit",
+    "gas",
+    "petrol",
+    "heatingOil",
+    "inflammableLiquids",
+    "changeInTemperature",
+    "workingWithOpenFlameWelding",
+    "spontaneousCombustion",
+    "manufacturingAccident",
+    "constructionFault",
+    "defectiveMaintenance",
+    "actOfInsuree",
+    "actOfThirdParty",
+    "lightning",
+    "explosionExplosives",
+    "explosionGas",
+    "explosionCauseUnknown",
+    "implosionCauseUnknown",
+    "vehicleCollision",
+    "collisionOfInsuredGoodsPlaneCrash",
+    "collisionOfInsuredGoodsMiscObjects",
+    "storm",
+    "hail",
+    "heavySnow",
+    "strike",
+    "lockOut",
+    "popularMovement",
+    "vandalism",
+    "malevolence",
+    "terrorism",
+    "earthquake",
+    "sabotage",
+    "criminalActByInsuree",
+    "criminalActByThirdParty",
+    "smokeDamage",
+    "damageDueToSprinkler",
+    "waterDamageCorrosion",
+    "waterDamageInfiltrationThroughRoof",
+    "chimneyFire",
+    "theftFollowingBreakingAndEntering",
+    "theftFollowingAClimb",
+    "theftFollowingASneakyBreakIn",
+    "theftFollowingThreatsOrViolence",
+    "theftFollowingTheUseOfFakeKeys",
+    "supersonicBang",
+    "internalCause",
+    "causedByTheConstruction",
+    "flood",
+    "disappearance",
+    "collapse",
+    "electricity",
+    "homeJacking",
+    "flood_393",
+    "dryRot",
+    "groundDisplacement",
+    "loss",
+    "pipeBreakage",
+    "fireSmokeExplosion",
+    "pollution",
+    "foodPoisoning",
+    "otherAnimals",
+    "errorsInProjectsBlueprintsCalculations",
+    "actOfMinor",
+    "damageToUndergroundPipes",
+    "loadingUnloadingTransferring",
+    "encroachmentsHonourablenessOrPrivacy",
+    "misreporting",
+    "circumstancesIndependentOfTheActivity",
+    "pressOffense",
+    "overrunMandate",
+    "errorInTheExecution",
+    "actOfAppointee",
+    "incorrectInformationOrSource",
+    "nonDelivery",
+    "timeLimitExceeded",
+    "copyrightViolation",
+    "omission",
+    "sprayingOrStrewing",
+    "underIndividualSupervision",
+    "insuredCollidedWithCounterpartyFromBehind",
+    "insuredParkedAndCollidedIntoCounterpartyFromBehind",
+    "insuredWasLeavingParkingSpot",
+    "insuredTookOffOrLeftParking",
+    "insuredCollidedWithCounterpartyComingFromOppDir",
+    "insuredCutCounterpartyOff",
+    "insuredHadPriorityOnMainRoad",
+    "insuredRanTheLights",
+    "knownCounterpartyCollidedWithParkedInsuree",
+    "unknownCounterpartyCollidedWithParkedInsuree",
+    "knownCounterpartyCollidedWithStoppedInsuree",
+    "unknownCounterpartyCollidedWithStoppedInsuree",
+    "insuredReversedAndCollidedWithCounterparty",
+    "insuredOpenedDoorHittingCounterparty",
+    "insuredMadeAUTurn",
+    "insuredCollidedWithStationaryObj_counterpartyUnknown",
+    "insuredCollidedWithAPedestrian",
+    "on2LanesTheInsureeChangedLanes",
+    "on2LanesTheInsureeEmergedFromTunnel",
+    "on2LanesTheInsureeManoeuvered",
+    "insureeSkidded",
+    "lossOfLoad",
+    "stonesThrown",
+    "counterpartyCollidedWithInsureeFromBehind",
+    "counterpartyParkedAndInsureeCollidedFromBehind",
+    "counterpartyWasLeavingParkingSpot",
+    "counterpartyTookOffAfterParking",
+    "counterpartyCollidedWithInsureeComingFromOppDir",
+    "counterpartyCutInsureeOff",
+    "counterpartyHadPriorityOonMainRoad",
+    "counterpartyRanTheLights",
+    "insureeCollidedWithParkedCounterparty",
+    "insureeCollidedWithStoppedCounterparty",
+    "counterpartyReversedAndCollidedWithInsuree",
+    "counterPartyOpenedDoorHittingInsuree",
+    "counterpartyDidAUTurn",
+    "on2LanesCounterpartyChangedLanes",
+    "on2LanesCounterpartyEmergedFromTunnel",
+    "on2LanesCounterpartyManoeuvred",
+    "counterpartyHadPriorityFromTheRight",
+    "counterpartySkidded",
+    "doubleManoeuvre",
+    "pileUpCollision",
+    "insuredAndCounterpartyWereDrivingOnMedianStrip",
+    "on2LanesLateralContact",
+    "lateralContactWhileDrivingWithObjectOranimal",
+    "lateralContactWhileManoeuvringWithObjectOranimal",
+    "forwardWhileDrivingIntoAnObjectOranimal",
+    "forwardWhileManoeuveringIntoAnObjectOranimal",
+    "insuredIgnoresC1Plate_oneWayRoad",
+    "insuredComesOutOfAOneWayRoad",
+    "insuredTurnsRightAndCounterPartyTurnsLeft",
+    "insuredTurnsLeftAndCounterPartyTurnsRight",
+    "manoeuvreCarriedOutOnlyByCounterparty",
+    "manoeuvreCarriedOutOnlyByInsured",
+    "priorityObligationInsEntersTheRoad",
+    "priorityObligationInsNotYetOnCrossing",
+    "priorityObligationInsPriorityCptySightHindered",
+    "priorityObligationInsHadPriorityFromRight",
+    "priorityObligationCPtyEntersTheRoad",
+    "priorityObligationCPtyNotYetOnCrossing",
+    "priorityObligationCptyPriorityInsSightHindered",
+    "oppDirectionInsuredCutsTheRoadOfTheCparty",
+    "oppDirectionInsuredExceedsTheAxisOfTheRoadway",
+    "oppDirectionInsuredTurnsLeftCpartyTurnsRight",
+    "oppDirectionCpartyCutsTheRoadOfTheInsured",
+    "oppDirectionCpartyExceedsTheAxisOfTheRoadway",
+    "oppDirectionCpartyTurnsLeftInsuredTurnsRight",
+    "counterpartyAndInsuredChangedRoadway",
+    "counterpartyIgnoresC1Plate_oneWayRoad",
+    "counterpartyLeavesAOneWayRoad",
+    "carjacking",
+    "projectionDamagedRoadSurface",
+    "leasingContractEnd",
+    "vehicleTransfer_leasing",
+    "workRelatedAccident",
+    "privateLifeAccident",
+    "duringTransport",
+    "accidentParent_upTo3rdGrade",
+    "adoption",
+    "closureContract",
+    "claimingByAuthorities",
+    "deathParent_upTo3rdGrade",
+    "deathOrHospitalizationInCaringFamily",
+    "realEstateDamage",
+    "physicalDegradation",
+    "separation",
+    "damageToBaggageOrEquipment",
+    "admittanceInRestHome",
+    "pregnancy",
+    "unavailabilityOfThePlaceOfStay",
+    "unavailabilityRescuer",
+    "disabilityHindersTravel",
+    "kidnapping",
+    "accidentOrIllnessExPartner",
+    "sicknessParent_upTo3rdGrade",
+    "priorIllness",
+    "militaryMission",
+    "amendmentToContractOfEmploymentOrProfessional",
+    "breakdown_car",
+    "parachuting",
+    "dismissal_principal_ParentItinerantChild",
+    "callToJuryWitnessExam",
+    "engorgementOverflowingSewers",
+    "visaRefusal",
+    "timeLimitsExceeded",
+    "labourContractRupture",
+    "withdrawalLeaveNecessaryPresenceLiberalJob",
+    "organTransplantation",
+    "robbery",
+    "theftLuggageEquipmentResidence",
+    "theftLuggageEquipmentUnguarded",
+    "theftLuggageEquipmentGuardedByThirdParties",
+    "theftLuggageEquipmentOwnMonitoring",
+    "theftOfKeys",
+    "theftOfIdentityCards",
+    "theftVehicle",
+    "vehicleBurglaryWithoutDisappearanceVehicle",
+    "breakageOfSki",
+    "procedureError",
+    "infringement",
+    "kownValidCircumstances",
+    "unknownCircumstances"
+  ],
+  "x-enum-labels": {
+    "death": { "fr": "Décès", "nl": "Overlijden" },
+    "airplane": { "fr": "Avion", "nl": "Vliegtuig" },
+    "combatSport": { "fr": "Sport de combat", "nl": "Gevechtssport" },
+    "equitation": { "fr": "Equitation", "nl": "Paardrijden" },
+    "gymnasticsAndTrackAndField": { "fr": "Gymnastique et athlétisme", "nl": "Gymnastiek en atletiek" },
+    "football": { "fr": "Football", "nl": "Voetbal" },
+    "skiing": { "fr": "Ski", "nl": "Ski" },
+    "diving": { "fr": "Plongée", "nl": "Duiken" },
+    "mountaineering": { "fr": "Alpinisme", "nl": "Alpinisme" },
+    "speleology": { "fr": "Spéléo", "nl": "Speleologie" },
+    "boat": { "fr": "Bateau", "nl": "Boot" },
+    "basketball": { "fr": "Basket", "nl": "Basket" },
+    "sports_accidents": { "fr": "Sport (Accidents)", "nl": "Sport (Ongevallen)" },
+    "sickness": { "fr": "Maladie", "nl": "Ziekte" },
+    "trafficAccident": { "fr": "Accident circulation", "nl": "Verkeersongeval" },
+    "spill": { "fr": "Chute", "nl": "Valpartij" },
+    "electricityShortCircuit": { "fr": "Electricité - court circuit", "nl": "Elektriciteit - kortsluiting" },
+    "gas": { "fr": "Gaz", "nl": "Gas" },
+    "petrol": { "fr": "Essence", "nl": "Benzine" },
+    "heatingOil": { "fr": "Mazout", "nl": "Stookolie" },
+    "inflammableLiquids": { "fr": "Liquides inflammables", "nl": "Ontvlambare vloeistoffen" },
+    "changeInTemperature": { "fr": "Changement température", "nl": "Wijziging temperatuur" },
+    "workingWithOpenFlameWelding": { "fr": "Travail avec flamme", "nl": "Werken met open vlam, laswerken" },
+    "spontaneousCombustion": { "fr": "Combustion spontanée", "nl": "Zelfontbranding" },
+    "manufacturingAccident": { "fr": "Vice de fabrication", "nl": "Fabricagefout" },
+    "constructionFault": { "fr": "Vice de construction", "nl": "Constructiefout" },
+    "defectiveMaintenance": { "fr": "Défaut d'entretien", "nl": "Onderhoudsgebrek" },
+    "actOfInsuree": { "fr": "Fait de l'assuré", "nl": "Daad van de verzekerde" },
+    "actOfThirdParty": { "fr": "Fait d'un tiers", "nl": "Daad van een derde" },
+    "lightning": { "fr": "Foudre", "nl": "Bliksem" },
+    "explosionExplosives": { "fr": "Explosion - explosifs", "nl": "Ontploffing - springstof" },
+    "explosionGas": { "fr": "Explosion - gaz", "nl": "Ontploffing - gas" },
+    "explosionCauseUnknown": { "fr": "Explosion", "nl": "Ontploffing" },
+    "implosionCauseUnknown": { "fr": "Implosion", "nl": "Implosion" },
+    "vehicleCollision": { "fr": "Heurt de véhicules", "nl": "Aanraking door voertuigen" },
+    "collisionOfInsuredGoodsPlaneCrash": { "fr": "Chute d'objets", "nl": "Neerstorting voorwerpen" },
+    "collisionOfInsuredGoodsMiscObjects": { "fr": "Heurt par animaux", "nl": "Aanraking door dieren" },
+    "storm": { "fr": "Tempête", "nl": "Storm" },
+    "hail": { "fr": "Grêle", "nl": "Hagel" },
+    "heavySnow": { "fr": "Pression de la neige", "nl": "Sneeuwdruk" },
+    "strike": { "fr": "Grève", "nl": "Staking" },
+    "lockOut": { "fr": "Lock-out", "nl": "Lock-out" },
+    "popularMovement": { "fr": "Mouvement populaire", "nl": "Volksbeweging" },
+    "vandalism": { "fr": "Vandalisme", "nl": "Vandalisme" },
+    "malevolence": { "fr": "Malveillance", "nl": "Kwaad opzet" },
+    "terrorism": { "fr": "Terrorisme", "nl": "Terrorisme" },
+    "earthquake": { "fr": "Tremblement de terre", "nl": "Aardbeving" },
+    "sabotage": { "fr": "Sabotage", "nl": "Sabotage" },
+    "criminalActByInsuree": { "fr": "Acte criminel de l'assuré", "nl": "Strafrechterlijke daad van de verzekerde" },
+    "criminalActByThirdParty": { "fr": "Acte criminel du tiers", "nl": "Strafrechterlijke daad van de derde" },
+    "smokeDamage": { "fr": "Fumée", "nl": "Rookschade" },
+    "damageDueToSprinkler": { "fr": "Dysfonctionnement du sprinkler", "nl": "Foutieve werking sprinkler" },
+    "waterDamageCorrosion": { "fr": "Corrosion", "nl": "Corrosie" },
+    "waterDamageInfiltrationThroughRoof": { "fr": "Infiltration", "nl": "Insijpeling" },
+    "chimneyFire": { "fr": "Feu de cheminée", "nl": "Schoorsteenbrand" },
+    "theftFollowingBreakingAndEntering": { "fr": "Effraction", "nl": "Inbraak" },
+    "theftFollowingAClimb": { "fr": "Escalade", "nl": "Inklimming" },
+    "theftFollowingASneakyBreakIn": { "fr": "Introduction furtive", "nl": "Heimelijke binnendringing" },
+    "theftFollowingThreatsOrViolence": { "fr": "Violence", "nl": "Bedreiging of geweldpleging" },
+    "theftFollowingTheUseOfFakeKeys": { "fr": "Fausses clés ou volées", "nl": "Valse of gestolen sleutels" },
+    "supersonicBang": { "fr": "Bang supersonique", "nl": "Supersonische knal" },
+    "internalCause": { "fr": "Cause interne", "nl": "Interne oorzaak" },
+    "causedByTheConstruction": { "fr": "Causés par construction", "nl": "Veroorzaakt door de constructie" },
+    "flood": { "fr": "Débordement", "nl": "Overstroming" },
+    "disappearance": { "fr": "Disparition", "nl": "Verdwijning" },
+    "collapse": { "fr": "Effondrement", "nl": "Instorting" },
+    "electricity": { "fr": "Electricité", "nl": "Electriciteit" },
+    "homeJacking": { "fr": "Homejacking", "nl": "Homejacking" },
+    "flood_393": { "fr": "Inondation", "nl": "Overstroming" },
+    "dryRot": { "fr": "Mérule", "nl": "Huiszwam" },
+    "groundDisplacement": { "fr": "Mouvement de terrain", "nl": "Grondverplaatsing" },
+    "loss": { "fr": "Perte", "nl": "Verlies" },
+    "pipeBreakage": { "fr": "Rupture canalisation", "nl": "Leidingbreuk" },
+    "fireSmokeExplosion": { "fr": "Feu", "nl": "Brand" },
+    "pollution": { "fr": "Pollution", "nl": "Vervuiling" },
+    "foodPoisoning": { "fr": "Intoxication alimentaire", "nl": "Voedselvergifting" },
+    "otherAnimals": { "fr": "Animaux", "nl": "Dieren" },
+    "errorsInProjectsBlueprintsCalculations": { "fr": "Erreur de conception", "nl": "Fout in het ontwerp" },
+    "actOfMinor": { "fr": "Fait d'un mineur", "nl": "Daad van minderjarige" },
+    "damageToUndergroundPipes": { "fr": "Travaux de terrassement", "nl": "Grondwerken" },
+    "loadingUnloadingTransferring": {
+      "fr": "Chargement, déchargement, transbordement",
+      "nl": "Laden, afladen, overladen"
+    },
+    "encroachmentsHonourablenessOrPrivacy": {
+      "fr": "Attentat honneur ou privacy",
+      "nl": "Aantasting eerbaarheid of privacy"
+    },
+    "misreporting": { "fr": "Avis erroné", "nl": "Foutieve berichtgeving" },
+    "circumstancesIndependentOfTheActivity": {
+      "fr": "Circonstances étrangères à l'éxécution d'une activité",
+      "nl": "Omstandigheden los van de activiteit"
+    },
+    "pressOffense": { "fr": "Délit de presse", "nl": "Persdelict" },
+    "overrunMandate": { "fr": "Dépassement mandat", "nl": "Overschrijding mandaat" },
+    "errorInTheExecution": { "fr": "Erreur lors de l'éxécution d'une activité", "nl": "Fout in uitvoering" },
+    "actOfAppointee": { "fr": "Fait d'un préposé", "nl": "Daad van aangestelde" },
+    "incorrectInformationOrSource": {
+      "fr": "Info ou source erronée (journaliste)",
+      "nl": "Foutieve informatie of bron"
+    },
+    "nonDelivery": { "fr": "Non livraison", "nl": "Niet levering" },
+    "timeLimitExceeded": { "fr": "Non respect délai", "nl": "Overschrijding termijn" },
+    "copyrightViolation": { "fr": "Non respect droits d'auteur", "nl": "Schending auteursrecht" },
+    "omission": { "fr": "Omission d'agir", "nl": "Verzuim" },
+    "sprayingOrStrewing": { "fr": "Pulvérisation et épandage", "nl": "Sproeien en uitstrooien" },
+    "underIndividualSupervision": { "fr": "Sous garde personnelle", "nl": "Onder individueel toezicht" },
+    "insuredCollidedWithCounterpartyFromBehind": {
+      "fr": "Assuré heurte partie adverse à l'arrière",
+      "nl": "Verzekerde botst op achterzijde van tegenpartij"
+    },
+    "insuredParkedAndCollidedIntoCounterpartyFromBehind": {
+      "fr": "Assuré se gare, heurté par partie adverse à arrière",
+      "nl": "Verzekerde parkeert, achteraan aangereden door tegenpartij"
+    },
+    "insuredWasLeavingParkingSpot": {
+      "fr": "Assuré sort de stationnement",
+      "nl": "Verzekerde rijdt weg uit parkeerstand"
+    },
+    "insuredTookOffOrLeftParking": {
+      "fr": "Assuré démarre après stationnement ou quitte stationnement",
+      "nl": "Verz. vertrekt na stiltand of verlaat parkeerplaats"
+    },
+    "insuredCollidedWithCounterpartyComingFromOppDir": {
+      "fr": "Assuré heurte partie adverse venant sens inverse",
+      "nl": "Verzekerde rijdt tegenpartij aan komende uit tegenov. Richt."
+    },
+    "insuredCutCounterpartyOff": {
+      "fr": "Assuré coupe la route à la partie adverse",
+      "nl": "Verzekerde snijdt de weg af van de tegenpartij"
+    },
+    "insuredHadPriorityOnMainRoad": {
+      "fr": "Assuré prioritaire sur voie principale",
+      "nl": "Verzekerde heeft voorrang op de hoofdweg"
+    },
+    "insuredRanTheLights": {
+      "fr": "Assuré n'a pas respecté le signal lumineux",
+      "nl": "Verzekerde heeft verkeerslichten niet gerespecteerd"
+    },
+    "knownCounterpartyCollidedWithParkedInsuree": {
+      "fr": "Assuré stationné heurté par partie adverse connue",
+      "nl": "Geparkeerde verzekerde aangereden door gekende tegenpartij"
+    },
+    "unknownCounterpartyCollidedWithParkedInsuree": {
+      "fr": "Assuré stationné heurté par partie adverse inconnue",
+      "nl": "Geparkeerde verzekerde aangereden door onbekende tegenpartij"
+    },
+    "knownCounterpartyCollidedWithStoppedInsuree": {
+      "fr": "Assuré arrêt heurté par partie adverse connue",
+      "nl": "Stilstaande verzekerde aangereden door gekende tegenpartij"
+    },
+    "unknownCounterpartyCollidedWithStoppedInsuree": {
+      "fr": "Assuré arrêt heurté par partie adverse inconnue",
+      "nl": "Stilstaande verzekerde aangereden door onbekende tegenpartij"
+    },
+    "insuredReversedAndCollidedWithCounterparty": {
+      "fr": "Assuré marche arrière et heurte partie adverse",
+      "nl": "Verzekerde rijdt achteruit tegen tegenpartij"
+    },
+    "insuredOpenedDoorHittingCounterparty": {
+      "fr": "Assuré ouvre sa porte sur la partie adverse",
+      "nl": "Verzekerde opent deur op tegenpartij"
+    },
+    "insuredMadeAUTurn": { "fr": "Assuré fait demi-tour", "nl": "Verzekerde maakt rechtsomkeer" },
+    "insuredCollidedWithStationaryObj_counterpartyUnknown": {
+      "fr": "Assuré heurte obstacle fixe",
+      "nl": "Verzekerde rijdt vaste hindernis aan"
+    },
+    "insuredCollidedWithAPedestrian": {
+      "fr": "Assuré heurte un usager faible",
+      "nl": "Verzekerde rijdt een zwakke weggebruiker aan"
+    },
+    "on2LanesTheInsureeChangedLanes": {
+      "fr": "Sur 2 files, l'assuré change de file",
+      "nl": "Op 2 rijstroken, verandert verzekerde van rijstrook"
+    },
+    "on2LanesTheInsureeEmergedFromTunnel": {
+      "fr": "Sur 2 files, l'assuré sort du tunnel",
+      "nl": "Op 2 rijstroken, verlaat verzekerde de tunnel"
+    },
+    "on2LanesTheInsureeManoeuvered": {
+      "fr": "Sur 2 files, l'assuré manoeuvre",
+      "nl": "Op 2 rijstroken, doet verzekerde manoeuvre"
+    },
+    "insureeSkidded": { "fr": "Dérapage", "nl": "Slippen" },
+    "lossOfLoad": { "fr": "Chute du chargement", "nl": "Verlies van lading" },
+    "stonesThrown": { "fr": "Projection de pierres", "nl": "Opwerpen van stenen" },
+    "counterpartyCollidedWithInsureeFromBehind": {
+      "fr": "Partie adverse heurte l'assuré à l'arrière",
+      "nl": "Tegenpartij botst op achterzijde van verzekerde"
+    },
+    "counterpartyParkedAndInsureeCollidedFromBehind": {
+      "fr": "Partie adverse se gare, heurté par assuré à l'arrière",
+      "nl": "Tegenp. parkeert, wordt achteraan aangereden door verzekerde"
+    },
+    "counterpartyWasLeavingParkingSpot": {
+      "fr": "Partie adverse sort de stationnement",
+      "nl": "Tegenpartij rijdt weg uit parkeerstand"
+    },
+    "counterpartyTookOffAfterParking": {
+      "fr": "Partie adverse démarre après stationnement",
+      "nl": "Tegenpartij vertrekt na stilgestaan te hebben"
+    },
+    "counterpartyCollidedWithInsureeComingFromOppDir": {
+      "fr": "Partie adverse heurte assuré venant sens inverse",
+      "nl": "Tegenp. rijdt verz. aan komende uit tegenovergest. richt."
+    },
+    "counterpartyCutInsureeOff": {
+      "fr": "Partie adverse coupe la route à l'assuré",
+      "nl": "Tegenpartij snijdt weg af van de verzekerde"
+    },
+    "counterpartyHadPriorityOonMainRoad": {
+      "fr": "Partie adverse prioritaire sur la voie principale",
+      "nl": "Tegenpartij heeft voorrang op hoofdweg"
+    },
+    "counterpartyRanTheLights": {
+      "fr": "Partie adverse n'a pas respecté signal lumineux",
+      "nl": "Tegenpartij heeft verkeerslichten niet gerespecteerd"
+    },
+    "insureeCollidedWithParkedCounterparty": {
+      "fr": "Partie adverse stationné est heurté par l'assuré",
+      "nl": "Geparkeerde tegenpartij aangereden door verzekerde"
+    },
+    "insureeCollidedWithStoppedCounterparty": {
+      "fr": "Partie adverse à l'arrêt est heurté par l'assuré",
+      "nl": "Stilstaande tegenpartij aangereden door verzekerde"
+    },
+    "counterpartyReversedAndCollidedWithInsuree": {
+      "fr": "Partie adverse marche arrière et heurte l'assuré",
+      "nl": "Tegenpartij rijdt achteruit tegen verzekerde"
+    },
+    "counterPartyOpenedDoorHittingInsuree": {
+      "fr": "Partie adverse ouvre sa porte sur l'assuré",
+      "nl": "Tegenpartij opent zijn deur op de verzekerde"
+    },
+    "counterpartyDidAUTurn": { "fr": "Partie adverse fait demi-tour", "nl": "Tegenpartij maakt rechtsomkeer" },
+    "on2LanesCounterpartyChangedLanes": {
+      "fr": "Sur 2 files, la partie adverse change de file",
+      "nl": "Op 2 rijstroken, verandert tegenpartij van rijstrook"
+    },
+    "on2LanesCounterpartyEmergedFromTunnel": {
+      "fr": "Sur 2 files, la partie adverse sort du tunnel",
+      "nl": "Op 2 rijstroken, verlaat tegenpartij de tunnel"
+    },
+    "on2LanesCounterpartyManoeuvred": {
+      "fr": "Sur 2 files, la partie adverse manoeuvre",
+      "nl": "Op 2 rijstroken, doet tegenpartij 1 manoeuvre"
+    },
+    "counterpartyHadPriorityFromTheRight": {
+      "fr": "Priorité de droite pour la partie adverse",
+      "nl": "Voorrang van rechts voor de tegenpartij"
+    },
+    "counterpartySkidded": { "fr": "Dérapage de la partie adverse", "nl": "Slippen van de tegenpartij" },
+    "doubleManoeuvre": { "fr": "Double manoeuvre", "nl": "Dubbel maneuver" },
+    "pileUpCollision": { "fr": "Collision en chaine", "nl": "Kettingbotsing" },
+    "insuredAndCounterpartyWereDrivingOnMedianStrip": {
+      "fr": "Assuré & p. adv. circulent sur axe médian",
+      "nl": "Verzekerde & tegenpartij rijden op middelste verkeersstrook"
+    },
+    "on2LanesLateralContact": {
+      "fr": "Sur 2 files, frottement latéral",
+      "nl": "Op 2 rijstroken, zijdelingse wrijving"
+    },
+    "lateralContactWhileDrivingWithObjectOranimal": {
+      "fr": "Contact latéral en circulation avec objet/animal",
+      "nl": "Zijdelings contact tijdens verkeer met voorwerp/dier"
+    },
+    "lateralContactWhileManoeuvringWithObjectOranimal": {
+      "fr": "Contact latéral en manoeuvre avec objet/animal",
+      "nl": "Zijdelings contact tijdens manoeuvre met voorwerp/dier"
+    },
+    "forwardWhileDrivingIntoAnObjectOranimal": {
+      "fr": "Marche avant en circulation contre objet/animal",
+      "nl": "Voorwaarts rijden tijdens verkeer tegen voorwerp/dier"
+    },
+    "forwardWhileManoeuveringIntoAnObjectOranimal": {
+      "fr": "Marche avant en manoeuvre contre objet/animal",
+      "nl": "Voorwaarts rijden tijdens manoeuvre tegen voorwerp/dier"
+    },
+    "insuredIgnoresC1Plate_oneWayRoad": {
+      "fr": "Assuré ne respecte pas le signal C1(sens interdit)",
+      "nl": "Verzekerde negeert bord C1 (éénrichtingstraat)"
+    },
+    "insuredComesOutOfAOneWayRoad": {
+      "fr": "Assuré sort d'un sens interdit",
+      "nl": "Verzekerde komt van een éénrichtingstraat"
+    },
+    "insuredTurnsRightAndCounterPartyTurnsLeft": {
+      "fr": "Assuré tourne à droite et p; adv. tourne à gauche",
+      "nl": "Verzekerde draait rechts en tegenpartij links"
+    },
+    "insuredTurnsLeftAndCounterPartyTurnsRight": {
+      "fr": "Assuré tourne à gauche et p. adv. tourne à droite",
+      "nl": "Verzekerde draait links en tegenpartij rechts"
+    },
+    "manoeuvreCarriedOutOnlyByCounterparty": {
+      "fr": "Manoeuvres - Seul part. adv. effectue une manoeuvre",
+      "nl": "Manoeuver - Enkel door tegenpartij uitgevoerd"
+    },
+    "manoeuvreCarriedOutOnlyByInsured": {
+      "fr": "Manoeuvres- Seul assuré effectue une manoeuvre",
+      "nl": "Manoeuver - Enkel door verzekerde uitgevoerd"
+    },
+    "priorityObligationInsEntersTheRoad": {
+      "fr": "Obligation céder passage - Assuré débouche sur la chaussée",
+      "nl": "Voorrangsrecht - Verzekerde komt op de rijweg"
+    },
+    "priorityObligationInsNotYetOnCrossing": {
+      "fr": "Obligation céder passage - Assuré pas encore sur carrefour",
+      "nl": "Voorrangsrecht - Verzekerde nog niet op het kruispunt"
+    },
+    "priorityObligationInsPriorityCptySightHindered": {
+      "fr": "Obl.céd.pass. - Assuré priorit., visibilité p. adv. entravée",
+      "nl": "Voorrangsrecht - Verz.voorrang, tegenp.met belemmerd zicht"
+    },
+    "priorityObligationInsHadPriorityFromRight": {
+      "fr": "Obligation céder passage - Priorité de droite pour assuré",
+      "nl": "Voorrangsrecht - Verzekerde heeft voorrang van rechts"
+    },
+    "priorityObligationCPtyEntersTheRoad": {
+      "fr": "Obligation céder passage - P. adv. débouche sur la chaussée",
+      "nl": "Voorrangsrecht - Tegenpartij komt op de rijweg"
+    },
+    "priorityObligationCPtyNotYetOnCrossing": {
+      "fr": "Obligation céder passage - P, adv. pas encore sur carrefour",
+      "nl": "Voorrangsrecht - Tegenpartij nog niet op het kruispunt"
+    },
+    "priorityObligationCptyPriorityInsSightHindered": {
+      "fr": "Oblig.céd.pass. - p. adv. priorit., visibilité ass. entravée",
+      "nl": "Voorrangsrecht - Tegenp.voorrang, verz.met belemmerd zicht"
+    },
+    "oppDirectionInsuredCutsTheRoadOfTheCparty": {
+      "fr": "Sens inverse - Assuré coupe la route à la partie adverse",
+      "nl": "Tegeng.richting - Verzekerde snijdt tegenpartij de weg af"
+    },
+    "oppDirectionInsuredExceedsTheAxisOfTheRoadway": {
+      "fr": "Sens inverse - Assuré empiète sur axe médian",
+      "nl": "Tegeng.richting - Verz. overschrijdt de as van de rijbaan"
+    },
+    "oppDirectionInsuredTurnsLeftCpartyTurnsRight": {
+      "fr": "Sens inverse - Assuré tourne à gauche, p. adv. tourne à drte",
+      "nl": "Tegeng.richting - Verz.draait links, tegenp.draait rechts"
+    },
+    "oppDirectionCpartyCutsTheRoadOfTheInsured": {
+      "fr": "Sens inverse - Partie adverse coupe la route à assuré",
+      "nl": "Tegeng.richting - Tegenp. snijdt verz. de weg af"
+    },
+    "oppDirectionCpartyExceedsTheAxisOfTheRoadway": {
+      "fr": "Sens inverse - Part. adv. empiète sur axe médian",
+      "nl": "Tegeng.richting - Tegenp. overschrijdt de as van de rijbaan"
+    },
+    "oppDirectionCpartyTurnsLeftInsuredTurnsRight": {
+      "fr": "sens inverse - P. adv. Tourne à gauche, Assuré tourne à drte",
+      "nl": "Tegeng.richting - Tegenp. draait links, verz. draait rechts"
+    },
+    "counterpartyAndInsuredChangedRoadway": {
+      "fr": "Partie adverse et assuré changent de bande",
+      "nl": "Tegenpartij en verzekerde veranderen van rijstrook"
+    },
+    "counterpartyIgnoresC1Plate_oneWayRoad": {
+      "fr": "Partie adverse ne respecte pas le signal C1(sens interdit)",
+      "nl": "Tegenpartij negeert bord C1 (éénrichtingsstraat)"
+    },
+    "counterpartyLeavesAOneWayRoad": {
+      "fr": "Partie adverse sort d'un sens interdit",
+      "nl": "Tegenpartij komt van een éénrichtingsstraat"
+    },
+    "carjacking": { "fr": "Car-jacking", "nl": "Carjacking" },
+    "projectionDamagedRoadSurface": { "fr": "Projection - voie dégradée", "nl": "Projectie - Beschadigd wegdek" },
+    "leasingContractEnd": { "fr": "Fin de leasing", "nl": "Einde leasing" },
+    "vehicleTransfer_leasing": { "fr": "Transfert du véhicule (leasing)", "nl": "Overdracht voertuig (leasing)" },
+    "workRelatedAccident": { "fr": "Accident de travail", "nl": "Arbeidsongeval" },
+    "privateLifeAccident": { "fr": "Accident de la vie privée", "nl": "Privé-ongeval" },
+    "duringTransport": { "fr": "En cours de transport", "nl": "Tijdens het transport" },
+    "accidentParent_upTo3rdGrade": {
+      "fr": "Accident parent (jusqu'au 3e degré)",
+      "nl": "Ongeval ouder (tot 3de graad)"
+    },
+    "adoption": { "fr": "Adoption", "nl": "Adoptie" },
+    "closureContract": { "fr": "Conclusion contrat emploi", "nl": "Afsluiting arbeidscontract" },
+    "claimingByAuthorities": { "fr": "Confiscation par autorités", "nl": "Opeising door autoriteiten" },
+    "deathParent_upTo3rdGrade": { "fr": "Décès parent (jusqu'au 3e degré)", "nl": "Overlijden ouder (tot 3de graad)" },
+    "deathOrHospitalizationInCaringFamily": {
+      "fr": "Décès/hospitalisation famille accueil",
+      "nl": "Overlijden of hospitalisatie in opvangende familie"
+    },
+    "realEstateDamage": { "fr": "Dégâts aux biens immobiliers", "nl": "Schade aan onroerend goed" },
+    "physicalDegradation": { "fr": "Dégradation condition physique", "nl": "Fysieke aantasting" },
+    "separation": { "fr": "Divorce", "nl": "Scheiding" },
+    "damageToBaggageOrEquipment": { "fr": "Dommage bagage/matériel", "nl": "Schade aan bagage of materieel" },
+    "admittanceInRestHome": { "fr": "Entrée maison de repos", "nl": "Opname in rusthuis" },
+    "pregnancy": { "fr": "Grossesse", "nl": "Zwangerschap" },
+    "unavailabilityOfThePlaceOfStay": {
+      "fr": "Indisponibilité du lieu de séjour",
+      "nl": "Onbeschikbaarheid van de verblijfplaats"
+    },
+    "unavailabilityRescuer": { "fr": "Indisponibilité tiers aidant", "nl": "Onbeschikbaarheid hulpverlener" },
+    "disabilityHindersTravel": { "fr": "Invalidité empêchant le voyage", "nl": "Invaliditeit belemmert de reis" },
+    "kidnapping": { "fr": "Kidnapping", "nl": "Kidnapping" },
+    "accidentOrIllnessExPartner": {
+      "fr": "Maladie accident dècès ex partenaire",
+      "nl": "Ongeval of ziekte ex-partner"
+    },
+    "sicknessParent_upTo3rdGrade": { "fr": "Maladie parent (jusqu'au 3e degré)", "nl": "Ziekte ouder (tot 3de graad)" },
+    "priorIllness": { "fr": "Maladie préexistante", "nl": "Voorafgaandelijke ziekte" },
+    "militaryMission": { "fr": "Mission militaire", "nl": "Militaire opdracht" },
+    "amendmentToContractOfEmploymentOrProfessional": {
+      "fr": "Mutation professionnelle/modification contrat emploi",
+      "nl": "Wijziging arbeidscontract of beroepsmatig"
+    },
+    "breakdown_car": { "fr": "Panne", "nl": "Pech" },
+    "parachuting": { "fr": "Parachutisme", "nl": "Parachutisme" },
+    "dismissal_principal_ParentItinerantChild": {
+      "fr": "Perte d'emploi parent d'un enfant (à charge) voyageur",
+      "nl": "Ontslag (lasthebbende) ouder meereizend kind"
+    },
+    "callToJuryWitnessExam": { "fr": "Présence jury/témoin/examen", "nl": "Oproeping jury, getuige, examen" },
+    "engorgementOverflowingSewers": { "fr": "Refoulement ou débordement d'égouts", "nl": "Stuwing, overlopen riolen" },
+    "visaRefusal": { "fr": "Refus de visa", "nl": "Weigering visum" },
+    "timeLimitsExceeded": { "fr": "Retard/Non respect des délais", "nl": "Overschrijding termijnen" },
+    "labourContractRupture": { "fr": "Rupture contrat travail", "nl": "Verbreking arbeidscontract" },
+    "withdrawalLeaveNecessaryPresenceLiberalJob": {
+      "fr": "Suppression congés/présence nécessaire profession libérale",
+      "nl": "Intrekking verlof, noodzakelijke aanwezigheid vrij beroep"
+    },
+    "organTransplantation": { "fr": "Transplantation d'organe", "nl": "Orgaantransplantatie" },
+    "robbery": { "fr": "Vol avec agression", "nl": "Diefstal met geweld" },
+    "theftLuggageEquipmentResidence": {
+      "fr": "Vol bagage/matériel lieu résidence",
+      "nl": "Diefstal bagage, materieel - verblijfplaats"
+    },
+    "theftLuggageEquipmentUnguarded": {
+      "fr": "Vol bagage/matériel non surveillé",
+      "nl": "Diefstal bagage, materieel - onbewaakt"
+    },
+    "theftLuggageEquipmentGuardedByThirdParties": {
+      "fr": "Vol bagage/matériel sous surveillance de tiers",
+      "nl": "Diefstal bagage, materieel - bewaakt door derden"
+    },
+    "theftLuggageEquipmentOwnMonitoring": {
+      "fr": "Vol bagage/matériel sous surveillance personnelle",
+      "nl": "Diefstal bagage, materieel - eigen bewaking"
+    },
+    "theftOfKeys": { "fr": "Vol de clés", "nl": "Diefstal sleutels" },
+    "theftOfIdentityCards": { "fr": "Vol papiers identité", "nl": "Diefstal persoonsbewijzen" },
+    "theftVehicle": { "fr": "Vol véhicule", "nl": "Diefstal voertuig" },
+    "vehicleBurglaryWithoutDisappearanceVehicle": {
+      "fr": "Effraction du véhicule sans disparition du véhicule",
+      "nl": "Inbraak voertuig zonder verdwijning voertuig"
+    },
+    "breakageOfSki": { "fr": "Bris de skis", "nl": "Breuk van ski" },
+    "procedureError": { "fr": "Erreur de procédure", "nl": "Procedurefout" },
+    "infringement": { "fr": "Infraction", "nl": "Overtreding" },
+    "kownValidCircumstances": { "fr": "Circonstances connues et valables", "nl": "Gekende en geldige omstandigheden" },
+    "unknownCircumstances": { "fr": "Circonstances inconnues", "nl": "Ongekende omstandigheden" }
+  }
+}

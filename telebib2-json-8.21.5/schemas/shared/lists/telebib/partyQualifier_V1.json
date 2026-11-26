@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/partyQualifier_V1.json",
+  "title": "PartyQualifier",
+  "description": "Telebib2 code list 'PartyQualifier' — version 1.",
+  "type": "string",
+  "enum": [ "creditor", "intermediary", "mainPolicyHolder", "driver", "previousInsurer", "insurer", "leadingUnderwriter", "coInsurer", "leasingCompany", "holderOfRegistrationPlate", "owner", "insured", "beneficiary", "otherCompanyInsuringTheSameRisk", "financingCompany", "additionalPolicyHolder", "correspondent", "representative", "oppositeParty", "repairer", "interveningAuthority", "witness", "tenant", "declarer", "usualDoctor", "hospital", "expert", "holderOfDocument", "recipientOfPayment", "damagedPerson", "bidder", "buyer", "keeper", "controllingAssessor", "assessorOwnerOfTheMission", "complementaryAssessor", "supplementaryAssessor", "firstAidSupplier", "certifiedMedicalDoctor", "requester", "sendingCompany", "receivingCompany", "responsible", "damageInsurer", "insurerAtRegistrationTimeOfVehicle", "beneficiaryInCaseOfLife", "beneficiaryInCaseOfDeath", "lawyerOrSolicitor", "notary", "insurerOfTheOpponentParty", "cessionary", "prospect", "portOfRegister", "shipyardAsOfConstruction", "syndic", "claimHandlingOffice", "observer", "architect", "providerRepairinKind", "party" ],
+  "x-enum-labels": {
+    "creditor": {
+      "fr": "Créancier",
+      "nl": "Schuldeiser"
+    },
+    "intermediary": {
+      "fr": "Intermédiaire",
+      "nl": "Tussenpersoon"
+    },
+    "mainPolicyHolder": {
+      "fr": "Preneur d'assurance",
+      "nl": "Verzekeringsnemer"
+    },
+    "driver": {
+      "fr": "Conducteur",
+      "nl": "Bestuurder"
+    },
+    "previousInsurer": {
+      "fr": "Assureur précédent",
+      "nl": "Vorige verzekeraar"
+    },
+    "insurer": {
+      "fr": "Assureur",
+      "nl": "Verzekeraar"
+    },
+    "leadingUnderwriter": {
+      "fr": "Apériteur",
+      "nl": "Leidende maatschappij"
+    },
+    "coInsurer": {
+      "fr": "Coassureur",
+      "nl": "Medeverzekeraar"
+    },
+    "leasingCompany": {
+      "fr": "Compagnie de leasing",
+      "nl": "Leasingmaatschappij"
+    },
+    "holderOfRegistrationPlate": {
+      "fr": "Titulaire ( de la plaque d'immatriculation )",
+      "nl": "Titularis ( van nummerplaat )"
+    },
+    "owner": {
+      "fr": "Propriétaire",
+      "nl": "Eigenaar"
+    },
+    "insured": {
+      "fr": "Assuré",
+      "nl": "Verzekerde"
+    },
+    "beneficiary": {
+      "fr": "Bénéficiaire",
+      "nl": "Begunstigde"
+    },
+    "otherCompanyInsuringTheSameRisk": {
+      "fr": "Autre assureur du même risque",
+      "nl": "Andere verzekeraar van hetzelfde risico"
+    },
+    "financingCompany": {
+      "fr": "Compagnie de financement",
+      "nl": "Financieringsmaatschappij"
+    },
+    "additionalPolicyHolder": {
+      "fr": "Co-preneur d'assurance",
+      "nl": "Medeverzekeringssnemer"
+    },
+    "correspondent": {
+      "fr": "Correspondant",
+      "nl": "Correspondent"
+    },
+    "representative": {
+      "fr": "Représentant",
+      "nl": "Vertegenwoordiger"
+    },
+    "oppositeParty": {
+      "fr": "Partie adverse, tiers, lésé",
+      "nl": "Tegenpartij, derde, schadelijder"
+    },
+    "repairer": {
+      "fr": "Réparateur",
+      "nl": "Hersteller"
+    },
+    "interveningAuthority": {
+      "fr": "Autorité intervenante",
+      "nl": "Tussenkomende overheid"
+    },
+    "witness": {
+      "fr": "Témoin",
+      "nl": "Getuige"
+    },
+    "tenant": {
+      "fr": "Locataire",
+      "nl": "Huurder"
+    },
+    "declarer": {
+      "fr": "Déclarant",
+      "nl": "Aangever"
+    },
+    "usualDoctor": {
+      "fr": "Médecin traitant",
+      "nl": "Behandelend geneesheer"
+    },
+    "hospital": {
+      "fr": "Etablissement hospitalier",
+      "nl": "Ziekenhuis"
+    },
+    "expert": {
+      "fr": "Expert ordinaire",
+      "nl": "Expert (gewoon)"
+    },
+    "holderOfDocument": {
+      "fr": "Titulaire ( d'un document )",
+      "nl": "Titularis ( van een document )"
+    },
+    "recipientOfPayment": {
+      "fr": "Destinataire ( d'un paiement )",
+      "nl": "Bestemmeling ( van een betaling )"
+    },
+    "damagedPerson": {
+      "fr": "Lésé",
+      "nl": "Schadelijder"
+    },
+    "bidder": {
+      "fr": "Soumissionnaire",
+      "nl": "Inschrijver"
+    },
+    "buyer": {
+      "fr": "Acheteur",
+      "nl": "Koper"
+    },
+    "keeper": {
+      "fr": "Gardien",
+      "nl": "Houder"
+    },
+    "controllingAssessor": {
+      "fr": "Expert de contrôle",
+      "nl": "Controle-expert"
+    },
+    "assessorOwnerOfTheMission": {
+      "fr": "Expert propriétaire de la mission",
+      "nl": "Expert (eigenaar van de opdracht)"
+    },
+    "complementaryAssessor": {
+      "fr": "Expert complémentaire",
+      "nl": "Complementair expert"
+    },
+    "supplementaryAssessor": {
+      "fr": "Expert supplémentaire",
+      "nl": "Supplementair expert"
+    },
+    "firstAidSupplier": {
+      "fr": "Dispensateur des premiers soins",
+      "nl": "Toediener van de eerste zorgen"
+    },
+    "certifiedMedicalDoctor": {
+      "fr": "Médecin certifiant",
+      "nl": "Certifiërende geneesheer"
+    },
+    "requester": {
+      "fr": "Demandeur",
+      "nl": "Aanvrager"
+    },
+    "sendingCompany": {
+      "fr": "Compagnie émettrice",
+      "nl": "Verzendende maatschappij"
+    },
+    "receivingCompany": {
+      "fr": "Compagnie destinataire",
+      "nl": "Bestemmeling-maatschappij"
+    },
+    "responsible": {
+      "fr": "Responsable",
+      "nl": "Aansprakelijke"
+    },
+    "damageInsurer": {
+      "fr": "Assureur IARD",
+      "nl": "BOAR-verzekeraar"
+    },
+    "insurerAtRegistrationTimeOfVehicle": {
+      "fr": "Assureur à l'inscription (du véhicule)",
+      "nl": "Verzekeraar bij inschrijving (van voertuig)"
+    },
+    "beneficiaryInCaseOfLife": {
+      "fr": "Bénéficiaire vie",
+      "nl": "Begunstigde bij leven"
+    },
+    "beneficiaryInCaseOfDeath": {
+      "fr": "Bénéficiaire décès",
+      "nl": "Begunstigde bij overlijden"
+    },
+    "lawyerOrSolicitor": {
+      "fr": "Avocat",
+      "nl": "Advocaat"
+    },
+    "notary": {
+      "fr": "Notaire",
+      "nl": "Notaris"
+    },
+    "insurerOfTheOpponentParty": {
+      "fr": "Assureur de la partie adverse",
+      "nl": "Verzekeraar tegenpartij"
+    },
+    "cessionary": {
+      "fr": "Cessionnaire",
+      "nl": "Cessionaris"
+    },
+    "prospect": {
+      "fr": "Prospect",
+      "nl": "Prospect"
+    },
+    "portOfRegister": {
+      "fr": "Port d'attache",
+      "nl": "Thuishaven"
+    },
+    "shipyardAsOfConstruction": {
+      "fr": "Chantier de construction (navale)",
+      "nl": "Scheepsbouwwerf"
+    },
+    "syndic": {
+      "fr": "Syndic",
+      "nl": "Syndicus"
+    },
+    "claimHandlingOffice": {
+      "fr": "Bureau de règlement",
+      "nl": "Schade-afhandelaar"
+    },
+    "observer": {
+      "fr": "Observateur",
+      "nl": "Observator"
+    },
+    "architect": {
+      "fr": "Architecte",
+      "nl": "Architekt"
+    },
+    "providerRepairinKind": {
+      "fr": "Prestataire réparation en nature",
+      "nl": "Dienstverlener herstelling in natura"
+    },
+    "party": {
+      "fr": "Intervenant",
+      "nl": "Betrokkene"
+    }
+  }
+}

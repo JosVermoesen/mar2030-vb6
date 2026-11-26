@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/advanceOrBalancePayoutType_V2.json",
+  "title": "AdvanceOrBalancePayoutType",
+  "description": "Telebib2 code list 'AdvanceOrBalancePayoutType' — version 2.",
+  "type": "string",
+  "enum": [ "advance", "balance", "advancePayableByInsurer", "balancePayableByInsurer" ],
+  "x-enum-labels": {
+    "advance": {
+      "fr": "Avance",
+      "nl": "Voorschot"
+    },
+    "balance": {
+      "fr": "Solde",
+      "nl": "Saldo"
+    },
+    "advancePayableByInsurer": {
+      "fr": "Avance à payer par l'assureur",
+      "nl": "Voorschot te betalen door verzekeraar"
+    },
+    "balancePayableByInsurer": {
+      "fr": "Solde à payer par l'assureur",
+      "nl": "Saldo te betalen door verzekeraar"
+    }
+  }
+}

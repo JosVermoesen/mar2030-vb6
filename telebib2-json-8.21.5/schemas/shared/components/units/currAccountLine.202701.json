@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/currAccountLine.202701.json",
+  "title": "CurrAccountLine",
+  "description": "Common properties shared by all current account line types. Used as base for currAccLineTerm, currAccLineCash, currAccLinePremiumReimbursement, etc. in current account MIGs.",
+  "description_i18n": {
+    "fr": "Propriétés communes à tous les types de lignes de compte courant. Base pour les lignes currAccLineTerm, currAccLineCash, currAccLinePremiumReimbursement, etc. dans les MIGs de compte courant.",
+    "nl": "Gemeenschappelijke eigenschappen voor alle soorten rekening-courant-regels. Basis voor regels currAccLineTerm, currAccLineCash, currAccLinePremiumReimbursement, etc. in rekening-courant-MIGs."
+  },
+  "type": "object",
+  "properties": {
+    "hasCurrencyConverted": {
+      "description": "Indicates whether amounts are converted to another currency.",
+      "type": "boolean"
+    },
+    "policyType": {
+      "description": "Policy product code.",
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/policyType_V11.json"
+    },
+    "bookingDate": {
+      "description": "Accounting date of this line.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "periodStartDate": {
+      "description": "Start date of the period covered by this line.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "eventDateTime": {
+      "description": "Date and time of the event (claim, operation...) related to this line.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "policyReference": {
+      "description": "Policy reference.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "assuraliaPolicyReference": {
+      "description": "Professional union of insurance companies policy reference.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "intermediaryPolicyReference": {
+      "description": "Broker policy reference.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "companyPremiumInvoiceNumber": {
+      "description": "Company-side premium notification reference.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "claimReference": {
+      "description": "Claim reference.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "intermediaryClaimReference": {
+      "description": "Claim reference from the intermediary.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/reference.202701.json"
+    },
+    "coInsuranceCompanyType": {
+      "description": "Insurer identification code in case of co-insurance.",
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/coInsuranceCompanyType_V1.json"
+    },
+    "debitAmount": {
+      "description": "Debit amount for this line.",
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "creditAmount": {
+      "description": "Credit amount for this line.",
+      "$ref": "https://json.telebib2.org/schemas/shared/primitives/primitiveTypes.json#/$defs/amount"
+    },
+    "isCommissionLinkedToAPolicy": {
+      "description": "Indicates whether the commission is linked to a policy.",
+      "type": "boolean"
+    },
+    "description": {
+      "description": "Free text description of this line.",
+      "type": "string",
+      "maxLength": 350
+    },
+    "mainPolicyHolder": {
+      "description": "Main policy holder related to this line.",
+      "$ref": "https://json.telebib2.org/schemas/shared/components/parties/party.202701.json"
+    }
+  }
+}

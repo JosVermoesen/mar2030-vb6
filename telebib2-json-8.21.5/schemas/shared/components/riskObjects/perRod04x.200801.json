@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/riskObjects/perRod04x.200801.json",
+  "title": "PerRod04x",
+  "description": "Group-of-persons specific risk object data (04x range) that extends perRodGen when the objectQualifier identifies a family group, workers, office workers, or private/public institutions. Carries the official name of the group.",
+  "description_i18n": {
+    "fr": "Données spécifiques aux objets de risque groupe de personnes (plage 04x) qui étendent perRodGen lorsque le qualifiant objectQualifier identifie un groupe familial, des ouvriers, des employés ou des institutions privées/publiques. Porte le nom officiel du groupe.",
+    "nl": "Groep-van-personen specifieke risico-objectgegevens (04x-bereik) die perRodGen uitbreiden wanneer de objectQualifier een familiegroep, arbeiders, bedienden of private/publieke instellingen identificeert. Bevat de officiële groepsnaam."
+  },
+  "type": "object",
+  "properties": {
+    "objectQualifier": {
+      "description": "Risk-object type discriminator for the group-of-persons family. Narrows the wildcard range to the six recognised group profiles: family, workers, office-workers, private or public institutions, collective and all-employees.",
+      "description_i18n": {
+        "fr": "Discriminant du type d'objet de risque pour la famille groupe de personnes. Restreint la plage générique aux six profils reconnus : famille, ouvriers, employés, institutions privées ou publiques, collectif et l'ensemble des employés.",
+        "nl": "Discriminator van het type risico-object voor de groep-van-personen-familie. Beperkt het generieke bereik tot de zes erkende profielen: familie, arbeiders, bedienden, particuliere of openbare instellingen, collectief en alle werknemers."
+      },
+      "enum": [ "groupOfPersonsFamily", "groupOfPersonsWorkers", "groupOfPersonsOfficeWorkers", "groupOfPersonsPrivateOrPublicInstitutions" ]
+    },
+    "officialName": {
+      "description": "Official name of the group of persons (last name, first name, optional extension).",
+      "description_i18n": {
+        "fr": "Nom officiel du groupe de personnes (nom, prénom, extension éventuelle).",
+        "nl": "Officiële naam van de groep personen (naam, voornaam, eventuele extensie)."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/components/units/name.202701.json"
+    },
+    "guarantees": {
+      "description": "Guarantees applicable to this risk-object block.",
+      "description_i18n": {
+        "fr": "Garanties applicables à ce bloc objet de risque.",
+        "nl": "Dekkingen van toepassing op dit risico-objectblok."
+      },
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://json.telebib2.org/schemas/shared/components/guarantees/perRodIcdGen.202301.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/returnRequestReason_V1.json",
+  "title": "ReturnRequestReason",
+  "description": "Telebib2 code list 'ReturnRequestReason' — version 1.",
+  "type": "string",
+  "enum": [ "refusalOfReturnedPremiumNotice", "premiumNotificationPaidToProducerByClient", "producerCollectionOfThisAndTheNextPremiumNot", "producerCollectionOfThisPremiumNotification" ],
+  "x-enum-labels": {
+    "refusalOfReturnedPremiumNotice": {
+      "fr": "Refus d'un retour de quittance",
+      "nl": "Weigering van teruggezonden kwijting"
+    },
+    "premiumNotificationPaidToProducerByClient": {
+      "fr": "Quittance payée au producteur par le client",
+      "nl": "Kwijting betaald aan de producent door klant"
+    },
+    "producerCollectionOfThisAndTheNextPremiumNot": {
+      "fr": "Enc. par le producteur de cette quittance & les suivantes",
+      "nl": "Inning van deze kwijting en volgende door de producent"
+    },
+    "producerCollectionOfThisPremiumNotification": {
+      "fr": "Encaissement de cette quittance par le producteur",
+      "nl": "Inning van deze kwijting door de producent"
+    }
+  }
+}

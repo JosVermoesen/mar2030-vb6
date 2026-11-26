@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/recourseWaiverConsequence_V1.json",
+  "title": "RecourseWaiverConsequence",
+  "description": "Telebib2 code list 'RecourseWaiverConsequence' — version 1.",
+  "type": "string",
+  "enum": [ "extraPremium", "noAdditionalPremium" ],
+  "x-enum-labels": {
+    "extraPremium": {
+      "fr": "Surprime",
+      "nl": "Bijpremie"
+    },
+    "noAdditionalPremium": {
+      "fr": "Pas de surprime",
+      "nl": "Geen bijpremie"
+    }
+  }
+}

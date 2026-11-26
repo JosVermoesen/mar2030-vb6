@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/components/units/qualifiedValue.202701.json",
+  "title": "QualifiedValue",
+  "description": "A free-text value qualified by an optional code list identifier and its responsible agency. Used wherever a string value is typed by a code list.",
+  "description_i18n": {
+    "fr": "Une valeur textuelle qualifiée par un identifiant de liste de codes optionnel et son agence responsable. Utilisé partout où une valeur de chaîne est typée par une liste de codes.",
+    "nl": "Een vrije-tekstwaarde gekwalificeerd door een optionele codelijstidentificator en de verantwoordelijke instantie ervan. Gebruikt waar een tekenreekswaarde wordt getypeerd door een codelijst."
+  },
+  "type": "object",
+  "properties": {
+    "codeListIdentifier": {
+      "description": "Identifier of the code list that types the value.",
+      "description_i18n": {
+        "fr": "Identifiant de la liste de codes qui type la valeur.",
+        "nl": "Identificator van de codelijst die de waarde typeert."
+      },
+      "$ref": "https://json.telebib2.org/schemas/shared/lists/telebib/codeListIdentifier_V1.json"
+    },
+    "codeListResponsibleAgencyCoded": {
+      "description": "Agency responsible for the code list.",
+      "description_i18n": {
+        "fr": "Agence responsable de la liste de codes.",
+        "nl": "Verantwoordelijke instantie voor de codelijst."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 6
+    },
+    "value": {
+      "description": "The value typed by the code list. Length aligned with the widest transport-layer name field (70). Narrower name fields (35) are permissively accepted at this level — the transport-layer generator enforces the per-field limit at serialisation.",
+      "description_i18n": {
+        "fr": "La valeur typée par la liste de codes. Longueur alignée sur le champ de nom le plus large de transport-layer (70). Les champs de nom plus étroits (35) sont acceptés de manière permissive ici — le générateur transport-layer applique la limite par champ à la sérialisation.",
+        "nl": "De waarde getypeerd door de codelijst. Lengte afgestemd op het breedste transport-layer-naamveld (70). Smallere naamvelden (35) worden hier permissief aanvaard — de transport-layer-generator dwingt de per-veld-limiet af bij serialisatie."
+      },
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    }
+  },
+  "additionalProperties": false
+}

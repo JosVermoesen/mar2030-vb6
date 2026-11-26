@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/lifePremiumTaxTreatment_V8.json",
+  "title": "LifePremiumTaxTreatment",
+  "description": "Telebib2 code list 'LifePremiumTaxTreatment' — version 8.",
+  "type": "string",
+  "enum": [ "groupinsuranceContribution", "managersinsurance", "selfemployedFreelyAddedPension", "individualPensionEntitlementSelfemployed", "individualPensionEntitlementEmployee", "goupinsuranceSelfemployed", "socialSefap", "taxabilityOwnedAndSoleHome", "pensionAgreementFotTheSelfemployed", "selfemployedFreelyAddedPension_22", "longTermSavings", "pensionSavings", "groupinsuranceAllowances" ],
+  "x-enum-labels": {
+    "groupinsuranceContribution": {
+      "fr": "Assurance groupe - cotisations",
+      "nl": "Groepsverzekering - bijdragen"
+    },
+    "managersinsurance": {
+      "fr": "Dirigeant d'entreprise",
+      "nl": "Bedrijfsleidersverzekering"
+    },
+    "selfemployedFreelyAddedPension": {
+      "fr": "Pension Libre Complémentaire Indépendants",
+      "nl": "Vrij Aanvullend Pensioen Zelfstandigen"
+    },
+    "individualPensionEntitlementSelfemployed": {
+      "fr": "Engagement individuel de pension - indépendant",
+      "nl": "Individuele pensioentoezegging - zelfstandige"
+    },
+    "individualPensionEntitlementEmployee": {
+      "fr": "Engagement individuel de pension - salarié",
+      "nl": "Individuele pensioentoezegging - werknemer"
+    },
+    "goupinsuranceSelfemployed": {
+      "fr": "Assurance groupe - indépendant",
+      "nl": "Groepsverzekering - zelfstandige"
+    },
+    "socialSefap": {
+      "fr": "PLCI sociale",
+      "nl": "Sociaal VAPZ"
+    },
+    "taxabilityOwnedAndSoleHome": {
+      "fr": "Fiscalité de la seule et propre habitation",
+      "nl": "Fiscaliteit enige en eigen woning"
+    },
+    "pensionAgreementFotTheSelfemployed": {
+      "fr": "Convention de Pension de Travailleur Indépendant",
+      "nl": "Pensioen Overeenkomst Zelfstandige"
+    },
+    "selfemployedFreelyAddedPension_22": {
+      "fr": "Pension Libre Complémentaire Salariés",
+      "nl": "Vrij Aanvullend Pensioen Werknemers"
+    },
+    "longTermSavings": {
+      "fr": "Epargne à long terme",
+      "nl": "Lange termijn sparen"
+    },
+    "pensionSavings": {
+      "fr": "Epargne pension",
+      "nl": "Pensioensparen"
+    },
+    "groupinsuranceAllowances": {
+      "fr": "Assurance groupe - allocations",
+      "nl": "Groepsverzekering - toelagen"
+    }
+  }
+}

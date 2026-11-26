@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://json.telebib2.org/schemas/shared/lists/telebib/mpbCodeBrokerOrigin_V18.json",
+  "title": "MpbCodeBrokerOrigin",
+  "description": "Telebib2 code list 'MpbCodeBrokerOrigin' — version 18.",
+  "type": "string",
+  "enum": [ "sentDocument", "sentBancAccountNumber", "sentReferenceAtIntermediairy", "sentChangeOfPlateNumber", "sentChangeOfCollectionMode", "sentChangeOfRenewalDate", "sentNoticeOfRevocationCancellationDirectDebit", "sentDirectDebitToBeHandled", "request", "requestTaxOptimisation", "requestTaxCertificate", "arbitrationOfTheFunds", "requestNotScheduledWithdrawal", "requestPartialRedemption", "requestFullRedemption", "requestAdvanceOnPolicy", "requestTransferOfTheReserve", "requestPerformanceInMatrimonialPrecautionary", "requestPerformanceInLife", "requestClaimsCertificate", "requestInsuranceCertificate", "requestContractUpdatedCopy", "requestDischargeNoteDuplicate", "requestMortgageCreditInset", "requestFundingCertificate", "requestHuntingLiabilityCertificateCopy", "requestVesselLiabilityCertificate", "requestPremiumReview", "requestInspection", "sentChangeOfPremiumSplitting", "requestDoCorrectErroneouslyIssuedDocuments", "sentTemporaryReplacementVehicle24HrMax", "requestPersonalParticularsOfThePolicyholder", "requestCovernote", "declarationNewBuildingSiteIn10yl", "sentPolicyholderAddressChange", "sentBceCompanyN°Policyholder", "infoUpcomingContractChangeAnnouncement", "sentChangeInObject_s_AndOrGuarantee_s", "sentRenunciationAsByConvention", "requestControlBodyAppointment", "requestProfessionalLiabilityCertificate", "bankruptcy", "requestHuntingLiabilityCertificateCountry", "requestStatisticClaimsWC", "requestStatisticClaimsLiability", "requestStatisticClaimsFire", "requestStatisticClaims", "applicationCoverProvisional", "requestContractUpdatedCopyAndRecord", "requestMovementsAndStateLifeInvestments", "holderAddressVerifiedCorrect", "requestInsuridDocument", "requestInsuranceCertificateExtension", "requestObjectiveLiabilityCertificate", "othersFreeTekst" ],
+  "x-enum-labels": {
+    "sentDocument": {
+      "fr": "Envoi d’un document",
+      "nl": "Zending van document"
+    },
+    "sentBancAccountNumber": {
+      "fr": "Communication de compte bancaire",
+      "nl": "Mededeling bankrekening"
+    },
+    "sentReferenceAtIntermediairy": {
+      "fr": "Communication référence producteur",
+      "nl": "Mededeling referte producent"
+    },
+    "sentChangeOfPlateNumber": {
+      "fr": "Changement du numéro de plaque",
+      "nl": "Wijziging plaatnummer"
+    },
+    "sentChangeOfCollectionMode": {
+      "fr": "Demande changement du mode d'encaissement",
+      "nl": "Aanvraag wijziging inningswijze"
+    },
+    "sentChangeOfRenewalDate": {
+      "fr": "Demande changement de la date d'échéance principale",
+      "nl": "Aanvraag wijziging hoofdvervaldag"
+    },
+    "sentNoticeOfRevocationCancellationDirectDebit": {
+      "fr": "Envoi de l’avis de révocation, annulation domiciliation",
+      "nl": "Verzending bericht van herroeping, annulatie domiciliëring"
+    },
+    "sentDirectDebitToBeHandled": {
+      "fr": "Envoi domiciliation bancaire à traiter",
+      "nl": "Verzending domiciliëring, te verwerken"
+    },
+    "request": {
+      "fr": "Demande",
+      "nl": "Aanvraag"
+    },
+    "requestTaxOptimisation": {
+      "fr": "Demande d’optimisation fiscale",
+      "nl": "Vraag tot fiscale optimalisering"
+    },
+    "requestTaxCertificate": {
+      "fr": "Demande de l’attestation fiscale",
+      "nl": "Aanvraag fiscaal attest"
+    },
+    "arbitrationOfTheFunds": {
+      "fr": "Arbitrage des fonds",
+      "nl": "Arbitrage van de fondsen"
+    },
+    "requestNotScheduledWithdrawal": {
+      "fr": "Demande de retrait non planifié",
+      "nl": "Aanvraag niet geplande opname"
+    },
+    "requestPartialRedemption": {
+      "fr": "Demande de rachat partiel",
+      "nl": "Aanvraag gedeeltelijke afkoop"
+    },
+    "requestFullRedemption": {
+      "fr": "Demande de rachat total",
+      "nl": "Aanvraag volledige afkoop"
+    },
+    "requestAdvanceOnPolicy": {
+      "fr": "Demande d’avance de fonds",
+      "nl": "Aanvraag voorschot op polis"
+    },
+    "requestTransferOfTheReserve": {
+      "fr": "Demande de transfert de réserve",
+      "nl": "Aanvraag transfer van de reserve"
+    },
+    "requestPerformanceInMatrimonialPrecautionary": {
+      "fr": "Demande de prestation nuptialité",
+      "nl": "Aanvraag prestatie in huwelijksvoorzorg"
+    },
+    "requestPerformanceInLife": {
+      "fr": "Demande de prestation vie",
+      "nl": "Aanvraag prestatie in leven"
+    },
+    "requestClaimsCertificate": {
+      "fr": "Demande d’une attestation sinistres",
+      "nl": "Aanvraag attest schades"
+    },
+    "requestInsuranceCertificate": {
+      "fr": "Demande carte d'assurance automobile",
+      "nl": "Aanvraag verzekeringsbewijs rijtuig"
+    },
+    "requestContractUpdatedCopy": {
+      "fr": "Demande de copie du contrat actualisé",
+      "nl": "Aanvraag actuele kopij contract"
+    },
+    "requestDischargeNoteDuplicate": {
+      "fr": "Demande de duplicata de quittance comptant ou terme",
+      "nl": "Aanvraag duplicaat kwijting - contante of termijn"
+    },
+    "requestMortgageCreditInset": {
+      "fr": "Demande d’avenant de créance hypothécaire",
+      "nl": "Aanvraag bijvoegsel hypothecair krediet"
+    },
+    "requestFundingCertificate": {
+      "fr": "Demande d’attestation de financement/leasing",
+      "nl": "Aanvraag attest financiering/leasing"
+    },
+    "requestHuntingLiabilityCertificateCopy": {
+      "fr": "Demande duplicata attestation RC Chasse",
+      "nl": "Aanvraag attest duplikaat BA Jacht"
+    },
+    "requestVesselLiabilityCertificate": {
+      "fr": "Demande d’attestation RC Bateau",
+      "nl": "Aanvraag attest BA Vaartuig"
+    },
+    "requestPremiumReview": {
+      "fr": "Demande de révision de la prime",
+      "nl": "Aanvraag herziening premie"
+    },
+    "requestInspection": {
+      "fr": "Demande d’inspection  du bien",
+      "nl": "Aanvraag inspectie pand"
+    },
+    "sentChangeOfPremiumSplitting": {
+      "fr": "Demande de changement du fractionnement",
+      "nl": "Aanvraag wijziging fractionering"
+    },
+    "requestDoCorrectErroneouslyIssuedDocuments": {
+      "fr": "Demande de correction de pièces émises avec erreur(s)",
+      "nl": "Aanvraag van verbetering foutief uitgegeven stukken"
+    },
+    "sentTemporaryReplacementVehicle24HrMax": {
+      "fr": "Communic. remplacement temporaire de véhicule - conforme CG",
+      "nl": "Melding tijdelijke vervanging voertuig - conform AV"
+    },
+    "requestPersonalParticularsOfThePolicyholder": {
+      "fr": "Demande des coordonnées du preneur d'assurance",
+      "nl": "Aanvraag persoonsgegevens verzekeringnemer"
+    },
+    "requestCovernote": {
+      "fr": "Demande d'attestation d'assurance (non obligatoire)",
+      "nl": "Aanvraag (niet verplicht) verzekeringsattest"
+    },
+    "declarationNewBuildingSiteIn10yl": {
+      "fr": "Déclaration nouveau chantier en RC10",
+      "nl": "Aangifte nieuwe werf in BA10"
+    },
+    "sentPolicyholderAddressChange": {
+      "fr": "Envoi du changement adresse preneur",
+      "nl": "Zending wijziging adres verzekeringnemer"
+    },
+    "sentBceCompanyN°Policyholder": {
+      "fr": "Communication BCE n° entreprise preneur",
+      "nl": "Communicatie KBO ondernemingsn° verzekeringnemer"
+    },
+    "infoUpcomingContractChangeAnnouncement": {
+      "fr": "Annonce modification à réaliser par l'intermédiaire",
+      "nl": "Aankondiging wijziging te doen door de tussenpersoon"
+    },
+    "sentChangeInObject_s_AndOrGuarantee_s": {
+      "fr": "Modification objet(s) et/ou garantie(s)",
+      "nl": "Wijziging verzekerd(e) object(en) en/of waarborg(en)"
+    },
+    "sentRenunciationAsByConvention": {
+      "fr": "Envoi renon selon convention",
+      "nl": "Verzending opzeg conform conventie"
+    },
+    "requestControlBodyAppointment": {
+      "fr": "Demande de nomination d’un organisme de contrôle",
+      "nl": "Aanvraag aanstelling van een  controle-orgaan"
+    },
+    "requestProfessionalLiabilityCertificate": {
+      "fr": "Demande d'attestation RC Professionnelle",
+      "nl": "Aanvraag attest BA Beroep"
+    },
+    "bankruptcy": {
+      "fr": "Communication faillite preneur",
+      "nl": "Communicatie faillissement verzekeringnemer"
+    },
+    "requestHuntingLiabilityCertificateCountry": {
+      "fr": "Demande attestation RC Chasse hors-national",
+      "nl": "Aanvraag attest BA Jacht buitenland"
+    },
+    "requestStatisticClaimsWC": {
+      "fr": "Demande statistique sinistres A.T.",
+      "nl": "Aanvraag schadestatistiek A.O."
+    },
+    "requestStatisticClaimsLiability": {
+      "fr": "Demande statistique sinistres RC-Entreprise",
+      "nl": "Aanvraag schadestatistiek BA-Onderneming"
+    },
+    "requestStatisticClaimsFire": {
+      "fr": "Demande statistique sinistres Incendie",
+      "nl": "Aanvraag schadestatistiek Brand"
+    },
+    "requestStatisticClaims": {
+      "fr": "Demande statistique sinistres",
+      "nl": "Aanvraag schadestatistiek"
+    },
+    "applicationCoverProvisional": {
+      "fr": "Demande de couverture provisoire (détails suivront)",
+      "nl": "Aanvraag voorlopige dekking (details volgen)"
+    },
+    "requestContractUpdatedCopyAndRecord": {
+      "fr": "Demande de copie du contrat actualisé et bloc retour",
+      "nl": "Aanvraag actuele kopij contract en antwoordrecord"
+    },
+    "requestMovementsAndStateLifeInvestments": {
+      "fr": "Demande - Mouvements et état - Vie-Investissements",
+      "nl": "Aanvraag - Bewegingen en toestand - Leven-Beleggingen"
+    },
+    "holderAddressVerifiedCorrect": {
+      "fr": "Adresse preneur vérifiée et exacte sans plus",
+      "nl": "Adres v-nemer nagekeken en correct zonder meer"
+    },
+    "requestInsuridDocument": {
+      "fr": "Demande document InsurID",
+      "nl": "Aanvraag InsurID document"
+    },
+    "requestInsuranceCertificateExtension": {
+      "fr": "Demande extension carte d'assurance automobile",
+      "nl": "Aanvraag uitbreiding verzekeringsbewijs rijtuig"
+    },
+    "requestObjectiveLiabilityCertificate": {
+      "fr": "Demande attestation RC Objective",
+      "nl": "Aanvraag attest BA Objectieve"
+    },
+    "othersFreeTekst": {
+      "fr": "DIVERS : Texte libre",
+      "nl": "ALLERLEI : Vrije tekst"
+    }
+  }
+}
