@@ -3025,6 +3025,8 @@ Private Sub cbMonitortUBL_Click()
             documentCode = "Factuur"
         ElseIf Mid(sFile, 1, 2) = "V1" Then
             documentCode = "Creditnota"
+        ElseIf Mid(sFile, 1, 2) = "Q0" Then
+            documentCode = "Premie"
         Else
             documentCode = "??"
         End If

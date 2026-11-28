@@ -553,10 +553,11 @@ Function GetSentReceipt(vDocument As String, asSeller As Integer) As String
                 'check first
                 Dim allowedCheckFound As Integer
                 allowedCheckFound = InStr(rsBuyerRECORD("v410"), "ApplicationResponse")
-                If allowedCheckFound = 0 Then
+                If IsNull(rsBuyerRECORD("v410")) Then
+                    GetSentReceipt = "Leverancier " & Trim(rsBuyerRECORD("A110")) & " " & Trim(rsBuyerRECORD("A100")) & vbCrLf & vbCrLf & "Geen definities gevonden voor een nieuwe leverancier. Gebruik de knop [CheckTools] in Aankoopverrichtingen en vervolgens de knop [Controle Peppol Registratie]."
+                ElseIf allowedCheckFound = 0 Then
                     GetSentReceipt = "Leverancier " & Trim(rsBuyerRECORD("A110")) & " " & Trim(rsBuyerRECORD("A100")) & vbCrLf & vbCrLf & "Aanvaardt geen reacties via Peppol. Gebruik de klassieke wegen (mail, telefoon, brief al dan niet aangetekend)."
                 Else
-                    
                     sentID = Trim(rsBuyerUBL("v408"))
                     If sentID = "" Then
                         GetSentReceipt = "Geen"

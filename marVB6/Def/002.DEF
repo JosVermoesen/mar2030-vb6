@@ -1,11 +1,11 @@
 "7   A110 -","Uniek Codenummer","A",12
+"1   A100","Naam","A",35
 "b   v404","Registratienummer Onderneming","N",20
 "b   A161","Origineel BTW nummer","A",15
-"b   v410 x","Ondersteunde documenten","N",10
 "&R  v016 *","Koppeling Kost- of balansrekening","N",7
+"b   v410 x","Ondersteunde documenten","N",10
 " 97 A10C *","Taalcode","N",1
 " 98 A102","Titelcode","N",1
-"1   A100","Naam","A",35
 "1   A104","Straat","A",30
 "1   A105","Nummer","A",5
 "1   A106","Bus","A",4

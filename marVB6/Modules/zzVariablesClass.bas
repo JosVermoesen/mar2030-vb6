@@ -13,6 +13,37 @@ Private Declare Function ShellExecute _
                             ByVal nShowCmd As Long) _
                             As Long
 
+Public Function GetBase64Str(ByVal sInputFile As String) As String
+    Dim bData() As Byte
+    Dim nFileNum As Integer
+    
+    GetBase64Str = ""
+    ' Step 1: Read the binary data from the input file
+    nFileNum = FreeFile
+    Open sInputFile For Binary As #nFileNum
+        ReDim bData(LOF(nFileNum) - 1)
+        Get #nFileNum, , bData
+    Close #nFileNum
+
+    ' Step 2: Convert the byte array to a Base64 string using MSXML
+    Dim xmlDoc As MSXML2.DOMDocument60
+    Set xmlDoc = New MSXML2.DOMDocument60
+    
+    Dim base64Elem As IXMLDOMElement
+    Set base64Elem = xmlDoc.createElement("BinaryData")
+    
+    ' Assign the binary data to the element.
+    ' MSXML will convert it to Base64 since we specify its DataType property.
+    base64Elem.dataType = "bin.base64"
+    base64Elem.nodeTypedValue = bData
+    
+    Dim base64HereStr As String
+            
+    base64HereStr = base64Elem.text   ' This is the Base64 encoded string
+    GetBase64Str = base64HereStr
+    
+End Function
+
 Function PartRight(theString As String, theLength As Integer) As String
 
     Dim stringLength As Long
