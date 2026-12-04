@@ -302,9 +302,9 @@ Begin VB.Form DirekteVerkoop
       TabCaption(1)   =   "Kettingfacturatie"
       TabPicture(1)   =   "0400001.frx":0326
       Tab(1).ControlEnabled=   0   'False
-      Tab(1).Control(0)=   "cbFactureren"
+      Tab(1).Control(0)=   "lvDetail"
       Tab(1).Control(1)=   "cbSelect"
-      Tab(1).Control(2)=   "lvDetail"
+      Tab(1).Control(2)=   "cbFactureren"
       Tab(1).ControlCount=   3
       TabCaption(2)   =   "Im- en Export"
       TabPicture(2)   =   "0400001.frx":0342
@@ -359,7 +359,6 @@ Begin VB.Form DirekteVerkoop
       End
       Begin VB.CommandButton cbMonitortUBL 
          Caption         =   "&UBL B2B OUT"
-         Enabled         =   0   'False
          Height          =   315
          Left            =   5760
          TabIndex        =   65
@@ -4381,12 +4380,6 @@ If mapNumber > 90 Then
     Me.TextBoxWarningTestCompany.Visible = True
 End If
 
-If CheckAvailableUBL Then
-    Me.cbMonitortUBL.Enabled = True
-Else
-    Me.cbMonitortUBL.Enabled = False
-End If
-
 'supplierElectronicMail
 supplierElectronicMail = Trim(String99(READING, 295))
 If IsValidEmail(supplierElectronicMail) Then
@@ -6692,6 +6685,7 @@ Function CheckCustomerDocuments(customerCode As String) As Boolean
     
 End Function
 
+
 Function GeneratePdf()
 
     On Local Error Resume Next
@@ -6704,19 +6698,4 @@ Function GeneratePdf()
 
 End Function
 
-Function CheckAvailableUBL() As Boolean
 
-    Dim sPath As String
-    Dim sFile As String
-    
-    sPath = LOCATION_COMPANYDATA & "peppol\out\"
-    If Right$(sPath, 1) <> "\" Then sPath = sPath & "\"
-    
-    sFile = Dir$(sPath & "*.xml")          ' first match
-    If sFile = "" Then
-        CheckAvailableUBL = False
-    Else
-        CheckAvailableUBL = True
-    End If
-    
-End Function

@@ -438,6 +438,8 @@ Private Sub cbAfbeelding_Click()
 Dim OnthoudCol As Integer
 Dim OnthoudRow As Integer
 Dim telrow As Long
+Dim printTab As String
+printTab = Space(3)
 
 Msg = "Grafische afdruk van het venster !  Bent U zeker ?" + vbCrLf + vbCrLf
 Msg = Msg + "Kies 'Nee' voor gewone afdruk van alle ingevulde tekstlijnen." + vbCrLf
@@ -449,64 +451,62 @@ Select Case KtrlBox
         'MsgBox "Grafische schermafdruk is tijdelijk niet mogelijk"
         On Error Resume Next
         PrintForm
+        
     Case vbNo
-    MousePointer = 11
-    OnthoudCol = X.Col
-    OnthoudRow = X.Row
+        MousePointer = 11
+        OnthoudCol = X.Col
+        OnthoudRow = X.Row
     
-    PAGE_COUNTER = 0
-    Set Printer = Printers(LijstPrinterNr)
-    On Error Resume Next
-    Printer.PaperBin = LaadTekst(App.Title, "LIJSTPRINTER")
-    Printer.FontName = "Courier New"
-    Printer.FontSize = 12
-    Printer.FontBold = True
+        PAGE_COUNTER = 0
+        Set Printer = Printers(LijstPrinterNr)
+        On Error Resume Next
+        Printer.PaperBin = LaadTekst(App.Title, "LIJSTPRINTER")
+        Printer.FontName = "Courier New"
+        Printer.FontSize = 12
+        Printer.FontBold = True
+            Printer.Print vbCrLf; vbCrLf;
+            Printer.Print printTab; UCase(Mid(Mim.Caption, InStr(Mim.Caption, "[")));
+        Printer.FontBold = False
         Printer.Print vbCrLf; vbCrLf;
-        Printer.Print UCase(Mid(Mim.Caption, InStr(Mim.Caption, "[")));
-    Printer.FontBold = False
-        Printer.Print vbCrLf; vbCrLf;
-        Printer.Print "marINTEGRAAL NT : ";
-    Printer.FontBold = True
-        Printer.Print Xlog.Caption;
-    Printer.FontBold = False
+        Printer.Print printTab; "marINTEGRAAL NT : ";
+        Printer.FontBold = True
+        Printer.Print printTab; Xlog.Caption;
+        Printer.FontBold = False
         Printer.Print vbCrLf;
-        Printer.Print Left(FULL_LINE, 80); vbCrLf;
+        Printer.Print printTab; Left(FULL_LINE, 77); vbCrLf;
     
-    For telrow = 1 To X.Rows - 1
-        X.Row = telrow
-        X.Col = 2
-        If RTrim$(X.text) = "" Then
-        Else
-            X.Col = 1
-            Printer.FontBold = False
-            Printer.Print Tab(1); X.text;
-            Printer.FontBold = True
+        For telrow = 1 To X.Rows - 1
+            X.Row = telrow
             X.Col = 2
-            If Len(X.text) > 40 Then
-                Printer.Print vbCrLf;
-                Printer.Print Tab(1); X.text;
+            If RTrim$(X.text) = "" Then
             Else
-                Printer.Print Tab(40); X.text;
+                X.Col = 1
+                Printer.FontBold = False
+                Printer.Print printTab; X.text;
+                Printer.FontBold = True
+                X.Col = 2
+                If Len(X.text) > 40 Then
+                    Printer.Print vbCrLf;
+                    Printer.Print printTab; X.text;
+                Else
+                    Printer.Print printTab; Tab(43); X.text;
+                End If
+                Printer.Print vbCrLf;
             End If
-            Printer.Print vbCrLf;
-        End If
-    Next
-    Printer.FontBold = False
-        Printer.Print vbCrLf; vbCrLf; "Datum en uur vandaag             : ";
-    Printer.FontBold = True
+        Next
+        Printer.FontBold = False
+        Printer.Print vbCrLf; vbCrLf; printTab; "Datum en uur vandaag             : ";
+        Printer.FontBold = True
         Printer.Print Format(Now, "dd/mm/yyyy hh:mm:ss")
-    On Local Error Resume Next
-    Printer.NewPage
-    Printer.EndDoc
-    X.Col = OnthoudCol
-    X.Row = OnthoudRow
-    MousePointer = 0
-    
+        On Local Error Resume Next
+        Printer.NewPage
+        Printer.EndDoc
+        X.Col = OnthoudCol
+        X.Row = OnthoudRow
+        MousePointer = 0
 End Select
 
 End Sub
-
-
 
 Private Sub CmdDetailJournaal_Click()
 Dim A As String
