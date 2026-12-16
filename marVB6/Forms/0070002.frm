@@ -55,9 +55,7 @@ Begin VB.Form KwijtingDrukken
       TabPicture(1)   =   "0070002.frx":001C
       Tab(1).ControlEnabled=   0   'False
       Tab(1).Control(0)=   "MailDetail"
-      Tab(1).Control(0).Enabled=   0   'False
       Tab(1).Control(1)=   "cbMail"
-      Tab(1).Control(1).Enabled=   0   'False
       Tab(1).ControlCount=   2
       TabCaption(2)   =   "Peppol"
       TabPicture(2)   =   "0070002.frx":0038
@@ -2203,7 +2201,7 @@ For T = 1 To PeppolDetail.Rows - 2
             TaksEnKost = 0
             PaperLess = 0
             If Ktrl Then
-                Stop
+                MsgBox "25" + vSet(vBibTekst(TABLE_CONTRACTS, "#A010 #"), 4) + vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbCrLf & "is niet te vinden.", vbExclamation
             Else
                 RecordToVeld TABLE_VARIOUS
                 If Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) = Val(vBibTekst(TABLE_VARIOUS, "#B010 #")) Then
@@ -2352,11 +2350,12 @@ For T = 1 To PeppolDetail.Rows - 2
         tmpString = rsMAR(TABLE_INVOICES)("v036")
         documentDueDate = Mid(tmpString, 1, 4) + "-" + Mid(tmpString, 5, 2) + "-" + Mid(tmpString, 7, 2)
         
-        If String99(READING, 100) = "1" Then
-            paymentID = rsMAR(TABLE_INVOICES)("v413")
-        Else
+        'STILL TODO Safe premium document code as OGM reference
+        'If String99(READING, 100) = "1" Then
+        '    paymentID = rsMAR(TABLE_INVOICES)("v413")
+        'Else
             paymentID = rsMAR(TABLE_INVOICES)("v033")
-        End If
+        'End If
         paymentTerms = paymentID
                 
         totalForInvoice = Val(rsMAR(TABLE_INVOICES)("v249"))
@@ -2437,7 +2436,8 @@ For T = 1 To PeppolDetail.Rows - 2
         If amountFee + (squareCheckCents / 100) = totalForInvoice Then
         Else
             Debug.Print "Verschil in cijfer? Totaal vierkantscontrole: " & totalForPremium - (squareCheckCents / 100)
-            Stop
+            
+            MsgBox "Verschil in cijfer? Totaal vierkantscontrole: " & totalForPremium - (squareCheckCents / 100)
         End If
     End If
     
@@ -3125,7 +3125,12 @@ Select Case Index
             Ktrl = MsgBox(Msg, 292)
             If Ktrl = vbYes Then
                 InstallPolissen
+                'TODO set date to the first date of the period
                 PaperDetail.SetFocus
+                'For Premium renewals Temporary fake date for first period of selected month
+                TekstInfo(0).text = DATE_TEXT(Left(PERIOD_FROMTO, 8))
+                MIM_GLOBAL_DATE = Me.TekstInfo(0).text
+                Mim.DatumVerwerking.Value = Me.TekstInfo(0).text
             End If
         End If
 End Select

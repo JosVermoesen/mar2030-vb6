@@ -16,6 +16,9 @@
 "3   B090  ","Premie terug te geven (-)","D",10
 "3   B094  ","Commissie terug te geven (-)","D",10
 "3   v065  ","Voorschot schade (-)","D",10
+"b   v405 x","Send Initieel","A",1000
+"b   v406 x","Sent Bevestigd","A",1000
+"b   v408 x","Document reacties","A",1000
 "    v245  ","Gebruikernummer","A",1
 "    v246  ","SysteemDatum en tijd bewerking","A",12
 "    v403  ","Kostenforfait !Paperless","N",12

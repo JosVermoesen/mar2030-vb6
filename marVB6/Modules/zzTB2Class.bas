@@ -25,8 +25,8 @@ Public Function GetICDArrays(ByVal Telebib As String) As Collection
             End If
 
             ICDCode = Split(Mid$(Seg, 5), ":")(0)
-            MOA013 = ""
-            MOA016 = ""
+            MOA013 = "0"
+            MOA016 = "0"
 
             InICD = True
 

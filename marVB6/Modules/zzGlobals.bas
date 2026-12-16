@@ -274,3 +274,5 @@ Public appTitleAndVersion As String
 Public investWarning As Boolean
 Public bankNumberArray() As String
 
+Public useMarSync As Boolean
+

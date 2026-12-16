@@ -24,6 +24,29 @@ Private Function GetNodeText(parentNode As Object, xpath As String) As String
 End Function
 
 
+Public Sub DetectClickOnceShortcut()
+    Dim startMenuPath As String
+    Dim shortcutFile As String
+
+    DoEvents
+    ' Path to the ClickOnce Start Menu folder
+    startMenuPath = Environ("APPDATA") & "\Microsoft\Windows\Start Menu\Programs\Vsoft Administratieve Software"
+
+    ' Search for the .appref-ms file
+    shortcutFile = Dir(startMenuPath & "\*.appref-ms")
+
+    If shortcutFile <> "" Then
+        'MsgBox "ClickOnce shortcut found: " & startMenuPath & "\" & shortcutFile, vbInformation, "Shortcut Detected"
+        If ShellExecuteWithFallback(startMenuPath & "\" & shortcutFile) = False Then
+            MsgBox "Kon bestand niet openen. Raadpleeg ShellHelper.log voor details.", vbExclamation
+        End If
+    Else
+        MsgBox "ClickOnce snelkoppeling voor MarSync niet gevonden in:" & vbCrLf & vbCrLf & startMenuPath, vbExclamation, "Snelkoppeling Niet Gevonden"
+    End If
+    
+End Sub
+
+
 Public Function GetBbaDescription(ByVal BbaCode As String) As String
 
     Select Case BbaCode

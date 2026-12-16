@@ -14,6 +14,14 @@ Begin VB.Form FormB2BAMonitor
    ScaleHeight     =   7275
    ScaleWidth      =   9870
    StartUpPosition =   1  'CenterOwner
+   Begin VB.CommandButton ButtonStartMarSync 
+      Caption         =   "MarSync Openen"
+      Height          =   375
+      Left            =   6540
+      TabIndex        =   13
+      Top             =   120
+      Width           =   1755
+   End
    Begin VB.CommandButton ButtonShowToBookXML 
       Caption         =   "XML Tonen"
       Enabled         =   0   'False
@@ -35,9 +43,9 @@ Begin VB.Form FormB2BAMonitor
    Begin VB.CommandButton ButtonShowPeppolDocTypes 
       Caption         =   "Peppol Document types tonen"
       Height          =   375
-      Left            =   5760
+      Left            =   240
       TabIndex        =   10
-      Top             =   120
+      Top             =   2400
       Width           =   2535
    End
    Begin VB.CommandButton ButtonSentReceiptSeller 
@@ -368,6 +376,19 @@ Public Function Base64Encode_MSXML(ByRef bytes() As Byte) As String
 End Function
 
 
+
+Private Sub ButtonStartMarSync_Click()
+
+    Call DetectClickOnceShortcut
+    ButtonClose_Click
+
+End Sub
+
+Private Sub Form_Load()
+    
+    ButtonStartMarSync.Enabled = useMarSync
+        
+End Sub
 
 Private Sub mfgBooked_Click()
 

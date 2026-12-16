@@ -65,7 +65,7 @@ Begin VB.Form BedrijfOpenen
       Width           =   1215
    End
    Begin VB.OptionButton opLocatie 
-      Caption         =   "Data lokaal"
+      Caption         =   "Data-{Local-First}"
       BeginProperty Font 
          Name            =   "MS Sans Serif"
          Size            =   8.25
@@ -81,7 +81,7 @@ Begin VB.Form BedrijfOpenen
       TabIndex        =   6
       TabStop         =   0   'False
       Top             =   120
-      Width           =   1335
+      Width           =   1875
    End
    Begin VB.TextBox lblLokatie 
       Enabled         =   0   'False
@@ -433,9 +433,11 @@ End If
 If strDataLocatie = "server" Then
     Me.opLocatie(1).Value = True
     Mim.Basis(4).Enabled = False
+    useMarSync = False
 Else
     Me.opLocatie(0).Value = True
     Mim.Basis(4).Enabled = True
+    useMarSync = True
 End If
 
 VSF_PRO = False
@@ -497,11 +499,13 @@ Private Sub opLocatie_Click(Index As Integer)
         BeWaarTekst "BedrijfOpenen", "DataDefault", "server"
         Me.CmbCompactDatabase.Enabled = False
         Mim.Basis(4).Enabled = False
+        useMarSync = False
     Else
         lblLokatie.text = LaadTekst(App.Title, "Bedrijfsinhoudsopgave" & "2025") 'Lokaal is standaard
         BeWaarTekst "BedrijfOpenen", "DataDefault", "lokaal"
         Me.CmbCompactDatabase.Enabled = True
         Mim.Basis(4).Enabled = True
+        useMarSync = True
     End If
     If Err Or Trim$(lblLokatie.text) = "" Then
         SnelHelpPrint "Verbinding controleren en/of instellen a.u.b.", False

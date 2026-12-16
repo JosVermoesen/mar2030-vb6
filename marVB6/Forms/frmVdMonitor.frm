@@ -14,6 +14,14 @@ Begin VB.Form FormB2BVMonitor
    ScaleHeight     =   7200
    ScaleWidth      =   9675
    StartUpPosition =   1  'CenterOwner
+   Begin VB.CommandButton ButtonStartMarSync 
+      Caption         =   "MarSync Openen"
+      Height          =   375
+      Left            =   5580
+      TabIndex        =   10
+      Top             =   120
+      Width           =   1575
+   End
    Begin VB.CommandButton ButtonResponsesToClient 
       Caption         =   "Reacties (van klant)"
       Enabled         =   0   'False
@@ -385,6 +393,19 @@ Private Sub ButtonShowToSendPDF_Click()
 
 End Sub
 
+
+Private Sub ButtonStartMarSync_Click()
+
+    Call DetectClickOnceShortcut
+    ButtonClose_Click
+
+End Sub
+
+Private Sub Form_Load()
+
+    ButtonStartMarSync.Enabled = useMarSync
+        
+End Sub
 
 Private Sub mfgSent_Click()
 

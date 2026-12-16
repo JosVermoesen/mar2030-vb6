@@ -179,7 +179,7 @@ Begin VB.MDIForm Mim
             Strikethrough   =   0   'False
          EndProperty
          CustomFormat    =   "dd/MM/yyyy"
-         Format          =   74186755
+         Format          =   16515075
          CurrentDate     =   39083
          MaxDate         =   58862
          MinDate         =   31168
@@ -387,6 +387,7 @@ Begin VB.MDIForm Mim
       Begin VB.Menu Basis 
          Caption         =   "MarSync Starten"
          Index           =   4
+         Visible         =   0   'False
       End
       Begin VB.Menu Basis 
          Caption         =   "-"
@@ -909,7 +910,7 @@ Begin VB.MDIForm Mim
          Caption         =   "Plesk Hosting"
          Index           =   0
          Begin VB.Menu Hosting 
-            Caption         =   "Obsidian v18.0.80"
+            Caption         =   "Obsidian v18.0.82"
             Index           =   0
          End
          Begin VB.Menu Hosting 
@@ -2872,24 +2873,3 @@ End If
 
 End Sub
 
-Private Sub DetectClickOnceShortcut()
-    Dim startMenuPath As String
-    Dim shortcutFile As String
-
-    DoEvents
-    ' Path to the ClickOnce Start Menu folder
-    startMenuPath = Environ("APPDATA") & "\Microsoft\Windows\Start Menu\Programs\Vsoft Administratieve Software"
-
-    ' Search for the .appref-ms file
-    shortcutFile = Dir(startMenuPath & "\*.appref-ms")
-
-    If shortcutFile <> "" Then
-        'MsgBox "ClickOnce shortcut found: " & startMenuPath & "\" & shortcutFile, vbInformation, "Shortcut Detected"
-        If ShellExecuteWithFallback(startMenuPath & "\" & shortcutFile) = False Then
-            MsgBox "Kon bestand niet openen. Raadpleeg ShellHelper.log voor details.", vbExclamation
-        End If
-    Else
-        MsgBox "ClickOnce snelkoppeling voor MarSync niet gevonden in:" & vbCrLf & vbCrLf & startMenuPath, vbExclamation, "Snelkoppeling Niet Gevonden"
-    End If
-    
-End Sub
