@@ -50,22 +50,22 @@ Begin VB.Form As2TelebibIn
       TabCaption(0)   =   "&AS/2"
       TabPicture(0)   =   "frmAS2Telebib2IN.frx":0000
       Tab(0).ControlEnabled=   0   'False
-      Tab(0).Control(0)=   "cbPrintNote"
-      Tab(0).Control(1)=   "cmdEManueel"
-      Tab(0).Control(2)=   "cmdPManueel"
-      Tab(0).Control(3)=   "cbAS2BerichtType"
-      Tab(0).Control(4)=   "lbBerichten"
-      Tab(0).Control(5)=   "RichTextBox1"
+      Tab(0).Control(0)=   "RichTextBox1"
+      Tab(0).Control(1)=   "lbBerichten"
+      Tab(0).Control(2)=   "cbAS2BerichtType"
+      Tab(0).Control(3)=   "cmdPManueel"
+      Tab(0).Control(4)=   "cmdEManueel"
+      Tab(0).Control(5)=   "cbPrintNote"
       Tab(0).ControlCount=   6
       TabCaption(1)   =   "&Historiek"
       TabPicture(1)   =   "frmAS2Telebib2IN.frx":001C
       Tab(1).ControlEnabled=   0   'False
-      Tab(1).Control(0)=   "cbNogEens"
-      Tab(1).Control(0).Enabled=   0   'False
-      Tab(1).Control(1)=   "lbBerichtenHistoriek"
+      Tab(1).Control(0)=   "RichTextBoxHistoriek"
+      Tab(1).Control(1)=   "cbAS2BerichtTypeHistoriek"
       Tab(1).Control(2)=   "KeuzeInfo(0)"
-      Tab(1).Control(3)=   "cbAS2BerichtTypeHistoriek"
-      Tab(1).Control(4)=   "RichTextBoxHistoriek"
+      Tab(1).Control(3)=   "lbBerichtenHistoriek"
+      Tab(1).Control(4)=   "cbNogEens"
+      Tab(1).Control(4).Enabled=   0   'False
       Tab(1).ControlCount=   5
       TabCaption(2)   =   "GBO"
       TabPicture(2)   =   "frmAS2Telebib2IN.frx":0038
@@ -92,22 +92,22 @@ Begin VB.Form As2TelebibIn
       TabCaption(3)   =   "MailBox"
       TabPicture(3)   =   "frmAS2Telebib2IN.frx":0054
       Tab(3).ControlEnabled=   0   'False
-      Tab(3).Control(0)=   "tbTelRetours"
-      Tab(3).Control(1)=   "cbMailManueel"
-      Tab(3).Control(2)=   "txtMailBox"
-      Tab(3).Control(3)=   "cbFetch"
-      Tab(3).Control(4)=   "cbMailBerichten"
-      Tab(3).Control(5)=   "rtbMail"
-      Tab(3).Control(6)=   "Label3"
-      Tab(3).Control(7)=   "Label2"
+      Tab(3).Control(0)=   "Label2"
+      Tab(3).Control(1)=   "Label3"
+      Tab(3).Control(2)=   "rtbMail"
+      Tab(3).Control(3)=   "cbMailBerichten"
+      Tab(3).Control(4)=   "cbFetch"
+      Tab(3).Control(5)=   "txtMailBox"
+      Tab(3).Control(6)=   "cbMailManueel"
+      Tab(3).Control(7)=   "tbTelRetours"
       Tab(3).ControlCount=   8
       TabCaption(4)   =   "AS/2 no Outlook"
       TabPicture(4)   =   "frmAS2Telebib2IN.frx":0070
       Tab(4).ControlEnabled=   0   'False
-      Tab(4).Control(0)=   "cbASWEB"
-      Tab(4).Control(1)=   "aswebcbFile"
-      Tab(4).Control(2)=   "RichTextBox3"
-      Tab(4).Control(3)=   "Label1(5)"
+      Tab(4).Control(0)=   "Label1(5)"
+      Tab(4).Control(1)=   "RichTextBox3"
+      Tab(4).Control(2)=   "aswebcbFile"
+      Tab(4).Control(3)=   "cbASWEB"
       Tab(4).ControlCount=   4
       Begin VB.CommandButton cbASWEB 
          Caption         =   "Verwerken"
@@ -355,6 +355,7 @@ Begin VB.Form As2TelebibIn
          _ExtentX        =   16748
          _ExtentY        =   3625
          _Version        =   393217
+         Enabled         =   -1  'True
          ReadOnly        =   -1  'True
          ScrollBars      =   3
          AutoVerbMenu    =   -1  'True
@@ -369,6 +370,7 @@ Begin VB.Form As2TelebibIn
          _ExtentX        =   16325
          _ExtentY        =   3519
          _Version        =   393217
+         Enabled         =   -1  'True
          ReadOnly        =   -1  'True
          ScrollBars      =   3
          AutoVerbMenu    =   -1  'True
@@ -383,6 +385,7 @@ Begin VB.Form As2TelebibIn
          _ExtentX        =   16536
          _ExtentY        =   4260
          _Version        =   393217
+         Enabled         =   -1  'True
          ReadOnly        =   -1  'True
          ScrollBars      =   3
          AutoVerbMenu    =   -1  'True
@@ -397,6 +400,7 @@ Begin VB.Form As2TelebibIn
          _ExtentX        =   16748
          _ExtentY        =   4895
          _Version        =   393217
+         Enabled         =   -1  'True
          ReadOnly        =   -1  'True
          ScrollBars      =   3
          AutoVerbMenu    =   -1  'True
@@ -411,6 +415,7 @@ Begin VB.Form As2TelebibIn
          _ExtentX        =   16536
          _ExtentY        =   4260
          _Version        =   393217
+         Enabled         =   -1  'True
          ReadOnly        =   -1  'True
          ScrollBars      =   3
          AutoVerbMenu    =   -1  'True
@@ -586,8 +591,6 @@ Dim Bedrag7 As Double
 Dim Bedrag8 As Double
 Dim Bedrag9 As Double
 
-
-
 Dim FlAsIn As Integer
 Dim FlAsNet As Integer
 Dim FlSchrijfWeg As Integer
@@ -634,15 +637,15 @@ Private Sub aswebcbFile_Click()
 
 On Local Error Resume Next
     Mim.Teken.InitDir = aswebDIR
-    Mim.Teken.filename = aswebDIR & aswebFILE
+    Mim.Teken.fileName = aswebDIR & aswebFILE
     Mim.Teken.ShowOpen
     If Err Then
-        Mim.Teken.filename = " "
+        Mim.Teken.fileName = " "
     End If
-    If Mim.Teken.filename = "" Then
+    If Mim.Teken.fileName = "" Then
         Exit Sub
-    ElseIf Mim.Teken.filename <> aswebDIR Then
-        aswebDIR = UCase(Mim.Teken.filename)
+    ElseIf Mim.Teken.fileName <> aswebDIR Then
+        aswebDIR = UCase(Mim.Teken.fileName)
         aswebDIR = Left(aswebDIR, InStr(aswebDIR, aswebFILE) - 1)
         BeWaarTekst App.Title, "aswebDIR", aswebDIR
         Label1(5).Caption = aswebDIR & aswebFILE
@@ -743,15 +746,15 @@ Private Sub cbFile_Click()
 
     On Local Error Resume Next
     Mim.Teken.InitDir = gboDIR
-    Mim.Teken.filename = gboDIR & gboFILE
+    Mim.Teken.fileName = gboDIR & gboFILE
     Mim.Teken.ShowOpen
     If Err Then
-        Mim.Teken.filename = " "
+        Mim.Teken.fileName = " "
     End If
-    If Mim.Teken.filename = "" Then
+    If Mim.Teken.fileName = "" Then
         Exit Sub
-    ElseIf Mim.Teken.filename <> gboDIR Then
-        gboDIR = UCase(Mim.Teken.filename)
+    ElseIf Mim.Teken.fileName <> gboDIR Then
+        gboDIR = UCase(Mim.Teken.fileName)
         gboDIR = Left(gboDIR, InStr(gboDIR, gboFILE) - 1)
         BeWaarTekst App.Title, "gboDIR", gboDIR
         Label1(4).Caption = gboDIR & gboFILE
@@ -2901,3 +2904,36 @@ mailLogon:
 'Return
 
 End Sub
+
+Private Sub RefreshReference()
+    
+    Dim groupCode As String
+    
+    Select Case Left(document_Key, 2)
+        Case "Q0": groupCode = "2"
+        
+        Case Else
+            MsgBox Left(document_Key, 2) & " is not allowed"
+            Exit Sub
+    End Select
+    
+    Dim ReferteTxt As String
+    Dim ReferteTxtNoFormat As String
+    
+    Dim dPip As Double
+    Dim recordAsString As String
+    Dim chk As String
+    
+    ReferteTxtNoFormat = groupCode & Mid$(document_Key, 3, 2) & Mid$(document_Key, 5, 4) & Mid$(document_Key, 9) & "xx"
+    ReferteTxt = "+++" + groupCode + Mid(document_Key, 3, 2) + "/" + Mid(document_Key, 5, 4) + "/" + Mid(document_Key, 9) + "xx+++"
+        
+    dPip = Val(Mid$(ReferteTxt, 4, 3) & Mid$(ReferteTxt, 8, 4) & Mid$(ReferteTxt, 13, 3))
+    chk = Format$(dPip - Int(dPip / 97) * 97, "00")
+    If chk = "00" Then chk = "97"
+
+    Mid$(ReferteTxt, 16, 2) = chk
+    Mid$(ReferteTxtNoFormat, 11, 2) = chk
+        
+End Sub
+
+

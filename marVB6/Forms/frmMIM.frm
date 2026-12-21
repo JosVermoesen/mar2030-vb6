@@ -179,7 +179,7 @@ Begin VB.MDIForm Mim
             Strikethrough   =   0   'False
          EndProperty
          CustomFormat    =   "dd/MM/yyyy"
-         Format          =   16515075
+         Format          =   16580611
          CurrentDate     =   39083
          MaxDate         =   58862
          MinDate         =   31168
@@ -1401,14 +1401,21 @@ Select Case Index
         End If
         
     Case 12
-        returnResult = ConvertDocNumbersToOGM
-        If returnResult = False Then
-            MsgBox "Er ging iets fout, probeer opnieuw", vbExclamation
-        Else
-            MsgBox "Omwerking met succes", vbInformation
+
+        Msg = "Afhankelijk van de snelheid van uw PC zal dit een of meerdere minuten duren." & vbLf
+        Msg = Msg & "Volg in de balk onderaan" & vbLf & vbLf
+        Msg = Msg & "Alle aankoop- en verkoopdocumenten tevens voorstellen als OGM in veld v415" & vbLf & vbLf
+        Msg = Msg & "Bent U zeker?"
+        KtrlBox = MsgBox(Msg, vbQuestion + vbYesNo + vbDefaultButton2)
+        If KtrlBox = vbYes Then
+            returnResult = ConvertDocNumbersToOGM
+            If returnResult = False Then
+                MsgBox "Er ging iets fout, probeer opnieuw", vbExclamation
+            Else
+                MsgBox "Omwerking met succes", vbInformation
+            End If
         End If
-                       
-End Select
+    End Select
 
 ErrorJump:
 Exit Sub

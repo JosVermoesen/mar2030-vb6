@@ -439,9 +439,6 @@ EH:
 End Function
 
 
-
-
-
 Public Function ConvertDocNumbersToOGM() As Boolean
     On Error GoTo EH
 

@@ -511,6 +511,10 @@ DefInt A-Z
 'PEPPOL
 Dim contractID As String
 Dim documentNumber As String
+Dim document_Key As String
+Dim document_OGM As String
+Dim document_OGM_NoFormat As String
+
 Dim documentDate As String
 Dim documentDueDate  As String
 Dim clientNumber As String
@@ -2095,260 +2099,258 @@ supplierElectronicMail = Trim(String99(READING, 295))
 supplierIBAN = Trim(String99(READING, 293))
 supplierBIC = Trim(String99(READING, 294))
 
-For T = 1 To PeppolDetail.Rows - 2
-    PeppolDetail.Row = T
-    PeppolDetail.Col = 1
-    datumVerval = PeppolDetail.text
-    PeppolDetail.Col = 0
-    PolisNummer = PeppolDetail.text
-    bGet TABLE_CONTRACTS, 0, PolisNummer
-    If Ktrl Then
-        MsgBox "Stop"
-    Else
-        RecordToVeld TABLE_CONTRACTS
-        contractID = rsMAR(TABLE_CONTRACTS)("A000")
-    End If
+
+    For T = 1 To PeppolDetail.Rows - 2
+        PeppolDetail.Row = T
+        PeppolDetail.Col = 1
+        datumVerval = PeppolDetail.text
+        PeppolDetail.Col = 0
+        PolisNummer = PeppolDetail.text
+        bGet TABLE_CONTRACTS, 0, PolisNummer
+        If Ktrl Then
+            MsgBox "Stop"
+        Else
+            RecordToVeld TABLE_CONTRACTS
+            contractID = rsMAR(TABLE_CONTRACTS)("A000")
+        End If
     
-    If Left(KeuzeInfo(0).text, 1) = "1" Then
-        'If Detail.Value <> 0 Then
-        '    teldetail = 0
-        '    TotaalBEF = 0
-        '    TotaalEUR = 0
-        'End If
-    End If
-    
-    If KlantNummer = vSet(vBibTekst(TABLE_CONTRACTS, "#A110 #"), 12) Then
-        telDetail = telDetail + 1
+        If KlantNummer = vSet(vBibTekst(TABLE_CONTRACTS, "#A110 #"), 12) Then
+            telDetail = telDetail + 1
         
-        '2009: een per blad forceren!
-        'If TelDetail > 3 Then
-            XX = DrukAf
+            '2009: een per blad forceren!
+            'If TelDetail > 3 Then
+                XX = DrukAf
+                telDetail = 0
+                TotaalBEF = 0
+                TotaalEUR = 0
+                If Me.cbPdfDetail.Value = vbChecked Then
+                    ktrlBOOL = Mim.Report.PageBreak
+                    'Stop
+                End If
+            'End If
+        ElseIf KlantNummer = Space$(12) Then
+            telDetail = 0
+            TotaalBEF = 0
+            TotaalEUR = 0
+        Else
+            DrukAf
             telDetail = 0
             TotaalBEF = 0
             TotaalEUR = 0
             If Me.cbPdfDetail.Value = vbChecked Then
                 ktrlBOOL = Mim.Report.PageBreak
-                'Stop
             End If
-        'End If
-    ElseIf KlantNummer = Space$(12) Then
-        telDetail = 0
-        TotaalBEF = 0
-        TotaalEUR = 0
-    Else
-       DrukAf
-       telDetail = 0
-       TotaalBEF = 0
-       TotaalEUR = 0
-       If Me.cbPdfDetail.Value = vbChecked Then
-           ktrlBOOL = Mim.Report.PageBreak
-       End If
-    End If
-
-    bGet TABLE_CUSTOMERS, 0, vBibTekst(TABLE_CONTRACTS, "#A110 #")
-    If Ktrl Then
-        MsgBox "stop"
-    Else
-        RecordToVeld TABLE_CUSTOMERS
-        clientNumber = Trim(vBibTekst(TABLE_CUSTOMERS, "#A110 #"))
-        ' TAALCODE TODO
-        If Val(vBibTekst(TABLE_CUSTOMERS, "#A10C #")) <> KeuzeInfo(1).ListIndex + 1 Then
-            KeuzeInfo(1).ListIndex = Val(vBibTekst(TABLE_CUSTOMERS, "#A10C #")) - 1
         End If
-        customerRegistrationId = Trim(vBibTekst(TABLE_CUSTOMERS, "#v404 #"))
-        customerRegistrationName = Trim(vBibTekst(TABLE_CUSTOMERS, "#A100 #"))
-        customerRegistrationName = CheckforAmp(customerRegistrationName)
-        customerStreetName = Trim(vBibTekst(TABLE_CUSTOMERS, "#A104 #") + " " + vBibTekst(TABLE_CUSTOMERS, "#A105 #") + " " + vBibTekst(TABLE_CUSTOMERS, "#A106 #"))
-        customerStreetName = CheckforAmp(customerStreetName)
-        customerCityName = Trim(vBibTekst(TABLE_CUSTOMERS, "#A108 #"))
-        customerPostalZone = Trim(vBibTekst(TABLE_CUSTOMERS, "#A107 #"))
-        customerCountryCode = Trim(vBibTekst(TABLE_CUSTOMERS, "#v150 #"))
-        customerOriginalVatNumber = Trim(vBibTekst(TABLE_CUSTOMERS, "#A161 #"))
-        customerEUVatNumber = customerCountryCode + customerOriginalVatNumber
-        customerTaxScheme = "VAT"
-        'customerElectronicMail = Trim(vBibTekst(TABLE_CUSTOMERS, "#v224 #"))
-    End If
-        
-    bGet TABLE_SUPPLIERS, 0, "CO" + vBibTekst(TABLE_CONTRACTS, "#A010 #")
-    If Ktrl Then
-    Else
-        RecordToVeld TABLE_SUPPLIERS
-    End If
-    
-    Select Case KeuzeInfo(0).ListIndex
-        Case 1 To 4
-            Select Case Left(KeuzeInfo(1).text, 1)
-                Case "1"
-                              SDTitel = "Compagnie   " + Space$(14)
-                    SDTitel = SDTitel + "Déscription " + Space$(19)
-                    SDTitel = SDTitel + "BM / INDEX  " + vbCrLf
-                    SDTitel = SDTitel + "Contrat n°   " + Space$(13)
-                    SDTitel = SDTitel + "Détail" + Space$(25)
-                    SDTitel = SDTitel + "Echéan.    "
-                    SDTitel = UCase$(SDTitel)
-                Case "2", "3", "4"
-                              SDTitel = "Maatschappij" + Space$(14)
-                    SDTitel = SDTitel + "Omschrijving" + Space$(19)
-                    SDTitel = SDTitel + "BM / INDEX " + vbCrLf
-                    SDTitel = SDTitel + "Contract nr. " + Space$(13)
-                    SDTitel = SDTitel + "Detail" + Space$(25)
-                    SDTitel = SDTitel + "Val.dag "
-                    SDTitel = UCase$(SDTitel)
-            End Select
 
-            bGet TABLE_VARIOUS, 1, "25" + vSet(vBibTekst(TABLE_CONTRACTS, "#A010 #"), 4) + vBibTekst(TABLE_CONTRACTS, "#A000 #")
-            IndexBM = "  --  "
-            TaksEnKost = 0
-            PaperLess = 0
-            If Ktrl Then
-                MsgBox "25" + vSet(vBibTekst(TABLE_CONTRACTS, "#A010 #"), 4) + vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbCrLf & "is niet te vinden.", vbExclamation
-            Else
-                RecordToVeld TABLE_VARIOUS
-                If Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) = Val(vBibTekst(TABLE_VARIOUS, "#B010 #")) Then
-                    TaksEnKost = Val(vBibTekst(TABLE_VARIOUS, "#B011 #"))
-                    BrutoPremie = Val(vBibTekst(TABLE_VARIOUS, "#B013 #"))
-                    PaperLess = Val(vBibTekst(TABLE_CONTRACTS, "#v403 #"))
-                End If
-                If Left(vBibTekst(TABLE_CONTRACTS, "#v223 #"), 1) = "5" Then
-                    CrText = vBibTekst(TABLE_VARIOUS, "#5315 #")
-                    'BM voor huidige premie BA
-                    If Trim$(CrText) = "" Then
-                    Else
-                        IndexBM = Format(Val(CrText), "00")
-                    End If
+        bGet TABLE_CUSTOMERS, 0, vBibTekst(TABLE_CONTRACTS, "#A110 #")
+        If Ktrl Then
+            MsgBox "stop"
+        Else
+            RecordToVeld TABLE_CUSTOMERS
+            clientNumber = Trim(vBibTekst(TABLE_CUSTOMERS, "#A110 #"))
+            ' TAALCODE TODO
+            If Val(vBibTekst(TABLE_CUSTOMERS, "#A10C #")) <> KeuzeInfo(1).ListIndex + 1 Then
+                KeuzeInfo(1).ListIndex = Val(vBibTekst(TABLE_CUSTOMERS, "#A10C #")) - 1
+            End If
+            customerRegistrationId = Trim(vBibTekst(TABLE_CUSTOMERS, "#v404 #"))
+            customerRegistrationName = Trim(vBibTekst(TABLE_CUSTOMERS, "#A100 #"))
+            customerRegistrationName = CheckforAmp(customerRegistrationName)
+            customerStreetName = Trim(vBibTekst(TABLE_CUSTOMERS, "#A104 #") + " " + vBibTekst(TABLE_CUSTOMERS, "#A105 #") + " " + vBibTekst(TABLE_CUSTOMERS, "#A106 #"))
+            customerStreetName = CheckforAmp(customerStreetName)
+            customerCityName = Trim(vBibTekst(TABLE_CUSTOMERS, "#A108 #"))
+            customerPostalZone = Trim(vBibTekst(TABLE_CUSTOMERS, "#A107 #"))
+            customerCountryCode = Trim(vBibTekst(TABLE_CUSTOMERS, "#v150 #"))
+            customerOriginalVatNumber = Trim(vBibTekst(TABLE_CUSTOMERS, "#A161 #"))
+            customerEUVatNumber = customerCountryCode + customerOriginalVatNumber
+            customerTaxScheme = "VAT"
+            'customerElectronicMail = Trim(vBibTekst(TABLE_CUSTOMERS, "#v224 #"))
+        End If
+        
+        bGet TABLE_SUPPLIERS, 0, "CO" + vBibTekst(TABLE_CONTRACTS, "#A010 #")
+        If Ktrl Then
+        Else
+            RecordToVeld TABLE_SUPPLIERS
+        End If
+        
+        Select Case KeuzeInfo(0).ListIndex
+            Case 1 To 4
+                Select Case Left(KeuzeInfo(1).text, 1)
+                    Case "1"
+                                SDTitel = "Compagnie   " + Space$(14)
+                        SDTitel = SDTitel + "Déscription " + Space$(19)
+                        SDTitel = SDTitel + "BM / INDEX  " + vbCrLf
+                        SDTitel = SDTitel + "Contrat n°   " + Space$(13)
+                        SDTitel = SDTitel + "Détail" + Space$(25)
+                        SDTitel = SDTitel + "Echéan.    "
+                        SDTitel = UCase$(SDTitel)
+                    Case "2", "3", "4"
+                                SDTitel = "Maatschappij" + Space$(14)
+                        SDTitel = SDTitel + "Omschrijving" + Space$(19)
+                        SDTitel = SDTitel + "BM / INDEX " + vbCrLf
+                        SDTitel = SDTitel + "Contract nr. " + Space$(13)
+                        SDTitel = SDTitel + "Detail" + Space$(25)
+                        SDTitel = SDTitel + "Val.dag "
+                        SDTitel = UCase$(SDTitel)
+                End Select
+    
+                bGet TABLE_VARIOUS, 1, "25" + vSet(vBibTekst(TABLE_CONTRACTS, "#A010 #"), 4) + vBibTekst(TABLE_CONTRACTS, "#A000 #")
+                IndexBM = "  --  "
+                TaksEnKost = 0
+                PaperLess = 0
+                If Ktrl Then
+                    MsgBox "25" + vSet(vBibTekst(TABLE_CONTRACTS, "#A010 #"), 4) + vBibTekst(TABLE_CONTRACTS, "#A000 #") & vbCrLf & "is niet te vinden.", vbExclamation
                 Else
-                    'controle aanwezigheid index
-                    CrText = vBibTekst(TABLE_VARIOUS, "#AW.R #")
-                    On Error Resume Next
-                    If CDbl(CrText) > 99 Then
-                        IndexBM = CrText
+                    RecordToVeld TABLE_VARIOUS
+                    If Val(vBibTekst(TABLE_CONTRACTS, "#B010 #")) = Val(vBibTekst(TABLE_VARIOUS, "#B010 #")) Then
+                        TaksEnKost = Val(vBibTekst(TABLE_VARIOUS, "#B011 #"))
+                        BrutoPremie = Val(vBibTekst(TABLE_VARIOUS, "#B013 #"))
+                        PaperLess = Val(vBibTekst(TABLE_CONTRACTS, "#v403 #"))
+                    End If
+                    If Left(vBibTekst(TABLE_CONTRACTS, "#v223 #"), 1) = "5" Then
+                        CrText = vBibTekst(TABLE_VARIOUS, "#5315 #")
+                        'BM voor huidige premie BA
+                        If Trim$(CrText) = "" Then
+                        Else
+                            IndexBM = Format(Val(CrText), "00")
+                        End If
                     Else
-                        IndexBM = Format(Val(CrText) / 100, "000.00")
+                        'controle aanwezigheid index
+                        CrText = vBibTekst(TABLE_VARIOUS, "#AW.R #")
+                        On Error Resume Next
+                        If CDbl(CrText) > 99 Then
+                            IndexBM = CrText
+                        Else
+                            IndexBM = Format(Val(CrText) / 100, "000.00")
+                        End If
                     End If
                 End If
-            End If
-                 
-                                SDLijn(telDetail) = vSet(vBibTekst(TABLE_SUPPLIERS, "#A100 #"), 25) + " "
-            SDLijn(telDetail) = SDLijn(telDetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#vs99 #"), 30) + " "
-            SDLijn(telDetail) = SDLijn(telDetail) + IndexBM + vbCrLf
-            'SDLijn(teldetail) = SDLijn(teldetail) + vSet(Mid(fmarBoxText("914", Val(KeuzeInfo(1)), vBibTekst(TABLE_CONTRACTS, "#A325 #")), 4), 14)
-            If Val(vBibTekst(TABLE_CONTRACTS, "#A325 #")) > 7 Then
-                isDOM = True
-            Else
-                isDOM = False
-            End If
-       
-            If IsNull(rsMAR(TABLE_CONTRACTS)("e069")) Then
-                BedragEUR = Val(rsMAR(TABLE_CONTRACTS)("B010"))
-            Else
-                BedragEUR = Val(rsMAR(TABLE_CONTRACTS)("B010")) + Val(rsMAR(TABLE_CONTRACTS)("e069")) + Val(vBibTekst(TABLE_CONTRACTS, "#v403 #"))
-            End If
-            BedragBEF = Round(BedragEUR * EURO)
-            datKwijting = vSet(Mid(vBibTekst(TABLE_CONTRACTS, "#AW_2 #"), 7, 2), 2) + "/" + vSet(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 2) + "/" + Right(MIM_GLOBAL_DATE, 4)
-            
-            SDLijn(telDetail) = SDLijn(telDetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#A000 #"), 12) + Space$(14)
-            SDLijn(telDetail) = SDLijn(telDetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#vs98 #"), 30) + " "
-            SDLijn(telDetail) = SDLijn(telDetail) + datKwijting
-                        
-            TotaalBEF = TotaalBEF + BedragBEF
-            TotaalEUR = TotaalEUR + BedragEUR
-
-            If DetailVeld.Visible = True And DetailVeld.Value = 1 Then
-                ReferteTxt = vBibTekst(TABLE_CONTRACTS, "#vs98 #")
-            Else
-                ReferteTxt = "+++" + Format(telDetail + 1) + Format(Val(vBibTekst(TABLE_CONTRACTS, "#v164 #")), "00") + "/" + Mid(KlantNummer, 1, 4) + "/0" + Mid(KlantNummer, 5, 2) + "xx+++"
-                dPip = Val(Mid(ReferteTxt, 4, 3) + Mid(ReferteTxt, 8, 4) + Mid(ReferteTxt, 13, 3))
-                Mid(ReferteTxt, 16, 2) = Format(dPip - Int(dPip / 97) * 97, "00")
-                If Mid(ReferteTxt, 16, 2) = "00" Then
-                    Mid(ReferteTxt, 16, 2) = "97"
+                    
+                                    SDLijn(telDetail) = vSet(vBibTekst(TABLE_SUPPLIERS, "#A100 #"), 25) + " "
+                SDLijn(telDetail) = SDLijn(telDetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#vs99 #"), 30) + " "
+                SDLijn(telDetail) = SDLijn(telDetail) + IndexBM + vbCrLf
+                'SDLijn(teldetail) = SDLijn(teldetail) + vSet(Mid(fmarBoxText("914", Val(KeuzeInfo(1)), vBibTekst(TABLE_CONTRACTS, "#A325 #")), 4), 14)
+                If Val(vBibTekst(TABLE_CONTRACTS, "#A325 #")) > 7 Then
+                    isDOM = True
+                Else
+                    isDOM = False
                 End If
-            End If
-        Case 5
-            If bhEuro Then
-                TotaalEUR = Val(TekstInfo(4))
-                TotaalBEF = Round(TotaalEUR * EURO)
-            Else
-                TotaalBEF = Val(TekstInfo(4))
-                TotaalEUR = Round(TotaalBEF / EURO, 2)
-            End If
-            ReferteTxt = TekstInfo(5)
-        Case Else
-            MsgBox "STOP"
-    End Select
-
-    If Mim.Report.IsOpen = True Then
-        Mim.Report.CloseDoc
-    End If
-        
-    With Mim.Report
-        .OpenDoc
-        .Author = Trim(String99(READING, 46))
-        .GUILanguage = 3 'Nederlands
-        .Title = "VerkoopDocument"
-    End With
-    With Mim.Report
-        .FontName = "Courier New"
-        .FontSize = 10
-        .TextBold = True
-        .TextColor = 0 'zwart
-        .nTopMargin = 1
-        .nLeftMargin = 0.5
-        .nRightMargin = 0.5
-        .PenSize = 0.01
-    End With
-    
-    DrukAf
-    
-    idClient = Trim(rsMAR(TABLE_CUSTOMERS)("A110"))
-    If Not IsNull(rsMAR(TABLE_CUSTOMERS)("g101")) Then voorkeurg101 = Trim(rsMAR(TABLE_CUSTOMERS)("g101"))
-    
-    idDocument = Trim(PolisNummer)
-    
-    'always start with a copy in io map
-    PeppolDetail.Col = 5
-    idPdf = PeppolDetail.text + "-" + idClient + ".pdf"
-    Mim.Report.WriteDoc (locPOSTVAKIN & "\" & idPdf)
-    If Mim.Report.IsOpen = True Then
-        Mim.Report.CloseDoc
-    End If
-    
-    PeppolDetail.Col = 6
-        
-    Dim dummyTelebib As String
-    Dim c As Collection
-    Set c = GetICDArrays(PeppolDetail.text)
-    
-    Dim outOfDateSince As String
-    outOfDateSince = ""
+       
+                If IsNull(rsMAR(TABLE_CONTRACTS)("e069")) Then
+                    BedragEUR = Val(rsMAR(TABLE_CONTRACTS)("B010"))
+                Else
+                    BedragEUR = Val(rsMAR(TABLE_CONTRACTS)("B010")) + Val(rsMAR(TABLE_CONTRACTS)("e069")) + Val(vBibTekst(TABLE_CONTRACTS, "#v403 #"))
+                End If
+                BedragBEF = Round(BedragEUR * EURO)
+                datKwijting = vSet(Mid(vBibTekst(TABLE_CONTRACTS, "#AW_2 #"), 7, 2), 2) + "/" + vSet(vBibTekst(TABLE_CONTRACTS, "#v164 #"), 2) + "/" + Right(MIM_GLOBAL_DATE, 4)
             
-    Dim squareCheckCents As Long
-    Dim valueV1Cents As Long
-    Dim valueV2Cents As Long
-    
-    squareCheckCents = 0
-    
-    Dim i As Long
-    Dim v As Variant
-    Dim dummyLine As String
-    
-    Dim totalForPremium As Double
-    Dim amountFee As Double
-    Dim totalPremiumForGaranty As Double
+                SDLijn(telDetail) = SDLijn(telDetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#A000 #"), 12) + Space$(14)
+                SDLijn(telDetail) = SDLijn(telDetail) + vSet(vBibTekst(TABLE_CONTRACTS, "#vs98 #"), 30) + " "
+                SDLijn(telDetail) = SDLijn(telDetail) + datKwijting
                         
-    PremiumDetail.Clear
-    PeppolDetail.Col = 5
-    documentNumber = PeppolDetail.text
-    bGet TABLE_INVOICES, 0, documentNumber
-    If Ktrl Then
-        MsgBox "Stop " & documentNumber & " niet gevonden", vbCritical
-    Else
-        RecordToVeld TABLE_INVOICES
-        'start checking totalpremium and fee, should be the same on invoice record and contract record
-        documentNumber = rsMAR(TABLE_INVOICES)("v033")
-        tmpString = rsMAR(TABLE_INVOICES)("v035")
-        documentDate = Mid(tmpString, 1, 4) + "-" + Mid(tmpString, 5, 2) + "-" + Mid(tmpString, 7, 2)
-        tmpString = rsMAR(TABLE_INVOICES)("v036")
-        documentDueDate = Mid(tmpString, 1, 4) + "-" + Mid(tmpString, 5, 2) + "-" + Mid(tmpString, 7, 2)
+                TotaalBEF = TotaalBEF + BedragBEF
+                TotaalEUR = TotaalEUR + BedragEUR
+
+                PeppolDetail.Col = 5
+                documentNumber = PeppolDetail.text
+                bGet TABLE_INVOICES, 0, documentNumber
+                If Ktrl Then
+                    MsgBox "Stop " & documentNumber & " niet gevonden", vbCritical
+                Else
+                    RecordToVeld TABLE_INVOICES
+                    ReferteTxt = Trim(rsMAR(TABLE_INVOICES)("v413"))
+                    ReferteTxt = "+++" + Left(ReferteTxt, 3) + "/" + Mid(ReferteTxt, 4, 4) + "/" + Mid(ReferteTxt, 8, 5) + "+++"
+                End If
+            
+            Case 5
+                If bhEuro Then
+                    TotaalEUR = Val(TekstInfo(4))
+                    TotaalBEF = Round(TotaalEUR * EURO)
+                Else
+                    TotaalBEF = Val(TekstInfo(4))
+                    TotaalEUR = Round(TotaalBEF / EURO, 2)
+                End If
+                ReferteTxt = TekstInfo(5)
+            Case Else
+                MsgBox "STOP"
+        End Select
+
+        If Mim.Report.IsOpen = True Then
+            Mim.Report.CloseDoc
+        End If
+            
+        With Mim.Report
+            .OpenDoc
+            .Author = Trim(String99(READING, 46))
+            .GUILanguage = 3 'Nederlands
+            .Title = "VerkoopDocument"
+        End With
+        With Mim.Report
+            .FontName = "Courier New"
+            .FontSize = 10
+            .TextBold = True
+            .TextColor = 0 'zwart
+            .nTopMargin = 1
+            .nLeftMargin = 0.5
+            .nRightMargin = 0.5
+            .PenSize = 0.01
+        End With
+        
+        DrukAf
+    
+        idClient = Trim(rsMAR(TABLE_CUSTOMERS)("A110"))
+        If Not IsNull(rsMAR(TABLE_CUSTOMERS)("g101")) Then voorkeurg101 = Trim(rsMAR(TABLE_CUSTOMERS)("g101"))
+    
+        idDocument = Trim(PolisNummer)
+    
+        'always start with a copy in io map
+        PeppolDetail.Col = 5
+        idPdf = PeppolDetail.text + "-" + idClient + ".pdf"
+        Mim.Report.WriteDoc (locPOSTVAKIN & "\" & idPdf)
+        If Mim.Report.IsOpen = True Then
+            Mim.Report.CloseDoc
+        End If
+    
+        PeppolDetail.Col = 6
+        
+        Dim dummyTelebib As String
+        Dim c As Collection
+        Set c = GetICDArrays(PeppolDetail.text)
+        
+        Dim outOfDateSince As String
+        outOfDateSince = ""
+            
+        Dim squareCheckCents As Long
+        Dim valueV1Cents As Long
+        Dim valueV2Cents As Long
+    
+        squareCheckCents = 0
+    
+        Dim i As Long
+        Dim v As Variant
+        Dim dummyLine As String
+    
+        Dim totalForPremium As Double
+        Dim amountFee As Double
+        Dim totalPremiumForGaranty As Double
+                        
+        PremiumDetail.Clear
+        PeppolDetail.Col = 5
+        
+        documentNumber = PeppolDetail.text
+        document_Key = documentNumber
+        RefreshReference
+
+        bGet TABLE_INVOICES, 0, documentNumber
+        If Ktrl Then
+            MsgBox "Stop " & documentNumber & " niet gevonden", vbCritical
+        Else
+            RecordToVeld TABLE_INVOICES
+            'start checking totalpremium and fee, should be the same on invoice record and contract record
+            documentNumber = rsMAR(TABLE_INVOICES)("v033")
+            tmpString = rsMAR(TABLE_INVOICES)("v035")
+            documentDate = Mid(tmpString, 1, 4) + "-" + Mid(tmpString, 5, 2) + "-" + Mid(tmpString, 7, 2)
+            tmpString = rsMAR(TABLE_INVOICES)("v036")
+            documentDueDate = Mid(tmpString, 1, 4) + "-" + Mid(tmpString, 5, 2) + "-" + Mid(tmpString, 7, 2)
         
         'STILL TODO Safe premium document code as OGM reference
         'If String99(READING, 100) = "1" Then
@@ -3793,8 +3795,11 @@ documentTemplate = Replace(documentTemplate, "{customerRegistrationId}", custome
 documentTemplate = Replace(documentTemplate, "{customerEUVatNumber}", customerEUVatNumber)
 documentTemplate = Replace(documentTemplate, "{customerRegistrationName}", customerRegistrationName)
 
+'Document_OGM
+'Document_OGM_NoFormat
+
 documentTemplate = Replace(documentTemplate, "{paymentMeansCode}", "1")
-documentTemplate = Replace(documentTemplate, "{paymentId}", paymentID)
+documentTemplate = Replace(documentTemplate, "{paymentId}", document_OGM_NoFormat)
 documentTemplate = Replace(documentTemplate, "{supplierIBAN}", supplierIBAN)
 documentTemplate = Replace(documentTemplate, "{supplierBIC}", supplierBIC)
 documentTemplate = Replace(documentTemplate, "{paymentTerms}", paymentTerms)
@@ -3850,5 +3855,40 @@ Else
 End If
 
 End Function
+
+Private Sub RefreshReference()
+    
+    Dim groupCode As String
+    
+    Select Case Left(document_Key, 2)
+        Case "Q0": groupCode = "2"
+        
+        Case Else
+            MsgBox Left(document_Key, 2) & " is not allowed"
+            Exit Sub
+    End Select
+    
+    Dim ReferteTxt As String
+    Dim ReferteTxtNoFormat As String
+    
+    Dim dPip As Double
+    Dim recordAsString As String
+    Dim chk As String
+    
+    ReferteTxtNoFormat = groupCode & Mid$(document_Key, 3, 2) & Mid$(document_Key, 5, 4) & Mid$(document_Key, 9) & "xx"
+    ReferteTxt = "+++" + groupCode + Mid(document_Key, 3, 2) + "/" + Mid(document_Key, 5, 4) + "/" + Mid(document_Key, 9) + "xx+++"
+        
+    dPip = Val(Mid$(ReferteTxt, 4, 3) & Mid$(ReferteTxt, 8, 4) & Mid$(ReferteTxt, 13, 3))
+    chk = Format$(dPip - Int(dPip / 97) * 97, "00")
+    If chk = "00" Then chk = "97"
+
+    Mid$(ReferteTxt, 16, 2) = chk
+    Mid$(ReferteTxtNoFormat, 11, 2) = chk
+    
+    document_OGM = ReferteTxt
+    document_OGM_NoFormat = ReferteTxtNoFormat
+    'Me.LabelDocumentReference = "Referte: " & document_Key & " of " + document_OGM
+    
+End Sub
 
 

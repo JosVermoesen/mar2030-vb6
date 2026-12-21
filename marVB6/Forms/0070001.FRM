@@ -7,7 +7,7 @@ Begin VB.Form KwijtingBoeken
    BackColor       =   &H00C0C0C0&
    BorderStyle     =   3  'Fixed Dialog
    Caption         =   "Kwijtingen boeken"
-   ClientHeight    =   5310
+   ClientHeight    =   5340
    ClientLeft      =   45
    ClientTop       =   1410
    ClientWidth     =   8760
@@ -25,17 +25,9 @@ Begin VB.Form KwijtingBoeken
    MaxButton       =   0   'False
    MinButton       =   0   'False
    PaletteMode     =   1  'UseZOrder
-   ScaleHeight     =   5310
+   ScaleHeight     =   5340
    ScaleWidth      =   8760
    StartUpPosition =   1  'CenterOwner
-   Begin VB.CheckBox cbTB2ktrl 
-      Caption         =   "TB2 controle"
-      Height          =   375
-      Left            =   5040
-      TabIndex        =   15
-      Top             =   120
-      Width           =   1455
-   End
    Begin TabDlg.SSTab SSTab2 
       Height          =   5295
       Left            =   0
@@ -58,39 +50,51 @@ Begin VB.Form KwijtingBoeken
       Tab(0).Control(1).Enabled=   0   'False
       Tab(0).Control(2)=   "LabelInfo(2)"
       Tab(0).Control(2).Enabled=   0   'False
-      Tab(0).Control(3)=   "mebBoekDatum"
+      Tab(0).Control(3)=   "LabelDocumentReference"
       Tab(0).Control(3).Enabled=   0   'False
-      Tab(0).Control(4)=   "TekstInfo(0)"
+      Tab(0).Control(4)=   "mebBoekDatum"
       Tab(0).Control(4).Enabled=   0   'False
-      Tab(0).Control(5)=   "PolisDetail"
+      Tab(0).Control(5)=   "TekstInfo(0)"
       Tab(0).Control(5).Enabled=   0   'False
-      Tab(0).Control(6)=   "Annuleren"
+      Tab(0).Control(6)=   "PolisDetail"
       Tab(0).Control(6).Enabled=   0   'False
-      Tab(0).Control(7)=   "Schoonvegen"
+      Tab(0).Control(7)=   "Annuleren"
       Tab(0).Control(7).Enabled=   0   'False
-      Tab(0).Control(8)=   "Afsluiten"
+      Tab(0).Control(8)=   "Schoonvegen"
       Tab(0).Control(8).Enabled=   0   'False
-      Tab(0).Control(9)=   "KeuzeInfo(0)"
+      Tab(0).Control(9)=   "Afsluiten"
       Tab(0).Control(9).Enabled=   0   'False
-      Tab(0).Control(10)=   "KeuzeInfo(1)"
+      Tab(0).Control(10)=   "KeuzeInfo(0)"
       Tab(0).Control(10).Enabled=   0   'False
-      Tab(0).Control(11)=   "cbBoekDatum"
+      Tab(0).Control(11)=   "KeuzeInfo(1)"
       Tab(0).Control(11).Enabled=   0   'False
-      Tab(0).ControlCount=   12
+      Tab(0).Control(12)=   "cbBoekDatum"
+      Tab(0).Control(12).Enabled=   0   'False
+      Tab(0).Control(13)=   "cbTB2ktrl"
+      Tab(0).Control(13).Enabled=   0   'False
+      Tab(0).ControlCount=   14
       TabCaption(1)   =   "TB2"
       TabPicture(1)   =   "0070001.frx":001C
       Tab(1).ControlEnabled=   0   'False
-      Tab(1).Control(0)=   "cbHerboeking"
+      Tab(1).Control(0)=   "rtbIndentTB2"
       Tab(1).Control(1)=   "cbPolisHistoriek"
       Tab(1).Control(1).Enabled=   0   'False
-      Tab(1).Control(2)=   "rtbIndentTB2"
+      Tab(1).Control(2)=   "cbHerboeking"
       Tab(1).ControlCount=   3
+      Begin VB.CheckBox cbTB2ktrl 
+         Caption         =   "TB2 controle"
+         Height          =   375
+         Left            =   5400
+         TabIndex        =   19
+         Top             =   60
+         Width           =   1455
+      End
       Begin VB.CheckBox cbHerboeking 
          Alignment       =   1  'Right Justify
          Caption         =   "Voor Herboeking"
          Height          =   375
          Left            =   -68280
-         TabIndex        =   18
+         TabIndex        =   17
          Top             =   120
          Width           =   1815
       End
@@ -98,7 +102,7 @@ Begin VB.Form KwijtingBoeken
          Caption         =   "Met Boekdatum"
          Height          =   255
          Left            =   5400
-         TabIndex        =   16
+         TabIndex        =   15
          Top             =   480
          Visible         =   0   'False
          Width           =   1695
@@ -135,10 +139,10 @@ Begin VB.Form KwijtingBoeken
          ForeColor       =   &H00000000&
          Height          =   315
          Index           =   0
-         Left            =   150
+         Left            =   120
          Style           =   2  'Dropdown List
          TabIndex        =   9
-         Top             =   120
+         Top             =   60
          Width           =   5145
       End
       Begin VB.CommandButton Afsluiten 
@@ -221,7 +225,6 @@ Begin VB.Form KwijtingBoeken
          _ExtentX        =   15055
          _ExtentY        =   7646
          _Version        =   393217
-         Enabled         =   -1  'True
          ScrollBars      =   3
          TextRTF         =   $"0070001.frx":0038
          BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
@@ -284,7 +287,7 @@ Begin VB.Form KwijtingBoeken
       Begin MSMask.MaskEdBox mebBoekDatum 
          Height          =   255
          Left            =   5760
-         TabIndex        =   17
+         TabIndex        =   16
          Top             =   840
          Visible         =   0   'False
          Width           =   1095
@@ -295,6 +298,23 @@ Begin VB.Form KwijtingBoeken
          Format          =   "MM/YYYY"
          Mask            =   "##/####"
          PromptChar      =   "_"
+      End
+      Begin VB.Label LabelDocumentReference 
+         Alignment       =   1  'Right Justify
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   400
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   255
+         Left            =   3720
+         TabIndex        =   18
+         Top             =   5040
+         Width           =   4815
       End
       Begin VB.Label LabelInfo 
          BackColor       =   &H00FFFFFF&
@@ -372,13 +392,15 @@ Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
 DefInt A-Z
 
-Dim dokumentSleutel As String * 11
 Dim KlantenRekening As String * 7
 
 Dim RekBeheersKost As String * 7
 
 Dim rsTB2 As ADODB.Recordset
 
+Dim document_Key As String * 11
+Dim document_OGM As String
+Dim document_OGM_NoFormat As String
 Sub VraagWijzigingBoeken()
 Dim TempoString As String
 Dim TempoString9 As String
@@ -452,16 +474,16 @@ Dim TotaalLoon As Currency
 Dim T As Integer
 Dim DummySleutel As String
 
-If dokumentSleutel <> SleutelDok(121) Then
-    Msg = dokumentSleutel + " <> " + SleutelDok(121) + vbCrLf + vbCrLf
+If document_Key <> SleutelDok(121) Then
+    Msg = document_Key + " <> " + SleutelDok(121) + vbCrLf + vbCrLf
     Msg = Msg + "MOGELIJKHEID 1: Teller is identiek, boekjaar is hoger/lager." + vbCrLf
     Msg = Msg + "U hebt dus het actief boekjaar of periode gewijzigd tijdens de aanmaak van dit dokument.  Probeer nogmaals NA KONTROLE." + vbCrLf + vbCrLf
     Msg = Msg + "MOGELIJKHEID 2: Boekjaar is identiek, teller is hoger/lager." + vbCrLf
     Msg = Msg + "Een andere gebruiker heeft ondertussen een dokument verwerkt." + vbCrLf + vbCrLf
     Msg = Msg + "Kontroleer eerst eens vooraleer de boeking nogmaals uit te voeren a.u.b. !!!"
     MsgBox Msg
-    dokumentSleutel = SleutelDok(121)
-    KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + dokumentSleutel + ")"
+    document_Key = SleutelDok(121)
+    KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + document_Key + ")"
     Exit Sub
 End If
 
@@ -491,7 +513,7 @@ Msg = Msg + RTrim$(KeuzeInfo(0).text) + vbCrLf + vbCrLf
 Msg = Msg + "Totaal premie(s) : " + Dec$((TotaalPremie), MASK_EURBH) + vbCrLf
 Msg = Msg + "Totaal loon : " + Dec$((TotaalLoon), MASK_EURBH) + vbCrLf
 Msg = Msg + "Boekdatum : " + TekstInfo(0).text
-Ktrl = MsgBox(Msg, 292, "Afboeken " + Right(dokumentSleutel, 5) + " tot " + Format(Val(Right(dokumentSleutel, 5)) + PolisDetail.Rows - 3, "00000") + " ?")
+Ktrl = MsgBox(Msg, 292, "Afboeken " + Right(document_Key, 5) + " tot " + Format(Val(Right(document_Key, 5)) + PolisDetail.Rows - 3, "00000") + " ?")
 If Ktrl = vbNo Then
     Exit Sub
 End If
@@ -502,17 +524,20 @@ Ktrl = bOpen(TABLE_INVOICES)
 bBegin
 If WegBoekFout() Then
     bAbort
+    document_Key = SleutelDok(121)
+    KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + document_Key + ")"
+    RefreshReference
     Exit Sub
 Else
     bEnd
-    SS99 Right(dokumentSleutel, 5), 121
+    SS99 Right(document_Key, 5), 121
     If Dir$(LOCATION_ASWEB + "AS1.RCV") <> "" Then
         RasterSchoon
         Annuleren_Click
         Exit Sub
     Else
-        dokumentSleutel = SleutelDok(121)
-        KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + dokumentSleutel + ")"
+        document_Key = SleutelDok(121)
+        KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + document_Key + ")"
         SchoonVegen_Click
     End If
 End If
@@ -626,93 +651,88 @@ End Sub
 
 Private Sub Form_Load()
 
-If Not Toegankelijk(Me) Then
-    Unload Me
-    Exit Sub
-End If
-
   Set rsTB2 = New ADODB.Recordset
     rsTB2.CursorLocation = adUseClient
-    
-    
-Ktrl = ktrlRVmemo
-    
-    
-Dim LijnPos As Integer
-Dim TotaalPremie As Currency
-Dim TotaalLoon As Currency
-
-Dim LijnErBij As String
-Dim BeheerForfait As Currency
-Dim BedragFee As Currency
-Dim tbBeheerForfait As Currency
-
-PolisDetail.Cols = 7
-With PolisDetail
-    .Col = 0
-    .Row = 0
-    .text = "Polisnummer"
-    .ColWidth(0) = 1215
-    
-    .Col = 1
-    .text = "Datum"
-    .ColWidth(1) = 1005
-    
-    .Col = 2
-    .text = "Totale premie"
-    .ColWidth(2) = 1035
-    .ColAlignment(2) = 1
         
-    .Col = 3
-    .text = "Loon"
-    .ColWidth(3) = 795
-    .ColAlignment(3) = 1
+    Ktrl = ktrlRVmemo
+        
+    Dim LijnPos As Integer
+    Dim TotaalPremie As Currency
+    Dim TotaalLoon As Currency
+
+    Dim LijnErBij As String
+    Dim BeheerForfait As Currency
+    Dim BedragFee As Currency
+    Dim tbBeheerForfait As Currency
+
+    PolisDetail.Cols = 7
+    With PolisDetail
+        .Col = 0
+        .Row = 0
+        .text = "Polisnummer"
+        .ColWidth(0) = 1215
     
-    .Col = 4
-    .text = "Klant (Naam 1)"
-    .ColWidth(4) = 1600
+        .Col = 1
+        .text = "Datum"
+        .ColWidth(1) = 1005
     
-    .Col = 5
-    .text = "XML/TLB2 Snippet"
-    .ColWidth(5) = 1095
+        .Col = 2
+        .text = "Totale premie"
+        .ColWidth(2) = 1035
+        .ColAlignment(2) = 1
+        
+        .Col = 3
+        .text = "Loon"
+        .ColWidth(3) = 795
+        .ColAlignment(3) = 1
     
-    .Col = 6
-    .text = "Fee"
-    .ColWidth(6) = 1035
+        .Col = 4
+        .text = "Klant (Naam 1)"
+        .ColWidth(4) = 1600
     
-End With
+        .Col = 5
+        .text = "XML/TLB2 Snippet"
+        .ColWidth(5) = 1095
+    
+        .Col = 6
+        .text = "Fee"
+        .ColWidth(6) = 1035
+    
+    End With
 
-XDoEvents = DoEvents
-Screen.MousePointer = vbHourglass
-InstallMij
+    XDoEvents = DoEvents
+    Screen.MousePointer = vbHourglass
+    InstallMij
 
-On Error Resume Next
-RekBeheersKost = String99(READING, 289)
-On Error Resume Next
-tbBeheerForfait = String99(READING, 288)
+    On Error Resume Next
+    RekBeheersKost = String99(READING, 289)
+    On Error Resume Next
+    tbBeheerForfait = String99(READING, 288)
 
-KeuzeInfo(0).ListIndex = 0
-KeuzeInfo(1).AddItem "0: Kies eerst bewerkingskode !"
-KeuzeInfo(1).AddItem "1: Termijn"
-KeuzeInfo(1).AddItem "2: Kontant"
-KeuzeInfo(1).AddItem "3: Terugbetaling van de premies"
-KeuzeInfo(1).AddItem "4: Vernietiging van verrichting"
-KeuzeInfo(1).AddItem "5: Terugzending van kwitanties"
-KeuzeInfo(1).AddItem "6: Commissielonen"
-KeuzeInfo(1).AddItem "7: Schadegevallen"
-KeuzeInfo(0).ListIndex = 0
-KeuzeInfo(1).ListIndex = 0
-dokumentSleutel = SleutelDok(121)
-KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + dokumentSleutel + ")"
+    KeuzeInfo(0).ListIndex = 0
+    KeuzeInfo(1).AddItem "0: Kies eerst bewerkingskode !"
+    KeuzeInfo(1).AddItem "1: Termijn"
+    KeuzeInfo(1).AddItem "2: Kontant"
+    KeuzeInfo(1).AddItem "3: Terugbetaling van de premies"
+    KeuzeInfo(1).AddItem "4: Vernietiging van verrichting"
+    KeuzeInfo(1).AddItem "5: Terugzending van kwitanties"
+    KeuzeInfo(1).AddItem "6: Commissielonen"
+    KeuzeInfo(1).AddItem "7: Schadegevallen"
+    KeuzeInfo(0).ListIndex = 0
+    KeuzeInfo(1).ListIndex = 0
+    document_Key = SleutelDok(121)
+    RefreshReference
+    
+    KwijtingBoeken.Caption = "Kwijtschriften beginnende (" + document_Key + ")"
 
-KlantenRekening = LTrim$(RTrim$(String99(READING, 9)))
+    KlantenRekening = LTrim$(RTrim$(String99(READING, 9)))
 
-Dim arrayGTI() As String
-Dim arrayGridLines() As String
-Dim arrayGridCols() As String
-Dim COUNT_TOLines As Integer
-Dim COUNT_TOCols As Integer
-
+    Dim arrayGTI() As String
+    Dim arrayGridLines() As String
+    Dim arrayGridCols() As String
+    Dim COUNT_TOLines As Integer
+    Dim COUNT_TOCols As Integer
+    
 If GridText <> "" Then
     arrayGTI = Split(GridTextIs, vbTab)
     Select Case arrayGTI(0)
@@ -1056,6 +1076,7 @@ Dim T As Integer
 Afsluiten.Enabled = False
 TekstInfo(0).text = MIM_GLOBAL_DATE
 RasterSchoon
+RefreshReference
 
 End Sub
 
@@ -1101,8 +1122,8 @@ End Select
 
 End Sub
 
-Private Function WegBoekFout%()
-Dim BakdokumentSleutel As String * 11
+Private Function WegBoekFout() As Boolean
+Dim BakDocument_Key As String * 11
 Dim TempoDokSleutel As String
 Dim dTotaalMij As Double
 Dim dTotaalLoon As Double
@@ -1118,7 +1139,7 @@ Dim Temporek As String * 7
 
 WegBoekFout = False
 DKTRL_CUMUL = 0: DKTRL_BEF = 0: DKTRL_EUR = 0
-BakdokumentSleutel = dokumentSleutel
+BakDocument_Key = document_Key
 Unload frmBoeking
 'frmBoeking.Hide
 TLB_RECORD(TABLE_INVOICES) = ""
@@ -1148,7 +1169,7 @@ For T = 1 To PolisDetail.Rows - 2
     If Ktrl Then
         MsgBox "Polisnummer " + PolisDetail.text + vbCrLf + vbCrLf + "niet te vinden !"
         WegBoekFout = True
-        dokumentSleutel = BakdokumentSleutel
+        document_Key = BakDocument_Key
         Exit Function
     Else
         RecordToVeld TABLE_CONTRACTS
@@ -1156,7 +1177,7 @@ For T = 1 To PolisDetail.Rows - 2
         If Ktrl Then
             MsgBox "Klantnummer " + vBibTekst(TABLE_CONTRACTS, "#A110 #") + " in lijn " + Str$(PolisDetail.Row) + vbCrLf + vbCrLf + "niet te vinden !"
             WegBoekFout = True
-            dokumentSleutel = BakdokumentSleutel
+            document_Key = BakDocument_Key
             Exit Function
         Else
             vBib TABLE_JOURNAL, "K" + vBibTekst(TABLE_CONTRACTS, "#A110 #"), "v034"
@@ -1164,8 +1185,10 @@ For T = 1 To PolisDetail.Rows - 2
             vBib TABLE_INVOICES, (PolisDetail.text), "A000"
             vBib TABLE_JOURNAL, KlantenRekening, "v019"
             vBib TABLE_JOURNAL, DATE_KEY((TekstInfo(0).text)), "v066"
-            vBib TABLE_JOURNAL, dokumentSleutel, "v033"
-            vBib TABLE_INVOICES, dokumentSleutel, "v033"
+            vBib TABLE_JOURNAL, document_Key, "v033"
+            vBib TABLE_INVOICES, document_Key, "v033"
+            RefreshReference
+            vBib TABLE_INVOICES, document_OGM_NoFormat, "v413"
             PolisDetail.Col = 1
 
             vBib TABLE_JOURNAL, DATE_KEY(PolisDetail.text), "v035"
@@ -1265,10 +1288,10 @@ For T = 1 To PolisDetail.Rows - 2
                     bInsert TABLE_INVOICES, 0
                     If Ktrl Then
                         WegBoekFout = True
-                        dokumentSleutel = BakdokumentSleutel
+                        document_Key = BakDocument_Key
                         Exit Function
                     End If
-                    Mid(dokumentSleutel, 7, 5) = Format(Val(Right(dokumentSleutel, 5)) + 1, "00000")
+                    Mid(document_Key, 7, 5) = Format(Val(Right(document_Key, 5)) + 1, "00000")
 
                 Case "3", "4", "5"
                     PolisDetail.Col = 4
@@ -1330,23 +1353,20 @@ For T = 1 To PolisDetail.Rows - 2
                     If Val(vBibTekst(TABLE_JOURNAL, "#v068 #")) <> 0 Then
                         bInsert TABLE_JOURNAL, 0
                     End If
-
-                    
-                    
                     
                     bInsert TABLE_INVOICES, 0
                     If Ktrl Then
                         WegBoekFout = True
-                        dokumentSleutel = BakdokumentSleutel
+                        document_Key = BakDocument_Key
                         Exit Function
                     End If
-                    Mid(dokumentSleutel, 7, 5) = Format(Val(Right(dokumentSleutel, 5)) + 1, "00000")
+                    Mid(document_Key, 7, 5) = Format(Val(Right(document_Key, 5)) + 1, "00000")
                 
                 Case Else
                     MsgBox "Nog niet beschikbaar"
                     Beep
                     WegBoekFout = True
-                    dokumentSleutel = BakdokumentSleutel
+                    document_Key = BakDocument_Key
                     Exit Function
             End Select
         End If
@@ -1356,8 +1376,8 @@ Next
 
 If Left(KeuzeInfo(1).text, 1) = "1" Then
     vBib TABLE_JOURNAL, LabelInfo(2).Caption, "v019"
-    TempoDokSleutel = dokumentSleutel
-    Mid(TempoDokSleutel, 7, 5) = Format(Val(Right(dokumentSleutel, 5)) - 1, "00000")
+    TempoDokSleutel = document_Key
+    Mid(TempoDokSleutel, 7, 5) = Format(Val(Right(document_Key, 5)) - 1, "00000")
     
     vBib TABLE_JOURNAL, TempoDokSleutel, "v033"
     vBib TABLE_JOURNAL, LabelInfo(2).Caption, "v069"
@@ -1411,14 +1431,14 @@ Else
     End Select
     If DKTRL_CUMUL Then GoTo IetsGingFout
 End If
-Mid(dokumentSleutel, 7, 5) = Format(Val(Right(dokumentSleutel, 5)) - 1, "00000")
+Mid(document_Key, 7, 5) = Format(Val(Right(document_Key, 5)) - 1, "00000")
 WegBoekFout = False
 Exit Function
 
 IetsGingFout:
     Screen.MousePointer = vbNormal
     WegBoekFout = True
-    dokumentSleutel = BakdokumentSleutel
+    document_Key = BakDocument_Key
     Exit Function
 
 End Function
@@ -1467,4 +1487,38 @@ End If
 
 End Function
 
+Private Sub RefreshReference()
+    
+    Dim groupCode As String
+    
+    Select Case Left(document_Key, 2)
+        Case "Q0": groupCode = "2"
+        
+        Case Else
+            MsgBox Left(document_Key, 2) & " is not allowed"
+            Exit Sub
+    End Select
+    
+    Dim ReferteTxt As String
+    Dim ReferteTxtNoFormat As String
+    
+    Dim dPip As Double
+    Dim recordAsString As String
+    Dim chk As String
+    
+    ReferteTxtNoFormat = groupCode & Mid$(document_Key, 3, 2) & Mid$(document_Key, 5, 4) & Mid$(document_Key, 9) & "xx"
+    ReferteTxt = "+++" + groupCode + Mid(document_Key, 3, 2) + "/" + Mid(document_Key, 5, 4) + "/" + Mid(document_Key, 9) + "xx+++"
+        
+    dPip = Val(Mid$(ReferteTxt, 4, 3) & Mid$(ReferteTxt, 8, 4) & Mid$(ReferteTxt, 13, 3))
+    chk = Format$(dPip - Int(dPip / 97) * 97, "00")
+    If chk = "00" Then chk = "97"
+
+    Mid$(ReferteTxt, 16, 2) = chk
+    Mid$(ReferteTxtNoFormat, 11, 2) = chk
+    
+    document_OGM = ReferteTxt
+    document_OGM_NoFormat = ReferteTxtNoFormat
+    Me.LabelDocumentReference = "Referte: " & document_Key & " of " + document_OGM
+    
+End Sub
 
