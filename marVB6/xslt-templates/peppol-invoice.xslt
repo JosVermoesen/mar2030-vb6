@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0"
     xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
     xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
@@ -151,7 +151,7 @@
         </div>
 
         <div class="banner">
-          Dit is een leesvriendelijke XML‑weergave
+          Dit is de officiële XML‑weergave
           <xsl:text> van de </xsl:text>
           <xsl:value-of select="$docTypeText"/>
         </div>
@@ -179,6 +179,17 @@
           <xsl:text> </xsl:text>
           <xsl:value-of select="//cbc:DueDate"/>
 
+          <xsl:for-each select="/*/cac:InvoicePeriod[1]">
+            <xsl:if test="position() = 1">
+              <br/>
+              <b>Factuurperiode:</b>
+              <xsl:text> van </xsl:text>
+              <xsl:value-of select="cbc:StartDate"/>
+              <xsl:text> tot </xsl:text>
+              <xsl:value-of select="cbc:EndDate"/>
+            </xsl:if>
+          </xsl:for-each>
+
           <xsl:if test="$isCredit = 'true' and //cac:BillingReference/cac:InvoiceDocumentReference/cbc:ID">
             <br/>
             <b>Origineel factuurnummer:</b>
@@ -201,6 +212,53 @@
           <h2>Betalingsgegevens</h2>
           <xsl:apply-templates select="//cac:PaymentMeans"/>
         </div>
+
+        <xsl:if test="/*/cac:AllowanceCharge">
+          <div class="section">
+            <h2>Kortingen en toeslagen</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Type</th>
+                  <th>Omschrijving</th>
+                  <th>Code</th>
+                  <th class="right">Bedrag</th>
+                </tr>
+              </thead>
+              <tbody>
+                <xsl:for-each select="/*/cac:AllowanceCharge">
+                  <tr>
+                    <td>
+                      <xsl:choose>
+                        <xsl:when test="cbc:ChargeIndicator = 'true'">Toeslag</xsl:when>
+                        <xsl:otherwise>Korting</xsl:otherwise>
+                      </xsl:choose>
+                    </td>
+                    <td>
+                      <xsl:value-of select="cbc:AllowanceChargeReason"/>
+                      <xsl:if test="cac:InvoicePeriod/cbc:StartDate">
+                        <br/>
+                        <b>Periode:</b>
+                        <xsl:text> van </xsl:text>
+                        <xsl:value-of select="cac:InvoicePeriod/cbc:StartDate"/>
+                        <xsl:text> tot </xsl:text>
+                        <xsl:value-of select="cac:InvoicePeriod/cbc:EndDate"/>
+                      </xsl:if>
+                    </td>
+                    <td>
+                      <xsl:value-of select="cbc:AllowanceChargeReasonCode"/>
+                    </td>
+                    <td class="right">
+                      <xsl:value-of select="cbc:Amount"/>
+                      <xsl:text> </xsl:text>
+                      <xsl:value-of select="//cbc:DocumentCurrencyCode"/>
+                    </td>
+                  </tr>
+                </xsl:for-each>
+              </tbody>
+            </table>
+          </div>
+        </xsl:if>
 
         <div class="section">
           <h2>
@@ -421,7 +479,26 @@
         <xsl:value-of select="cbc:ID"/>
       </td>
       <td>
-        <xsl:value-of select="cac:Item/cbc:Name"/>
+        <xsl:choose>
+          <xsl:when test="cac:Item/cbc:Name">
+            <xsl:value-of select="cac:Item/cbc:Name"/>
+          </xsl:when>
+          <xsl:otherwise>
+            <xsl:value-of select="cac:Item/cbc:Description"/>
+          </xsl:otherwise>
+        </xsl:choose>
+        <xsl:if test="cbc:Note">
+          <br/>
+          <xsl:value-of select="cbc:Note"/>
+        </xsl:if>
+        <xsl:if test="cac:InvoicePeriod/cbc:StartDate">
+          <br/>
+          <b>Periode:</b>
+          <xsl:text> van </xsl:text>
+          <xsl:value-of select="cac:InvoicePeriod/cbc:StartDate"/>
+          <xsl:text> tot </xsl:text>
+          <xsl:value-of select="cac:InvoicePeriod/cbc:EndDate"/>
+        </xsl:if>
       </td>
       <td class="right">
         <xsl:choose>

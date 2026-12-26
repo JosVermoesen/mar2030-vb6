@@ -42,14 +42,13 @@ Begin VB.Form KwijtingDrukken
       _ExtentX        =   18706
       _ExtentY        =   7646
       _Version        =   393216
+      Tab             =   2
       TabHeight       =   520
       TabCaption(0)   =   "Papier"
       TabPicture(0)   =   "0070002.frx":0000
-      Tab(0).ControlEnabled=   -1  'True
-      Tab(0).Control(0)=   "PaperDetail"
-      Tab(0).Control(0).Enabled=   0   'False
-      Tab(0).Control(1)=   "cbPrint"
-      Tab(0).Control(1).Enabled=   0   'False
+      Tab(0).ControlEnabled=   0   'False
+      Tab(0).Control(0)=   "cbPrint"
+      Tab(0).Control(1)=   "PaperDetail"
       Tab(0).ControlCount=   2
       TabCaption(1)   =   "Mail"
       TabPicture(1)   =   "0070002.frx":001C
@@ -59,10 +58,13 @@ Begin VB.Form KwijtingDrukken
       Tab(1).ControlCount=   2
       TabCaption(2)   =   "Peppol"
       TabPicture(2)   =   "0070002.frx":0038
-      Tab(2).ControlEnabled=   0   'False
-      Tab(2).Control(0)=   "PremiumDetail"
+      Tab(2).ControlEnabled=   -1  'True
+      Tab(2).Control(0)=   "PeppolDetail"
+      Tab(2).Control(0).Enabled=   0   'False
       Tab(2).Control(1)=   "cbPeppolGenereren"
-      Tab(2).Control(2)=   "PeppolDetail"
+      Tab(2).Control(1).Enabled=   0   'False
+      Tab(2).Control(2)=   "PremiumDetail"
+      Tab(2).Control(2).Enabled=   0   'False
       Tab(2).ControlCount=   3
       Begin VB.ListBox PremiumDetail 
          Appearance      =   0  'Flat
@@ -79,7 +81,7 @@ Begin VB.Form KwijtingDrukken
          ForeColor       =   &H00000000&
          Height          =   2550
          ItemData        =   "0070002.frx":0054
-         Left            =   -74940
+         Left            =   60
          List            =   "0070002.frx":0056
          TabIndex        =   36
          Top             =   1620
@@ -91,7 +93,7 @@ Begin VB.Form KwijtingDrukken
          Caption         =   "&Genereren"
          Enabled         =   0   'False
          Height          =   375
-         Left            =   -65820
+         Left            =   9180
          TabIndex        =   34
          Top             =   540
          Width           =   1230
@@ -113,14 +115,14 @@ Begin VB.Form KwijtingDrukken
          Caption         =   "&Drukken"
          Enabled         =   0   'False
          Height          =   375
-         Left            =   9240
+         Left            =   -65760
          TabIndex        =   31
          Top             =   720
          Width           =   1230
       End
       Begin MSFlexGridLib.MSFlexGrid PaperDetail 
          Height          =   3465
-         Left            =   120
+         Left            =   -74880
          TabIndex        =   1
          Top             =   600
          Width           =   9105
@@ -168,7 +170,7 @@ Begin VB.Form KwijtingDrukken
       End
       Begin MSFlexGridLib.MSFlexGrid PeppolDetail 
          Height          =   3465
-         Left            =   -74940
+         Left            =   60
          TabIndex        =   35
          Top             =   480
          Width           =   8985
@@ -3760,9 +3762,12 @@ End If
 
 documentTemplate = Replace(documentTemplate, "{documentNumber}", documentNumber)
 documentTemplate = Replace(documentTemplate, "{documentDate}", documentDate)
+documentTemplate = Replace(documentTemplate, "{startDate}", documentDate) 'TODO
+documentTemplate = Replace(documentTemplate, "{endDate}", documentDate) 'TODO
 documentTemplate = Replace(documentTemplate, "{documentDueDate}", documentDueDate)
 documentTemplate = Replace(documentTemplate, "{clientNumber}", clientNumber)
 documentTemplate = Replace(documentTemplate, "{currency}", "EUR")
+
 
 base64Str = GetBase64Str(thisPdf)
 documentTemplate = Replace(documentTemplate, "{pdfFileName}", documentNumber + "-" + clientNumber + ".pdf")

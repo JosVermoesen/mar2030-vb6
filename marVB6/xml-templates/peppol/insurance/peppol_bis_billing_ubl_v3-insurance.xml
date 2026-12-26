@@ -10,6 +10,10 @@
   <cbc:Note>{clientNumber}</cbc:Note>
   <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
   <cbc:BuyerReference>{documentNumber}</cbc:BuyerReference>
+  <cac:InvoicePeriod>
+    <cbc:StartDate>{startDate}</cbc:StartDate>
+    <cbc:EndDate>{endDate}</cbc:EndDate>
+  </cac:InvoicePeriod>
 
   <cac:AdditionalDocumentReference>
     <cbc:ID>att-1</cbc:ID>

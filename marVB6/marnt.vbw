@@ -1,6 +1,6 @@
 thisGlobals = 7, 8, 1097, 556, C
 modMaybeToIgnore = 165, 9, 1092, 630, C
-thisLoadMainClass = 118, 144, 933, 728, C
+thisLoadMainClass = 179, 240, 994, 824, C
 thisBrokerTools = 315, 49, 1242, 627, C
 thisTB2Class = 361, 0, 1266, 529, C
 BedrijfOpenen = 323, 61, 1139, 610, C, 633, 149, 1168, 679, C
@@ -93,5 +93,5 @@ FormReactionsDialog = 145, 151, 834, 561, C, 18, 17, 522, 427, C
 AVBoek = 82, 4, 908, 624, C, 10, 18, 770, 499, C
 thisMimEnvironmentClass = 50, 96, 907, 528, C
 thisTextToolsClass = 79, 54, 1001, 533, C
-thisAdoToolsClass = 140, 67, 1027, 650, C
+thisAdoToolsClass = 121, 256, 1008, 839, C
 thisVPEToolsClass = 52, 79, 784, 577, C

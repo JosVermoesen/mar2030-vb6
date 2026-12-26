@@ -10,6 +10,7 @@
 "b   v405 x","Send Initieel","A",1000
 "b   v406 x","Sent Bevestigd","A",1000
 "b   v408 x","Document reacties","A",1000
+"b   v414 x","MLS Ontvangen","A",1000
 "5   vs03  ","ISO MuntKode","A",3
 "3   v040  ","Dagkoers van de Munt","D",15
 "5   v041  ","Bewerkingsvlag document","A",1

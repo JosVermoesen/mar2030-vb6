@@ -1298,40 +1298,37 @@ Else
     MsgBox "Mailadres van uw onderneming is ongeldig.", vbExclamation, "Ontbrekende bedrijfsinfo voor Peppol"
 End If
 
-'Example ALTER TABLE Dokumenten ADD COLUMN v405 MEMO
-'Example ALTER TABLE Dokumenten ADD COLUMN v406 MEMO
-'bClose TABLE_INVOICES
-'Err = 0
-'On Error Resume Next
-'Dim recDokument As ADODB.Recordset
-'Set recDokument = New ADODB.Recordset
-'Msg = "SELECT TOP 1 v405 FROM Dokumenten"
-'recDokument.CursorLocation = adUseClient
-'recDokument.Open Msg, adntDB, adOpenForwardOnly, adLockOptimistic
-'If Err Then
-'    bClose TABLE_INVOICES
-'    Err = 0
-'    On Error Resume Next
-'    Msg = "ALTER TABLE Dokumenten ADD COLUMN v405 MEMO"
-'    adntDB.Execute Msg
-'    If Err = -2147217887 Then
-'        'Stop
-'    ElseIf Err = -2147217900 Then
-'        'Stop
-'        MsgBox "De database kan niet bijgewerkt worden wanneer in gebruik (netwerk?)" & vbCrLf & "Veiligheidshalve wordt het programma beëindigd.", vbInformation
-'        End
-'    ElseIf Err = 0 Then
-'        Msg = "ALTER TABLE Dokumenten ADD COLUMN v406 MEMO"
-'        adntDB.Execute Msg
-'        If Err = 0 Then
-'        Else
-'            MsgBox Err.Description
-'        End If
-'    Else
-'        MsgBox "Een foutmelding buiten controle:" & vbCrLf & Err.Description & vbCrLf & "Veiligheidshalve wordt het programma beëindigd.", vbInformation
-'        End
-'    End If
-'End If
+'ALTER TABLE Dokumenten ADD or ALTER COLUMN v414 MEMO for the MLS field
+bClose TABLE_INVOICES
+Err = 0
+On Error Resume Next
+Dim recDokument As ADODB.Recordset
+Set recDokument = New ADODB.Recordset
+Msg = "SELECT TOP 1 v414 FROM Dokumenten"
+recDokument.CursorLocation = adUseClient
+recDokument.Open Msg, adntDB, adOpenForwardOnly, adLockOptimistic
+If recDokument("v414").DefinedSize < 1000 Then
+    bClose TABLE_INVOICES
+    Msg = "ALTER TABLE Dokumenten ALTER COLUMN v414 MEMO"
+    MsgBox Msg, vbInformation, "Even geduld"
+    Err = 0
+    On Error Resume Next
+    Msg = "ALTER TABLE Dokumenten ALTER COLUMN v414 MEMO"
+    adntDB.Execute Msg
+    If Err = -2147217887 Then
+        MsgBox Err.Description, vbExclamation
+    ElseIf Err = -2147217900 Then
+        MsgBox Err.Description, vbExclamation
+        MsgBox "De database kan niet bijgewerkt worden wanneer in gebruik (netwerk?)" & vbCrLf & "Veiligheidshalve wordt het programma beëindigd.", vbInformation
+        End
+    ElseIf Err = 0 Then
+        Msg = "ALTER TABLE Dokumenten ADD COLUMN v414 MEMO met succes"
+        MsgBox Msg
+    Else
+        MsgBox "Een foutmelding buiten controle:" & vbCrLf & Err.Description & vbCrLf & "Veiligheidshalve wordt het programma beëindigd.", vbInformation
+        End
+    End If
+End If
 
 'Here example for fields 20250809 editing for klanten- en leveranciersbestand
 If updateLengths20251025 = True Then
