@@ -6,7 +6,7 @@ Begin VB.Form BedrijfOpenen
    ClientHeight    =   2940
    ClientLeft      =   2130
    ClientTop       =   2100
-   ClientWidth     =   7500
+   ClientWidth     =   7335
    BeginProperty Font 
       Name            =   "MS Sans Serif"
       Size            =   8.25
@@ -23,7 +23,7 @@ Begin VB.Form BedrijfOpenen
    MinButton       =   0   'False
    PaletteMode     =   1  'UseZOrder
    ScaleHeight     =   2940
-   ScaleWidth      =   7500
+   ScaleWidth      =   7335
    Begin VB.CommandButton ButtonOpenFolder 
       BeginProperty Font 
          Name            =   "MS Sans Serif"
@@ -46,7 +46,7 @@ Begin VB.Form BedrijfOpenen
    End
    Begin VB.OptionButton opLocatie 
       Alignment       =   1  'Right Justify
-      Caption         =   "ServerData"
+      Caption         =   "Server Verbinding"
       BeginProperty Font 
          Name            =   "MS Sans Serif"
          Size            =   8.25
@@ -58,14 +58,14 @@ Begin VB.Form BedrijfOpenen
       EndProperty
       Height          =   195
       Index           =   1
-      Left            =   6120
+      Left            =   5460
       TabIndex        =   7
       TabStop         =   0   'False
       Top             =   120
-      Width           =   1215
+      Width           =   1695
    End
    Begin VB.OptionButton opLocatie 
-      Caption         =   "Data-{Local-First}"
+      Caption         =   "MarSync Data-{Local-First}"
       BeginProperty Font 
          Name            =   "MS Sans Serif"
          Size            =   8.25
@@ -77,11 +77,11 @@ Begin VB.Form BedrijfOpenen
       EndProperty
       Height          =   195
       Index           =   0
-      Left            =   240
+      Left            =   180
       TabIndex        =   6
       TabStop         =   0   'False
       Top             =   120
-      Width           =   1875
+      Width           =   2235
    End
    Begin VB.TextBox lblLokatie 
       Enabled         =   0   'False
@@ -126,8 +126,8 @@ Begin VB.Form BedrijfOpenen
       Left            =   120
       TabIndex        =   0
       Top             =   360
-      Width           =   7275
-      _ExtentX        =   12832
+      Width           =   7095
+      _ExtentX        =   12515
       _ExtentY        =   2990
       SortKey         =   1
       View            =   3
@@ -241,54 +241,120 @@ Private Declare Function ShellExecute _
 Dim flgVerwijderen As Boolean
 Dim strDataLocatie As String
 
-Sub KeuzeLijstVullen()
-Dim FlTemp As Integer
-
-Dim A As String
-Dim NaamDetail As String
-
-Dim MyPath As String
-Dim MyName As String
-
-' Declare a variable to add ListItem objects.
-Dim itmX As ListItem
-
-ListView1.ListItems.Clear
-
-MyPath = Me.lblLokatie & "\" 'LOCATION_ ' Set the path.
-
-Err = 0
-On Error Resume Next
-MyName = Dir(MyPath, vbDirectory)   ' Retrieve the first entry.
-If Err Then Exit Sub
-Do While MyName <> ""   ' Start the loop.
-    ' Ignore the current directory and the encompassing directory.
-    If MyName <> "." And MyName <> ".." Then
-        ' Use bitwise comparison to make sure MyName is a directory.
-        If (GetAttr(MyPath & MyName) And vbDirectory) = vbDirectory Then
-            On Error Resume Next
-            Err = 0
-            FlTemp = FreeFile
-            Open MyPath + MyName + "\marnt.txt" For Input As FlTemp
-            If Err Then
-            Else
-                Line Input #FlTemp, A
-                Close FlTemp
-                NaamDetail = A
-                ' Add a ListItem object.
-                Set itmX = ListView1.ListItems.Add(, , NaamDetail)
-                itmX.SubItems(1) = MyName
-            End If
-        End If   ' it represents a directory.
-   End If
-   MyName = Dir   ' Get next entry.
-Loop
-
-End Sub
-
 Private Sub Annuleren_Click()
 
 Unload Me
+
+End Sub
+
+
+Private Sub KeuzeLijstVullen()
+
+    Dim FSO As Object
+    Dim Folder As Object
+    Dim SubFolder As Object
+
+    Dim MyPath As String
+    Dim CompanyName As String
+    Dim CompanyStatus As String
+
+    Dim FlTemp As Integer
+    Dim itmX As ListItem
+    Dim FileOpened As Boolean
+
+    On Error GoTo ErrorHandler
+
+    Set FSO = CreateObject("Scripting.FileSystemObject")
+
+    With ListView1
+
+        .ListItems.Clear
+        .ColumnHeaders.Clear
+
+        .View = lvwReport
+        .FullRowSelect = True
+        .GridLines = True
+
+        .ColumnHeaders.Add , , "Naam Bedrijf", 4900
+        .ColumnHeaders.Add , , "Map", 600
+        .ColumnHeaders.Add , , "Status", 1500
+
+    End With
+
+    MyPath = Me.lblLokatie.text
+
+    If Right$(MyPath, 1) <> "\" Then
+        MyPath = MyPath & "\"
+    End If
+
+    If Not FSO.FolderExists(MyPath) Then Exit Sub
+
+    Set Folder = FSO.GetFolder(MyPath)
+
+    For Each SubFolder In Folder.SubFolders
+
+        CompanyName = ""
+        CompanyStatus = "Beschikbaar"
+
+        If FSO.FileExists(SubFolder.path & "\marnt.txt") Then
+
+            ' Check Access lock file
+            If FSO.FileExists(SubFolder.path & "\marnt.ldb") Then
+                CompanyStatus = "In gebruik"
+            End If
+
+            FlTemp = FreeFile
+            FileOpened = False
+
+            On Error Resume Next
+            Err.Clear
+
+            Open SubFolder.path & "\marnt.txt" For Input As #FlTemp
+
+            If Err.Number = 0 Then
+                FileOpened = True
+
+                Line Input #FlTemp, CompanyName
+
+                If Err.Number <> 0 Then
+                    CompanyName = ""
+                End If
+            End If
+
+            If FileOpened Then Close #FlTemp
+
+            Err.Clear
+            On Error GoTo ErrorHandler
+
+            If Len(CompanyName) > 0 Then
+
+                Set itmX = ListView1.ListItems.Add(, , CompanyName)
+
+                itmX.SubItems(1) = SubFolder.Name
+                itmX.SubItems(2) = CompanyStatus
+
+                ' Highlight companies in use
+                If CompanyStatus = "In gebruik" Then
+                    itmX.ForeColor = vbRed
+                    itmX.ListSubItems(2).ForeColor = vbRed
+                End If
+
+            End If
+
+        End If
+
+    Next SubFolder
+
+    Set SubFolder = Nothing
+    Set Folder = Nothing
+    Set FSO = Nothing
+
+    Exit Sub
+
+ErrorHandler:
+
+    MsgBox "Error while reading company folders: " & _
+           Err.Description, vbExclamation
 
 End Sub
 

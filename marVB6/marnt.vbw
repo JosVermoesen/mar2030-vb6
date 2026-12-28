@@ -1,9 +1,9 @@
 thisGlobals = 7, 8, 1097, 556, C
 modMaybeToIgnore = 165, 9, 1092, 630, C
-thisLoadMainClass = 179, 240, 994, 824, C
+thisLoadMainClass = 179, 240, 994, 824, 
 thisBrokerTools = 315, 49, 1242, 627, C
 thisTB2Class = 361, 0, 1266, 529, C
-BedrijfOpenen = 323, 61, 1139, 610, C, 633, 149, 1168, 679, C
+BedrijfOpenen = 104, 107, 920, 873, , 43, 35, 578, 565, C
 BYPERDAT = 44, 58, 1049, 642, C, 110, 145, 1051, 675, C
 xDokument = 162, 7, 1089, 585, C, 132, 174, 1073, 704, C
 frmADOXlog = 22, 29, 949, 607, C, 154, 203, 1095, 733, C
