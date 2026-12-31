@@ -104,7 +104,7 @@ Begin VB.Form frmOGM
             Strikethrough   =   0   'False
          EndProperty
          CustomFormat    =   "dd/MM/yyyy"
-         Format          =   78118915
+         Format          =   74055683
          CurrentDate     =   46023
          MaxDate         =   58862
          MinDate         =   46023
@@ -352,7 +352,7 @@ Begin VB.Form frmOGM
          Strikethrough   =   0   'False
       EndProperty
       CustomFormat    =   "dd/MM/yyyy"
-      Format          =   78118915
+      Format          =   74055683
       CurrentDate     =   46023
       MaxDate         =   58862
       MinDate         =   46023
@@ -376,7 +376,7 @@ Begin VB.Form frmOGM
          Strikethrough   =   0   'False
       EndProperty
       CustomFormat    =   "dd/MM/yyyy"
-      Format          =   78118915
+      Format          =   74055683
       CurrentDate     =   46023
       MaxDate         =   58862
       MinDate         =   46023
@@ -1452,7 +1452,7 @@ Else
         End If
         'MebRekening.Enabled = True
         dtpMemoDatum.Enabled = True
-        'TbBedrag.Enabled = True
+        TbBedrag.Enabled = True
     End If
 End If
 MebRekening.text = FlexGridPayments.TextMatrix(FlexGridPayments.Row, 7)

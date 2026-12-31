@@ -801,9 +801,15 @@ Private Sub TekstInfo0_LostFocus()
         ttR = 0
         Do While bankNumberArray(ttR) <> ""
             If Trim(TekstInfo0.text) = bankNumberArray(ttR) Then
-                Msg = "Een actieve bankrekening als tegenrekening is niet toegelaten" & vbCrLf & vbCrLf
-                Msg = Msg & "Voor transferten gebruik de tussenrekening 580000 Geldbewegingen"
-                MsgBox Msg, vbExclamation, "Boekhoudbeginselen"
+                Msg = "Een rekening gekoppeld aan een financiële boek" & vbCrLf
+                Msg = Msg & "mag niet als tegenrekening gebruikt worden." & vbCrLf & vbCrLf
+                Msg = Msg & "Voor transferten en geldbewegingen," & vbCrLf
+                Msg = Msg & "gebruik een niet gekoppelde 58-rekening" & vbCrLf
+                Msg = Msg & "bijvoorbeeld 580 of 581 Geldbewegingen." & vbCrLf & vbCrLf
+                Msg = Msg & "Deze rekening(en) Transferten en/of geldbewegingen dienen" & vbCrLf
+                Msg = Msg & "tevens einde boekjaar een saldo 0 te bedragen."
+                MsgBox Msg, vbExclamation, "Financiëel Boekhoudbeginsel"
+                On Local Error Resume Next
                 TekstInfo0.SetFocus
                 Exit Sub
             End If

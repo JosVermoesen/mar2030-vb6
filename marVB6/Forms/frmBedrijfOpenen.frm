@@ -294,7 +294,7 @@ Private Sub KeuzeLijstVullen()
     For Each SubFolder In Folder.SubFolders
 
         CompanyName = ""
-        CompanyStatus = "Beschikbaar"
+        CompanyStatus = "Vrij"
 
         If FSO.FileExists(SubFolder.path & "\marnt.txt") Then
 
